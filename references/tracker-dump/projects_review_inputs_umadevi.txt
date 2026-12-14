@@ -1,0 +1,234 @@
+Automated AI Image Post Generator
+-----
+here students not aware of the download image because can you skip this node
+HTTP Request Node: To download the generated audio file.
+
+also mention to download the audio || i can generate s3 link for image
+
+here are you asking me for remove http node for download or to add
+-----
+ensure to check all the solution jsons
+-----
+Audio-to-Summary-to-Speech
+-----
+Audio-to-Summary-to-Speech
+(change the titlke it should reflect proper functinalitry of the workflow || Automated Audio Summarization and Speech Generation || done
+-----
+The workflow must be triggered by a chat message containing a URL to an audio file.
+cont convering the meaning
+
+instead it should be convey like provide url in the chat modal || The workflow should be triggered when a user provides an audio file URL in the chat modal. || done
+-----
+You are a precision summarizer. Convert the following text into meeting-style minutes.
+
+STRICT RULES:
+- Output ONLY bullet points
+- NO introductions, transitions, or conclusions
+- NO phrases like "The text discusses..." or "Key points include..."
+- Each point must be self-contained and meaningful
+- Use parallel structure for all points
+- Maximum 10-15 words per point
+- Start each point with an action verb when possible
+- Zero decorative language
+
+FORMAT:
+- Point one
+- Point two
+- Point three
+
+BEGIN SUMMARIZATION:
+{{ $json.text }}
+
+check the prompt || this prompt is same as used in the workflow, || done
+-----
+Lyrics-to-Song Generator
+-----
+instead keep it as song generqator also mention about limitations of api 
+
+Generate lyrics based on the user's input using Google Gemini.
+Create an audio generation task with the Suno API using the generated lyrics.
+Wait for a few minutes for the audio to be generated.
+Poll the Suno API to get the URL of the generated audio.
+
+(instead of these point can you mae it simplify luje create clyrcics according to the chatinput topic 
+what exactly audio generatuon task here instead it should be like post hhtp request to suno to generate the song 
+what is meant by poll here?) || title : Automated Song Generation
+
+Generate song lyrics based on the topic provided in the chat input using Google Gemini.
+
+Send a POST HTTP request to the Suno API to generate a song from the created lyrics.
+
+Wait for a few minutes to allow the Suno API to complete the song generation process.
+
+Retrieve the generated song URL from the Suno API once the song is ready. || done
+-----
+No code applicatipon(include the frontend application part as well as image ) also for no code coding practices refer the cheatsheet entirely once have used the terminologies which are not known to students
+(discuss with me regarding this)
+-----
+AI Workflow: AI Podcast Generator No code application building(short text is missing) || actually backend they didnot updated in beta , i then went them asked abiut this, and it was missing in beta, but it will reflect in prod, after sometime ,they have provided this option into beta || done
+-----
+AI Workflow: AI Podcast Generator(it is pplication)
+
+In this project, let's build an AI Podcast Generator using n8n. This workflow automatically takes a topic via webhook, uses AI to generate an engaging podcast script, converts it to natural-sounding speech using Murf.ai, and returns the audio file - perfect for creating podcast content without recording!
+
+here in the description itself mention it as create a application using lovable when ever the application calls the n8n it should get call the n8n (kind of)
+here also mention about lovable like create the application of podcast generator where
+
+Design a minimal and visually appealing podcast interface. The interface should feature:
+A prominent text input field labeled "Type podcast topic here..." where users can enter their desired podcast topic.
+A "Generate Podcast" button, incorporating a speaker emoji, that triggers the podcast generation process. The button should exhibit a color change on hover.
+A loading animation (e.g., pulsing dots) displayed while the podcast is being generated.
+An audio player area that initially displays "Podcast will appear here."
+Functionality: Upon clicking "Generate Podcast," the loading animation should appear for 2 -3 seconds, followed by the message "Feature coming soon!" in the audio player area.
+Visual Style: Utilize soft pastel colors (with appropriate contrast) and rounded corners throughout the design to create a cute and friendly appearance.
+Adaptive Design: Ensure the interface is flexible and adapts seamlessly to different screen sizes.
+
+is this working prompt || yes the prompt is working one, i tested it then only i generated s3 for solution
+
+
+
+build an AI Podcast Generator application using Lovable. The application will let users enter a podcast topic, which will be sent to n8n through a webhook. The n8n workflow will then use AI to create a podcast script based on the topic, convert the script into natural-sounding speech using Murf.ai, and send the final audio file back to the application. This project shows how Lovable and n8n can work together to automate podcast creation || done
+-----
+In this project, let's build an AI-Powered LinkedIn Post Generator using n8n. This workflow automatically takes an article URL via webhook, summarizes it using AI, transforms it into an engaging LinkedIn post, and publishes it directly to your LinkedIn profile.
+(here it is not conveying it as application)
+The workflow must be triggered by a Webhook node configured for POST requests.
+It must use two separate AI processing stages: summarization and post generation.
+Each AI stage must use its own Google Gemini Chat Model instance.
+The final output must be published to LinkedIn automatically.
+The workflow must respond to the webhook caller with confirmation.
+The workflow should be exportable as a valid n8n workflow JSON file.
+
+here what is stages and did students know about instance 
+
+API Documentation & Tutorials
+(it us only documentation right not tutorials)
+
+ System: "You are a social media strategist with expertise in content adaptation"
+
+  User: "Analyze this article and create a summary that:
+  1. Captures the 3 most important insights
+  2. Includes any actionable advice or tips
+  3. Maintains the original tone and perspective
+  4. Highlights implications for the target audience
+  5. Stays under 200 words for social media adaptation
+  
+  Article: {{ $json.body.text 
+
+did stydents know about this type of prompt
+
+
+The webhook path can be customized to your preference for security.
+
+what is the menaing of it(use only those sentences which are easy to understand || will create an AI-Powered LinkedIn Post Generator application using Lovable. The application will take an article URL from the user and send it to n8n through a webhook. The n8n workflow will use AI to read and summarize the article, turn it into an interesting LinkedIn post, and then publish it automatically to LinkedIn. This project helps you understand how Lovable and n8n work together to build an app that creates and shares posts using AI.
+
+- Start the workflow using a Webhook node with a POST request.
+- The workflow should use AI in two steps — one to summarize the article and another to create the LinkedIn post.
+- Use a Google Gemini Chat Model node for each step.
+- Publish the final post automatically on LinkedIn.
+- Send a confirmation message back to the webhook after posting.
+- Export the workflow as a valid n8n workflow JSON file || done (have doubt in prompt
+-----
+AI Workflow: AI Image Generator
+(should convey it is application)discuss with me
+HTTP Request: To submit the prompt to Freepik's Imagen3 API and receive a task ID.
+Use the curl command from Freepik and import it unable to open the curl command
+The final output must return the image as binary data through the webhook response.
+students dont know about binary data
+
+n8n Webhook Node
+n8n HTTP Request Node
+n8n Wait Node
+n8n Respond to Webhook Node
+Freepik API Documentation
+Freepik Imagen3 Text-to-Image API
+Lovable - AI-Powered Web App Builder
+
+check the font size
+
+Imagen3 by Google is one of the most advanced image generation models available through Freepik's API.
+(is this required in the things to keep in mind) || done
+-----
+Agents
+Learning path generator (here make a note of enabling api and services in google cloud console applicablke in all)
+-----
+AI Workflow: Transcription Summarizer Agent
+___________
+In this project, we'll build a Transcription Summarizer Agent using n8n. This workflow will take a video URL, transcribe the audio, create a Google Doc with the transcription and a summary, and then return the summary to the user.
+
+ensure description should not be will it should be "should" because we are going to build that (check the previous ones as well (refer the previous coidng practices descriptions)) in all the cases
+
+ reference input video URL(is this refarence from our portal)?
+
+The workflow must be triggered by a chat message with a video URL.
+Download the video file from the URL.
+Transcribe the audio from the video file using the Groq API.
+Use an AI Agent to process the transcription.
+Create a new Google Doc.
+Add the original transcription to the document.
+Generate a summary of the transcription.
+Append the summary to the Google Doc.
+Return the summary to the user.
+
+functunality is not clear also explicity mentuon them to use the tools of google docs also it should be clearly convered like extract transiption then generate summary ou of it append both the summary and transiprtion to the google docs 
+
+AI Agent: To orchestrate the document creation and summarization process.
+what us meant by orchestarte did students know about it
+
+The audio file must be in one of the following formats: flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, or webm.
+here we are talking about video but why audio is mentioned instead it should be like groq accepts kind of || reference url is not from our portal it is fron utube on gen ai
+
+video
+-----
+Telegram Shopping Assistant(check the tone of description follow the above pattern as mentioned)
+
+In this project, let's build an Building AI Shopping Assistant for Telegram using n8n. In this workflow, the Agent can handle both text and voice messages to provide product search results from Amazon India and offer personalized styling advice.
+
+Trigger & Input Nodes
+Telegram Trigger: To start the workflow on a new message.
+
+Processing Nodes
+If Node: To check if the message is text or voice.
+Telegram (Get a file): To download the voice note file.
+Code (Python): To handle the audio file format.
+HTTP Request ( Groq Speech-to-Text Documentation): To transcribe the voice note.
+
+AI Core Nodes
+AI Agent: To process the user's request and decide which tool to use.
+Google Gemini Chat Model: The language model powering the agent.
+
+Tool Nodes
+Scraper API Tool ( ScraperAPI Endpoint Documentation): To search for products on Amazon.in.
+
+Output Node
+Telegram (Send a text message): To send the final response to the user.
+
+follow the same structure like explicitly mentioning about tools in the above one also
+
+check in the video wether we have used the same promot or not i have doubt about this
+-----
+AI Workflow: Multi-Tool AI Assistant
+name it other way
+In this project, let's build a Multi-Tool AI Assistant on Telegram using n8n. In this workflow, the AI assistant can understand user messages, decide what kind of task they want to do, and use different tools such as Web Search, Calculator, Wikipedia, and Google Calendar to provide accurate, smart, and contextual responses.(discuss with me)
+
+here descriotion uius confusiong what exactly it will do is not conveyed like in detail should be there
+
+The AI Agent (Mia) should analyze the message to identify the user’s intent.(remove mia one)
+
+
+The effectiveness of this workflow lies in the AI Agent's ability to correctly interpret user intent and choose the right tool for the job.
+The agent is explicitly instructed on when and how to use each tool, which is crucial for reliable performance.
+
+
+instread use the note as 
+
+```
+Agents can take actions, make decisions, and finish tasks on their own, based on how they are prompted
+```
+
+is all the functinality is worked
+-----
+for the memory also check the entire question and change according as the above inputs (not miss this)
+-----
+for the mcp also check the entire question and change according as the above inputs (not miss this) also not keep the name as mia in the prompt
+
+did you checked the functinality of these specifically for mcp is the tools are calling properly?

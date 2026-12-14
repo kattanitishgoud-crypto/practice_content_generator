@@ -1,0 +1,217 @@
+General Input
+(should implement in all md files) || - update the markdown format for all md files for heading use "#" for remaining use "###"
+
+- <a href="https://www.linkedin.com" 
+          style="display: inline-block; margin-top: 15px; padding: 10px 20px; 
+background-color: #0a66c2; color: white; 
+text-decoration: none; border-radius: 5px; font-family: Arial, sans-serif;">
+           LinkedIn.com
+       </a>(here add target="_blank") inorder to get the link in new tab
+
+- dont use complex keywords make it as simple as possible 
+- NOTE : include only those functionalities which are present in the project dont add extra and dont exclude any and use proper keywords dont include irrelavent words
+- provide the relavent popular application name similar to the project
+- If apis are used try to include in the files 
+- Provide proper title for all the projects (recheck all)
+- ensure to respond with done for each and every point we discussed below
+
+- Kindly discuss with me about the choosen project before start implementing any project(as discussed previously)
+-----
+Project Name || Review- Inputs || Tutorial Creation
+-----
+Academic Research Assistant || In this project, lets buil a powerful research assistant application by applying the concepts we have learned so far.         
+(check the spellings here instead of buil use build also dont mention the keywords like powerful make it crsip and clear.
+also add the real world application name which have relavent functionality                                       (  done).
+
+Manage and process academic citations and BibTeX files.
+(user dont know about the above keywords then how can we expect to build that change in to familiar words)   done
+
+Discover interdisciplinary research connections.
+(interdisciplinary here we need to use the keywords whcih are easy to understand and focus on mainly what functinality need to achive)   done
+
+Handle asynchronous AI requests through threading.
+(user dont know about threading concept)                done
+
+Process and format academic content with proper citations.                          done
+(meaning of citations here make it simple(reference))
+
+These libraries provide the necessary tools to implement a comprehensive research assistant with modern features and AI capabilities.
+(the above one is making the user to use the mentioned libarries instead ude the below one as previously discussed)
+These libraries provide the necessary tools to implement the functionalities. Feel free to explore and integrate                     done
+other relevant libraries to enhance or customize the application as needed.
+
+dont use threading concept make it simple                            done
+
+Note : change the entire Functionalities to be Achieved:  starting from what exactly we need to achieve and which tab              done
+ provides what information and make simple,clear
+
+
+
+(remove the citation,bibtexparser functinality,threading,dotenv)update the code and md files accordigly (retake video)also try to use simple keywords   done || Integrating groq with python || done
+-----
+Calender || In this project, lets build a Modern Calendar App by applying the concepts we have learned so far.  Done
+(Change the tiltle,also provide the relanvent popular applications as example in the description)
+
+check the project functionality(as discussed)and update the project along with the video done
+
+Create an interactive calendar interface        
+Implement event management system
+Add and manage events
+Provide intuitive event tracking
+Enable upcoming events display
+(make it in detail also use simple keywords mainly focus on functinality to be achieved in detail)   Done
+
+These libraries provide the necessary tools to implement the calendar app's functionality and create an intuitive interactive experience.
+change to 
+(These libraries provide the necessary tools to implement the functionalities. Feel free to explore and integrate 
+other relevant libraries to enhance or customize the application as needed.)   Done || calender and date || Done
+-----
+CLI Chatbot || Provide an interactive chat interface through the command line.
+Generate AI responses using the Groq API.
+Maintain conversation context throughout the chat session.
+Allow users to clear the conversation context.
+
+
+(change the functionality description as the user dont know about the "context" term also first focus on functionality what exactly user need to achieve provide in detial)
+
+add the functionalities that are present in project like (exit to quit,clear to reset ,ctrl+c to interrupt)
+
+check the datetime functionality as it is not appering in the video (functionality issue)also for clear context update the video properly
+
+change the project achieve the same functionality with simplified way || click,groq api integration || Done || done
+-----
+email Clone || Modern Gmail Clone Application
+(change the name as the project name)Nxtmail Done                         
+
+In this assignment, let's build a Modern Gmail-like Email Client by applying the concepts we have learned so far. done
+(maintain consistency as previous sentence and change accordigly)
+
+Provide email attachment functionality with multiple file support.
+Enable viewing email history with sorting capabilities.  done
+(but in the video it is not shown,also sorting capabities functionality also not shown
+
+Implement logout functionality with proper session management.  done
+(here what is session managment user dont know about this )
+
+Use a modern and consistent color scheme throughout the application.
+(focus on functionality first)
+
+threading: For handling email operations(why it is used is it mandatory in this project?)
+_______________
+Gmail Account Configuration:
+Enable 2-Step Verification in Google Account
+Generate App Password for secure authentication
+Use App Password instead of regular password
+
+Application Setup:
+Install required dependencies
+Configure SMTP settings
+Set up local storage for sent emails
+
+(create video and provide link same as project video) || smtplib,email
+-----
+Encription tool application || Create a command-line interface for the encryption tool application.                                
+
+Implement Caesar Cipher encryption and decryption with custom shift values.        
+Provide Substitution Cipher with random or custom key mapping.
+Enable brute force attack capability for Caesar Cipher encrypted texts.
+Perform frequency analysis on input text for cryptanalysis.
+Display character frequency statistics with percentage calculations.
+Handle both uppercase and lowercase letters while preserving non-alphabetic characters.
+Implement user-friendly menu system with clear options.
+Process input validation for shift values and text inputs.
+
+
+here the words and functionalities are not familiar to all the user better try to make the application simple with minimum functinality 
+change the entire project make it simple and change the md file according to the above provided instructions            [DONE]
+
+
+sys: For system-level operations(it is not required)
+Caesar Cipher - Encrypt
+Caesar Cipher - Decrypt
+Substitution Cipher - Encrypt
+Substitution Cipher - Decrypt
+Brute Force Caesar Cipher
+Frequency Analysis 
+what eactly frequency analysis here? || done
+-----
+Face detection application || here change the video as it is showing the entire code .(rerecord)                               [DONE]
+
+Process single images and detect faces with customizable parameters.
+(what exactly it means )                            [DONE]
+
+Enable batch processing of multiple images in a directory.
+(what exactly batch processing did user know this? change and make it simplify)
+
+Display processed images with multiple fallback display options.                  [DONE]
+
+Provide customizable detection parameters for accuracy tuning.
+matplotlib: For additional image visualization options.                   [DONE]
+
+(what exactly it means with respect to project)
+
+pillow: For alternative image display functionality                          [DONE]
+
+(what is the use of pillow here ?)
+
+
+functionalities description should be clear and simple recheck everything and update                 [DONE] || opencv,numpy,matplotlib
+-----
+Interview agent || api integration || DONE.
+-----
+Maze game || Maintain consistent grid-based movement and display.
+(don't mention about styling)                   {DONE}
+
+
+Game Controls
+Up Arrow: Move player up
+Down Arrow: Move player down
+Left Arrow: Move player left
+Right Arrow: Move player right
+Restart Button: Generate new maze and reset player position
+(try to include game controls in Functionalities to be Achieved itself)                      {DONE}
+
+include randomly generated maze game for every new game                                                  {DONE}
+                                           
+
+
+sys: For system-level operations
+(what is the use of this sys also you did not used sys in the project )remove that || Done.
+-----
+News application || modern news application 
+(change the title)                     [DONE]
+  Implement threaded news fetching for responsive UI.(is it necessary)             [DONE]
+Handle image loading and display with proper scaling.(what exactly proper scaling means here change accordingly)            [DONE]
+
+include API Here           
+
+threading: For non-blocking API calls(here threading and non blocking apis are not known tp users)                       DONE || datetime ,io,webbrowser || Done.
+-----
+Problem-Solving Mentor CLI || provide proper title
+Offer an interactive mentoring session with multiple options.
+(what it means exactly)                      [DONE]
+ concentrate on functionalities. also fucntionalities to be achieved(straight and clear)
+- Maintain a user-friendly command-line interface. (what it means)
+                                                                                                                           [DONE]
+focus on
+
+what options we have to provide like (alogorithm explanation,coding challenge,problem solution and exit)
+ also after getting the response here we are also asking students if they understand the problem or not in the project(not mentioned in the functionality)            [DONE]
+
+datetime: For timestamping session entries if needed.
+json: For potential JSON data handling.
+(here it is mentioned but did not used in the project)
+NOTE:CHECK THE MD FILE AND PROJECT INCLUDE ONLY THOSE WHICH ARE ACTUALLY USED IN THE PROJECT   [DONE] || click(for proper command line arrangment)
+API Integration with python || Done.
+-----
+Memory Game || here create a note about how to play memory game and place it before functionalities to be achieved 
+provide how score is calculated(like for each matching  pair 40)incase of small grids                              [DONE] || random,tkinter,datetime
+-----
+Translate Bot || video is different (you are not included the translate video instead you added chatbot video)
+change the entire md file and update by considering above mentioned points                                     [DONE]
+-----
+Vehicle || keep the project in hold(will discuss later)
+-----
+Spacedodge(will review after video updation)
+-----
+code forces(will review after video updation)

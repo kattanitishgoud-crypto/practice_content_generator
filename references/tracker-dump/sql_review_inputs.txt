@@ -1,0 +1,66 @@
+PPT || review-inputs || General-Inputs
+-----
+include db in all tutorials 
+divide the tutorials
+
+check the numberings for all as it is so confusing make it simple and clear applicable for all 
+use up to one decimal dont use like 1.1.1.,1.1.2 etc as it is so confusing
+-----
+Introduction to SQL Problem Solving - Part 1 || In this Unit, mention what happens if we follow this approch and y we should follow this 
+also explain with real world usecase for this. for each step 
+elobarate bit clear  
+separate the headings clearly like inserting retreving AND deleting 
+ensure headings should be proper 
+highlight the keywords properly like column names and important points(applicable for all)
+-----
+Introduction to SQL Problem Solving - Part 2 || use the proper heading formats like 
+1. for heading and for sub headings
+1.1 instead 1.1.
+
+(applicable in all cases) || done
+-----
+Querying with SQL Problem Solving - Part 1 || highlight the importanat keywords (refer ppt if required)
+#### Truth Table for OR Operation
+
+| name         | price | brand | price < 1000 | brand = 'Nike' | Result |
+| ------------ | ----- | ----- | ------------ | -------------- | ------ |
+| Blue T-Shirt | 600   | Nike  | 1            | 1              | 1      |
+| Black Jeans  | 1100  | Nike  | 0            | 1              | 1      |
+| Blue Jeans   | 800   | Puma  | 1            | 0              | 1      |
+| ...          | ...   | ...   | ...          | ...            | ...    |
+
+
+explain what it does exactly
+
+also check both the tables are same 
+
+recheck the code along with output and input properly || done
+-----
+Querying with SQL Problem Solving - Part 2 || # Introduction to SQL Problem Solving - Part 2
+change the heading
+
+```sql
+SELECT *
+FROM product
+WHERE brand IN ('Puma', 'Mufti', 'Levi\'s', 'Lee');
+```
+
+Alternatively, using OR operator:
+
+```sql
+SELECT *
+FROM product
+WHERE brand = 'Puma'
+  OR brand = 'Mufti'
+  OR brand = 'Levi\'s'
+  OR brand = 'Lee';
+```
+
+here for a string you have used the single quotes 
+instead double change it (applicable in all the cases) || done
+-----
+aggregation-and- group-by-problem-sloving || # Introduction to SQL Problem Solving - Part 2
+
+change the heading || done
+-----
+SQL Expressions and Functions - Problem Solving || ensure the review inputs of above applicable to here also || done

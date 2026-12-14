@@ -1,0 +1,640 @@
+[
+  {
+    "question_id": "889ffde0-27a3-4734-8af7-d14783a9824f",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes the purpose of an RSS feed?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RSS Feeds",
+        "Usage of RSS Feeds",
+        "UNDERSTAND",
+        "understanding_rss_feed_usage",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A tool to manually browse multiple websites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A system that delivers updates directly to the user",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A platform for creating news articles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A database for storing website content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "RSS feeds are designed to deliver updates directly to users, eliminating the need to manually browse websites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3efac1b1-8bf4-45d1-a561-66021277635d",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of an `RSS feed` in online content delivery?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "rss feeds and updates",
+        "purpose and functionality of rss",
+        "UNDERSTAND",
+        "understanding_rss_functionality",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "delivering news updates to users",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "managing social media platforms",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "storing files for access later",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "organizing database records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The primary purpose of an RSS feed is to deliver news updates directly to users, eliminating the need to visit multiple websites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0da31a6-4f11-4f5d-9177-9684e059fbce",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Adding \"/rss\" or \"/feed\" to a website's URL can help locate its RSS feed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RSS Feeds",
+        "Locating RSS Feeds",
+        "REMEMBER",
+        "finding_rss_feeds",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Adding \"/rss\" or \"/feed\" to a URL is a common method to find RSS feeds for websites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d189ac5f-ba9d-4575-b499-3d16459105f1",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Schedule Trigger node in n8n requires manual activation each time it runs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "Schedule Trigger Node",
+        "REMEMBER",
+        "defination_schedule_trigger_node",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Schedule Trigger node runs automatically at specified times without manual activation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7e28e687-3057-4e06-8543-b6428786cba1",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Schedule Trigger node eliminates the need for manual workflow activation.\nStatement II: It allows workflows to run at specific times, such as daily or weekly.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "Importance of Schedule Trigger",
+        "UNDERSTAND",
+        "why_we_need_schedule_trigger",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct; the Schedule Trigger node automates workflow activation and allows time-specific executions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "090412b4-d7f4-4d20-8531-a26f6558964a",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the main purposes of the RSS Feed Read node in n8n?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "RSS Feed Node",
+        "APPLY",
+        "use_of_rss_feed_node",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Fetching updates from RSS feeds",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically retrieving new articles since the last check",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarizing articles using AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Processing feed data into a usable format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The RSS Feed Read node fetches updates, retrieves new articles, and processes feed data, but summarization is handled by other nodes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0616d81b-e154-4d7e-aece-7259746d8ad9",
+    "question_key": "q07_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What steps are required to fetch news from an RSS feed using the RSS Feed Read node?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RSS Feeds",
+        "Fetching News",
+        "APPLY",
+        "fetching_news_from_rss_feeds",
+        "q07_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Connect the RSS Feed Read node to the Schedule Trigger node",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Paste the RSS Feed URL into the node",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Execute the node to test the connection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed steps are necessary to fetch news from an RSS feed using the RSS Feed Read node.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c7da6fd8-98ce-4a4c-8a81-1d8114e5f020",
+    "question_key": "q09_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following nodes with their primary purposes:\nList I:\nA. RSS Feed Read Node\nB. Aggregate Node\nC. Schedule Trigger Node\nList II:\n1. Combines multiple data pieces into one\n2. Fetches updates from RSS feeds\n3. Automates workflow execution at specific times",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "Aggregate Node Usage",
+        "APPLY",
+        "understanding_agrregate_node",
+        "q09_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The RSS Feed Read Node fetches updates, the Aggregate Node combines data, and the Schedule Trigger Node automates execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c056fb9c-f645-4dbe-9ab2-f3cd33284a5e",
+    "question_key": "q10_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the Email Node in n8n workflows?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "Email Node",
+        "APPLY",
+        "use_of_email_node",
+        "q10_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To fetch news articles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To send emails to recipients",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To summarize news content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To schedule workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Email Node is used to send emails to specified recipients in n8n workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c700f44-5707-4708-88d3-674bfdc48c0f",
+    "question_key": "q11_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Gemini AI can summarize articles by creating a \\_\\_\\_\\_\\_\\_\\_ for each article.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Summarization",
+        "Gemini AI",
+        "UNDERSTAND",
+        "summarizing_content_with_gemini_ai",
+        "q11_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "headline and summary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "database entry",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "detailed report",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "workflow trigger",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gemini AI creates a headline and summary for each article to simplify content.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db5efd53-cfe8-4063-b856-c6188eb1856f",
+    "question_key": "q12_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Gmail Send Node in n8n requires OAuth2 authentication to send emails.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Email Integration",
+        "Gmail Node",
+        "REMEMBER",
+        "sending_email_with_gmail_node",
+        "q12_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OAuth2 authentication is required to securely send emails using the Gmail Send Node in n8n.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3a18a9aa-f10b-41f4-a9b2-0f25c2e1cdbb",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Aggregating multiple RSS feeds into one workflow requires a separate workflow for each feed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RSS Feeds",
+        "Multiple Categories",
+        "APPLY",
+        "adding_multiple_news_categories",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Multiple RSS feeds can be aggregated into one workflow using nodes like Merge or Aggregate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6063939b-8945-4ad9-97e3-05fdab110dca",
+    "question_key": "q15_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the key features of the Aggregate Node in n8n?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Nodes",
+        "Aggregate Node",
+        "APPLY",
+        "aggregating_content_with_aggregate_node",
+        "q15_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Combines multiple data items into one JSON object",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Processes individual items separately",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groups data for further processing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarizes the data into a single line",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Aggregate Node combines multiple data items into one JSON object and groups data for further processing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "54b16195-a6d4-4948-ad8d-150aae5f19d7",
+    "question_key": "q16_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a valid step in testing a workflow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Workflow Testing",
+        "Execution Testing",
+        "APPLY",
+        "testing_workflow_execution",
+        "q16_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Manually execute the workflow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Verify each node processes data correctly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Check email formatting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed steps are valid and essential for testing a workflow.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

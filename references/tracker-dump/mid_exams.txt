@@ -1,0 +1,247 @@
+General review
+-----
+hardly 5 questions that are related to true and false there is no varients yiu have created
+-----
+quality of questions are not proper (didn't covered important topics from session) and we cannot give these questions to the students as mid exams
+-----
+options are not checked
+-----
+we can provide the 5 default questions from each session(which can civer entire session topic in those 5 questions itself)
+-----
+self review the question then only send it for review
+-----
+What's different about using AI to create content compared to doing it yourself?
+____
+AI needs you to draw everything by hand first || here students not create the content right?
+use the examples which are relavent to students 
+
+________
+option does not make sense(drawing?) || 1.0 || Question text and options changed
+-----
+What does Generative AI do?
+Sends emails automatically
+Creates new content like writing and pictures
+Only reads and stores information || here all the three  options are partially correct (change the options) || 1.0 || Options Changed
+-----
+What is the main difference between AI content generation and traditional content creation? || are we included any keyword in the session regarding the content(students does not connect with this) || 1.0
+-----
+What is the main purpose of Large Language Models like GPT?
+
+
+Understanding and creating text in natural language
+
+Processing financial transactions
+
+Designing building blueprints || (these options are partially correct) || 1.0
+-----
+What makes pre-trained Large Language Models valuable for businesses?
+
+They provide ready-to-use capabilities without extensive development time
+
+They eliminate the need for data security measures
+
+They automatically integrate with all existing software systems
+
+They reduce the need for human oversight in all processes
+-----
+What is the main benefit of using pre-trained AI language models?
+
+You can use existing knowledge instead of training from zero
+
+They automatically update themselves daily
+
+They work without internet connection
+
+They require less computer memory to run || iam not getting the varients because all are in the form of mcqs only (changed the options but not the way of asking the question
+-----
+What is a key feature of Gen AI when used for social media content creation?
+
+Suggests relevant captions and hashtags
+
+Organizes in-person social events
+
+Develops programming languages
+
+Constructs physical social media devices || not getting excatly what the meant
+
+ensure the options are understandable
+-----
+What is a main benefit of using AI for creating social media posts?
+
+Builds custom social media apps
+
+Manages your internet connection speed
+
+Creates engaging captions and recommends trending hashtags
+
+Automatically schedules meetings with followers || what is the outcome of this question?
+-----
+What is the main advantage of using Gen AI for real-time information access?
+
+It ensures AI can automatically generate creative content
+
+It allows AI to provide up-to-date responses from the internet || partially correct
+-----
+How does Generative AI differ from traditional content creation methods?
+
+It relies heavily on manual editing
+
+It requires extensive physical resources like cameras
+
+It employs more scriptwriters for efficiency
+
+It uses AI to generate content rapidly with simple prompts || options are not appropiate
+
+(here ensure the options are easy to understand)
+-----
+How does real-time information access enhance the effectiveness of Generative AI systems?
+
+It strengthens encryption protocols for secure data transmission
+
+It enhances computational processing speed for complex algorithms
+
+It enables delivery of current, contextually relevant information beyond training data
+
+It improves the AI's ability to generate synthetic multimedia content || the options are too technical as some of keywords like encription are not known to students
+-----
+Which AI platform specializes in automated text and content creation?
+
+Midjourney
+
+Synthesia
+
+Jasper AI
+
+Stable Diffusion || is this jasper ai
+-----
+out of 20 question till now i only got 2 true or false type (and all the remaing are mcqs)
+-----
+Which capability best defines the primary application of Generative AI in productivity workflows?
+
+Implementing rule-based automation for industrial control systems
+
+Performing real-time network traffic analysis and routing optimization
+
+Executing deterministic classification algorithms on structured datasets
+
+Synthesizing novel content across modalities using learned probabilistic distributions || here iam not aware of the options and as the keywords are not able to understand
+
+(as this comes under hard level)
+-----
+What makes Large Language Models particularly effective for productivity applications?
+
+Their expertise in graphic design and visual editing
+
+Their skills in automated manufacturing processes
+
+Their capacity to run complex mathematical calculations
+
+Their ability to process and generate contextual language across multiple tasks || what is the outcome of this question?
+-----
+How does Generative AI transform the content creation workflow compared to conventional approaches?
+
+It focuses primarily on editing existing content rather than creating new material
+
+It requires larger creative teams and extended project timelines
+
+It depends on traditional tools like cameras and design software
+
+It automates creation through prompt-based generation rather than manual production || is the question relavent to students?
+-----
+What type of AI model works best for fast, everyday questions?
+
+Quick Response Models
+
+Creative Generation Models
+
+Complex Analysis Models
+
+Advanced Learning Models || the provided options are technically modals?
+-----
+What do AI chatbots like ChatGPT mainly do?
+
+Talk and write like humans
+
+Take photos
+
+Play music
+
+Fix broken phones || it is too generic(because it can do any thing
+-----
+Which AI model is best suited for handling quick, routine queries?
+
+Reasoning
+
+Deep Learning
+
+Flash
+
+Generative
+-----
+Which tool helps you write text and articles?
+
+Photoshop
+
+Gemini
+
+Spotify
+
+YouTube || is this mentioned in the sessions?
+-----
+Which AI model architecture is optimized for rapid response to routine inquiries?
+
+Multi-modal Generation Models
+
+Lightweight Processing Models
+
+Comprehensive Analysis Models
+
+Advanced Reasoning Models || is these modals discussed in our session?
+-----
+How does Generative AI enhance social media content creation workflows?
+
+Creates physical promotional materials and signage
+
+Coordinates offline marketing campaigns and events
+
+Develops backend infrastructure for social platforms
+
+Generates platform-specific content with optimized captions and strategic hashtags || i encountered this type of question atleast 5 times 
+
+(have you checked the options here
+
+what is mean by signage  here
+-----
+Which AI engine developed by Meta is used for decision-making and learning support? || repeating the same
+-----
+What is the key benefit when AI tools can access current internet information?
+
+They use less computer memory and storage
+
+They can solve math problems more accurately
+
+They can provide fresh, up-to-date answers and facts
+
+They become better at creating original artwork || partially correct answers are there
+-----
+Which AI tool was made by Meta (the company that owns Facebook)?
+
+Alexa
+
+Llama
+
+Siri
+
+Google Assistant || is this the only question we have ?
+-----
+What can AI help you do when posting on Instagram or Facebook?
+
+Meet new friends in your city
+
+Take better photos with your phone
+
+Write good captions and find the right hashtags
+
+Fix your broken phone screen || what is the outcome of this question
+-----
+\

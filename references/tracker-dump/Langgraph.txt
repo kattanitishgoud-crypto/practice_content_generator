@@ -1,0 +1,21 @@
+User Request
+     ↓
+Understand Intent
+     ↓
+Plan
+     ↓
+Call Tool
+     ↓
+Check Result
+     ↓
+Call Another Tool
+     ↓
+Ask User for Approval
+     ↓
+Continue
+     ↓
+Final Response || this is what happens when we use create_agent right!
+-----
+What we have 
+Show usecase where it need langgraph
+introduce langgraph

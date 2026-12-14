@@ -1,0 +1,1400 @@
+[
+  {
+    "question_id": "be6e140f-8cbc-4d31-a705-f82db5bb1cfd",
+    "question_key": "antigravity_features_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What fundamentally distinguishes Google Antigravity from a conventional code-suggestion assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Google Antigravity",
+        "Key Features",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides syntax highlighting and inline documentation across multiple languages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its agents can plan, write, run, test, and fix code autonomously using the editor, terminal, and browser",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It integrates with version control systems to automatically commit and push code changes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates unit tests from natural-language descriptions and uploads them to a cloud repository",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Unlike tools that only suggest code, Antigravity's agents autonomously plan, write, run, test, and fix code, and can control the editor, terminal, and browser to do real work — not just show code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c373fb57-3959-4188-a010-79f1790c98e0",
+    "question_key": "gemini_guided_benefits_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which combination of benefits does Gemini Guided Learning provide to learners?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gemini Guided Learning",
+        "Why It's Helpful",
+        "UNDERSTAND",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking topics into easy steps, personalized guidance, active practice, and instant hints and feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Breaking topics into easy steps, automated grading, peer collaboration, and certificate generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Personalized guidance, live instructor sessions, active practice, and instant hints and feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Breaking topics into easy steps, personalized guidance, offline downloads, and instant hints and feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gemini Guided Learning is described as helpful because it breaks topics into easy steps, provides personalized guidance, helps learners practice actively, and gives instant hints and feedback — automated grading, peer collaboration, certificates, live instructors, and offline downloads are not listed benefits.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f0780ed-1d00-46e0-80e1-9b5fccc65e00",
+    "question_key": "claude_skills_trigger_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does Claude determine which skill to apply when a user sends a task request in Chat?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Claude Skills",
+        "Triggering Claude Skills",
+        "UNDERSTAND",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The user must type the exact skill name as a prefix before the task description",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Claude automatically detects and triggers the correct skill based on the task request",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A dropdown menu appears listing all enabled skills for the user to select manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Claude prompts the user to confirm which skill to activate before proceeding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Once a skill is enabled, the user simply asks Claude to perform a task in Chat and Claude automatically detects and triggers the correct skill — no manual selection or special prefix is required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cdba5f41-6bd0-4a25-85d4-dfde677e6d93",
+    "question_key": "antigravity_features_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which combination of tools can Google Antigravity's agents directly control to perform real work?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Google Antigravity",
+        "Key Features",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Editor, terminal, and browser",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Editor, cloud storage, and version control",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Terminal, debugger, and package manager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Browser, compiler, and deployment pipeline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Antigravity agents can control the editor, terminal, and browser to do real work — not just show code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "28dcc7f0-1fe6-4408-bca5-d13096aaa87c",
+    "question_key": "antigravity_features_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer gives Google Antigravity a project prompt and walks away. When they return, the project is complete. Which capability of Antigravity makes this possible?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents work end-to-end without needing user input at each step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The platform queues tasks and notifies a human developer to proceed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents pause after each phase and wait for manual approval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The system delegates each step to a separate external service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Antigravity agents autonomously plan, write, run, test, and fix code without requiring the user to intervene at each step, making it possible for a project to complete after a single prompt.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7841aebc-2ce8-458e-82b9-b9b23687b179",
+    "question_key": "antigravity_features_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A large coding project is broken into several parallel sub-tasks. Google Antigravity is well-suited to this scenario because multiple agents can work on the different sub-tasks simultaneously, coordinated through a central manager view.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Antigravity supports multiple agents working simultaneously, coordinated through a central manager view, which makes it well-suited to handle parallel sub-tasks in a large project.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c632f551-db4f-4096-93bb-8a4c0fdbbbbb",
+    "question_key": "antigravity_features_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Google Antigravity is built on OpenAI models to handle complex planning and coding tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Google Antigravity",
+        "Key Features",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Google Antigravity is built on the latest Gemini models by Google, not OpenAI models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7e344238-eaeb-4cf1-a484-7ae387726c41",
+    "question_key": "antigravity_features_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Google Antigravity agents can control the editor, terminal, and browser to perform real work on a project. Statement II: Google Antigravity is built on the latest Gemini models, enabling it to plan and handle complex tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I is true — Antigravity agents control the editor, terminal, and browser to do real work rather than just display code. Statement II is also true — Antigravity is powered by the latest Gemini models, which enables it to think, plan, and handle complex tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7a0e1a58-157c-4202-974d-022d70845504",
+    "question_key": "antigravity_features_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is evaluating Google Antigravity for a complex project. Which of the following capabilities would they correctly identify as advantages of using Antigravity over a conventional code assistant? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "ANALYZE",
+        "google_antigravity_key_features",
+        "antigravity_features_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents can autonomously run and fix code without user intervention",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Multiple agents can work on different parts of a project at the same time",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents can operate the browser to verify that a built feature works live",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents automatically publish the finished project to a public web server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Antigravity agents work autonomously end-to-end, support simultaneous multi-agent collaboration, and can control the browser to verify results — all advantages over conventional assistants. Automatic publishing to a public web server is not described as a feature.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0cdea0b0-c381-4f5d-b8bb-fe73b33e0356",
+    "question_key": "antigravity_features_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student claims that Google Antigravity is more than a code suggestion tool. Which of the following statements support this claim?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "ANALYZE",
+        "google_antigravity_key_features",
+        "antigravity_features_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents can plan a project and assign tasks automatically from a single prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Multiple agents collaborate simultaneously through a central manager view",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents use the editor, terminal, and browser to perform and verify real work",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each statement independently supports the claim that Antigravity exceeds simple code suggestion: agents plan and assign tasks from a prompt, multiple agents collaborate via a central manager, and agents use real tools to carry out and verify work.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7a69a104-2ea6-4028-b325-90cad8549fd8",
+    "question_key": "antigravity_features_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describes a capability that Google Antigravity agents actually possess?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "UNDERSTAND",
+        "google_antigravity_key_features",
+        "antigravity_features_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents translate completed code into multiple spoken-language documentation formats",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents monitor live server uptime and restart services when they go down",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents manage user authentication and access control for deployed applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. Multi-language documentation translation, server uptime monitoring, and authentication management are not described capabilities of Antigravity. Its agents plan, write, run, test, and fix code, and control the editor, terminal, and browser to do real project work.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "40170a35-b501-451a-acea-f5db088307fa",
+    "question_key": "antigravity_features_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A learner is studying Google Antigravity's design. Match each feature in Column A with the aspect of Antigravity's design it best illustrates in Column B.\n**Column A**\nA. Agents autonomously plan, write, run, and fix code\nB. Several agents tackle different parts of a project at once\nC. Agents operate the editor, terminal, and browser directly\n**Column B**\n1. Antigravity performs real work rather than only displaying suggestions\n2. Antigravity reduces the need for constant user intervention during development\n3. Antigravity can distribute workload across a coordinated group of agents",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Google Antigravity",
+        "ANALYZE",
+        "google_antigravity_key_features",
+        "antigravity_features_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 2, B matches 3, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 2, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 1, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Agents autonomously handling the full coding cycle (A) illustrates reduced need for user intervention (2). Multiple agents working simultaneously (B) illustrates distributed workload across a coordinated group (3). Agents controlling the editor, terminal, and browser (C) illustrates performing real work beyond displaying suggestions (1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1addb447-5476-4217-a868-faa7785a8336",
+    "question_key": "gemini_guided_benefits_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which benefit does Gemini Guided Learning NOT provide to learners?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gemini Guided Learning",
+        "Why It's Helpful",
+        "UNDERSTAND",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Peer collaboration with other learners",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Breaking topics into easy steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Instant hints and feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Personalized guidance through topics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Peer collaboration is not listed as a benefit of Gemini Guided Learning. The stated benefits are breaking topics into easy steps, providing personalized guidance, helping learners practice actively, and giving instant hints and feedback.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5bf0e5b8-2ab7-48d3-a9d8-046ca4b34791",
+    "question_key": "gemini_guided_benefits_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A learner using Gemini Guided Learning gets stuck on a concept mid-lesson. Rather than leaving the platform to search elsewhere, the learner stays because Gemini Guided Learning offers \\_\\_\\_\\_\\_\\_\\_ at that moment.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "UNDERSTAND",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Instant hints and feedback without leaving the session",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A live instructor who joins the session on request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A downloadable reference guide for offline review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A peer forum where other learners answer questions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Gemini Guided Learning provides instant hints and feedback when a learner gets stuck, allowing them to continue within the same session without seeking external help.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13bdbf26-20b6-4fa9-90a6-1c648cea230e",
+    "question_key": "gemini_guided_benefits_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student who struggles with self-paced learning because topics feel overwhelming would benefit from Gemini Guided Learning's approach of breaking content into easy steps and providing personalized guidance. Is this assessment accurate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "APPLY",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Gemini Guided Learning explicitly breaks topics into easy steps and provides personalized guidance, both of which directly address the challenge of feeling overwhelmed by large or complex topics.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e158c4c7-60c9-498c-bcf5-8d9d2c20b82b",
+    "question_key": "gemini_guided_benefits_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A learner expects Gemini Guided Learning to connect them with other students for group exercises as one of its core benefits. Is this expectation supported?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "APPLY",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Peer collaboration or group exercises are not listed among Gemini Guided Learning's benefits. Its benefits focus on breaking topics into easy steps, personalized guidance, active practice, and instant hints and feedback — all of which are individual learning supports.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13961beb-9ba2-4769-bcb3-2ebe6069dec0",
+    "question_key": "gemini_guided_benefits_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Gemini Guided Learning supports active practice by providing exercises and feedback during a learning session. Statement II: Gemini Guided Learning allows learners to complete a topic at their own pace rather than following a fixed schedule.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "UNDERSTAND",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I is true — Gemini Guided Learning includes practice exercises and feedback, supporting active learning. Statement II is also true — learners complete topics at their own pace, as explicitly described in how the tool works.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1366045a-484e-4a49-878e-cb94c9511003",
+    "question_key": "gemini_guided_benefits_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A teacher is recommending Gemini Guided Learning to students who find traditional study methods ineffective. Which of the following features would the teacher correctly highlight as reasons for the recommendation? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "APPLY",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It breaks complex topics into manageable, sequential steps",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It adapts guidance to each learner's individual progress",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It awards verified certificates upon completing each topic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides immediate hints when a learner gets stuck",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. Breaking topics into easy steps, providing personalized guidance, and giving instant hints and feedback are all explicitly listed benefits that address gaps in traditional study. Certificate awards are not described as a feature of Gemini Guided Learning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ef0474ae-72ce-4db9-829b-19def3bcf1ed",
+    "question_key": "gemini_guided_benefits_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly explain why Gemini Guided Learning is described as helpful for learners?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "ANALYZE",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reduces overwhelm by dividing topics into smaller, sequential steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tailors the learning experience to each individual learner's needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It keeps learners moving forward by providing immediate help when stuck",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each statement independently explains a distinct benefit: reducing overwhelm through step-by-step structure, tailoring the experience through personalized guidance, and maintaining momentum through instant hints and feedback — all explicitly listed as reasons Gemini Guided Learning is helpful.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9eb082e6-ceda-4b2f-b8e2-17abda17534e",
+    "question_key": "gemini_guided_benefits_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a listed benefit of Gemini Guided Learning?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gemini Guided Learning",
+        "Why It's Helpful",
+        "UNDERSTAND",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automated grading and performance reports",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Peer collaboration and group discussions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Offline content downloads for later use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are listed benefits of Gemini Guided Learning. Automated grading, peer collaboration, and offline downloads are not mentioned. The actual benefits are breaking topics into easy steps, personalized guidance, active practice, and instant hints and feedback.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6f4a2036-6a4b-4671-9a13-b3c1760bfed4",
+    "question_key": "gemini_guided_benefits_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A learner is comparing Gemini Guided Learning's benefits to common learning challenges. Match each benefit in Column A with the learning challenge it most directly addresses in Column B.\n**Column A**\nA. Breaks topics into easy steps\nB. Provides personalized guidance\nC. Gives instant hints and feedback\n**Column B**\n1. A learner feels lost because the content does not adapt to their level\n2. A learner gets stuck on a concept and cannot move forward without help\n3. A learner feels overwhelmed when a topic is presented all at once",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Gemini Guided Learning",
+        "APPLY",
+        "benefits_of_guided_learning",
+        "gemini_guided_benefits_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 3, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 2, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 3, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 2, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Breaking topics into easy steps (A) directly addresses feeling overwhelmed when content is presented all at once (3). Personalized guidance (B) addresses a learner feeling lost because content does not adapt to their level (1). Instant hints and feedback (C) addresses a learner getting stuck and being unable to move forward (2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b7894c30-3d8a-4ed8-8b7c-1b4fb6ec17d9",
+    "question_key": "claude_skills_trigger_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What must a user do after enabling a Claude Skill to trigger it for a task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Claude Skills",
+        "Triggering Claude Skills",
+        "UNDERSTAND",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Simply ask Claude to perform the task in Chat",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Type the skill name as a command prefix before the task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Select the skill from a list that appears in the Chat window",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Navigate to Settings and activate the skill each time it is needed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. After enabling a skill, the user simply asks Claude to perform a task in Chat — Claude automatically detects and triggers the correct skill without any prefix, manual selection, or repeated Settings navigation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e408bc45-0532-4375-a61e-fcfbc9ffae3a",
+    "question_key": "claude_skills_trigger_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user has enabled the Canvas-Design skill and types \"Create a poster for the AI Workshop\" in Chat. Claude responds by producing the poster without any additional steps from the user because it \\_\\_\\_\\_\\_\\_\\_ the correct skill from the task request.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "APPLY",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automatically detects and triggers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Asks the user to confirm before activating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Searches Settings to locate and enable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Waits for a typed skill-name prefix to identify",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Claude automatically detects and triggers the correct skill based on the content of the task request alone — no confirmation, Settings navigation, or prefix is required from the user.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af043f7a-b8b4-499c-b781-5f201510451a",
+    "question_key": "claude_skills_trigger_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who has enabled a Claude Skill wants to use it but is unsure whether they need to type a special command or navigate to Settings each time. Based on how Claude Skills work, is it accurate to say the user can simply describe their task in Chat and Claude will handle the rest?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "APPLY",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Once a skill is enabled, the user only needs to describe the task in Chat — Claude automatically detects and triggers the appropriate skill with no special command or Settings navigation required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2118f7b7-dd32-4a29-8d26-89fbfba3f9e8",
+    "question_key": "claude_skills_trigger_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A new user reads that Claude Skills must be activated by typing a specific skill name before each task request in Chat. Is this understanding of how Claude Skills are triggered correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "APPLY",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. No skill name prefix is required. Claude automatically detects the appropriate skill from the task description alone — the user simply asks Claude to perform the task in Chat.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d058c512-aa19-4945-96d6-f1ce8491e685",
+    "question_key": "claude_skills_trigger_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Claude Skills are triggered automatically when a user asks Claude to perform a task in Chat, without naming the skill. Statement II: Claude Skills are designed to produce consistent, standardized output every time the same type of task is requested.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "UNDERSTAND",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I is true — Claude automatically detects and triggers the correct skill from the task request without requiring the user to name it. Statement II is also true — Claude Skills are explicitly designed for standard and consistent output, following the same rules and format every time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "57cd2ebd-007d-4dbb-af2a-7c97f469695b",
+    "question_key": "claude_skills_trigger_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A colleague claims that using Claude Skills in Chat is complicated because it requires multiple manual steps each time. Which of the following facts would you use to correct this misconception? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "APPLY",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The user only needs to describe the task in Chat — no skill name is required",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Claude identifies and applies the correct skill automatically from the task request",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Skills must be enabled once in Settings, but no Settings visit is needed to use them afterward",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Claude presents a ranked list of matching skills for the user to choose from before proceeding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The user describes the task without naming the skill, Claude auto-detects the right skill, and the one-time Settings toggle is all that is needed before use — none of these steps are complicated. OPTION_4 is incorrect; Claude does not present a selection list; it triggers the skill automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ef7813bb-d5c8-4a9f-9ecd-50e8eff2f8ef",
+    "question_key": "claude_skills_trigger_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe what happens after a Claude Skill has been enabled and a user sends a task request in Chat?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "ANALYZE",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Claude identifies the relevant skill from the content of the task request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "No prefix, dropdown, or manual selection is needed from the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The skill executes and delivers output following consistent, predefined rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. After a skill is enabled, Claude identifies the correct skill from the task request, requires no manual input from the user to trigger it, and executes the task following the skill's consistent, predefined rules — each of these is an independently accurate statement about how Claude Skills behave.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ad7ec53-81b8-468c-8387-bdb2c00ae257",
+    "question_key": "claude_skills_trigger_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following would be a valid reason why an enabled Claude Skill fails to trigger when a user sends a task request in Chat?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "ANALYZE",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The user did not type the skill's exact name as a prefix in the message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The user did not re-enable the skill in Settings before this session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The user sent the request without first opening the Skills panel in Chat",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the listed scenarios represent valid failure reasons. Claude does not require a skill-name prefix, a per-session re-enablement, or a Skills panel to be opened — it automatically detects and triggers the correct skill from the task description alone once the skill has been enabled.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3aa3cccf-089b-47f4-929e-ff6742675640",
+    "question_key": "claude_skills_trigger_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A learner is mapping out the Claude Skills workflow. Match each stage in Column A with the action that defines it in Column B.\n**Column A**\nA. Setting up a skill for use\nB. Initiating a skill during a session\nC. Receiving skill output\n**Column B**\n1. Claude delivers a result that follows the skill's consistent rules and format\n2. The user navigates to Settings → Capabilities and toggles the skill ON\n3. The user describes a task in Chat and Claude auto-detects the correct skill",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Platforms",
+        "Claude Skills",
+        "APPLY",
+        "triggering_claude_skills",
+        "claude_skills_trigger_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 2, B matches 3, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 2, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 1, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Setting up a skill (A) requires going to Settings → Capabilities and toggling it ON (2). Initiating a skill (B) means describing a task in Chat so Claude auto-detects the correct skill (3). Receiving skill output (C) means Claude delivers a result following the skill's consistent rules and format (1).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

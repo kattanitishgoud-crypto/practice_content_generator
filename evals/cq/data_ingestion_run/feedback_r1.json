@@ -1,0 +1,192 @@
+{
+ "session_slug": "data_ingestion",
+ "round": 1,
+ "approved": [
+  "di_pipeline_steps_001_sb_two",
+  "di_pipeline_steps_001_match",
+  "di_pipeline_steps_001_order",
+  "di_load_step_001_tf_false",
+  "di_load_step_001_fill",
+  "di_parsing_001_v2",
+  "di_parsing_001_scenario",
+  "di_parsing_001_tf_false",
+  "di_parser_types_001",
+  "di_parser_types_001_match",
+  "di_parser_types_001_tf_true",
+  "di_parser_types_001_tf_false",
+  "di_parser_types_001_fill",
+  "di_ocr_001_scenario",
+  "di_docling_001_match",
+  "di_docling_001_tf_true",
+  "di_docling_001_tf_false",
+  "di_docling_001_sb_two",
+  "di_why_docling_001",
+  "di_why_docling_001_tf_true",
+  "di_why_docling_001_tf_false",
+  "di_clean_001_sb_two",
+  "di_clean_001_code",
+  "di_metadata_001_scenario"
+ ],
+ "regenerate": [
+  {
+   "key": "di_pipeline_steps_001",
+   "remark": "change the \"the split step\" to \"splitting\" and keep everything as it is."
+  },
+  {
+   "key": "di_pipeline_steps_001_tf_true",
+   "remark": "Instead ask \"Weather these steps belong to data ingestion pipeline\" ."
+  },
+  {
+   "key": "di_pipeline_steps_001_tf_false",
+   "remark": "Instead of using the word step use\" The document cleaningh runs before document parsing\""
+  },
+  {
+   "key": "di_pipeline_steps_001_fill",
+   "remark": "check weather the word \"step \" is correct."
+  },
+  {
+   "key": "di_load_step_001",
+   "remark": "Rephrase the question, it feel vague."
+  },
+  {
+   "key": "di_load_step_001_tf_true",
+   "remark": "Change the question completely with proper learning outcome."
+  },
+  {
+   "key": "di_load_step_001_sb_two",
+   "remark": "Replace this sttatement \"The load step finds files inside sub-folders as well as in the main folder.\""
+  },
+  {
+   "key": "di_load_step_001_code",
+   "remark": "Dont use the word sub-folder in any question. And change this question"
+  },
+  {
+   "key": "di_load_step_001_code_fix",
+   "remark": "Dont use the word sub-folder in any question. And change this question"
+  },
+  {
+   "key": "di_parsing_001",
+   "remark": "Add In RAG ."
+  },
+  {
+   "key": "di_parsing_001_tf_true",
+   "remark": "where headings stay headings: change this phrase, so question is clear"
+  },
+  {
+   "key": "di_parsing_001_fill",
+   "remark": "The blank should be at parser not layout."
+  },
+  {
+   "key": "di_parsing_001_sb_two",
+   "remark": "Why about layout \"The layout of a page includes its headings, tables, and page header and footer.\"? Change the statemnet."
+  },
+  {
+   "key": "di_parser_types_001_scenario",
+   "remark": "change \"Which parser fits?\" to something like \"which parser best fits these constraints\""
+  },
+  {
+   "key": "di_parser_types_001_sb_two",
+   "remark": "unlike pypdf means - make the statement feel complete to understand"
+  },
+  {
+   "key": "di_ocr_001",
+   "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)"
+  },
+  {
+   "key": "di_ocr_001_tf_true",
+   "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)"
+  },
+  {
+   "key": "di_ocr_001_tf_false",
+   "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)\nrephrase the question like in parsing the data the ocr .........."
+  },
+  {
+   "key": "di_ocr_001_fill",
+   "remark": "provide the blank to the actual learning outcome that is ocr"
+  },
+  {
+   "key": "di_ocr_001_sb_two",
+   "remark": "check the technical correctness of the question"
+  },
+  {
+   "key": "di_docling_001",
+   "remark": "check the technical correctness of the question and options"
+  },
+  {
+   "key": "di_docling_001_fill",
+   "remark": "provide the blank to the actual learning outcome that is  for \"Docling\""
+  },
+  {
+   "key": "di_why_docling_001_scenario",
+   "remark": "remove the word \"slow\" \nand as you said \"A new policy document is added every week..\" buyt where it added?? make the question understandable"
+  },
+  {
+   "key": "di_why_docling_001_all",
+   "remark": "question should be more clear- like every time for evry poroject the docling is used- they can use different things so rephrase the question in a way that specifying our project"
+  },
+  {
+   "key": "di_why_docling_001_sb_two",
+   "remark": "Statement I: Docling is chosen because it is the fastest parser for PDF tables.\nnot pdf table-- its like for the pdfs that consists tables"
+  },
+  {
+   "key": "di_clean_001",
+   "remark": "check the partial correctness of the options"
+  },
+  {
+   "key": "di_clean_001_scenario",
+   "remark": "change the question completely remove the + related questions"
+  },
+  {
+   "key": "di_clean_001_tf_true",
+   "remark": ""
+  },
+  {
+   "key": "di_clean_001_tf_false",
+   "remark": ""
+  },
+  {
+   "key": "di_clean_001_fill",
+   "remark": ""
+  },
+  {
+   "key": "di_metadata_001",
+   "remark": "what is metadata extraction - rephrase the question in complete way"
+  },
+  {
+   "key": "di_metadata_001_match",
+   "remark": "A. Who may see this document? ( grammatical checks and sentence formation)"
+  },
+  {
+   "key": "di_metadata_001_tf_true",
+   "remark": "provide  a sample output"
+  },
+  {
+   "key": "di_metadata_001_tf_false",
+   "remark": "In a data ingestion pipeline, metadata replaces a document's text, so the text is no longer kept.\n\nrephrase the question"
+  },
+  {
+   "key": "di_metadata_001_sb_two",
+   "remark": "sample output of the metadata extraction"
+  },
+  {
+   "key": "di_ingest_001",
+   "remark": "provide the ingest() funtion code in the question"
+  },
+  {
+   "key": "di_ingest_001_code",
+   "remark": "The given code runs ingest() on a folder that holds a screenshot\nafter this sentence add the screenshot below it\nthe continue with the rest of the question The screenshot has no ID, no version and no Classification label in its text. What metadata does its Document get?"
+  },
+  {
+   "key": "di_ingest_001_tf_true",
+   "remark": "provide the ingest() code"
+  },
+  {
+   "key": "di_ingest_001_tf_false",
+   "remark": "provide the ingest() code"
+  },
+  {
+   "key": "di_ingest_001_sb_two",
+   "remark": "chnage the statements and provide the respective code"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+What makes it easier to move from one LLM Python library to another after learning a single library? || rephrase the question unable to understand it clearly || Updated to : Why is it easier to switch between different LLM Python libraries once you learn one?
+-----
+Statement 1: Once you learn to use one LLM library, switching to another becomes easier because they handle similar aspects like authentication and error handling.
+
+Statement 2: All LLM Python libraries are built around exactly the same models and feature sets. || what is mean by feature set || Updated
+-----
+Once you learn to use one LLM Python library, switching to another becomes easier because they share similar _ even though the syntax may differ.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinglibrary_transfer
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: language models and features
+OPTION_2: underlying concepts like authentication and error handling
+OPTION_3: code structure
+OPTION_4: documentations || did we explaned about this in the session || Explained at : https://docs.google.com/presentation/d/1GFNgelvvNtTouNCKR0kvTznEkBe5WVcuR93d7hIt9jY/edit?slide=id.g3a479b9a1c3_0_145#slide=id.g3a479b9a1c3_0_145
+-----
+Python libraries like google-genai serve as _ between applications and LLMs, managing authentication and API communication.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinglibraries
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: user interfaces
+OPTION_2: workflow automation tools
+OPTION_3: connectors
+OPTION_4: chatbot interfaces
+CORRECTOPTION: OPTION3 || have we explaned about it || Explained at : https://docs.google.com/presentation/d/1GFNgelvvNtTouNCKR0kvTznEkBe5WVcuR93d7hIt9jY/edit?slide=id.g3a7af80e8f5_6_2#slide=id.g3a7af80e8f5_6_2
+-----
+QUESTION_TEXT:Which option correctly explains the function of the LLM within an LLM-based application?
+CONTENT_TYPE:MARKDOWN
+QUESTIONTYPE:MULTIPLECHOICE
+LEARNINGOUTCOME:understandingllm_role
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1:The component that acts as a bridge between the application and the model
+OPTION_2:The AI model that understands and generates text
+OPTION_3:The prompts or instructions that direct the model’s behavior
+OPTION_4:The settings that control how creative the responses are || check the partial correctness of the question
+
+also check the relavent varients as well || Updated
+-----
+QUESTION_TEXT: Which option correctly explains the function of the LLM within an LLM-based application?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllm_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The component that manages authentication and API requests
+OPTION_2: The link that connects your application to the AI model
+OPTION_3: The instructions that direct the model toward specific tasks
+OPTION_4: None of the given options || check the partial correctness as it is also correct right || Updated
+-----
+QUESTION_TEXT:What is the primary functionality provided by the module imported using from google import genai?
+CONTENT_TYPE:MARKDOWN
+QUESTIONTYPE:MULTIPLECHOICE
+LEARNINGOUTCOME:understandingmodule_import
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1:Classes for authentication and methods for calling Gemini models
+OPTION_2:System-level instructions that define the assistant's personality
+OPTION_3:The AI model executed directly on the local machine
+OPTION_4:Low-level HTTP request formats for manual API calls
+CORRECTOPTION:OPTION1 || check the technical correctness of all options as some are partially correct || Updated
+-----
+QUESTION_TEXT:Which of the following is a primary purpose of the genai module from google?
+CONTENT_TYPE:MARKDOWN
+QUESTIONTYPE:MULTIPLECHOICE
+LEARNINGOUTCOME:understandingmodule_import
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1:To execute Gemini models locally without internet connection
+OPTION_2:To create custom AI models from scratch
+OPTION_3:To provide direct database connectivity for storing prompts
+OPTION_4:None of the given options
+CORRECTOPTION:OPTION4 || dont use none of the given options check in all cases || Removed "None of the given options" variant
+-----
+QUESTIONTEXT:What does the model parameter define in the `generatecontent` method?
+CONTENT_TYPE:MARKDOWN
+QUESTIONTYPE:MULTIPLECHOICE
+LEARNINGOUTCOME:understandingmodel_parameter
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1:The maximum number of tokens in the response
+OPTION_2:The temperature setting for response creativity
+OPTION_3:The system prompt that defines assistant behavior
+OPTION_4:None of the given options
+CORRECTOPTION:OPTION4 || dont use none of the given options || Removed "None of the given options" variant
+-----
+check the partial correctnesss for each and every option

@@ -1,0 +1,15 @@
+What is the primary difference in how Closed and Open AI models are made available and can be used?
+
+what are we expecting students to answer here - question is not completely clear
+-----
+Write 2 use cases where deep research can be utilized across different industries.
+
+Did we explain this in detail to the students
+-----
+Explain some of the Generative AI features utilized by Swiggy to enhance the food ordering experience.
+
+- make it specific - like using words like some give more linience to the students
+-----
+Write 2 use cases where Generative AI can help in communication.
+
+repeated question

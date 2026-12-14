@@ -1,0 +1,474 @@
+Imgae Generation 1
+-----
+Statement I: `AI image generation` is used in film production for creating backgrounds, matte paintings, and visual effects. 
+Statement II: `AI image generation` is used in game development for creating textures, environments, and character assets.
+students dont know about matte right what are assets ?change the question || done
+-----
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+is this question type present(check in the beta portal) you have tio provide as  MULTIPLE_CHOICE itself || i willchange it while converting into json
+done
+-----
+create only two classromm quizes merge 
+
+also check the markdown properly for cq specifically for fill in the black type
+-----
+Imgae Generation 2
+-----
+QUESTION_TEXT: What are the three main types of AI image generation models?
+
+check option it should not be above || done
+-----
+QUESTION_TEXT: Consider the following statements about AI image generation model categories:
+Statement I: `Text-to-Image` and `Image-to-Image` are categories of AI image generation models.
+Statement II: `Image-to-Text` is also a category of AI image generation models.
+
+
+is stement like question present like this? || done
+-----
+QUESTION_TEXT: Evaluate the following statements about AI image generation model categories:
+
+Statement I: `Text-to-Image` and `Image-to-Image` are both valid categories of AI image generation models.
+
+Statement II: `Image-to-Text` is also recognized as a category of AI image generation models.
+
+what needs to evaluate here? || done
+-----
+QUESTION_TEXT: _______ models include Text-to-Image, Image-to-Text, and Image-to-Image types.
+
+check the markdown format || done
+-----
+How do `Text-to-Image` models generate images?
+rephrase the question || done
+-----
+QUESTION_TEXT: `Text-to-Image` models analyze images and produce descriptive text as their primary function.
+instea dof primary functuion change as output || done
+-----
+How do `Image-to-Text` models function? || done
+-----
+OPTION_1: text prompts and existing images
+OPTION_2: text prompts and sketches
+OPTION_3: existing images and audio files
+OPTION_4: sketches and audio files
+
+check for the partial correctness || done
+-----
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Text prompts
+OPTION_2: Existing images
+OPTION_3: Audio files
+OPTION_4: sketches
+
+images can be sketches right? || done
+-----
+OPTION_1: Diffusion Models and GANs only
+OPTION_2: VAE and Transformers only
+OPTION_3: Diffusion Models, GANs, VAE, and Transformers
+OPTION_4: Diffusion Models and Transformers only
+
+what are the gans here also is options known to students? || options were used from the ppt , already the stuudents know about the archiyectures mentioned in ppt
+-----
+image_generation_architectures_001
+
+check all the questions related to this because your directly utilaizing the existing questions without considering
+-----
+Imgae Generation 3
+-----
+What are Diffusion Models in AI image generation?
+
+OPTION_1: Models that compress images into small codes and rebuild them
+OPTION_2: Models that start with random noise and gradually refine it into a clear image
+OPTION_3: Models where two AIs compete to create realistic images
+OPTION_4: Models that analyze images to generate text descriptions
+
+what is revuild here change the options like that generates audio or video kind of || done
+(rebuild is used in vae architecture in ppt)
+-----
+OPTION_1: Diffusion
+OPTION_2: GAN
+OPTION_3: VAE
+OPTION_4: Transformer
+what is gan vae tranfrmer is it mentioned in the ppt or anywhere? || yes mentiomed in ppt
+
+slide number 45
+-----
+OPTION_1: Input Phase and Output Phase
+OPTION_2: Training Phase and Generation Phase
+OPTION_3: Encoding Phase and Decoding Phase
+OPTION_4: Analysis Phase and Synthesis Phase
+
+check the technical correctnes of wrong options here || done
+-----
+Diffusion Models operate in two main phases: Training Phase and Generation Phase.
+
+repgare question because we might not kbow how many ophases it has exactly || done
+-----
+QUESTION_TEXT: Consider the following statements about Diffusion Models:
+
+Statement I: In the Training Phase, the AI learns by adding noise to real images and then learning to remove it.
+Statement II: In the Generation Phase, the AI creates new images from random noise based on text prompts.
+
+here mention that by removing the random noise || done
+-----
+OPTION_1: Training Phase
+OPTION_2: Generation Phase
+OPTION_3: Input Phase
+OPTION_4: Analysis Phase
+
+studentss dont know about these analusis input phases right?
+
+beter to remove vague questions || done
+-----
+In the Training Phase, how do Diffusion Models learn to generate images?
+
+as these are 
+OPTION_1: The AI memorizes all training images
+OPTION_2: The AI gradually adds noise to images and learns to remove it
+OPTION_3: The AI compresses images into codes and reconstructs them
+OPTION_4: Two AIs compete where one creates images and the other checks if they look real
+CORRECT_OPTION: OPTION_2
+
+too technical unable to understand
+-----
+better to add 2 questions that are important in diffusion topic
+-----
+What happens during the Training Phase of Diffusion Models?
+The AI trains by competing with another AI
+
+OPTION_1: The AI copies images exactly
+OPTION_2: The AI adds noise to images and learns to denoise them
+OPTION_3: The AI stores image codes
+OPTION_4: The AI trains by competing with another AI
+
+
+what is mean by image codes || done
+-----
+MCQ
+-----
+AI image generation can be applied in any industry that requires visuals. Which of the following industries can benefit from AI image generation?
+
+repharse the questions || done
+-----
+QUESTION_TEXT: Which of the following are the main types of AI image generation models?
+
+mention as types instead of main types || done
+-----
+QUESTION_TEXT: How do Text-to-Image models generate images?
+repharse it || done
+-----
+QUESTION_TEXT: Which of the following are common architectures used in AI image generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_image_generation_architecture
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Diffusion Models
+OPTION_2: Generative Adversarial Networks (GANs)
+OPTION_3: Variational Autoencoders (VAEs)
+OPTION_4: Transformers
+
+did students know about gan or van || yes its alreday there in ppt
+-----
+OPTION_4: They only compress images into smaller codes.
+what it means (applicable in all cases where it is used ) || it is the def used for vae models
+-----
+Memorize training images(what is meant by memoraize training images here?(applicable in all places where it is used || i only used in one place
+
+its done
+-----
+QUESTION_TEXT: How do text prompts work in AI image generation?
+
+what is the outcome of this question || done
+-----
+QUESTION_TEXT: How are existing images used in AI image generation systems?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_existing_image_input
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The system generates a completely unrelated image from the input image
+OPTION_2: The system modifies the input image to fit a new style or idea
+OPTION_3: The system copies the input image exactly without changes
+OPTION_4: The system ignores the input image
+CORRECT_OPTION: OPTION_2
+
+check the partial corectness of it because unrelated imnages might also generate based on our prompt || done
+-----
+QUESTION_TEXT: How does a GAN (Generative Adversarial Network) create realistic images?
+
+what it is ?
+-----
+QUESTION_TEXT: How do image generation AI models learn to create images?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_image_generation_training
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: By looking at millions of pictures
+OPTION_2: By reading written text
+OPTION_3: By memorizing exact images and copying them
+OPTION_4: By generating random images without input
+
+
+did we explaned about this ?  By generating random images without input || done
+-----
+How do text-based AI systems learn?
+
+what it is?
+-----
+How does a Variational Autoencoder (VAE) generate images?
+
+what it is ?
+-----
+How do Transformer-based models create images?
+
+what it is?
+-----
+TOPIC: AI Image Generation
+SUB_TOPIC: Models and Technologies
+QUESTION_KEY: modern_ai_image_generators_001_v5
+BASE_QUESTION_KEYS: modern_ai_image_generators_001
+QUESTION_TEXT: Which of the following are examples of modern AI image generators?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: recognizing_modern_image_generation_models
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Stable Diffusion
+OPTION_2: DALL-E
+OPTION_3: Photoshop
+OPTION_4: Both Stable Diffusion and DALL-E
+CORRECT_OPTION: OPTION_4
+EXPLANATION: Stable Diffusion and DALL-E are prominent modern AI image generators. While MidJourney is also an AI image generator, the correct answer for the listed options is both Stable Diffusion and DALL-E.
+BLOOM_LEVEL: KNOWLEDGE
+-END-
+-----
+Imgae Generation 2 Classroom Quiz A(30)
+-----
+What is the primary input for Text-to-Image models to generate images?
+
+Audio prompts
+
+None of the given options
+
+Text descriptions
+
+Existing images
+
+____________
+change the terminology of audio prompt || Voice instructions.   Voice instructions
+
+Speech inputs || done
+-----
+_______ models include Text-to-Image, Image-to-Text, and Image-to-Image types.
+
+AI image generation
+
+Natural language processing
+
+Machine learning
+
+Deep Learning
+______________________
+
+check the technical correctness of remaining options || AI audio generation
+
+AI image generation
+
+AI video generation
+
+AI text generation || done
+-----
+What is the primary input for Image-to-Image models to generate new images?
+
+Text descriptions
+
+None of the given options
+
+Existing images
+
+Audio promptt
+___________
+
+change the audio promot option || done
+-----
+What is the primary input for Image-to-Text models to generate text?
+
+Text descriptions
+
+Images
+
+None of the given options
+
+Audio prompts
+
+________________
+
+same here || done
+-----
+Classroom Quiz B (30 questions)
+-----
+What happens during the Training Phase of Diffusion Models?
+
+The AI copies images exactly
+
+The AI stores image codes
+
+The AI adds noise to images and learns to denoise them
+
+The AI trains by competing with another AI
+____________
+
+The AI copies images exactly
+
+The AI stores image codes
+(change these two options with the other gan and van definations present in the ppt) || OPTION_1: The AI compresses images into simple codes, then rebuilds them from those codes
+OPTION_2: The AI adds noise to images and learns to denoise them
+OPTION_3: Two AI systems compete where one generates images and the other judges if they're real
+OPTION_4: The AI focuses on how different parts of an image relate to each other || done
+-----
+Which phase of Diffusion Models is responsible for generating new images from random noise?
+
+Testing Phase
+
+Training Phase
+
+Generation Phase
+
+Validation Phase
+
+__________
+
+students dont know about validation phase || replaced with none of the given options or Evaluation Phase || done || donre
+-----
+What are the two main phases of Diffusion Models?
+
+Initialization Phase and Completion Phase
+
+Input Phase and Output Phase
+
+Training Phase and Generation Phase
+
+Planning Phase and Execution Phase
+
+________
+
+check the trechnical correctness of remaining options || Initialization Phase and Completion Phase
+
+❌ Incorrect
+
+These terms are not used in Diffusion Models. They are vague and don’t describe training or generation.
+
+Input Phase and Output Phase
+
+❌ Incorrect
+
+While “input” and “output” sound intuitive, Diffusion Models are not officially divided this way.
+
+Training Phase and Generation Phase
+
+✅ Correct
+
+These are the two main phases:
+
+Training Phase: Model learns to denoise images.
+
+Generation Phase: Model creates new images from noise.
+
+Planning Phase and Execution Phase
+
+❌ Incorrect
+
+These terms are used in robotics or AI planning, not in Diffusion Models. || alredy the tecchnica correctness is right
+-----
+In the Training Phase, how do Diffusion Models learn to generate images?
+
+Two AIs compete where one creates images and the other checks if they look real
+
+The AI memorizes all training images
+
+The AI gradually adds noise to images and learns to remove it
+
+The AI compresses images into codes and reconstructs them
+
+____________
+
+for the wrong options use the options of other modal types || already used another model def || done
+-----
+Diffusion Models, GANs, VAE, and Transformers are the main architectures used in ________.
+
+AI video generation
+
+AI image generation
+
+AI Audio generation
+
+Text analysis
+
+here other options are also technically correct || OPTION_1: AI Image Generation
+OPTION_2: Speech-to-text Generation
+OPTION_3: AI speech recognition 
+OPTION_4: AI text summarization || changed done
+-----
+In the _______ Phase, Diffusion Models start with random noise and gradually remove it to create new images.
+
+Validation
+
+Training
+
+Generation
+
+Testing
+
+____________
+
+validation is not present right || Training ❌
+
+Generation ✅
+
+Testing ❌
+
+Noise Adding ❌ || done
+-----
+MCQ 15
+-----
+How do text prompts work in AI image generation?
+
+Copies the text into a picture format
+
+Uploads and stores the text as an image
+
+Creates an image based on the description in the text
+
+Generates random images without using the text
+
+
+_________
+
+check the meaning of options as it is creating confusion || done
+-----
+What happens during the Training Phase of a Diffusion Model?
+
+The model generates images from random noise.
+
+The model compresses images into codes.
+
+The model memorizes all training images.
+
+The model gradually adds noise to images and learns to reverse the process
+
+___________
+
+The model compresses images into codes.(stiudents dont know about this right) || they know this is def of vae
+-----
+How are existing images used in AI image generation systems?
+
+The system generates a completely unrelated image from the input image
+
+The system modifies the input image to fit a new style or idea
+
+The system ignores the input image
+
+The system replaces the input image with random visual data
+
+(what is the outcome of this question)

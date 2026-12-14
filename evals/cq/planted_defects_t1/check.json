@@ -1,0 +1,83 @@
+{
+ "errors": {
+  "di_parser_001": [
+   "[type] every question is single-answer MULTIPLE_CHOICE (no multi-select)",
+   "[given-missing] no images in classroom quizzes; describe it in text instead"
+  ],
+  "di_parser_001_tf_true": [],
+  "di_parser_001_tf_false": [],
+  "di_parser_001_fill": [],
+  "di_bad_001": [
+   "[dup-option] two options are the same",
+   "[option-period] option ends with a full stop: “Collects files.”",
+   "[given-missing] stem refers to code that is not shown",
+   "[length] the key (90 chars) is clearly the longest (longest distractor 15)",
+   "[length] option lengths [15, 90, 6, 6] are too uneven (max/min 15.0 > 1.8)",
+   "[banned-phrase] stem: “In this session”",
+   "[avoid-term] stem: “DocuChat” (running-example name; use the generic term)",
+   "[you] stem: “You” (use 'we' or a neutral form)",
+   "[banned-phrase] explanation: “as discussed”",
+   "[hype] option B: “seamlessly”",
+   "[expl-option-ref] quote the option's text instead of 'Option 2'"
+  ],
+  "di_bad_001_tf_true": [
+   "[option-count] 3 options (needs 2)",
+   "[tf] options must be exactly True, False (in that order)",
+   "[tf] a True/False stem is a statement, not a question",
+   "[banned-phrase] stem: “True or False”",
+   "[explanation] explain why, not just True/False"
+  ],
+  "di_bad_001_fill": [
+   "[fill] unescaped ___ blank; use \\_\\_\\_\\_\\_\\_\\_",
+   "[grammar] stem: doubled word “the the”",
+   "[link] explanation: no links or URLs"
+  ],
+  "di_bad_001_all": [
+   "[all-none] the last option must be exactly “All of the given options”",
+   "[banned-phrase] option D: “of the above”"
+  ],
+  "di_bad_001_match": [
+   "[match] needs 3–5 numbered items and the same number of lettered items (found 2/2)",
+   "[match] use descriptive headers, not List I / Column A",
+   "[match] option “1-B” is not a full mapping like 1-B, 2-A, 3-D, 4-C"
+  ],
+  "di_metadata_001": [],
+  "di_metadata_001_tf_true": [],
+  "di_metadata_001_tf_false": [],
+  "di_metadata_001_sb_two": []
+ },
+ "warnings": {
+  "di_parser_001": [
+   "[length] the key (41 chars) is the longest option; trim it or lengthen a distractor"
+  ],
+  "di_parser_001_tf_true": [
+   "[step-name] stem says “the parse step”; prefer the activity name (document parsing, document cleaning…)"
+  ],
+  "di_parser_001_tf_false": [
+   "[step-name] stem says “the parse step”; prefer the activity name (document parsing, document cleaning…)"
+  ],
+  "di_parser_001_fill": [],
+  "di_bad_001": [
+   "[explanation] very short; say why the key is right and why the closest distractor is wrong"
+  ],
+  "di_bad_001_tf_true": [
+   "[step-name] stem says “the first step”; prefer the activity name (document parsing, document cleaning…)",
+   "[explanation] very short; say why the key is right and why the closest distractor is wrong"
+  ],
+  "di_bad_001_fill": [
+   "[step-name] stem says “The ____ step”; prefer the activity name (document parsing, document cleaning…)"
+  ],
+  "di_bad_001_all": [
+   "[analogy] option C: “acts like” (no analogies in quizzes)",
+   "[explanation] very short; say why the key is right and why the closest distractor is wrong"
+  ],
+  "di_bad_001_match": [],
+  "di_metadata_001": [
+   "[length] the key (44 chars) is the longest option; trim it or lengthen a distractor"
+  ],
+  "di_metadata_001_tf_true": [],
+  "di_metadata_001_tf_false": [],
+  "di_metadata_001_sb_two": []
+ },
+ "quiz": []
+}

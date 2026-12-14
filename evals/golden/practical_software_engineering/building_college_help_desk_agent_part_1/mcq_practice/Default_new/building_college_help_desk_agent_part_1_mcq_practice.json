@@ -1,0 +1,492 @@
+[
+  {
+    "question_id": "da7e0819-e01a-4c08-918a-aa88ab19506f",
+    "question_key": "college_help_desk_ai_shift_01",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the shift brought by AI in software development, how are developers best described?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "The Shift — AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_developer_role",
+        "college_help_desk_ai_shift_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Problem solvers who work with AI to build faster",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Coders who only write syntax for applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testers who verify the output of AI systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managers who assign coding tasks to teams",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI transforms software development by helping developers think faster, build faster, and solve problems better. As a result, developers are not just coders — they are problem solvers with AI.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8590ab8b-d30e-4eab-b1a8-4316837e858d",
+    "question_key": "college_help_desk_project_brief_04",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the real world, what do developers typically receive at the start of a project instead of a complete requirement document?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "How It Starts in the Real World",
+        "UNDERSTAND",
+        "understanding_project_initiation",
+        "college_help_desk_project_brief_04"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A simple project brief describing the idea",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A finished codebase ready for deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A complete set of exported design assets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A detailed test report with all results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In real life, we don't get the entire project requirement or a Product Requirement Document. We get a simple project brief, and first we understand the problem clearly before coding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2414848d-53ea-4ca7-8dea-f567afdf4b9c",
+    "question_key": "college_help_desk_requirements_05",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the Requirement Gathering & Analysis phase, what do non-functional requirements describe?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "understanding_requirement_types",
+        "college_help_desk_requirements_05"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "How well the application performs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "What actions the application performs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Which team members build the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Where the application will be deployed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In the Requirement Gathering & Analysis phase, requirements are sorted into functional requirements (what the app does) and non-functional requirements (how well it performs).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "943edf0b-8390-45db-9710-5cf5e8f128b0",
+    "question_key": "college_help_desk_srs_06",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the Requirement Gathering & Analysis phase, what is captured in the Software Requirements Specification document?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "understanding_srs_purpose",
+        "college_help_desk_srs_06"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The gathered requirements that guide the entire build",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The reusable components mapped for each page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The wireframes and layouts of every screen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The routes and state management design details",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Everything gathered in the Requirement Gathering & Analysis phase is captured in a Software Requirements Specification (SRS) document that guides the entire build.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fbdca170-c407-4b10-996f-51ac5f25ec70",
+    "question_key": "college_help_desk_reality_check_16",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the reality check of the real world of software, which abilities do companies look for beyond simply writing code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "The Reality Check",
+        "UNDERSTAND",
+        "understanding_valued_skills",
+        "college_help_desk_reality_check_16"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Understanding problems, thinking of solutions, and building useful applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Memorizing syntax, typing quickly, and avoiding all documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Exporting design assets, drawing screens, and sharing files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Defining routes, listing components, and mapping state values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reality check states that anyone can learn to write code, but companies hire people who can understand problems, think of solutions, and build useful applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0fbbdc80-20da-4c8e-81f0-2a68cbbf9a7d",
+    "question_key": "college_help_desk_req_roles_19",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which key roles are involved in the Requirement Gathering & Analysis phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "REMEMBER",
+        "remembering_requirement_roles",
+        "college_help_desk_req_roles_19"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Business Analysts and Product Owners",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "UI/UX Designers and System Architects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Senior Engineers and Stakeholders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Frontend Developers and Backend Developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The key roles involved in the Requirement Gathering & Analysis phase are Business Analysts and Product Owners, while UI/UX Designers and System Architects belong to the Design phase and Senior Engineers and Stakeholders belong to the Planning phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44ae0566-9cd0-4851-9067-3bbf9638b6f7",
+    "question_key": "college_help_desk_planning_roles_21",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which key roles are involved in the Planning phase of the project?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 02 — Planning",
+        "REMEMBER",
+        "remembering_planning_roles",
+        "college_help_desk_planning_roles_21"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Project Managers, Senior Engineers, and Stakeholders",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Business Analysts, Product Owners, and Testers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI/UX Designers, System Architects, and Analysts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Frontend Developers, Backend Developers, and Users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The key roles involved in the Planning phase are Project Managers, Senior Engineers, and Stakeholders.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "145d30fb-16a0-468c-ae70-4bee22eddfc8",
+    "question_key": "college_help_desk_iterative_design_25",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In AI-assisted design, which principle best reflects how the quality of the generated design improves?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Design",
+        "UNDERSTAND",
+        "understanding_iterative_design",
+        "college_help_desk_iterative_design_25"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Better input produces better design output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A single prompt gives the final design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Design quality depends only on exported assets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Follow-up prompts cannot change the design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is iterative and design is not one-shot; designs grow stronger with each iteration and refinement, meaning better input leads to better design output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f77fac84-08d7-4f96-9aee-ee7c6d3e4f37",
+    "question_key": "college_help_desk_ai_industries_26",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which industry is being transformed by the use of AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI Across Industries",
+        "UNDERSTAND",
+        "understanding_ai_across_industries",
+        "college_help_desk_ai_industries_26"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Education",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Healthcare",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Finance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is already changing every industry, including Education with personalized learning, Healthcare with disease prediction, and Finance with fraud detection. Therefore, all of the given options are correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebe2edd8-9687-4e23-bc57-6b174c3b6ea5",
+    "question_key": "college_help_desk_design_tools_27",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which tool can be used to generate UI in the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Design",
+        "REMEMBER",
+        "understanding_design_tools",
+        "college_help_desk_design_tools_27"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Stitch",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Figma",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Uizard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options can be used to generate UI in the design phase — Stitch generates UI and code from a prompt, Uizard converts text into a UI, and Figma is used for professional UI design. Therefore, all of the given options are correct.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

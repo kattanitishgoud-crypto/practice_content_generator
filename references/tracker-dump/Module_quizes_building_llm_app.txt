@@ -1,0 +1,9 @@
+To securely store your API key in Google Colab, you should click the Key icon, add a new secret, and _____.
+
+Allow notebook access
+
+Email it to yourself
+
+Save it in a text file
+
+Type it directly in your code

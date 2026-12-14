@@ -1,0 +1,49 @@
+What does the model parameter specify in the generate_content method?
+
+The Python library used for communication
+
+The specific LLM variant that will generate the output
+
+The actual prompt that serves as the input
+
+The authentication credential from Google AI Studio
+
+change the || Done
+-----
+What is the main purpose of Python libraries like google-genai when integrating LLMs?
+
+To build interactive user interfaces for chatbots
+
+To handle authentication and manage API requests
+
+To automate workflows without writing any code
+
+To act as the smart engine that understands text
+
+change the last option || Done
+-----
+Part 2
+-----
+Questions Attempted: 0/15
+End Practice
+Which option correctly represents the sequence of steps in the Smart Study Assistant flow?
+
+Input → Output → Model Call → Prompt Construction
+
+Input → Prompt Construction → Model Call → Output
+
+Model Call → Input → Prompt Construction → Output
+
+Prompt Construction → Input → Output → Model Call || Done
+-----
+What enables the Study Assistant to produce customized personality-based responses?
+
+Using system-style instructions that define the personality
+
+Switching between different API keys
+
+Changing the model architecture
+
+Using HTTP Requests.
+
+need to change the options || Done

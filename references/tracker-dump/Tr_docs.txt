@@ -1,0 +1,162 @@
+Building Memory Agents - Long Term Memory ( Kiran)
+-----
+review inputs
+-----
+In the previous session, Building Memory Agents, we gave our SkillMap Agent a memory. We added a checkpointer (InMemorySaver) and a thread_id, and suddenly the agent could follow a conversation: || Avoid using “suddenly” here, as it sounds informal || 1.0
+-----
+The Problem: A New Session Wipes Everything || A new thread_id does not delete the old thread; it simply does not automatically include its messages.
+
+please check the technical correctness || 0.0
+-----
+Context Window is NOT Memory
+
+Let’s give the memory agent we built in the previous session a harder test || Use simple, accessible language appropriate for beginners || 0.0
+-----
+Unlike short-term memory — which is scoped to a single thread and lives inside the context window — long-term memory persists across threads and can be recalled at any time. Each memory is scoped to a namespace, usually the user, so one learner’s memories are never visible to another. || check the technical correctness
+-----
+> **Checkpointer = the conversation transcript. Store = the user’s profile.** || without any connection the checkpointer is explained
+-----
+Where the connectivity can improve
+Introduction → Problem
+Good connection: the previous session introduced short-term memory, which naturally leads to the limitation of using a new thread.
+Make the transition explicit:
+“But what happens when the learner starts a new thread?” || the connectivity should be improved
+-----
+Short-term vs Long-term → Types of memory
+
+This is logical, but the transition should explain why there are different types.
+For example:
+“Not all information needs to be remembered in the same way. This leads to different types of long-term memory.”
+-----
+Types of Long-Term Memory || the content in the tabular format is not clear
+-----
+The code explaination part is not clearly stated, and
+-----
+How Long-Term Memory Works Under the Hood || Under the hood?? this is not clear
+-----
+Types → Under the hood
+
+This is where the flow becomes slightly heavy.
+After teaching three memory types, the TR moves into storage, write paths, consolidation, retrieval, ranking, push/pull, etc. || there is connection points missing, and this concept feels heavy and confusing 
+
+make it clear that why students need to know this concept?
+-----
+How Long-Term Memory Works Under the Hood || hands on is not clear
+
+Step 1 – Create InMemoryStore	Explain first why the store is needed: the checkpointer handles thread-level state, while the store is used to keep selected information across threads.
+Step 2 – Context / user_id	The connection between thread_id and user_id should be explained clearly: thread_id identifies the conversation; user_id identifies the learner whose memories are being accessed.
+Step 3 – LearnerProfile	The explanation of TypedDict and total=False is a little detailed. Explain only what is needed to understand the profile structure.
+Step 4 – save_learner_profile()	This is important, but explain the flow simply: get existing profile → update changed fields → save the updated profile. This will help beginners understand why merge is used.
+Step 5 – get_learner_profile()	Good connection with Step 4. Make it explicit that Step 4 saves the memory and Step 5 retrieves the same memory in a later thread.
+Step 6 – save_interaction()	This introduces episodic memory, but the later code does not retrieve it. This creates a disconnect between explanation and implementation.
+-----
+Extending the SkillMap Agent with Long-Term Memory
+-----
+overall check the technical correctness and code hands on
+-----
+Build Your Own MCP Server - V1 ( kiran)
+-----
+The MCP protocol handshake section || Technical correction needed: The explanation of initialize is outdated. The current MCP 2026-07-28 protocol no longer uses the initialize handshake; it uses server/discover. Update this section based on the current MCP SDK 2.x behavior instead of presenting the old handshake as the current behavior.
+-----
+Please verify the exact versions used in this hands-on. The TR currently teaches an SDK 2.x server with an SDK 1.x client and presents this as the required setup. This is version-specific and may become outdated quickly. Pin the tested versions and explain why they are required.
+-----
+“The server cannot re-export someone else’s tool” is too absolute || rephrase this in understandable way
+-----
+he mcp.run() transport explanation in more understanding way
+-----
+You have:
+
+“How MCP Actually Works”
+
+in the middle of the build.
+
+Then later:
+
+“Transports, Errors and Versioning”
+
+Then:
+
+“Starting a Server From Scratch”
+
+Then:
+
+“When Should We Build an MCP Server?”
+
+This makes the session feel like three sessions combined:
+
+Build an MCP server
+Learn MCP protocol internals
+Learn production/server architecture || the document becomes too heavy after Step 7.
+-----
+Update the MCP protocol section. verify the technical correctness
+-----
+Verify the SDK versions. The TR currently depends on a v2 server + v1 client setup. Pin the exact tested versions and explain the dependency constraint.
+-----
+Reduce the protocol internals. JSON-RPC, handshake details, error paths and version negotiation make the session too heavy for beginners.
+-----
+Clarify tools/resources/prompts without absolute statements. Especially “model never calls resources.”
+-----
+Avoid saying a local function is “not reusable.”
+-----
+Keep the security discussion short. user_id as a tool argument is fine for the local demo, but it should not be presented as real identity/authentication.
+-----
+Align the final code with the concepts taught. Every tool/resource/prompt should be tested, and the commands should be verified against the exact SDK/Inspector versions.
+-----
+Shorten the overall TR.
+-----
+LLM_API_Mechanics (Ganesh )
+-----
+for chunk in stream:
+    if chunk.text:
+        answer += chunk.text
+        yield answer || In Streaming section "Explain what chunk.text represents"
+-----
+Students might dont know about "yield",
+-----
+explain the word "chunk" since this session is after the building the UI , so till they we did not introduce chunk word
+-----
+Compare:
+
+> What is an LLM?
+> 
+
+with:
+
+> Compare three approaches for solving this multi-step optimization problem and explain the trade-offs.
+> 
+
+These questions clearly need different levels of effort.
+
+Think about a difficult exam question.
+
+You might immediately answer an easy definition. For a difficult problem, you may spend time doing rough work before writing the final answer.
+
+A model can similarly use more or less thinking effort depending on the task. || Change this question "> Compare three approaches for solving this multi-step optimization problem and explain the trade-offs." this question students might feel confusing
+-----
+thinking_config=types.ThinkingConfig(
+        thinking_budget=0 || ThinkingConfig( ) fuction explaination is missing
+-----
+### Practical Rule
+
+| Task | Thinking |
+| --- | --- |
+| Simple definition | Low / off |
+| Short factual answer | Low |
+| Complex explanation | Higher |
+| Multi-step problem | Higher |
+| Difficult coding task | Higher | || This idea, it could make students think:
+
+Simple question → automatically use 0
+Coding question → automatically use high
+
+That's not necessarily how model behavior works.
+
+Better framing
+
+Change the heading to:
+
+General guideline
+
+And introduce it with:
+
+The required thinking effort depends on the task. These are general guidelines, not fixed rules.

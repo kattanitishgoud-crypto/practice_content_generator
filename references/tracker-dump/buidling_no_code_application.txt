@@ -1,0 +1,356 @@
+No code Application Review Classroom Quiz A(21)
+-----
+A webhook requires manual activation by the workflow creator each time it receives data from the frontend application before the workflow can be triggered.
+
+repharse the text to make it simple to understand || The workflow creator must manually activate the webhook each time before it can receive data and trigger the workflow. || done
+-----
+What is the primary limitation of n8n workflows when they are not connected to a frontend interface?
+
+None of the given options
+
+Only the workflow creator can see and use them
+
+They cannot process user input data
+
+They consume too much memory
+
+(do not mention explicity as not connected to frontened make it generic) || What is the primary limitation of n8n workflows?
+-----
+What is the primary role of the node shown in the image below?
+
+Webhook
+
+It acts as a bridge that receives data from the frontend and triggers the workflow automatically
+
+It merges data from multiple sources into a single output
+
+It provides authentication credentials for users accessing the workflow directly
+
+It schedules workflows to run at specific times
+
+confused with the third option || OPTION_1: It acts as a bridge that receives data from the frontend and triggers the workflow automatically
+OPTION_2: It schedules workflows to run at specific times
+OPTION_3: It merges data from multiple sources into a single output
+OPTION_4: None of the given options
+-----
+What is the primary role of a webhook in connecting a frontend application to an n8n workflow?
+
+It converts the frontend code into n8n nodes for seamless integration
+
+It stores user data temporarily until the workflow is manually activated by the creator
+
+It acts as a bridge that receives data from the frontend and triggers the workflow automatically
+
+It provides authentication credentials for users accessing the workflow directly
+
+____________________________
+
+creating confusion here dont create the questions in such a way that will take time to understand the question itself || TOPIC: Building No-Code Applications with AI
+SUB_TOPIC: Webhooks
+QUESTION_KEY: webhook_bridge_role_01
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the role of a webhook in n8n workflows?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_webhook_functionality
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It receives data from the frontend and automatically triggers the workflow
+OPTION_2: It stores data temporarily until manually activated
+OPTION_3: It converts frontend code into n8n nodes
+OPTION_4: It manages user login and authentication
+CORRECT_OPTION: OPTION_1
+EXPLANATION: A webhook is a URL endpoint that listens for incoming data. When data is sent to it, the webhook automatically triggers the workflow without any manual action. It acts as the entry point that connects external applications to your n8n automation.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Consider the following statements about n8n workflows:
+
+Statement 1: n8n workflows automatically become accessible to everyone once they are created.
+Statement 2: n8n workflows, when not connected to a frontend interface, are only accessible and usable by the workflow creator.
+
+Which of the following options is correct?
+
+repharse the text to easily understand || QUESTION_TEXT: Consider the following statements about n8n workflows:
+
+Statement 1: n8n workflows are automatically available to all users once created.
+Statement 2: n8n workflows can only be used by their creator unless connected to a frontend.
+-----
+AI-powered application builders like Lovable, Replit, Bolt, and V0 by Vercel share the common characteristic of allowing users to describe their requirements in natural language to build applications.
+did we talk about the characteritcs here 
+
+(can ask what are the application building platfroms)
+
+(repharse it) || done
+-----
+A __________ in n8n acts as a bridge between the frontend application and the workflow, receiving data and triggering the workflow automatically.
+instead of using anology use the technical term itself present in the ppt || A __________ in n8n is a URL endpoint that listens for incoming data and triggers the workflow automatically.
+-----
+What common characteristic do AI-powered application builders like Lovable, Replit, Bolt, and V0 by Vercel share?
+
+They provide free unlimited resources without any credit or subscription limitations
+
+They require users to write at least 50 percent of the code manually before AI assistance begins
+
+They only support building applications in JavaScript and Python programming languages exclusively
+
+They allow users to describe what they want in natural language and build relevant applications accordingly
+
+did we talk about charactericts any where || replaced
+
+
+
+
+
+done
+-----
+Which of the following are AI-powered tools that allow users to create applications using natural language descriptions?
+
+Lovable
+
+Gamma AI
+
+Canva
+
+Replit
+students dont know about canva use the tools explaned in the productivity tools || canva we used in productivity tools session thats y i added to the options , but replaced with napkin ai
+-----
+Consider the following statements about n8n workflows:
+
+Statement 1: n8n workflows automatically become accessible to everyone once they are created.
+Statement 2: n8n workflows, when not connected to a frontend interface, are only accessible and usable by the workflow creator.
+
+Which of the following options is correct?
+
+Statement 1 is false, Statement 2 is true
+
+Both statements are true
+
+Both statements are false
+
+Statement 1 is true, Statement 2 is false
+________________
+
+Statement 1: n8n workflows automatically become accessible to everyone once they are created.
+
+explicity mention as via application || the correct option for this is option 1 , statement 1: is false since its not mentioned any frontend(application) usage 
+
+statement 2 is true
+-----
+Consider the following statements about AI-powered application builders:
+
+Statement 1: AI-powered application builders like Lovable, Replit, Bolt, and V0 by Vercel allow users to describe what they want in natural language and build relevant applications accordingly.
+Statement 2: AI-powered application builders require users to provide detailed programming specifications and code templates before generating applications.
+
+Which of the following is correct?
+
+Statement 1 is true, Statement 2 is false
+
+Both statements are true
+
+Statement 1 is false, Statement 2 is true
+
+Both statements are false
+
+______
+
+students dont know about templates use another other keyword || done
+-----
+Consider the following statements about webhooks in n8n:
+
+Statement 1: A webhook acts as a bridge between the frontend and the n8n workflow, triggering the workflow when data is received.
+Statement 2: A webhook only stores data without triggering the workflow.
+
+Which of the following is correct?
+
+Both statements are true
+
+Both statements are false
+
+Statement 1 is false, Statement 2 is true
+
+Statement 1 is true, Statement 2 is false
+
+what is the meaning of second option here || done
+-----
+What is the primary role of a webhook in connecting a frontend application to an n8n workflow?
+
+It stores user data temporarily until the workflow is manually activated by the creator
+
+It converts the frontend code into n8n nodes for seamless integration
+
+It acts as a bridge that receives data from the frontend and triggers the workflow automatically
+
+It provides authentication credentials for users accessing the workflow directly
+
+options are confused
+-----
+No code Application Review Classroom Quiz B(16)
+-----
+check the respond to webhook and webhook node  becasue webhook and respons to webhook node are same ui || the webhook node is a trigger node and which is different from ythe respond to webhook node 
+
+and they visual apprease os also different
+-----
+MCQ Practice(15)
+-----
+How does a webhook node work in an n8n workflow?
+
+The frontend directly modifies the workflow without using the webhook URL
+
+The webhook stores data temporarily before the workflow manually retrieves it
+
+The frontend sends data to the webhook URL, and the webhook passes it to the workflow for processing
+
+The webhook converts the frontend code into workflow nodes automatically
+
+here the wrong options are unable to udnerstand it and its functinality is not clear || done
+-----
+Which of the following statements are true about n8n workflows and their limitations?
+
+They require programming knowledge to execute
+
+They remain hidden without a frontend interface
+
+Only the workflow creator can access and use them
+
+They are visible to all users in the workspace
+___________________
+
+what is the meaning of last option 
+
+(here when ever you have used other options it should be able to understand clearly make it simple ) || done
+-----
+What does a webhook act as in an n8n workflow?
+
+A bridge between the frontend and the workflow
+
+A scheduler for automated tasks
+
+A storage system for workflow data
+
+A converter for file formats
+
+repharse the question 
+
+
+dont create the questions which are diffcult to understand the question itselrf also dont use anologies for the question instead explain its functinality || done
+-----
+What is the main limitation of n8n workflows that prevents them from being used as regular applications?
+
+Only the creator can see and use them
+
+They need manual activation each time
+
+They require programming knowledge
+
+They process one request at a time
+
+_____________
+
+did students know about how they process 
+
+when ever you have used any option that should have proper meaning || done
+-----
+In the given workflow, what happens after the Webhook node receives user input?
+mention clearly like
+
+ In the given workflow, what happens after the Webhook node receives user input from frontend ?
+
+
+Murf.ai immediately converts the raw text into audio
+
+LLM Chain processes the text to create a podcast script
+
+The audio player displays a loading animation to users
+
+The workflow sends a confirmation email to the user
+
+also we are talking about nodes then why the options are having murf discusseed 
+
+The audio player displays a loading animation to users(what it means)
+
+
+Option shoul have proper menaing that should noty out of box topic || done
+-----
+What is the purpose of connecting a frontend UI to an AI workflow in no-code application building?
+
+To provide security features for the workflow.
+
+To allow users to interact with the workflow by providing input through a UI.
+
+To store the workflow output for future use in the application.
+
+To enhance the workflow with additional backend processes.
+_____________________________________
+why here we refearing the title did anywhere we use this pattern
+
+____________To store the workflow output for future use in the application.
+(what is the emaning of it)
+
+To enhance the workflow with additional backend processes.
+(what it is) || changed  the question to 
+
+TOPIC: Building No-Code Applications with AI
+SUB_TOPIC: Modern Application Building
+QUESTION_KEY: ai_app_builders_identification_07
+BASE_QUESTION_KEYS: ai_app_builders_identification_06
+QUESTION_TEXT: Which of the following platforms allow users to build applications using AI by describing their requirements in plain language?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_ai_application_builders
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Napkin AI
+OPTION_2: Otter AI
+OPTION_3: Replit
+OPTION_4: Base44
+CORRECT_OPTION: OPTION_3, OPTION_4
+EXPLANATION: Replit and Base44 are AI-powered platforms that allow users to create applications by describing their requirements in natural language. Napkin AI and Otter AI are primarily designed for presentations, notes, or content generation, and are not focused on building applications.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+What is the primary idea behind Vibe Coding in no-code application development?
+
+Writing code while listening to music to improve productivity and creativity
+
+Using color schemes and visual themes to design application interfaces manually
+
+Testing applications by checking how they feel and respond to user interactions
+
+Describing the desired “vibe and experience” of an app, and AI generates it based on the description
+
+______________
+did we refer the title of the session any where
+
+instead can make it simple as what is vibe coding right || done
+-----
+No code Application Review Classroom Quiz A final (31)
+-----
+Statement 1: n8n workflows can process complex automation tasks but remain hidden inside the n8n platform where only the creator can access them.
+Statement 2: Without a frontend interface, n8n workflows cannot be used by other people as regular applications because they lack visibility outside the platform.
+
+statement should not be like continuation || done
+-----
+OPTION_2: It stores data temporarily until manually activated
+OPTION_3: It converts frontend code into n8n nodes
+OPTION_4: It manages user login and authentication
+CORRECT_OPTION: OPTION_1
+
+check for the wrong options 
+
+(here wromg options shpuld have meaning of it  what is meant by  It stores data temporarily until manually activated
+It converts frontend code into n8n nodes(what is the meaning of it || done
+-----
+MCQ  15
+-----
+In the workflow shown below, what role does the Gemini Model play?
+
+its nor role play use the technical terminology || done
+-----
+Which of the following platforms allow users to build applications using AI by describing their requirements in plain language?
+
+rephrase the text || done
+-----
+What is Vibe Coding in no-code application development?
+
+dont mention as no code application developement || done

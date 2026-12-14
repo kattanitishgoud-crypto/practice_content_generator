@@ -1,0 +1,151 @@
+RAG Part1 Coding Practice Review
+-----
+Load and Preview PDF Content Using PyPDFLoader || repharse the text and consise it || 1.0
+-----
+In this exercise, you will use LangChain’s PyPDFLoader to load a PDF file and preview its content. || In this project, let's build an AI News Summarizer using n8n. This workflow automatically gathers the latest AI news from RSS feeds, uses a generative AI to create a structured daily report, and emails it to you.
+
+repharse the tone matching the above type because we are telling them what needs to be done || 1.0
+-----
+Do not print metadata in this exercise. || why explicity mentioning this || 1.0
+-----
+Keep the output clean and formatted as shown in the example. || where we have shown this example || 1.0
+-----
+The following instructions are required for the exercise to pass: || The following instructions are required for the tests to pass
+use the above one instead of present also maintain consistency accorss all the sessions || 1.0
+-----
+Documentation & Tutorials
+LangChain Document Loaders
+PyPDF Documentation
+Cloud IDE Walkthrough || here the provided documentataions are not directy redirecting to the page check the pypdf document specifically || 1.0
+-----
+Cloud IDE Walkthrough || keep it has note stating that before starting refer the cloude ide walkthrough kind of || 1.0
+-----
+Click to view
+Run your code.
+Ensure the output matches the expected format.
+Submit your completed implementation. || check the formatting of this and change according to the existing formatting || 1.0
+-----
+Load the specified PDF file. || explicity mention that we have provided that in reading materaial || 1.0
+-----
+print(doc[0].metadata)
+print(doc[0].page_content) || ask them to print these 2 || 1.0
+-----
+Run your code. || After Implementing the Functionnality Run run code using python app.py
+
+reflect the same in every practice || 1.0
+-----
+Server Error, Please try again. Contact our support team if the error persists. || check the error when submmiting the answer || 0.0
+-----
+Split PDF into Chunks Using RecursiveCharacterTextSplitter
+-----
+In this exercise, you will extend your PDF processing workflow by splitting a loaded document into smaller chunks using RecursiveCharacterTextSplitter from LangChain. || change the tone same refer as above one || 1.0
+-----
+Understanding Chunking
+Click to view
+chunk_size = 800
+
+Each chunk will contain up to 800 characters.
+chunk_overlap = 150
+
+The last 150 characters of the previous chunk will overlap with the next chunk.
+This helps preserve context across chunks.
+Overlapping improves retrieval accuracy in LLM applications.
+Example visualization: || not required || 1.0
+-----
+The following instructions are required for the exercise to pass: || The following instructions are required for the tests to pass || 1.0
+-----
+Output should be clean and clearly formatted. || remove this || 1.0
+-----
+Documentation & Tutorials
+LangChain Document Loaders
+LangChain Text Splitters
+PyPDF Documentation
+Cloud IDE Walkthrough || check the documentatrion liks reflecting direct links || 1.0
+-----
+Run your code. || After Implementing the Functionnality Run run code using python app.py
+
+reflect the same in every practice || 1.0
+-----
+explicity mention that you will be given the pdf file in the initial code
+-----
+Click to view
+Run your code.
+Ensure the chunk count is displayed.
+Verify that the first two chunks are printed correctly.
+Submit your code. || Check the formatting according to previous questioons(n8n) || 1.0
+-----
+Split Using PythonCodeTextSplitter
+-----
+Consise the text
+-----
+You will given a tool_calling.py file, read and convert it into a LangChain Document, split it into overlapping chunks, and print selected outputs. || include these things in c
+-----
+Read the Python File
+Open the file using Python’s built-in open() function in read mode ("r"):
+
+  with open(file_path, "r") as f:
+
+
+  with open(file_path, "r") as f:
+Use the .read() method to read the entire file content as a single string:
+
+  python_code = f.read()
+
+
+  python_code = f.read() || change the entire question as discussed use 
+
+other file to load split (using the langhcian methods itself)
+-----
+RAG CPS REVIEW PART2
+-----
+Set Up Instructions
+Click to view
+You will be provided with a PDF file named attention_all_you_need.pdf in the prefilled code
+Note
+Before you begin, refer to the Cloud IDE Walkthrough to get familiar with the environment. || Why it is under setup instructions as the heading is not eactly refering the content right
+
+You will be provided with a PDF file named attention_all_you_need.pdf in the prefilled code
+(this can be put in the completion instrutions itself) || 1.0
+-----
+Submit your code using command ccbp submit GENAIQIUAY. || just mention as submit the code no need to explicity mention about command || 1.0
+-----
+same applicable for the remaining questions as well
+-----
+RAG PART 1 REVIEW
+-----
+In this project, let's build a PDF Content Previewer using Python that uses LangChain’s PyPDFLoader to load a PDF document and display a preview of its content. || only keep as using langchain .. || 1.0
+-----
+In this project, let's build a PDF Document Splitter App using Python that uses PyPDFLoader to load a PDF document and RecursiveCharacterTextSplitter to split it into smaller sub-documents. || dont use the function names instead provide what it does 
+also dont use as app 
+remove python instead make it direct using of langchain || 1.0
+-----
+In this project, let's build a Python Code Splitter App using Python that uses TextLoader to load a Python file and PythonCodeTextSplitter to split the code into smaller chunks. || same review inputs as above || 1.0
+-----
+PYTHON_CODE = """
+def hello_world():
+    print("Hello, World!")
+
+# Call the function
+hello_world()
+"""
+python_splitter = RecursiveCharacterTextSplitter.from_language(
+    language=Language.PYTHON, chunk_size=50, chunk_overlap=0
+)
+python_docs = python_splitter.create_documents([PYTHON_CODE])
+python_docs || change the code to updated ones || 1.0
+-----
+In this project, let's build a Documentation Chat App using Python that loads a research paper, splits it into chunks, stores embeddings in a Chroma vector database, and allows users to ask questions about the document using the Google Gemini model. || keep it as langchain 
+
+inplace of users provide as us 
+ai model || 1.0
+-----
+In this project, let's build a Documentation Chat App using Python that loads multiple webpages from the LangChain documentation, splits the content into chunks, stores embeddings in a Chroma vector database, and allows users to ask questions about the documentation using the Google Gemini model. || applicable same review inputs here as well || 1.0
+-----
+in docuchat with pdf ensure to add the system prompt || 1.0
+-----
+Deploying llm application coding reviw
+-----
+change the title
+-----
+Environment : Google Colab (for development)
+dont explicity mention the envinorment here

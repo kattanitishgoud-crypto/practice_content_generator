@@ -1,0 +1,489 @@
+Audio Generation Classroom Quiz A (21)
+-----
+AI-Powered Audio Generation requires only a simple text description and is quick and cost-effective.
+
+True
+
+False
+
+what is the outccome of this question? what we are expecting the students to get here
+-----
+AI-Powered Audio Generation requires only a _______ to create audio and is _______ compared to traditional methods.
+
+physical instrument, time-consuming and costly
+
+professional studio, expensive and slow
+
+expert engineer, complex and difficult
+
+simple text description, quick and cost-effective
+
+as previously discussed why are you using the analogies here is it adding any value for the question
+-----
+Which transformation type converts text descriptions into natural sounding audio?
+
+Text-to-Speech
+
+Speech-to-Speech
+
+Speech-to-Text
+
+Music-to-Text
+
+what is sounding and what is audio here also what exactly the music to text here
+-----
+Which statement best describes AI-powered audio generation compared to traditional methods?
+
+It takes longer and costs more
+
+It requires the same tools as traditional methods
+
+It needs more training and equipment
+
+It is quick and needs only text input
+
+__________
+for what we are comparing question is confusing
+-----
+Consider the following statements about AI Audio Generation:
+Statement I: AI can create music and sounds from text prompts.
+Statement II: AI Audio Generation requires expensive studio equipment to work.
+
+Only Statement II is true
+
+Both Statement I and Statement II are true
+
+Only Statement I is true
+
+Neither Statement I nor Statement II is true
+
+____
+here option is wrong
+-----
+The transformation type that enables real-time voice conversations across different languages is called _______.
+
+Speech-to-Speech
+
+Speech-to-Text
+
+Text-to-Speech
+
+Audio-to-Video
+
+(what we are expecting iam confused )
+-----
+Which of the following best describes AI Audio Generation?
+
+Creating audio content like music and speech using AI and text prompts
+
+Converting existing video files into audio format
+
+Recording audio manually in a professional studio
+
+Editing audio files with traditional software
+
+_________
+
+here options are out of box
+-----
+Consider the following statements about AI-Powered Audio Generation:
+Statement I: Audio Generation requires only a simple text description to create audio.
+Statement II: Audio Generation needs expensive recording equipment and professional studios.
+why concentarting on the tradination and professinal ones
+-----
+Which option best describes the main benefit of AI-Powered Audio Generation?
+
+Needs years of practice and expensive tools
+
+Requires recording studios and sound engineers
+
+Uses physical instruments and manual work
+
+Easy to use with text and saves time and money
+______________
+
+here you are directly using the ppt slide (here we are talking about benifit but is options are linking with the question asked?)
+-----
+Which option lists only AI Audio Generation examples?
+
+Manual recording, CD players, and tape recorders
+
+Vinyl records, cassette players, and radio broadcasts
+
+Drum sets, pianos, and guitars
+
+Voice messages, Audible audiobooks, and GPS navigation
+
+what we are expecting here also hdid students know about the terminologies we have used
+-----
+AI Audio Generation is commonly used in daily life through tools like _______.
+
+Google Translate and smart speakers
+
+traditional radio and cassette tapes
+
+playing music CDs and DVDs
+
+manual microphone recording only
+
+what is meant by manual microphone recording here ?
+-----
+Match the transformation type with its correct description: Converting spoken words into written text is done by _______.
+
+Speech-to-Speech
+
+Audio-to-Image
+
+Text-to-Speech
+
+Speech-to-Text
+
+rephrase the question
+-----
+AI Audio Generation creates sounds, music, and speech from _______.
+
+manual recording
+
+studio equipment
+
+video files
+
+text prompts
+
+________
+remaining options are also partially correct right
+-----
+Traditional audio generation requires _______ and years of training, while AI-powered audio generation only needs a _______.
+
+simple tools, complex software
+
+expensive equipment, text description
+
+manual work, expensive equipment
+
+free software, paid subscription
+
+dont provide questions related to analogies
+-----
+for the one the questions are not qulaity enough because you can take 5 default questions like what text to speech then apeech to speech sppech to text and examples of music and audio generation platforms real world usecases across industries    here itself covered the main topics
+-----
+MCQ (10)
+-----
+Which of the following are open source AI audio generation models?
+
+WaveNet, VALL-E, and Chirp.
+
+FastSpeech2, Tacotron 2, and Gemini TTS.
+
+Whisper, MeloTTS, and Bark.
+
+NTTS, WaveNet, and VALL-E.
+
+question is like we have memoraize it || 1.0
+-----
+What does Traditional Audio Generation require?
+
+Just a computer with internet connection.
+
+Expensive equipment needed and years of training needed.
+
+None of the given options.
+
+Only a simple text description.
+(no need to add this question it is not creating any value) || 1.0
+-----
+What are the characteristics of AI-Powered Audio Generation?
+
+Requires professional recording studio and expert engineers.
+
+Needs physical instruments and manual editing.
+
+Expensive equipment needed and years of training needed.
+
+Simple text description and quick and cost-effective.
+
+are these are characteritics || 1.0
+-----
+Which of the following is an example of AI Audio Generation in daily life?
+
+Playing CDs on a music player.
+
+Traditional radio broadcasting and vinyl records.
+
+Google Translate, Smart Speakers, and Voice Typing.
+
+Recording audio with a microphone manually.
+
+check the technical correctness of it || 1.0
+-----
+Which node is present in the given workflow.
+instead you can ask like wghgich node is responsible for creating the podcast script
+(as discussed ) || 1.0
+-----
+What is the main difference between Traditional Audio Generation and AI-Powered Audio Generation?
+
+Both require the same equipment and training.
+
+Traditional is faster and cheaper, while AI-Powered is slower and more expensive.
+
+Traditional uses AI technology while AI-Powered uses manual methods.
+
+Traditional requires expensive equipment and years of training, while AI-Powered requires simple text description which is quick.
+
+______________
+
+concentrated on only this topic in the entire mcq creation || 1.0
+-----
+What is AI Audio Generation?
+
+Using expensive equipment to record professional audio in a studio.
+
+Using AI to create sounds, music, speech, and audio effects from simple text prompts.
+
+Converting video files into audio format manually.
+
+None of the given options.
+
+___________
+
+is the options are appropiate for the provided question || 1.0
+-----
+Classroom Quiz A Final Review 21
+-----
+please share the md file as i want to know what is the default question and how many varients we have created for each default question
+-----
+AI Audio Generation is commonly used in daily life through tools like _______.
+
+Google Translate and smart speakers
+
+traditional radio and cassette tapes
+
+manual microphone recording only
+
+playing music CDs and DVDs
+
+did student kow about the wrong options (again the previous review inputs are present) || Done || Changed options to 
+
+Traditional Radio
+Google Translate
+Manual Recording
+None
+-----
+Which option lists only AI Audio Generation examples?
+
+Voice messages, Audible audiobooks, and GPS navigation
+
+Drum sets, pianos, and guitars
+
+Vinyl records, cassette players, and radio broadcasts
+
+Manual recording, CD players, and tape recorders
+
+(did you updated the questions?) || Done || Options Chnaged
+-----
+Consider the following statements about Speech-to-Text Models:
+Statement I: Speech-to-Text models require only audio input to generate accurate text transcriptions.
+Statement II: Speech-to-Text models need professional transcriptionists and manual typing to convert audio into text.
+what is the meaning of second statement its creating confusion || Not Done || It is a wrong statement and not understand whats confusing in it
+-----
+AI Audio Generation creates sounds, music, and speech from _______.
+
+video files
+
+manual recording
+
+studio equipment
+
+text prompts
+
+here option 2 also correct right || Done || option Chnaged
+-----
+Smart speakers and voice typing are examples of AI Audio Generation used in our daily lives.
+incomplete question || Not Done || Not found incomplete as it is like a statement
+-----
+Smart speakers and voice typing are examples of AI Audio Generation used in our daily lives.
+
+False
+
+True
+
+questions are repeated || Done || Modified
+-----
+The transformation type that enables real-time voice conversations across different languages is called _______.
+
+Audio-to-Video
+
+Text-to-Speech
+
+Speech-to-Text
+
+Speech-to-Speech
+
+what we want to get from the students and the question itself confusing || Not Done || It is mentioned in the PPT, kindly check
+-----
+MCQ Practice (10)
+-----
+What are the three transformation types in AI Audio Generation Types and Models?
+
+Text-to-Speech, Speech-to-Text, and Speech-to-Speech.
+
+Sound-to-Image, Image-to-Sound, and Text-to-Image.
+
+None of the given options
+
+Audio-to-Video, Video-to-Audio, and Image-to-Audio.
+
+
+consistency should be there what is sound here || Done || Updated to Audio
+-----
+What are the characteristics of AI-Powered Audio Generation?
+
+Needs physical instruments and manual editing.
+
+Expensive equipment needed and years of training needed.
+
+Requires professional recording studio and expert engineers.
+
+Simple text description and quick and cost-effective.
+
+
+are we duiscussiong about characteristics here? what is the question and what we are providing options || Done || Which of the following is a key feature of AI-powered audio generation
+
+Modified options too
+-----
+Which of the following is an example of AI Audio Generation in daily life?
+
+Recording audio with a microphone manually.
+
+Google Translate and Smart Speakers.
+
+Playing CDs on a music player.
+
+Traditional radio broadcasting and vinyl records
+
+are the students know about vinyl records || Done || Removed
+-----
+What is AI Audio Generation?
+
+Using AI to create sounds, music, speech, and audio effects from simple text prompts.
+
+Using AI to create images, videos from audio files.
+
+None of the given options.
+
+Using expensive equipment to record professional audio in a studio.
+
+
+options should be like telling the defination  dont start with using || Done || Starts with It is a process of using
+-----
+Which of the following are real world use cases of AI Audio Generation in Education?
+
+Producing music for commercial sale.
+
+Patient engagement and managing documentation.
+
+Automated note-taking, real-time translation, and lecture transcription.
+
+Creating animated movies and dubbing films.
+
+
+here partial correctness also present right || Done || Updated
+-----
+Classroom Quiz A Final Review (21)
+-----
+ADD VARIENTS FOR THE FALSE STATEMENT ALSO
+-----
+OPTION_1: traditional radio and cassette tapes
+
+studwbts dont know about cassette
+-----
+TOPIC: Mastering AI Audio Generation
+SUB_TOPIC: Examples in Daily Life
+QUESTION_ID: ab134292-d5e0-4195-985d-b466685dba2a
+QUESTION_KEY: ai_audio_daily_examples_v4
+BASE_QUESTION_KEYS: ai_audio_daily_examples_001
+QUESTION_TEXT: Which option lists only AI Audio Generation examples?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: examples
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Voice messages, Audible audiobooks, and GPS navigation
+OPTION_2: Vinyl records, cassette players, and radio broadcasts
+OPTION_3: Manual recording, CD players, and tape recorders
+OPTION_4: Drum sets, pianos, and guitars
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Voice messages, Audible audiobooks, and GPS navigation all use AI Audio Generation technology. The other options include traditional audio tools that do not involve AI technology for creating or processing audio.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+review input is re[peated again
+-----
+TOPIC: Mastering AI Audio Generation
+SUB_TOPIC: AI Audio Generation Types
+QUESTION_ID: 2d7066ac-3078-4297-b5b8-b22d734bbf1d
+QUESTION_KEY: three_transformation_types_v3
+BASE_QUESTION_KEYS: three_transformation_types_001
+QUESTION_TEXT: The transformation type that enables real-time voice conversations across different languages is called _______.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: ai_audio_generation_types
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Text-to-Speech
+OPTION_2: Speech-to-Speech
+OPTION_3: Speech-to-Text
+OPTION_4: Audio-to-Video
+CORRECT_OPTION: OPTION_2
+EXPLANATION: Speech-to-Speech is the transformation type that enables real-time voice conversations, even across different languages. It is one of the three main transformation types in AI Audio Generation, along with Text-to-Speech and Speech-to-Text.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+here all the option are correct right 
+
+questions should nlot be confusing
+-----
+Classroom Quiz B Final Review (10)
+-----
+TOPIC: Mastering AI Audio Generation
+SUB_TOPIC: Introduction to AI Audio Generation
+QUESTION_ID: 82cb02aa-c375-4d10-acbb-603ef6212034
+QUESTION_KEY: ai_audio_generation_definition_001_easy
+BASE_QUESTION_KEYS: ai_audio_generation_definition_001
+QUESTION_TEXT: What is AI Audio Generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: ai_audio_generation
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is a process of using AI to create sounds, music, speech, and audio effects from simple text prompts.
+OPTION_2: It is a process of using expensive equipment to record professional audio in a studio.
+OPTION_3: It is a process of using AI to create images, videos from audio files.
+OPTION_4: None of the given options.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: AI Audio Generation refers to using AI to create sounds, music, speech, and audio effects from simple text prompts or reference samples. For example, you can provide a prompt like "relaxing piano music" and the AI creates it for you.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+third option is also correct right || Done || It is a process of using professionals to create images, videos from audio files manually.
+-----
+TOPIC: Mastering AI Audio Generation
+SUB_TOPIC: Examples in Daily Life
+QUESTION_ID: 46c45141-f8b9-48f1-b3d8-5af2ec4d163c
+QUESTION_KEY: ai_audio_daily_examples_001_easy
+BASE_QUESTION_KEYS: ai_audio_daily_examples_001
+QUESTION_TEXT: Which of the following is an example of AI Audio Generation in daily life?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: examples
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Google Translate and Smart Speakers.
+OPTION_2: Traditional radio.
+OPTION_3: Playing CDs on a music player.
+OPTION_4: Recording audio with a microphone manually.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Examples of AI Audio Generation in daily life include Google Translate, iPhone/Android Reading Mode, Kindle/Audible, Smart Speakers, Voice Typing, Video Subtitles, Voice Messages, Smart Home Commands, GPT Navigation, and YouTube Auto-Generated Narration.
+BLOOM_LEVEL: REMEMBER
+-END-
+here playing cds on music player is not talking about how the audio audio is generated it is how we are playing that is not correct right || Done || Modified

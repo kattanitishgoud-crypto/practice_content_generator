@@ -1,0 +1,73 @@
+check all the inputs related to google colab and change accordingly to the current ide
+applicable for all the questions
+ex: removing the note part
+removing the colab scerts part 
+check in all the fileds
+-----
+provide example input and expected output in all the questions
+-----
+Study Assistant Part 1
+-----
+change the title ,
+________________
+ topics in an easy to understand way.(put the easy or understand)
+____________
+Set Up Instructions
+Click to view
+Google Colab Notebook
+
+Utilize the colab notebook provided:Study Assistant Part 1.ipynb
+Have API keys and credentials ready for:
+
+Google Gemini
+Install required Python libraries:
+
+google-genai
+Example Usage
+(what is the use of setup instructions here?)
+_________________
+Securely configure and access the Gemini API key using Colab Secrets.
+(here remove every thing realted to colab secrets change the question text accordingly)
+__________________
+Submission Instructions
+Click to view
+After completing and reviewing your code, download your notebook file (.ipynb) by selecting File > Download > Download .ipynb.
+Upload your final, working Notebook file (Study Assistant Part 1.ipynb).
+Note
+(submission instructione need to be changed acocrding to the change in ide
+-----
+Language Translator Part 1
+-----
+Change the title
+Provide a prompt to translate a given text, call the language_translator function, and print the generated translation in the language asked.
+
+where we asked this language?
+_________________
+#Write your code here
+
+def language_translator(user_prompt):
+    #Complete the function
+
+# Write your code here
+
+also in the prefilled code why there is both the write your code and complete the function use only one (applicable in all places)
+
+__________________
+-----
+Question Generator Part 1
+-----
+change the title also what is mean by question generator
+_____________
+Complete the provided question_generator function that accepts a user prompt and returns the response from the LLM.
+(dont mention as user_prompt) because here students should create prompt right?
+_________
+
+Define a string text to store the content on which the questions are to be generated, call the question_generator function with a prompt to generate questions from it, and print the generated questions.
+
+(funcyinality is ambigous)
+-----
+Tone Modifier Assistant Part 1
+-----
+change the title 
+____________________
+Translate its tone to formal: 'I want to enter the class, can I'(incompleted)

@@ -1,0 +1,391 @@
+Question || Review Input
+-----
+What model name is used to initialize HuggingFace embeddings?
+
+from langchain_huggingface import HuggingFaceEmbeddings
+
+embedding_model = HuggingFaceEmbeddings(
+    model_name = "sentence-transformers/all-mpnet-base-v2"
+)
+
+Select Answer:
+
+
+sentence-transformers/all-mpnet-base-v2
+
+
+text-embedding-3-small
+
+
+embed-english-v3.0
+
+
+textembedding-gecko || check the expalination || done
+-----
+What packages need to be installed for HuggingFace embeddings?
+
+!pip install -qU langchain langchain-huggingface sentence_transformers
+
+Select Answer:
+
+
+langchain
+
+
+langchain-huggingface
+
+
+sentence_transformers
+
+
+All of the given options || Instead of giving pip commands i think its better to give the code block with or witout import statements alos check the explaination || TOPIC: HuggingFace Setup
+SUB_TOPIC: Installation
+QUESTION_KEY: huggingface_dependencies_007
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What packages are needed for HuggingFace embeddings?
+
+```python
+from langchain_huggingface import HuggingFaceEmbeddings
+
+embedding_model = HuggingFaceEmbeddings(
+    model_name="sentence-transformers/all-mpnet-base-v2"
+)
+```
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_required_packages
+CODE: NA
+CODE_LANGUAGE: PYTHON
+OPTION_1: langchain
+OPTION_2: langchain-huggingface
+OPTION_3: sentence_transformers
+OPTION_4: All of the given options
+CORRECT_OPTION: OPTION_4
+EXPLANATION: To use HuggingFace embeddings, you need all three packages: langchain (core framework), langchain-huggingface (HuggingFace integration), and sentence_transformers (embedding models library).
+BLOOM_LEVEL: REMEMBER
+-END-
+-----
+How does similarity search method work?
+
+Select Answer:
+
+
+Converts text to vectors and compares them mathematically
+
+
+Matches exact words between query and documents
+
+
+Counts word frequency in all documents
+
+
+Analyzes grammar structure of sentences || Check the expalination || done
+-----
+What happens when persist_directory is specified in ChromaDB?
+
+Select Answer:
+
+
+Saves embeddings to disk for reuse later
+
+
+Automatically updates when files change
+
+
+Makes embedding creation faster || I think we can repharse the quesion like what is the use of persist_directory parameter? || TOPIC: ChromaDB Configuration
+SUB_TOPIC: Persistence
+QUESTION_KEY: persist_directory_benefits_012
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Why do we use persist_directory in ChromaDB?
+```python
+vector_store = Chroma(
+    collection_name="research_collection",
+    embedding_function=embedding_model,
+    persist_directory="./chroma_langchain_db"
+)
+```
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_data_persistence
+CODE: NA
+CODE_LANGUAGE: PYTHON
+OPTION_1: To save embeddings to disk for reuse later
+OPTION_2: To automatically update when files change
+OPTION_3: To make embedding creation faster
+OPTION_4: To allow multiple users at once
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The persist_directory parameter saves the vector database to disk. This means you don't need to recreate embeddings every time you restart the program—they are loaded from disk instead, saving time and cost.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || What is the use of ..
+-----
+What role does embedding_function serve in this configuration?
+
+vector_store = Chroma(
+    collection_name="research_collection",
+    embedding_function=embedding_model,
+    persist_directory="./chroma_langchain_db"
+)
+
+Select Answer:
+
+
+Provides the model that converts text into numerical vectors
+
+
+Stores the documents in the database
+
+
+Retrieves similar documents based on queries
+
+
+Creates the directory for saving data || I think code is in complete ,we can give the code block of embedding_model || done
+-----
+What is the missing import statement to use ChromaDB in LangChain?
+
+from __________ import Chroma
+
+vector_store = Chroma(
+    collection_name="research_collection",
+    embedding_function=embedding_model,
+    persist_directory="./chroma_langchain_db"
+)
+
+Select Answer:
+
+
+langchain_chroma
+
+
+langchain.vectorstores
+
+
+chromadb.client
+
+
+langchain.embeddings || Same as the previous one, It might be better if the import statements are completely removed and given as the options || done
+
+TOPIC: Vector Store Initialization
+SUB_TOPIC: ChromaDB Setup
+QUESTION_KEY: chromadb_missing_import_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Which import statement is needed to use ChromaDB in LangChain?
+```python
+vector_store = Chroma(
+    collection_name="research_collection",
+    embedding_function=embedding_model,
+    persist_directory="./chroma_langchain_db"
+)
+```
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_chromadb_import
+CODE:
+```python
+vector_store = Chroma(
+    collection_name="research_collection",
+    embedding_function=embedding_model,
+    persist_directory="./chroma_langchain_db"
+)
+```
+CODE_LANGUAGE: PYTHON
+OPTION_1: from langchain_chroma import Chroma
+OPTION_2: from langchain.vectorstores import Chroma
+OPTION_3: from chromadb.client import Chroma
+OPTION_4: from langchain.embeddings import Chroma
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The correct import is "from langchain_chroma import Chroma". This is the LangChain integration package for ChromaDB vector store.
+BLOOM_LEVEL: REMEMBER
+-END- || identify the import statement
+-----
+What packages are needed for HuggingFace embeddings?
+
+!pip install -qU langchain langchain-huggingface sentence_transformers
+
+Select Answer:
+
+
+langchain
+
+
+langchain-huggingface
+
+
+sentence_transformers || I think instead of givin the pip commmads it woul dbe better to give code blocks and check the formatting in the MD file as well. Code is present at code section ideally which we wont be giving || TOPIC: HuggingFace Embeddings
+SUB_TOPIC: Package Import
+QUESTION_KEY: huggingface_import_statement_007
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Which import is used to create HuggingFace embeddings?
+```python
+embedding_model = HuggingFaceEmbeddings(
+    model_name="sentence-transformers/all-mpnet-base-v2"
+)
+```
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_correct_import
+CODE:
+```python
+embedding_model = HuggingFaceEmbeddings(
+    model_name="sentence-transformers/all-mpnet-base-v2"
+)
+```
+CODE_LANGUAGE: PYTHON
+OPTION_1: from langchain_huggingface import HuggingFaceEmbeddings
+OPTION_2: from langchain.embeddings import HuggingFaceEmbeddings
+OPTION_3: from sentence_transformers import HuggingFaceEmbeddings
+OPTION_4: from huggingface import Embeddings
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The correct import is "from langchain_huggingface import HuggingFaceEmbeddings". This provides the LangChain integration for HuggingFace embedding models.
+BLOOM_LEVEL: REMEMBER
+-END-
+-----
+What happens during the indexing phase?
+
+Select Answer:
+
+
+Load the PDF document
+
+
+Break it into searchable sections
+
+
+Convert sections to embeddings
+
+
+Answer user questions || in option2 , I tink we can specify what it refers to || done
+
+TOPIC: RAG Indexing Phase
+SUB_TOPIC: Indexing Steps
+QUESTION_KEY: indexing_phase_actions_034
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What happens during the indexing phase?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_indexing_phase
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Load the PDF document
+OPTION_2: Break the document into searchable sections
+OPTION_3: Convert sections to embeddings
+OPTION_4: Answer user questions
+CORRECT_OPTION: OPTION_1, OPTION_2, OPTION_3
+EXPLANATION: The indexing phase prepares documents for searching by loading the PDF, breaking it into searchable sections (chunks), and converting sections to embeddings for storage. Answering questions happens in the Retrieval & Generation phase.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Which of the following are vector store providers?
+
+Select Answer:
+
+
+ChromaDB
+
+
+FAISS
+
+
+Pinecone
+
+
+PostgreSQL || We can remove the PostgresSQL option I think || done
+-----
+What distinguishes the Indexing phase from the Retrieval & Generation phase in RAG?
+
+Select Answer:
+
+
+Indexing prepares documents offline; Retrieval & Generation answers queries in real-time
+
+
+Both phases occur simultaneously during each user query
+
+
+Indexing happens during queries; Retrieval & Generation happens offline
+
+
+They perform identical operations at different speeds || check option 1 and option 3 , semicolons are present abruptly || TOPIC: RAG Pipeline Overview
+SUB_TOPIC: Two Main Phases
+QUESTION_KEY: rag_phases_overview_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What distinguishes the Indexing phase from the Retrieval & Generation phase in RAG?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_rag_phases
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Indexing prepares documents offline, Retrieval & Generation answers queries in real-time
+OPTION_2: Both phases occur simultaneously during each user query
+OPTION_3: Indexing happens during queries, Retrieval & Generation happens offline
+OPTION_4: They perform identical operations at different speeds
+CORRECT_OPTION: OPTION_1
+EXPLANATION: RAG has two distinct phases: Indexing (offline preparation where documents are loaded, split, embedded, and stored) and Retrieval & Generation (real-time phase where relevant chunks are retrieved and answers are generated when users ask questions).
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+What does a vector database store in a RAG system?
+
+Select Answer:
+
+
+Embeddings of text chunks
+
+
+Original document files
+
+
+SQL database queries
+
+
+User login credentials || Check option 3 , and check students are familiar with SQL DB queries or not || TOPIC: RAG System Components
+SUB_TOPIC: Vector Database
+QUESTION_KEY: vector_db_storage_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does a vector database store in a RAG system?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_vector_storage
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Embeddings of text chunks
+OPTION_2: Original document files
+OPTION_3: Database query commands
+OPTION_4: User login credentials
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The vector database stores embeddings, which are numerical representations of text chunks. These embeddings help find similar content based on meaning.
+BLOOM_LEVEL: REMEMBER
+-END-
+-----
+Why must the user query be converted into an embedding?
+
+Select Answer:
+
+
+To enable mathematical comparison with document embeddings in vector space
+
+
+To compress the query and reduce processing time
+
+
+To translate the query into multiple languages
+
+
+To validate the grammatical correctness of the query || Try rephrasing the question || TOPIC: RAG Query Processing
+SUB_TOPIC: Query Embedding
+QUESTION_KEY: query_embedding_necessity_011
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Why is the user query converted into an embedding before searching?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_query_embedding
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To enable mathematical comparison with document embeddings in vector space
+OPTION_2: To compress the query and reduce processing time
+OPTION_3: To translate the query into multiple languages
+OPTION_4: To validate the grammatical correctness of the query
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The query must be converted into an embedding using the same embedding model as the documents. This creates a vector representation that can be mathematically compared with document embeddings to find semantically similar content.
+BLOOM_LEVEL: UNDERSTANDING
+-END-

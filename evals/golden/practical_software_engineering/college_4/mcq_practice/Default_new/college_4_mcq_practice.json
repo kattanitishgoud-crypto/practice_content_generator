@@ -1,0 +1,689 @@
+[
+  {
+    "question_id": "706b9857-2ba1-4f0b-85a7-98cbec69814a",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of the traditional way of development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Development",
+        "Overview of traditional development",
+        "REMEMBER",
+        "recap_traditional_development",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automated debugging processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manual coding and debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted code generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous task execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The traditional way of development involves manual coding and debugging, with limited automation and slower development cycles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "69d117c8-ba8d-48a3-b24c-e4f25b46adfe",
+    "question_key": "q02_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are challenges of building applications manually?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Challenges in Manual Coding",
+        "Limitations of manual processes",
+        "REMEMBER",
+        "challenges_manual_coding",
+        "q02_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating files and folders manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging across many files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Spending more time on setup",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Building applications manually involves several challenges, such as creating files and folders manually, debugging across many files, spending more time on setup, and managing large projects becomes difficult.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dac0d9ff-27de-42c4-a6ec-93be689ee555",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Coding agents can understand projects, generate code, and fix errors autonomously.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Coding Agents",
+        "Capabilities of coding agents",
+        "UNDERSTAND",
+        "coding_agents_capabilities",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Coding agents are advanced tools that can understand projects, generate code, and autonomously fix errors.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16bcc875-fc49-4cbb-aba4-015aed895345",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "IDE-native agents operate exclusively through the command-line interface (CLI).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "IDE-Native Agents",
+        "Features of IDE-native agents",
+        "UNDERSTAND",
+        "ide_native_agents",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "IDE-native agents work directly inside the code editor, not exclusively through the command-line interface.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58aeacf4-2483-4b59-8c54-b93f01c87c3f",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: CLI-first agents operate through the terminal.\nStatement II: CLI-first agents can execute tests and modify files.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "CLI-First Agents",
+        "Characteristics of CLI-first agents",
+        "UNDERSTAND",
+        "cli_first_agents",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct as CLI-first agents operate through the terminal and are capable of executing tests and modifying files.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3fb7f92b-d862-483e-a0bc-784b4574a35c",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following tasks can autonomous agents perform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Autonomous Agents",
+        "Overview of autonomous agents",
+        "UNDERSTAND",
+        "autonomous_agents_overview",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reading requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Implementing features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Running tests",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Submitting code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Autonomous agents can independently execute tasks such as reading requirements, implementing features, running tests, and submitting code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49d09f2b-ce4f-4003-a28f-9f2b7e620d73",
+    "question_key": "q07_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are operating modes in Cursor?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Cursor Modes",
+        "Operating modes in Cursor",
+        "REMEMBER",
+        "cursor_operating_modes",
+        "q07_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ask",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debug",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Cursor provides multiple operating modes, including Ask, Debug, and Agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32cc53b0-6f1b-4d9f-a75f-412805f26cbd",
+    "question_key": "q08_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is not a step in building the College Help Desk Agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Applications",
+        "Steps to build an application",
+        "REMEMBER",
+        "steps_to_build_application",
+        "q08_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Setting up the project structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Building the backend and AI logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing manual code for every feature",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed options except \"None of the given options\" are part of the steps to build the College Help Desk Agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc1a10c3-12c3-4e0f-984b-fced7bd9e731",
+    "question_key": "q10_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is clean code important in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Clean Code",
+        "Guidelines for clean code",
+        "UNDERSTAND",
+        "clean_code_guidelines",
+        "q10_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reduces technical debt and improves maintainability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It makes code execution faster",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures every feature is automated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Clean code is important because it reduces technical debt, making the code easier to maintain and modify.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8ce1a23e-3ccf-475d-a5bb-f301418c6b1a",
+    "question_key": "q11_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to clean code guidelines, which of the following are characteristics of a good variable name?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Naming Conventions",
+        "Importance of meaningful naming",
+        "REMEMBER",
+        "meaningful_naming_conventions",
+        "q11_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "descriptive",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "consistent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "pronounceable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "According to clean code guidelines, a good variable name should be descriptive, consistent, and pronounceable for better communication and understanding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7248a0c5-1743-48f4-a824-90f713490c74",
+    "question_key": "q12_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Reusing code by extracting common logic into functions or components improves maintainability.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Code Reusability",
+        "Principles of reusability",
+        "UNDERSTAND",
+        "code_reusability_principles",
+        "q12_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reusing code by extracting common logic into functions or components improves maintainability and reduces duplication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5625c9c3-5fa8-4bbe-88b7-a18aa4502f7c",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "In clean code practices, comments should focus on describing what the code does rather than explaining why it does it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Commenting Practices",
+        "Smart commenting practices",
+        "UNDERSTAND",
+        "smart_commenting_practices",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In clean code practices, comments should focus on explaining why the code does something, as this provides meaningful context and avoids redundancy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "acfbdde7-d447-4c8f-ba82-dc11aef48f01",
+    "question_key": "q14_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are best practices for folder structure organization?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Folder Structure",
+        "Organizing folder structures",
+        "APPLY",
+        "folder_structure_organization",
+        "q14_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Grouping related files together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using feature-based organization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Keeping the root directory clean",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Best practices for folder structure include grouping related files, feature-based organization, and keeping the root directory clean.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a043f462-416b-403f-bcc3-45243fd3ef57",
+    "question_key": "q15_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the clean code checklist items with their goals:\nList I:\nA. No commented-out code\nB. Consistent naming\nC. No duplicate logic\nD. Comments for non-obvious logic\nList II:\n1. Improves readability\n2. Avoids redundancy\n3. Removes unnecessary elements\n4. Provides clarity for complex logic",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Clean Code Evaluation",
+        "Reviewing code for quality",
+        "APPLY",
+        "clean_code_evaluation",
+        "q15_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-2, C-3, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-4, C-2, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct mapping is A-3 (Removes unnecessary elements), B-1 (Improves readability), C-2 (Avoids redundancy), and D-4 (Provides clarity for complex logic).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dace47ef-3782-44ea-96dd-e57470661755",
+    "question_key": "q17_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are long-term benefits of writing clean code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Clean Code",
+        "Long-term benefits of clean code",
+        "UNDERSTAND",
+        "clean_code_benefits",
+        "q17_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Easy to modify",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Easy to extend",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Easy to maintain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Clean code is easy to modify, easy to extend, and easy to maintain, which reduces technical debt and keeps the team productive over the long term.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

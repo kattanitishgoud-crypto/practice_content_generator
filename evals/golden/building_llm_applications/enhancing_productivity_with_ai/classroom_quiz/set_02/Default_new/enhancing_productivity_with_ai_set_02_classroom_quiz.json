@@ -1,0 +1,1866 @@
+[
+  {
+    "question_id": "3b5d8a83-9234-47e0-ab0a-938ebe22a03f",
+    "question_key": "comet_basics_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the underlying technology on which the Comet AI browser is built?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Comet AI Browser",
+        "Browser Basics",
+        "UNDERSTAND",
+        "understanding_comet_browser_basics",
+        "comet_basics_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A proprietary rendering engine developed by Perplexity AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Chromium, with AI tools integrated directly into the browser",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Firefox open-source engine with AI extensions added",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A WebKit-based engine forked from Safari",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Comet is an AI-powered web browser by Perplexity AI (2025) built on Chromium, with AI tools embedded inside the browser itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00d686a9-4337-44f0-8f3c-9893e6fa093d",
+    "question_key": "comet_vs_chrome_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When searching for a café on Google Maps, how does Comet's approach differ from Google Chrome's?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Comet AI Browser",
+        "Comparison with Chrome",
+        "UNDERSTAND",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet opens multiple tabs for each result, while Chrome consolidates them into one page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet shows a summary and comparisons automatically, while Chrome shows separate results that the user must check and compare manually",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comet requires the user to click each listing, while Chrome aggregates ratings automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet filters results by distance only, while Chrome filters by both distance and rating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Comet automatically shows a summary and comparisons and provides details without clicking around, whereas Google Chrome displays separate results that the user must check and compare manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "12d0268e-8b48-415b-92ff-e3ccddbd9644",
+    "question_key": "comet_capabilities_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is **not** a capability of the Comet AI Browser?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Finding and summarizing information from websites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managing meetings and emails automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generating original images from text descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comparing products and prices to help with shopping",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generating original images from text descriptions is not a stated capability of Comet AI Browser; its documented capabilities include summarizing web information, managing meetings and emails, organizing tabs, and comparing products and prices.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac4c0459-c350-413a-89a6-00508e3bcd4a",
+    "question_key": "tiaaft_features_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which feature of `ThereIsAnAIForthat.com` is specifically designed to help users narrow down choices efficiently from its large directory?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "AI Tools Discovery Platforms",
+        "UNDERSTAND",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A keyword search that only returns tools added in the last 30 days",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A compare feature that shows tool descriptions side by side",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A filter feature that narrows choices efficiently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A category browsing view that sorts tools alphabetically only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "ThereIsAnAIForthat.com includes a Filter Tools feature explicitly designed to narrow choices efficiently, helping users identify the best-fit tool from its extensive directory.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "726ccb08-8672-4773-9239-cd2166e02588",
+    "question_key": "comet_basics_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user wants to find a nearby cafe with outdoor seating and check it on Street View without clicking through multiple pages. Which browser behavior makes Comet AI Browser more suitable for this task than Google Chrome?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet automatically shows summaries and comparisons without requiring manual clicking",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comet opens a dedicated tab for each search result to speed up browsing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet uses a separate AI window that the user must open manually for each search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet relies on Chrome extensions to aggregate and display search results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Comet AI Browser shows summaries and comparisons automatically and provides details without clicking around, making it more efficient than Chrome for tasks that require gathering and comparing information across multiple listings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "42500cbe-6fe1-4e96-8cae-69c7eb1b48eb",
+    "question_key": "comet_basics_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who already uses Google Chrome wants to switch to Comet without losing their saved sites. They should use the \\_\\_\\_\\_\\_\\_\\_ feature during setup to ensure continuity.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Import Bookmarks & Extensions from Chrome",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Set Comet as the Default Browser in Settings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Use Prompts in the side chat panel to restore data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Download Comet again from perplexity.ai/comet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Importing Bookmarks & Extensions from Chrome is the setup step specifically designed to carry over a user's saved sites and tools, ensuring continuity when switching to Comet.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f389fc71-0b8a-484c-bed6-dcf7b5f062e8",
+    "question_key": "comet_basics_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user wants to automate tasks while browsing without switching to a separate application. Using prompts in Comet's side chat panel would allow them to do this directly within the browser.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Comet AI Browser includes a side chat panel where users can enter prompts to automate tasks, meaning no separate application is needed — the AI interaction happens directly inside the browser.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9c04847e-b5fd-45b0-9156-cf492e87fdb0",
+    "question_key": "comet_basics_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Because Comet AI Browser is built on a Chromium base, users cannot import their existing Chrome bookmarks and extensions when setting it up.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Comet is built on Chromium and explicitly supports importing bookmarks and extensions from Chrome during setup, making the transition from Chrome straightforward rather than restrictive.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a6d28fe2-e59c-4dd6-9c62-4309e3a5eb45",
+    "question_key": "comet_basics_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Comet AI Browser allows users to automate tasks by entering prompts in a side chat panel built into the browser.\\n\\nStatement II: Comet AI Browser can be set as the system's default browser through the Settings menu.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate and independently verifiable. Comet AI Browser includes a side chat panel for prompt-based task automation, and users can also configure it as the default browser by navigating to Settings → Default Browser.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0acf710-9dc1-4f17-a35a-caf93bbf38be",
+    "question_key": "comet_basics_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A professional wants to use Comet AI Browser to reduce time spent on repetitive daily tasks. Which of the following tasks can Comet help automate or simplify? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing meetings and emails automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comparing products and prices while shopping online",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Keeping tabs organized and surfacing key points from content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating original artwork from text descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Comet AI Browser can manage meetings and emails automatically, help users shop by comparing products and prices, and keep tabs neat while highlighting important points. OPTION_4 is incorrect — generating original artwork is not a stated capability of Comet.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "43c4a5b9-da8f-4d15-8ab4-37a85bf0abcf",
+    "question_key": "comet_basics_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe advantages Comet AI Browser offers over Google Chrome when researching options like cafes or products?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "EVALUATE",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet automatically generates a summary so users avoid clicking through each result",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet presents comparisons directly, reducing the need for manual side-by-side review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet surfaces relevant details in one view rather than requiring separate page visits",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option describes a distinct, independently valid advantage of Comet over Chrome — automatic summarization, built-in comparisons, and consolidated detail views all reduce the manual effort that Chrome requires when researching options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fb573d3-9e31-4c27-8c2d-8d113e172559",
+    "question_key": "comet_basics_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a capability of Comet AI Browser?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "ANALYZE",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It creates and sends calendar invites to external contacts on the user's behalf",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates custom images based on the content of the page being viewed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It translates entire websites into the user's preferred language automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the listed options match Comet's actual capabilities. Comet can find and summarize web information, manage meetings and emails, organize tabs with key points, and compare products — but creating calendar invites for external contacts, generating images, or auto-translating websites are not among its stated features.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "29a2c3b1-100a-4ff7-903b-34f8e3eb0491",
+    "question_key": "comet_basics_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Comet AI Browser capability category with the task it performs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "understanding_comet_browser_basics",
+        "comet_basics_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tab Management → Keeps tabs neat and highlights important points; Shopping → Compares products and prices; Communication → Handles meetings and emails automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Handles meetings and emails automatically; Shopping → Keeps tabs neat and highlights important points; Communication → Compares products and prices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Compares products and prices; Shopping → Handles meetings and emails automatically; Communication → Keeps tabs neat and highlights important points",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Keeps tabs neat and highlights important points; Shopping → Handles meetings and emails automatically; Communication → Compares products and prices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Tab Management keeps tabs neat and shows important points, Shopping assistance compares products and prices to help users decide, and Communication management handles meetings and emails automatically — each mapped to its correct function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ea471b8-9689-498f-bfb7-6a93ad55b1e9",
+    "question_key": "comet_vs_chrome_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What advantage does Comet AI Browser offer over Google Chrome when browsing search results?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Comet AI Browser",
+        "Comparison with Chrome",
+        "UNDERSTAND",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet provides details without requiring the user to click around",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comet opens a new window for every individual search result",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet requires manual comparison of results just like Chrome",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet only displays results filtered by distance from the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Comet AI Browser provides details without clicking around and automatically shows summaries and comparisons, unlike Chrome where users must check and compare results manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d10e200-d7c7-4b67-b98d-725223ce8671",
+    "question_key": "comet_vs_chrome_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When searching for a cafe, Comet AI Browser saves the user time because it \\_\\_\\_\\_\\_\\_\\_, whereas Chrome requires the user to check each result manually.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automatically shows a summary and comparisons in one view",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Opens a new tab for every individual search result found",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Asks the user to select filters before displaying any results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Displays only the single highest-rated result to reduce clutter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Comet automatically shows a summary and comparisons, giving users the information they need in one view without clicking around — this is the key behavioral difference from Chrome, which shows separate results requiring manual review.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "179efab7-aa4d-4d59-b2ec-018641215488",
+    "question_key": "comet_vs_chrome_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user researching restaurants would need to spend more time clicking through individual listings in Google Chrome than in Comet AI Browser to gather the same details.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Chrome shows separate results that users must check and compare manually, meaning more clicks are required to gather details. Comet provides summaries and comparisons automatically, reducing the effort needed for the same research task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a1177124-efba-4179-89de-1d4ddaf43450",
+    "question_key": "comet_vs_chrome_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When comparing cafes using Google Maps, both Comet AI Browser and Google Chrome require the same amount of manual effort from the user to gather and compare results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "EVALUATE",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The two browsers require different levels of effort. Comet automatically shows summaries and comparisons without the user clicking around, while Chrome shows separate results that the user must check and compare manually — making Chrome the more effort-intensive option.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fc7a5ce-28c4-42c6-9d4b-341f2bf4015e",
+    "question_key": "comet_vs_chrome_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Comet AI Browser reduces the number of clicks needed to gather details by automatically showing summaries and comparisons.\\n\\nStatement II: ThereIsAnAIForthat.com serves a similar purpose to Comet by automatically summarizing search results within the browser.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "ANALYZE",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I accurately describes Comet — it shows summaries and comparisons automatically, reducing manual clicking. Statement II is false because ThereIsAnAIForthat.com is a directory for discovering AI tools, not a browser that summarizes search results; the two serve entirely different purposes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4b5a4eb2-0049-449d-b8a2-972b85938b1b",
+    "question_key": "comet_vs_chrome_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user is deciding which browser to use for comparing cafes on Google Maps. Which of the following statements correctly describe how each browser handles this task? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet automatically provides a summary and comparisons without extra clicks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Chrome displays separate results that the user must review and compare manually",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comet requires the user to open each cafe listing individually to view details",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Chrome automatically consolidates results into a single summarized view",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. Comet automatically shows summaries and comparisons without requiring the user to click around, while Chrome shows separate results that the user must check and compare manually. OPTION_3 is false because manual clicking is Chrome's behavior, not Comet's. OPTION_4 is false because Chrome does not consolidate results automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "465f46c9-472e-4e9f-9b50-679e6ef6bc5f",
+    "question_key": "comet_vs_chrome_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe how Comet AI Browser improves on Chrome's approach to displaying search results?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "EVALUATE",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet surfaces a summary so users understand options without opening each result",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet presents side-by-side comparisons that Chrome leaves to the user to compile",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet delivers relevant details in one place, eliminating the need to click through listings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option identifies a distinct improvement Comet offers over Chrome — automatic summarization, built-in comparisons, and consolidated detail views all address the manual effort Chrome requires when reviewing search results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2dae65c-bb6e-4f8e-98e7-953ce13ff3ee",
+    "question_key": "comet_vs_chrome_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how Comet AI Browser handles search results differently from Google Chrome?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "ANALYZE",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet ranks results by distance and lets the user sort them by rating manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet opens each result in a separate tab so the user can review them side by side",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet shows only the top result and hides lower-rated options to reduce clutter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the options accurately describe Comet's behavior. Comet automatically shows a summary and comparisons and provides details without requiring the user to click around — it does not sort manually, open separate tabs per result, or hide lower-rated options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9173e87-9b4a-4531-b405-9bbe4cceb214",
+    "question_key": "comet_vs_chrome_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each browser with the statement that correctly describes how it handles search results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "comet_vs_chrome_comparison",
+        "comet_vs_chrome_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comet → Shows summary and comparisons automatically without clicking around; Chrome → Shows separate results the user must check and compare manually",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comet → Shows separate results the user must check and compare manually; Chrome → Shows summary and comparisons automatically without clicking around",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet → Shows summary and comparisons automatically without clicking around; Chrome → Shows summary and comparisons automatically without clicking around",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comet → Shows separate results the user must check and compare manually; Chrome → Shows separate results the user must check and compare manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Comet automatically shows summaries and comparisons without requiring the user to click around, while Chrome displays separate results that the user must check and compare manually — each browser has a distinctly different approach to presenting search results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d3e1070e-eda6-480a-a38a-25fc8acc4bb2",
+    "question_key": "comet_capabilities_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which capability of Comet AI Browser helps users make purchasing decisions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comparing products and prices automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating discount codes from retailer websites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Translating product descriptions into other languages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sending purchase orders directly to online stores",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Comparing products and prices to help with shopping is an explicitly listed capability of Comet AI Browser; the other options are not mentioned anywhere in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4afc9637-3c14-4c81-8cc4-ab4a6f763920",
+    "question_key": "comet_capabilities_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who struggles to keep track of many open browser tabs would benefit most from Comet's ability to keep tabs neat and show \\_\\_\\_\\_\\_\\_\\_ from the content being viewed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Important points",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Original images",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Translated text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Downloaded files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Comet AI Browser keeps tabs neat and shows important points from the content being viewed — this capability directly helps users who manage many open tabs by surfacing key information without requiring them to revisit each tab manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a5744b8-eb20-410e-8e53-bf3e6918a522",
+    "question_key": "comet_capabilities_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who wants to research and compare laptop prices across multiple websites could use Comet AI Browser's shopping assistance capability to do this more efficiently than browsing manually.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Comet AI Browser includes a capability to help users shop better by comparing products and prices, which would make researching and comparing laptop prices across sites more efficient than doing so manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b173bc91-cb72-425b-a895-4aacb62d36ee",
+    "question_key": "comet_capabilities_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who needs to summarize articles from multiple websites would need to copy the content into a separate AI tool because Comet AI Browser cannot summarize web information on its own.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Finding and summarizing information from websites is a built-in capability of Comet AI Browser, so the user does not need to copy content into a separate tool — Comet handles this directly within the browser.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "edf7258b-69de-45d7-8acb-728e37686c5f",
+    "question_key": "comet_capabilities_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Comet AI Browser can help users manage their meetings and emails automatically without leaving the browser.\\n\\nStatement II: Comet AI Browser can help users make better purchasing decisions by comparing products and prices.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate and describe independent capabilities. Comet AI Browser can manage meetings and emails automatically, and it can also help users shop better by comparing products and prices — these are two separately listed features of the browser.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f873f19-285f-4c93-9182-75501a89bd74",
+    "question_key": "comet_capabilities_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team manager wants to use Comet AI Browser to handle work tasks more efficiently. Which of the following tasks can Comet directly assist with? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "APPLY",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automatically managing meetings and emails",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Keeping browser tabs organized and highlighting key points",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Comparing product options and prices for purchasing decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating written reports from scratch using voice commands",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Comet can manage meetings and emails automatically, keep tabs neat while surfacing important points, and compare products and prices. OPTION_4 is incorrect — generating written reports via voice commands is not a stated capability of Comet.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "abbaf07b-d1d4-4795-acda-f627b846fe91",
+    "question_key": "comet_capabilities_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe ways Comet AI Browser can reduce manual effort for its users?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "EVALUATE",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It finds and summarizes website information so users avoid reading every page in full",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It manages meetings and emails automatically so users spend less time on communication tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It compares products and prices so users do not need to manually review multiple listings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option describes a distinct way Comet reduces manual effort — automatic web summarization, communication management, and product comparison are three independently valid capabilities that each save users time in different contexts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eac4e281-f28c-4a08-8f56-528eb1872ed3",
+    "question_key": "comet_capabilities_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a capability of Comet AI Browser?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "ANALYZE",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically books appointments by connecting to external calendar services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reads documents aloud using a built-in text-to-speech voice assistant",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It rewrites web page content into a simplified version for easier reading",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the listed options match Comet's stated capabilities. Automatically booking appointments via external calendars, reading content aloud, and rewriting page content are not among its features — Comet's actual capabilities include summarizing web info, managing meetings and emails, organizing tabs, and comparing products and prices.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e260b790-bdd7-4486-ad5f-4de09636a412",
+    "question_key": "comet_capabilities_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Comet AI Browser capability category with the task it performs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "Comet AI Browser",
+        "UNDERSTAND",
+        "identify_comet_browser_capabilities",
+        "comet_capabilities_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tab Management → Keeps tabs neat and shows important points; Shopping Assistance → Compares products and prices; Communication Management → Handles meetings and emails automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Handles meetings and emails automatically; Shopping Assistance → Keeps tabs neat and shows important points; Communication Management → Compares products and prices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Compares products and prices; Shopping Assistance → Handles meetings and emails automatically; Communication Management → Keeps tabs neat and shows important points",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tab Management → Keeps tabs neat and shows important points; Shopping Assistance → Handles meetings and emails automatically; Communication Management → Compares products and prices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Tab Management keeps tabs neat and surfaces important points, Shopping Assistance compares products and prices to support purchasing decisions, and Communication Management handles meetings and emails automatically — each category mapped to its correct function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8cd472f7-74ae-47b4-b223-73c47a3cddda",
+    "question_key": "tiaaft_features_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user has found several AI writing tools on ThereIsAnAIForthat.com and wants to decide which one best suits their needs. Which feature of the platform is most directly designed to help them make that decision?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "APPLY",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compare Tools, which helps users evaluate options and choose the best fit",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Filter Tools, which narrows the list of results by category or use case",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Browse & Search, which lets users explore tools using keywords or categories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Discover New Tools, which surfaces the latest AI innovations added to the directory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Compare Tools feature is specifically designed to help users choose the best-fit tool by evaluating available options against each other — making it the most directly relevant feature when a user has already found candidates and needs to decide between them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "33dba24e-ce74-4e42-bdba-0d06b65f9a43",
+    "question_key": "tiaaft_features_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user searching ThereIsAnAIForthat.com finds too many results and wants to reduce the list to only relevant options. They should use the \\_\\_\\_\\_\\_\\_\\_ feature to narrow their choices efficiently.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "APPLY",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Filter Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compare Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "View Details",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Browse & Search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Filter Tools feature is specifically designed to narrow choices efficiently, helping users reduce an overwhelming list of results to only those that match their specific needs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e453a00-2b65-419e-82be-0ee65069466a",
+    "question_key": "tiaaft_features_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who finds a promising tool on ThereIsAnAIForthat.com can access its rating, a description, and a direct link to try it — all from the same detail page on the platform.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "APPLY",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The View Details feature on ThereIsAnAIForthat.com provides ratings, a description, and a direct link for each tool — giving users everything they need to evaluate and access a tool from a single page without navigating elsewhere.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "85fac6cd-bcbd-4ecb-9b42-407fe3e6ad25",
+    "question_key": "tiaaft_features_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user who is unsure which category their task falls under would be unable to find relevant tools on ThereIsAnAIForthat.com because the platform requires users to know the exact category before searching.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "APPLY",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. ThereIsAnAIForthat.com supports both browsing by category and searching by keywords or use case, so users who are unsure of the exact category can still find relevant tools by entering descriptive keywords instead.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c758050d-0944-4da6-a081-373d284316ac",
+    "question_key": "tiaaft_features_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: ThereIsAnAIForthat.com allows users to filter tools to narrow down choices efficiently from its large directory.\\n\\nStatement II: ThereIsAnAIForthat.com allows users to compare tools to help them choose the best fit for their needs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "UNDERSTAND",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate and describe independent features. Filter Tools narrows choices efficiently from the directory, while Compare Tools helps users evaluate options and choose the best fit — these are two distinct features serving different stages of the tool-selection process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7247a63f-fcf2-4ba5-ac8c-0195626548d6",
+    "question_key": "tiaaft_features_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user wants to find the right AI productivity tool on ThereIsAnAIForthat.com. Which of the following platform features could they use at different stages of their search? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "APPLY",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Browse & Search to explore tools by category or keyword",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Filter Tools to reduce the list to the most relevant options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "View Details to check a tool's rating, description, and direct link",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically install the highest-rated tool from the results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Browse & Search helps users start exploring, Filter Tools narrows the results, and View Details provides the information needed to evaluate and access a specific tool — each feature supports a distinct stage of the discovery process. OPTION_4 is incorrect because automatic installation is not a feature of the platform.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "551fb6a1-c98b-4e2c-8dd6-575afe2e44e1",
+    "question_key": "tiaaft_features_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe ways ThereIsAnAIForthat.com helps users find the right AI tool for their needs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "EVALUATE",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It lets users browse or search by category so they can explore tools relevant to their use case",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides filtering so users can narrow a large directory down to the most suitable options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It keeps users informed about the latest AI tools through a Discover New Tools feature",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option describes a distinct way the platform supports tool discovery — category-based browsing and search, filtering for precision, and a discovery feature for staying current with new tools are all independently valid features of ThereIsAnAIForthat.com.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c6c2e81-e28b-4a15-849a-f8a1480aa1c9",
+    "question_key": "tiaaft_features_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a feature available on ThereIsAnAIForthat.com?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "ANALYZE",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A guided quiz that recommends tools based on answers to a series of questions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A community forum where users post reviews and discuss AI tools with each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A subscription dashboard that tracks which AI tools the user has signed up for",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the listed options match features described for ThereIsAnAIForthat.com. The platform's actual features include Browse & Search, Filter Tools, Compare Tools, View Details, and Discover New Tools — a guided quiz, community forum, and subscription dashboard are not among them. Each distractor represents a plausible feature a user might expect from a tool directory but that is not offered here.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ba58361d-d0f7-44a9-8d74-2c92b4ad65dd",
+    "question_key": "tiaaft_features_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each ThereIsAnAIForthat.com feature with its correct purpose.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Tools and Browsers",
+        "ThereIsAnAIForthat.com",
+        "UNDERSTAND",
+        "identify_tiaaft_directory_features",
+        "tiaaft_features_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Filter Tools → Narrows choices efficiently from the directory; Compare Tools → Helps users choose the best-fit tool; View Details → Shows ratings, description, and direct link",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Filter Tools → Helps users choose the best-fit tool; Compare Tools → Shows ratings, description, and direct link; View Details → Narrows choices efficiently from the directory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Filter Tools → Shows ratings, description, and direct link; Compare Tools → Narrows choices efficiently from the directory; View Details → Helps users choose the best-fit tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Filter Tools → Narrows choices efficiently from the directory; Compare Tools → Shows ratings, description, and direct link; View Details → Helps users choose the best-fit tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Filter Tools narrows choices efficiently, Compare Tools helps users evaluate options and choose the best fit, and View Details provides ratings, a description, and a direct link for each tool — each feature mapped to its distinct and correct purpose.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

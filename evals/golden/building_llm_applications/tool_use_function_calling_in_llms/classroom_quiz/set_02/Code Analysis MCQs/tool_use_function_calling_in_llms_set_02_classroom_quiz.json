@@ -1,0 +1,294 @@
+[
+  {
+    "question_key": "tool_params_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `required` field specifies which parameters are mandatory — in this case, `location` must be provided for the `get_weather` function to be called correctly. Without it being listed under `required`, the LLM might omit that parameter when forming a tool call.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the tool definition structure used to describe a function to an LLM, what is the role of the `required` field?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Defining a Tool for the LLM",
+      "UNDERSTAND",
+      "understand_tool_definition_fields",
+      "tool_params_003"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "d53cdebe-cc27-4601-88ac-5a75abb57a5c",
+        "wrong_answers": [
+          "It lists the parameters the LLM is allowed to omit when forming a tool call",
+          "It defines the data types that each parameter must conform to",
+          "It enumerates the properties that describe each parameter in detail"
+        ],
+        "output": [
+          "It specifies which parameters must be included when calling the function"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tools = [\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"get_weather\",\n      \"description\": \"Get current weather for a city\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"location\": {\n            \"type\": \"string\",\n            \"description\": \"City name like Mumbai, London\"\n          }\n        },\n        \"required\": [\"location\"]\n      }\n    }\n  }\n]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct — `tool_choice` is set to `\"auto\"`, so the condition `tool_choice == \"auto\"` evaluates to `True`, assigning `\"Model decides automatically whether to call a tool\"` to `behavior`, which is then printed. This reflects the `\"auto\"` setting described in the Chat Completion API parameters.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is printed when the following code runs?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Sending Tool Definitions to the LLM",
+      "APPLY",
+      "sending_tool_to_model",
+      "send_tool_004_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "253dce90-f3e6-4102-b966-18151ee7db52",
+        "wrong_answers": [
+          "A specific tool call is being forced",
+          "Model decides automatically whether to call a tool — forced",
+          "None"
+        ],
+        "output": [
+          "Model decides automatically whether to call a tool"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tool_choice = \"auto\"\nif tool_choice == \"auto\":\n    behavior = \"Model decides automatically whether to call a tool\"\nelse:\n    behavior = \"A specific tool call is being forced\"\nprint(behavior)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The variable tool_choice is set to \"auto\", so the condition tool_choice == \"auto\" evaluates to True and the code prints \"tool_choice is: auto\", not \"tool_choice is: force\".",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"tool_choice is: force\" to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use and Function Calling in LLMs",
+      "Sending the Tool Definition to the Model",
+      "UNDERSTAND",
+      "sending_tool_to_model",
+      "send_tool_004_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "fc88d979-4d20-4a1a-97e6-568423a60440",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tool_choice = \"auto\"\nif tool_choice == \"auto\":\n    print(\"tool_choice is: auto\")\nelse:\n    print(\"tool_choice is: force\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct — the reading material states that `tool_choice` set to `\"auto\"` allows the model to automatically decide whether to call a tool. The value `\"forced\"` is not a valid setting described in the material, so the correct fix is to change it to `\"auto\"`. OPTION_1 is incorrect because the `\"type\": \"function\"` field is already present. OPTION_3 and OPTION_4 are incorrect as both `model` and a system message are shown in the material's example.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to configure a Chat Completion request so the model automatically decides whether to use a tool. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Sending Tool Definitions to the LLM",
+      "ANALYZE",
+      "sending_tool_to_model",
+      "send_tool_004_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "30448f1e-edf3-4c18-965d-3c597cf4a051",
+        "wrong_answers": [
+          "The `tools` list is missing the `\"type\": \"function\"` field at the top level",
+          "The `model` field must be removed from `request_params` before sending the request",
+          "The `messages` list must contain only a single user message, not a system message"
+        ],
+        "output": [
+          "`tool_choice` is set to `\"forced\"` instead of `\"auto\"`, so the model cannot decide on its own"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tools = [\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"get_weather\",\n      \"description\": \"Get current weather for a city\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"location\": {\n            \"type\": \"string\",\n            \"description\": \"City name like Mumbai, London\"\n          }\n        },\n        \"required\": [\"location\"]\n      }\n    }\n  }\n]\nllm_messages = [\n  {\"role\": \"system\", \"content\": \"You are a weather assistant.\"},\n  {\"role\": \"user\", \"content\": \"What's the weather in Mumbai?\"}\n]\nrequest_params = {\n    \"model\": \"llama-3.3-70b-versatile\",\n    \"messages\": llm_messages,\n    \"tools\": tools,\n    \"tool_choice\": \"forced\"\n}",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — the reading material states that `tool_choice` set to `\"auto\"` allows the model to automatically decide whether a tool call is needed. The value `\"forced\"` is not a valid setting described in the material, so changing it to `\"auto\"` is the minimal and correct fix. OPTION_2 and OPTION_4 use values not described in the material. OPTION_3 would remove the tool definitions entirely, preventing any tool use.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to configure a Chat Completion request so the model automatically decides whether to invoke a tool. What is the minimal fix to correct the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Sending Tool Definitions to the LLM",
+      "APPLY",
+      "sending_tool_to_model",
+      "send_tool_004_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "5eec2e1e-2150-470f-8807-7b17bf17f334",
+        "wrong_answers": [
+          "Change `\"tool_choice\": \"forced\"` to `\"tool_choice\": True`",
+          "Replace the `tools` list with an empty list `[]`",
+          "Change `\"tool_choice\": \"forced\"` to `\"tool_choice\": \"enabled\"`"
+        ],
+        "output": [
+          "Change `\"tool_choice\": \"forced\"` to `\"tool_choice\": \"auto\"`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tools = [\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"get_weather\",\n      \"description\": \"Get current weather for a city\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"location\": {\n            \"type\": \"string\",\n            \"description\": \"City name like Mumbai, London\"\n          }\n        },\n        \"required\": [\"location\"]\n      }\n    }\n  }\n]\nllm_messages = [\n  {\"role\": \"system\", \"content\": \"You are a weather assistant.\"},\n  {\"role\": \"user\", \"content\": \"What's the weather in Mumbai?\"}\n]\nrequest_params = {\n    \"model\": \"llama-3.3-70b-versatile\",\n    \"messages\": llm_messages,\n    \"tools\": tools,\n    \"tool_choice\": \"forced\"\n}",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct — the code constructs a dictionary representing a Chat Completion request with the model, conversation history, tool definitions, and `tool_choice` set to `\"auto\"`, then prints the value of `tool_choice`. No API call is made and `get_weather` is never executed. OPTION_1 and OPTION_2 are incorrect because no function or API call occurs. OPTION_4 is incorrect because no schema validation is performed.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Sending Tool Definitions to the LLM",
+      "ANALYZE",
+      "sending_tool_to_model",
+      "send_tool_004_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "431b2713-68df-45ae-b3e5-283044cdae2b",
+        "wrong_answers": [
+          "Executes `get_weather` and prints the live weather result for Mumbai",
+          "Sends the payload to the LLM API and prints the model's text response",
+          "Validates the tool schema and prints whether `location` is marked as required"
+        ],
+        "output": [
+          "Builds a Chat Completion request payload and prints the `tool_choice` value"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tools = [\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"get_weather\",\n      \"description\": \"Get current weather for a city\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"location\": {\n            \"type\": \"string\",\n            \"description\": \"City name like Mumbai, London\"\n          }\n        },\n        \"required\": [\"location\"]\n      }\n    }\n  }\n]\nllm_messages = [\n  {\n    \"role\": \"system\",\n    \"content\": \"You are a weather assistant.\"\n  },\n  {\n    \"role\": \"user\",\n    \"content\": \"What's the weather in Mumbai?\"\n  }\n]\nrequest_payload = {\n    \"model\": \"llama-3.3-70b-versatile\",\n    \"messages\": llm_messages,\n    \"tools\": tools,\n    \"tool_choice\": \"auto\"\n}\nprint(request_payload[\"tool_choice\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "send_tool_004_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct — the conditional checks the value of `tool_choice`. When it equals `\"auto\"`, the model is permitted to automatically decide whether a tool call is needed. Any other value would indicate that a specific tool call is being forced, rather than leaving the decision to the model. OPTION_1, OPTION_2, and OPTION_4 describe checks that are not present in the code.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional block in the given code determine?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Sending Tool Definitions to the LLM",
+      "ANALYZE",
+      "sending_tool_to_model",
+      "send_tool_004_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8caac30b-de2c-4daa-a814-2ce5cb995380",
+        "wrong_answers": [
+          "Whether the tools list contains at least one valid tool definition",
+          "Whether the model name in the request is supported by the API",
+          "Whether the user message contains a location matching a tool parameter"
+        ],
+        "output": [
+          "Whether `tool_choice` lets the model decide on its own or forces a call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "tool_choice = \"auto\"\nif tool_choice == \"auto\":\n    decision = \"Model decides automatically whether to call a tool\"\nelse:\n    decision = \"A specific tool call is being forced\"\nprint(decision)",
+        "default_code": true
+      }
+    ]
+  }
+]

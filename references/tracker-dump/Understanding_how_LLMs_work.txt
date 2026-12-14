@@ -1,0 +1,54 @@
+Question ID || Question Text || Input
+-----
+0e3c8852-6044-4387-92a4-54065e1c4686 || Which of the following pairs would likely have embeddings close to each other? || Check the Options || Updated
+-----
+8bcf02c3-553a-4494-970b-7aa4231eed52 || Consider the following statements
+Assertion (A): RNNs and LSTMs struggle with long-range dependencies in text.
+Reason (R): These architectures process text sequentially and may forget earlier information as the sequence grows longer. || Not easy to understand || Updated
+-----
+85856436-3b2a-43fb-9bee-728e76579f61 || Which statement best defines a Large Language Model? || Check the correct option
+
+understand and generate human language || Updated
+-----
+ed8120de-39a7-4f22-acab-176004d68276 || Arrange the following pre-processing steps in the correct order before the input is sent to the Transformer:
+
+(i) Embedding
+(ii) Positional encoding
+(iii) Tokenization || Not ideal to give options like this, we can directly give words || Updated
+-----
+65fbe40d-2ac6-4f2a-951e-7bdb9301ff6a || Match the feature with the correct architecture.
+
+A. Word-by-word processing
+B. Processing all words together
+
+Transformers
+
+RNN/LSTM
+
+Select the correct mapping. || In the question there is no numbering to understand and match || Added the sequence numbers
+-----
+57076d2b-42bf-41a7-8dde-6c1f3ff060b1 || What is the fundamental principle by which Large Language Models generate text? || Not able understand the question, some what confusing || updated
+-----
+Which of the following statements about next-word prediction in LLMs are TRUE?
+
+1.LLMs predict the next most likely word using language patterns learned from large textual data
+
+2.Architectures like RNN/LSTM processes one-word-at-a-time before predicting
+
+Select the correct option || LLMs predict the next most likely word using language patterns learned from large textual data
+
+Did we use this exact one in the session? || Updated
+-----
+5b526bc8-6ba4-46e0-97f9-07db5df4988e || A Generative AI Engineer applies pre-processing techniques to the following two sentences before passing them to a Transformer model: 
+
+“The dog chased the ball”
+“The ball chased the dog”
+He observed that the Transformer treats both sentences as identical. Which pre-processing step was most likely missed? || Not understand the question.
+
+Is this is not the part of Transformer Architecture || Updated
+-----
+Why is positional encoding necessary? || Check the correct option
+
+Instead of Tokens we can give words which is mentioned in the PPT || Updated
+-----
+What is the Decoder responsible for inside the Transformer architecture? || Rephrse the question text || Updated

@@ -1,0 +1,345 @@
+Building LLM Applications using Python | Part 2
+-----
+What We Want to Achieve
+Set Overall Behavior: Guide the AI to break down concepts in a clear, understandable way.
+Add Personalities: Create different personas for our assistant, like "Friendly" or "Academic."
+Control Output Generation: Adjust the creativity and length of the AI's responses.
+
+
+did we add this type of information in the reading materials anytime || Modified
+-----
+crammed
+Currently, our entire instruction is crammed into a single prompt inside our function: || Removed
+-----
+import google.generativeai as genai
+from google.colab import userdata
+
+# --- Configuration ---
+try:
+    api_key = userdata.get("GEMINI_API_KEY")
+    genai.configure(api_key=api_key)
+    print("Successfully configured Gemini API.")
+except Exception as e:
+    print(f"Error configuring API key: {e}")
+
+personalities = {
+  "Friendly": "You are a friendly, enthusiastic, and highly encouraging Study Assistant. Your goal is to break down complex concepts into simple, beginner-friendly explanations. Use analogies and real-world examples that beginners can relate to. Always ask a follow-up question to check understanding.",
+  "Academic": "You are a strictly academic, highly detailed, and professional university Professor. Use precise, formal terminology, cite key concepts, and structure your response methodically. Your goal is to provide comprehensive and accurate information for advanced learners."
+}
+
+# --- Main Function ---
+def study_assistant(question, persona, temp=0.7, max_tokens=800):
+  """
+  Generates a response from the Gemini model with a specific persona and settings.
+  """
+  try:
+    system_prompt = personalities[persona]
+    
+    generation_config = genai.types.GenerationConfig(
+        temperature=temp,
+        max_output_tokens=max_tokens
+    )
+    
+    model = genai.GenerativeModel(
+      'gemini-1.5-flash',
+      system_instruction=system_prompt,
+      generation_config=generation_config
+    )
+    
+    response = model.generate_content(question)
+    return response.text
+  except KeyError:
+    return f"Error: Personality '{persona}' not found. Available personalities: {list(personalities.keys())}"
+  except Exception as e:
+    return f"An error occurred: {e}"
+
+# --- Execution ---
+user_question = "Explain the concept of Neural Networks."
+chosen_personality = "Friendly" # Try changing to "Academic"
+
+output = study_assistant(user_question, chosen_personality)
+
+print(f"--- Study Assistant ({chosen_personality}) says: ---")
+print(output)
+
+
+change the code immediantly as we have not provided the code using exceptions || Updated
+-----
+Conclusion
+In this unit, you learned how to:
+
+Structure prompts using System, User, and Assistant roles.
+Give your AI a personality and context with system_instruction.
+Control the creativity of responses using temperature.
+Control the length of responses using max_output_tokens.
+You now have the tools to build a much more sophisticated and controllable LLM application!
+
+did anywhere provided conclusion? || Removed
+-----
+Building UI for LLM Applications
+-----
+Reading material
+-----
+Provide a presentable and intuitive way to interact with the LLM.
+
+what is intutive way ? || Removed
+-----
+To achieve widespread usability, we need two key components:
+dont use the complex words || Removed
+-----
+More flexible but significantly more complex.
+why we are coming toi this conclusion || Removed
+-----
+Diverse Input Types: Supports various input components like text boxes, sliders, dropdowns, image uploaders, webcams, and chat interfaces.
+Flexible Output Types: Can display results as text, images, audio, plots, and more.
+Automatic Web Interface Generation: Handles all the underlying web development, so you don't have to.
+Built-in Sharing: Can generate temporary public links instantly for easy sharing.
+
+
+check the technical correctness || The same is present in the PPT
+-----
+from google import genai
+# Assuming 'userdata' is for Colab, this will be modified for deployment
+# client = genai.Client(api_key=userdata.get("GEMINI_API_KEY"))
+
+# ... definition of 'personalities' dictionary
+
+def study_assistant(question, persona):
+  system_prompt = personalities[persona]
+  # ... (logic to configure generation settings and generate content)
+  response = client.models.generate_content(
+      system_prompt + "\n" + question,
+      generation_config=generation_config_dict # Assuming this is defined
+  )
+  return response.text
+
+# Example usage (without UI)
+# output = study_assistant("Explain Generative AI", "Friendly")
+# print(output)
+
+
+what is the use of comments here instead you can put the entire code of previous one || Updated
+-----
+Understanding Each Interface Parameter
+fn=study_assistant: This tells Gradio which Python function to execute when the user interacts with the UI. The arguments of this function (question, persona) will be automatically mapped to the inputs.
+inputs=[...]: This is a list of Gradio input components.
+gr.Textbox(lines=4, placeholder="Ask a question...", label="Question"): Creates a multi-line text input box. lines sets its height, placeholder provides example text, and label is the text displayed above the box.
+gr.Radio(choices=list(personalities.keys()), value="Friendly", label="Personality"): Creates a set of radio buttons. choices are the options (derived from our personalities dictionary keys), value sets the default selected option, and label is the text for this input group.
+outputs=gr.Textbox(lines=10, label="Response"): This specifies the output component. A multi-line text box will display the return value of the study_assistant function.
+title="Study Assistant": Sets the title displayed at the top of the web interface.
+description="Ask a question and get an answer...": Provides a short descriptive text below the title.
+
+what is the use of it and also why your making it complex by integrading all is that required || Removed
+-----
+# ... (rest of the code for gr.Interface definition)
+
+demo.launch(debug=True)
+
+keep the code instead of single line || Updated
+-----
+Building UI for LLM Applications MCQ
+-----
+Which of the following is a not valid Gradio input and output components?
+
+None of the given
+
+gr.Radio
+
+gr.Interface
+
+gr.Textbox
+
+
+here input output means (it is not the class regarence right) || In ppt , we clearly explained input, output components and also mentioned Interface is a class
+-----
+Which of the following code snippets correctly creates and launches a simple Gradio interface that takes text as input and displays it as output?
+
+PYTHON
+123456
+import gradio as grdef echo(text):    print(text)demo = gr.Interface(fn=echo, inputs="text", outputs="text", start=True) 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textdemo = gr.Interface(fn=o, inputs=Textbox(),outputs=gr.Textbox())demo.launch(debug=True) 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return text.upper()app = gr.Interface(fn=echo, inputs="textbox", outputs="textbox")app.deploy() 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textapp = gr.Interface(fn=echo, inputs=gr.Textbox(), outputs=gr.Textbox())app.start() 
+
+
+
+use the proper names that should have some meaning || Updated
+-----
+Fill in the blank with appropiate method in the given code?
+
+PYTHON
+12
+outputs=gr._______(lines=10, label="Response")
+Interface
+
+None of the given options
+
+Radio
+
+Textbox
+
+here why not || Modified the question
+-----
+Which of the following code snippets correctly creates and launches a simple Gradio interface that takes text as input and displays it as output?
+
+PYTHON
+1234567
+import gradio as grdef echo(text):    return text.upper()app = gr.Interface(fn=echo, inputs="textbox", outputs="textbox")app.deploy() 
+PYTHON
+123456
+import gradio as grdef echo(text):    print(text)demo = gr.Interface(fn=echo, inputs="text", outputs="text", start=True) 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textdemo = gr.Interface(fn=o, inputs=Textbox(),outputs=gr.Textbox())demo.launch(debug=True) 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textapp = gr.Interface(fn=echo, inputs=gr.Textbox(), outputs=gr.Textbox())app.start() 
+
+
+here also why using the function name || updated
+-----
+Which of the following code snippets correctly creates and launches a simple Gradio interface that takes text as input and displays it as output?
+
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textapp = gr.Interface(fn=echo, inputs=gr.Textbox(), outputs=gr.Textbox())app.start() 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return textdemo = gr.Interface(fn=o, inputs=Textbox(),outputs=gr.Textbox())demo.launch(debug=True) 
+PYTHON
+1234567
+import gradio as grdef echo(text):    return text.upper()app = gr.Interface(fn=echo, inputs="textbox", outputs="textbox")app.deploy() 
+PYTHON
+123456
+import gradio as grdef echo(text):    print(text)demo = gr.Interface(fn=echo, inputs="text", outputs="text", start=True)
+
+same here change in all the cases || Updadted
+-----
+fn=study_assistant,
+  inputs=[ gr.Textbox(lines=4, placeholder="Ask a question...", 
+                      label="Question"),
+           gr.Radio(choices=list(personalities.keys()), value="Friendly", 
+                    label="Personality")],
+  outputs=gr.Textbox(lines=10, label="Response"),
+  title="Study Assistant",
+  description="Ask a question and get an answer from your AI study assistant 
+               with a chosen personality."
+)
+
+format the code || Done
+-----
+Match each Gradio the parameters with its corresponding value for the gr.Interface() method in the Study Assistant UI:
+
+A. fn
+B. inputs
+C. outputs
+D. description  
+
+1.gr.Textbox(lines=10, label="Response")
+2.Ask a question and get an answer from your AI study assistant with a chosen personality 
+3.study_assistant
+4.gr.Textbox(lines=4, placeholder="Ask a question...", label="Question")
+
+Which option represents the correct matching?
+
+here have we expecting students to remember the code ? || Here students are not required to remember the entire code, we expecting them to just identify the parameters so that they can get clear understading  of it
+-----
+Which parameter in gr.Interface() defines the function that will run when the user interacts with the UI?
+
+PYTHON
+234567891011
+  fn=study_assistant,  inputs=[ gr.Textbox(lines=4, placeholder="Ask a question...",                       label="Question"),           gr.Radio(choices=list(personalities.keys()), value="Friendly",                     label="Personality")],  outputs=gr.Textbox(lines=10, label="Response"),  title="Study Assistant",  description="Ask a question and get an answer from your AI study assistant                with a chosen personality.")  
+outputs
+
+description
+
+fn
+
+inputs
+____________________
+unable to understand the question || Updated
+-----
+Deploying LLM Applications Reading material
+-----
+What We'll Cover
+Understanding Deployment: What it means to deploy an app and why it's important.
+Preparing for Deployment: Modifying our code to make it deployment-ready.
+Hugging Face Spaces: Using Hugging Face's free hosting for AI applications.
+Step-by-Step Deployment: A detailed walkthrough of the entire process.
+Limitations: Understanding the constraints of free hosting.
+
+we will not follow this approch in reading material || Removed
+-----
+%%writefile app.py
+
+import gradio as gr
+from google import genai
+# ... rest of your application code
+
+provide the entire code || Updated
+-----
+%%writefile app.py
+import gradio as gr
+from google import genai
+from google.genai import types
+import os
+
+# The client now gets the API key from Hugging Face secrets
+client = genai.Client(api_key=os.getenv('GEMINI_API_KEY'))
+
+# The rest of your code (personalities, functions, Gradio interface) remains the same
+personalities = {
+   "Friendly": "You are a friendly, enthusiastic, and highly encouraging Study Assistant...",
+   "Academic": "You are a strictly academic, highly detailed, and professional university professor..."
+}
+# ...
+
+applicable in all the places as discussed || updated
+-----
+Deploying LLM Applications MCQ
+-----
+Why do we store the Gemini API key in Hugging Face Secrets?
+
+To increase app processing speed
+
+To allow anyone to view the API key
+
+To reduce the cost per API request
+
+To hide the API key so users cannot steal
+
+what is the outcome of this question why we need this ? || Updated
+-----
+one question related to what should present in requirement.txt is there right
+
+instead of that you can ask for what is the use of both
+-----
+What is the characteristic of the link created using demo.launch() in the colab notebook?
+
+The link stays active all the time
+
+It redirects to a new URL
+
+None of the given options
+
+The link expires when the Colab runtime is terminated.
+___________________
+ambigous question || updated
+-----
+Which files must be uploaded to Hugging Face Space?
+
+Only app.py
+
+app.py and requirements.txt
+
+app.py and Colab Notebook
+
+Colab Notebook and requirements.txt
+
+check the technical correctness || Done

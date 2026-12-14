@@ -1,0 +1,70 @@
+Integrating the flask API's to the frontend || done
+-----
+Question || done
+-----
+On which port does a Flask development server generally run by default when using python3 app.py?
+
+3000
+
+5000
+
+4200
+
+8080
+in the explaination section need to remove the hyperlink in the url || done
+-----
+What result should appear in the browser when accessing http://127.0.0.1:5000/products?
+
+A styled HTML products list
+
+A VS Code terminal window
+
+A JSON-like list of product objects displayed in the browser
+
+A blank white page
+
+Need to remove the hyperlink for the url || done
+-----
+What should be passed as the parameter in the fetch function to request Flask backend data?
+
+The public Flask API endpoint URL
+
+The HTML file path
+
+The database connection string
+
+The VS Code project directory
+
+The hyperlink for the URL in explaination need to be removed, it would be more clear if mentioned "frontend " in the question || done
+-----
+Which command is used to start the Flask development server?
+
+python build
+
+run app.py
+
+python3 app.py
+
+flask start
+
+This question is already present in earlier session , kindly modify with other one || done
+-----
+Reading material
+-----
+Prequisite
+
+Spelling mistake || done
+-----
+Download session initial code  NxtExpress Initial Code
+
+A new tab is should be opened , for this link || done
+-----
+Remove Image and replace it with code block to run "python app.py" || done
+-----
+Remove Image and replace it with code block to run "pip install flask-cors" || done
+-----
+Flask server runs at : http://127.0.0.1:5000/
+
+Get API endpoint: http://127.0.0.1:5000/products
+
+Remove HyperLinks for these urls || done

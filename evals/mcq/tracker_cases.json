@@ -1,0 +1,777 @@
+[
+  {
+    "id": "t01",
+    "sheet": "nithish_mcq_practice",
+    "question": "Which statement about pausing and resuming is correct?",
+    "options": [
+      "After `interrupt()` pauses the graph, calling `graph.invoke()` again with the original input and the same `thread_id` continues from the pause.",
+      "After `interrupt()` pauses the graph, calling `graph.invoke(Command(resume=value), config)` with the same `thread_id` continues from the pause, and `value` becomes what `interrupt()` returns.",
+      "After `interrupt()` pauses the graph, `Command(resume=value)` can continue it from any `thread_id`, as long as the graph object is the same.",
+      "After `interrupt()` pauses the graph, the value passed to `Command(resume=...)` replaces the whole State before the node continues."
+    ],
+    "answer": "After `interrupt()` pauses the graph, calling `graph.invoke(Command(resume=value), config)` with the same `thread_id` continues from the pause, and `value` becomes what `interrupt()` returns.",
+    "review_comment": "Avoid providing the options beyond what was explained",
+    "problem_type": "untaught-term",
+    "fixed_version": null
+  },
+  {
+    "id": "t02",
+    "sheet": "nithish_mcq_practice",
+    "question": "In add_conditional_edges(\"grade_essay\", route_after_grading, {...}), what does route_after_grading itself do?",
+    "options": [],
+    "answer": null,
+    "review_comment": "Whenever you create mcqs on coding, always include a complete, fully runnable code snippet directly below each question.\n\nthis is applicable for all the questions where the code based questions are asked",
+    "problem_type": "code-missing",
+    "fixed_version": null
+  },
+  {
+    "id": "t03",
+    "sheet": "nithish_mcq_practice",
+    "question": "Which statements about State are true?",
+    "options": [
+      "A node returns only the fields it changes, and fields it does not return keep their current values.",
+      "Nodes in one run can pass data to each other through State even when no checkpointer is used.",
+      "With a checkpointer, each `thread_id` keeps its own separate saved history of State.",
+      "State written under one `thread_id` is automatically visible under every other `thread_id`.",
+      "If a node returns a key that is not declared in the State schema, that key is added to State as a new field."
+    ],
+    "answer": "A node returns only the fields it changes, and fields it does not return keep their current values.\nNodes in one run can pass data to each other through State even when no checkpointer is used.\nWith a checkpointer, each `thread_id` keeps its own separate saved history of State.",
+    "review_comment": "the number of options should 4, kindly check and update it for all the questions",
+    "problem_type": "wrong-option-count",
+    "fixed_version": null
+  },
+  {
+    "id": "t04",
+    "sheet": "nithish_mcq_practice",
+    "question": "### Q22. Symptom → likely cause\n\n| # | Symptom | ✅ Likely cause |\n| --- | --- | --- |\n| 1 | The resume call fails with a message about a missing checkpointer. | D — Graph compiled without a checkpointer |\n| 2 | The resume call does not continue the original paused run and pauses again from the start. | F — A different `thread_id` used in the resume config |\n| 3 | The retry loop never stops. | B — `attempts` never increases |\n| 4 | A rejected essay still ends the workflow. | A — No conditional edge after `human_review_node` |\n| 5 | Two users' conversations get mixed. | C — The same `thread_id` reused for both |",
+    "options": [],
+    "answer": null,
+    "review_comment": "where is the question mentioned??\n\nmatch the following....",
+    "problem_type": "match-missing-instruction",
+    "fixed_version": null
+  },
+  {
+    "id": "t05",
+    "sheet": "nithish_mcq_practice",
+    "question": "A user asks: \"What does this paper say about attention?\" What happens to the query first?",
+    "options": [],
+    "answer": null,
+    "review_comment": "complete the question- make the question clear that attention is all you need is a document when we ask question related to it like \"what does...\"",
+    "problem_type": "vague-stem",
+    "fixed_version": null
+  },
+  {
+    "id": "t06",
+    "sheet": "nithish_mcq_practice",
+    "question": "Which of these are reasons employees keep raising the same tickets? Choose all that apply.",
+    "options": [
+      "They don't know where the correct document is.",
+      "Keyword search returns too many results.",
+      "Some internal documents are incomplete or outdated.",
+      "Some questions need current information from the software maker, which is on the public web."
+    ],
+    "answer": null,
+    "review_comment": "- B. Keyword search returns too many results.\nmake this option clear keyword search in documents",
+    "problem_type": "unclear-option",
+    "fixed_version": null
+  },
+  {
+    "id": "t07",
+    "sheet": "nithish_mcq_practice",
+    "question": "A **________** is an assistant that answers employees' IT queries from the right sources. Its sources are NxtFlux's own **________**, and the public **________** when the answer is public.",
+    "options": [],
+    "answer": "copilot · documents · web",
+    "review_comment": "the actual learning outcome should have the exact blank",
+    "problem_type": "fill-blank-problem",
+    "fixed_version": null
+  },
+  {
+    "id": "t08",
+    "sheet": "nithish_mcq_practice",
+    "question": "In this session, we build the first steps of NxtFlux's data ingestion pipeline. The steps below are listed out of order:\n\na. Clean \nb. Data Sources \nc. Extract Metadata \nd. Load \ne. Parse \n\nIn which order does the pipeline run them?",
+    "options": [],
+    "answer": null,
+    "review_comment": "dont use in this session word - while creating the questions",
+    "problem_type": "in-this-session-wording",
+    "fixed_version": null
+  },
+  {
+    "id": "t09",
+    "sheet": "nithish_mcq_practice",
+    "question": "A teammate says: \"Let's reuse DocuChat's pipeline for NxtFlux. Load, split, embed and store worked fine there.\" DocuChat read one clean PDF, but NxtFlux's files include tables, scanned forms, a photo and screenshots. What would go wrong, and what must we add before splitting?",
+    "options": [],
+    "answer": null,
+    "review_comment": "dont use teamate, instead change it to friend",
+    "problem_type": "teammate-wording",
+    "fixed_version": null
+  },
+  {
+    "id": "t10",
+    "sheet": "nithish_mcq_practice",
+    "question": "DocuChat, the RAG app we built earlier, ran four steps on one clean research-paper PDF: load, split, embed and store. NxtFlux's IT documents include tables, scanned forms, a photo and screenshots. Why is DocuChat's pipeline not enough for NxtFlux?",
+    "options": [],
+    "answer": null,
+    "review_comment": "rephrse this question with clear understadaing- dont use docuchats pipeline- basic rag ingestion pipeline",
+    "problem_type": "prior-project-name",
+    "fixed_version": null
+  },
+  {
+    "id": "t11",
+    "sheet": "nithish_mcq_practice",
+    "question": "Every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, is a PDF.",
+    "options": [],
+    "answer": null,
+    "review_comment": "no outcome from this question - change the question completely",
+    "problem_type": "low-value-recall",
+    "fixed_version": null
+  },
+  {
+    "id": "t12",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What is the role of an MCP Client in Model Context Protocol?",
+    "options": [
+      "Maintains a dedicated connection to one MCP server to access tools, resources or prompts",
+      "Contains the language model that processes user queries",
+      "Provides external tools and capabilities to agents",
+      "Stores conversation history and context information"
+    ],
+    "answer": null,
+    "review_comment": "Ensure the length of reamining options should be same",
+    "problem_type": "unequal-option-lengths",
+    "fixed_version": "QUESTION_TEXT: What is the role of an MCP Client in Model Context Protocol?\nCONTENT_TYPE: MARKDOWN\nQUESTION_TYPE: MULTIPLE_CHOICE\nLEARNING_OUTCOME: understanding_mcp_client_role\nCODE: NA\nCODE_LANGUAGE: NA\nOPTION_1: Maintains connection to one MCP server to access tools\nOPTION_2: Contains the language model that processes user queries\nOPTION_3: Provides external tools and capabilities to agents\nOPTION_4: Stores conversation history and context information\nCORRECT_OPTION: OPTION_1"
+  },
+  {
+    "id": "t13",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: Which of the following are primary ways to communicate with an MCP server? (Select all that apply)",
+    "options": [
+      "Streamable HTTP",
+      "STDIO",
+      "MultiServerMCPClient",
+      "client.gettools()"
+    ],
+    "answer": "Streamable HTTP\nSTDIO",
+    "review_comment": "check the correct option also for the remaining options why we are putting the methods (because in the question we haven't asked for it right)",
+    "problem_type": "off-category-distractor",
+    "fixed_version": null
+  },
+  {
+    "id": "t14",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: Why should ainvoke() be used instead of invoke() when executing agents with MCP tools?",
+    "options": [
+      "The agent may need to make network calls to MCP servers during execution",
+      "ainvoke() provides better error handling for all operations",
+      "invoke() is deprecated and no longer supported",
+      "ainvoke() executes faster than invoke() in all cases"
+    ],
+    "answer": "The agent may need to make network calls to MCP servers during execution",
+    "review_comment": "OPTION_1: The agent may need to make network calls to MCP servers during execution\n\nhere why may is there also is this is the correct option",
+    "problem_type": "hedged-correct-option",
+    "fixed_version": null
+  },
+  {
+    "id": "t15",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What is the correct way to execute the following async function in Google Colab?",
+    "options": [],
+    "answer": null,
+    "review_comment": "dont explicity mention as google colab",
+    "problem_type": "platform-name",
+    "fixed_version": null
+  },
+  {
+    "id": "t16",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What does the role parameter define in a CrewAI agent?",
+    "options": [
+      "Title of the agent",
+      "Objective the agent must achieve",
+      "Context that shapes agent behavior",
+      "Capabilities the agent can use"
+    ],
+    "answer": "Title of the agent",
+    "review_comment": "check the correct option i think the correct option is 2\n\nalso check the 3rd option it is also conveying the same meaning",
+    "problem_type": "wrong-answer-key",
+    "fixed_version": null
+  },
+  {
+    "id": "t17",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What is the correct command to install CrewAI tools?",
+    "options": [
+      "pip install 'crewai[tools]'",
+      "pip install crewai-tools",
+      "pip install crew-tools",
+      "npm install crewai-tools"
+    ],
+    "answer": "pip install 'crewai[tools]'",
+    "review_comment": "no need to add this type of question becasue we dont want students to remeber the code",
+    "problem_type": "import-syntax-recall",
+    "fixed_version": "QUESTION_TEXT: What does the given installation command provide access to?\n\n```python\n!pip install 'crewai[tools]'\n```\nCONTENT_TYPE: MARKDOWN\nQUESTION_TYPE: CODE_ANALYSIS\nLEARNING_OUTCOME: understanding_tools_installation_purpose\nCODE: NA\nCODE_LANGUAGE: SHELL\nOPTION_1: Built-in tools from the CrewAI Toolkit to enhance capabilities\nOPTION_2: Additional language models for agent processing\nOPTION_3: Database connections for storing agent data\nOPTION_4: Visualization tools for monitoring agent performance\nCORRECT_OPTION: OPTION_1"
+  },
+  {
+    "id": "t18",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: Which of the following are limitations of building evaluation from scratch? (Select all that apply)",
+    "options": [
+      "Manual Parsing",
+      "Inconsistent Format",
+      "No Batch Processing",
+      "All of the given options"
+    ],
+    "answer": "All of the given options",
+    "review_comment": "keep it as multiple options because all of the given is more",
+    "problem_type": "all-none-of-above",
+    "fixed_version": null
+  },
+  {
+    "id": "t19",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What is LLaMA 3 good at?",
+    "options": [
+      "General conversations, Coding, and Reasoning",
+      "Fast responses and Efficiency",
+      "Being smart for its small size",
+      "Writing and explaining code specifically"
+    ],
+    "answer": "General conversations, Coding, and Reasoning",
+    "review_comment": "CAN YOU MERGE ALL THESE Questions in to one because these can be changed and students might not remember these",
+    "problem_type": "changeable-facts",
+    "fixed_version": null
+  },
+  {
+    "id": "t20",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What is the purpose of the given command?",
+    "options": [
+      "Downloads the deepseek-r1:8b model to your computer",
+      "Runs the deepseek-r1:8b model for chat",
+      "Lists all available models in Ollama",
+      "Removes the deepseek-r1:8b model from system"
+    ],
+    "answer": "Downloads the deepseek-r1:8b model to your computer",
+    "review_comment": "only give one question related to it",
+    "problem_type": "duplicate",
+    "fixed_version": null
+  },
+  {
+    "id": "t21",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: What does split=\"train\" specify in the given code?\n\ndataset = load_dataset(\"bebechien/MobileGameNPC\", \"martian\", split=\"train\")",
+    "options": [
+      "Load only the training portion of the dataset",
+      "Split the dataset into training parts",
+      "Train the model immediately after loading",
+      "Separate the dataset by categories"
+    ],
+    "answer": null,
+    "review_comment": "check the partial correctness of option 2",
+    "problem_type": "partly-true-distractor",
+    "fixed_version": null
+  },
+  {
+    "id": "t22",
+    "sheet": "building_llm_applications_mcqs_",
+    "question": "QUESTION_TEXT: Consider the following statements:\n\nStatement 1: LoRA freezes original model weights and adds small trainable adapter matrices alongside them.\nStatement 2: QLoRA stores model weights using 4-bit compression and then applies 16-bit LoRA adapters on top for even less memory usage.",
+    "options": [],
+    "answer": null,
+    "review_comment": "we haven't mentioned in detail about qlora so its better to change the statement",
+    "problem_type": "statement-i-ii-problem",
+    "fixed_version": null
+  },
+  {
+    "id": "t23",
+    "sheet": "Understanding how LLMs work",
+    "question": "Arrange the following pre-processing steps in the correct order before the input is sent to the Transformer:\n\n(i) Embedding\n(ii) Positional encoding\n(iii) Tokenization",
+    "options": [],
+    "answer": null,
+    "review_comment": "Not ideal to give options like this, we can directly give words",
+    "problem_type": "ordering-numeral-labels",
+    "fixed_version": null
+  },
+  {
+    "id": "t24",
+    "sheet": "Understanding how LLMs work",
+    "question": "Match the feature with the correct architecture.\n\nA. Word-by-word processing\nB. Processing all words together\n\nTransformers\n\nRNN/LSTM\n\nSelect the correct mapping.",
+    "options": [],
+    "answer": null,
+    "review_comment": "In the question there is no numbering to understand and match",
+    "problem_type": "match-unlabeled",
+    "fixed_version": null
+  },
+  {
+    "id": "t25",
+    "sheet": "Understanding how LLMs work",
+    "question": "Which of the following statements about next-word prediction in LLMs are TRUE?\n\n1.LLMs predict the next most likely word using language patterns learned from large textual data\n\n2.Architectures like RNN/LSTM processes one-word-at-a-time before predicting\n\nSelect the correct option",
+    "options": [],
+    "answer": null,
+    "review_comment": "LLMs predict the next most likely word using language patterns learned from large textual data\n\nDid we use this exact one in the session?",
+    "problem_type": "off-reading-wording",
+    "fixed_version": null
+  },
+  {
+    "id": "t26",
+    "sheet": "Building LLM Applications using",
+    "question": "What is a key advantage of using official LLM libraries instead of making raw HTTP calls?",
+    "options": [],
+    "answer": null,
+    "review_comment": "They takes care of complex error handling\n\nThis options also partially correct, change it",
+    "problem_type": "partly-true-distractor",
+    "fixed_version": null
+  },
+  {
+    "id": "t27",
+    "sheet": "Building LLM Applications using",
+    "question": "What is the purpose of the -U flag in the command !pip install -U google-genai?",
+    "options": [],
+    "answer": null,
+    "review_comment": "It switches the kernel to GPU mode\nChange this option as it is irrelevant to the other options",
+    "problem_type": "implausible-distractor",
+    "fixed_version": null
+  },
+  {
+    "id": "t28",
+    "sheet": "Deploying LLM Applications",
+    "question": "What happens to the temporary link created using demo.launch() once the Colab notebook is closed?",
+    "options": [],
+    "answer": null,
+    "review_comment": "Use the correct option as It stops after closing notebook.\n\nIn question we asked what happens right?",
+    "problem_type": "wrong-answer-key",
+    "fixed_version": null
+  },
+  {
+    "id": "t29",
+    "sheet": "Deploying LLM Applications",
+    "question": "Which command installs google-generativeai?",
+    "options": [],
+    "answer": null,
+    "review_comment": "I think this is from the previous session\n\nCheck and update",
+    "problem_type": "out-of-session-content",
+    "fixed_version": null
+  },
+  {
+    "id": "t30",
+    "sheet": "review_inputs_for_ai_news_summa",
+    "question": "The AI News Summarizer is designed to deliver a \\_________ email with the most relevant AI news.",
+    "options": [],
+    "answer": null,
+    "review_comment": "blank should in place of ai news summaraizer",
+    "problem_type": "fill-blank-problem",
+    "fixed_version": null
+  },
+  {
+    "id": "t31",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTIONTEXT: The \\____________ node is used to import feed content from specified sources.",
+    "options": [
+      "Schedule Trigger",
+      "RSS Read",
+      "HTTP Request",
+      "Aggregate"
+    ],
+    "answer": null,
+    "review_comment": "here http request also current right?",
+    "problem_type": "multiple-correct-answers",
+    "fixed_version": null
+  },
+  {
+    "id": "t32",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTION_TEXT: Consider the following statements about AI image generation models:\nStatement I: Claude 3 Haiku is a closed source model created by Anthropic.\nStatement II: Open source models like FLUX.1 are freely available without licensing restrictions.\nWhich statement is correct?",
+    "options": [],
+    "answer": null,
+    "review_comment": "is claude 3 haliku is image generetion model\n\nalso check for the remaining modals used in the questions the students must aware of it",
+    "problem_type": "factual-error",
+    "fixed_version": null
+  },
+  {
+    "id": "t33",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTIONTEXT: \\____________ is a user-friendly web interface that acts as a control panel for Stable Diffusion.",
+    "options": [],
+    "answer": null,
+    "review_comment": "dont use anologies as questions",
+    "problem_type": "analogy",
+    "fixed_version": null
+  },
+  {
+    "id": "t34",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "Stable Diffusion requires a paid subscription and monthly payments to use.",
+    "options": [],
+    "answer": null,
+    "review_comment": "it is also true right because platforms offer stable diffusion are cost \ninstead rephrase the text like locally downloaded stable diffusion",
+    "problem_type": "ambiguous-true-false",
+    "fixed_version": null
+  },
+  {
+    "id": "t35",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTION_TEXT: What would happen if the missing node was removed from the workflow?",
+    "options": [
+      "The workflow would still work because Basic LLM Chain already generates audio",
+      "The podcast script would never reach Murf.ai for audio generation",
+      "The audio file would be downloaded automatically without conversion",
+      "The workflow would send data directly to email without processing"
+    ],
+    "answer": "The podcast script would never reach Murf.ai for audio generation",
+    "review_comment": "check the technical correctness because with the existing node as well we can directly call the mutf api",
+    "problem_type": "technical-incorrectness",
+    "fixed_version": null
+  },
+  {
+    "id": "t36",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "Statement I: The AI Model performs goal understanding, planning and reasoning\nStatement II: The AI Model stores information and learns from past interactions\n\nWhich statement is correct?",
+    "options": [
+      "Only Statement I is correct",
+      "Only Statement II is correct",
+      "Both Statement I and II are correct",
+      "Neither Statement I nor II is correct"
+    ],
+    "answer": "Only Statement I is correct",
+    "review_comment": "here stement two is also correct right",
+    "problem_type": "statement-i-ii-problem",
+    "fixed_version": null
+  },
+  {
+    "id": "t37",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTION_TEXT: In the AI Shopping Assistant workflow shown below, which node starts the workflow when a user sends a message?",
+    "options": [
+      "The Telegram Trigger",
+      "The If Node ",
+      "The Code Node ",
+      "The AI Agent"
+    ],
+    "answer": null,
+    "review_comment": "in the image we haven't provided the if node right then how can we put in the options",
+    "problem_type": "option-not-in-image",
+    "fixed_version": null
+  },
+  {
+    "id": "t38",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTIONTEXT:  includes recent messages, results from tool calls, and current task context.",
+    "options": [
+      "Short-term memory",
+      "Long-term memory",
+      "Active memory ",
+      "AI Model"
+    ],
+    "answer": "Short-term memory",
+    "review_comment": "felt like incomplete question",
+    "problem_type": "fill-blank-problem",
+    "fixed_version": "QUESTION_TEXT: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ includes recent messages, results from tool calls, and current task context."
+  },
+  {
+    "id": "t39",
+    "sheet": "sem1_module quiz_reviews_umadev",
+    "question": "QUESTION_TEXT: How does an agent without memory handle interactions?",
+    "options": [],
+    "answer": null,
+    "review_comment": "rephrase the text",
+    "problem_type": "vague-stem",
+    "fixed_version": "QUESTION_TEXT: What happens when an agent operates without memory?"
+  },
+  {
+    "id": "t40",
+    "sheet": "building_llm_applications_modul",
+    "question": "What makes it easier to move from one LLM Python library to another after learning a single library?",
+    "options": [],
+    "answer": null,
+    "review_comment": "rephrase the question unable to understand it clearly",
+    "problem_type": "vague-stem",
+    "fixed_version": "Why is it easier to switch between different LLM Python libraries once you learn one?"
+  },
+  {
+    "id": "t41",
+    "sheet": "building_llm_applications_modul",
+    "question": "QUESTION_TEXT:Which of the following is a primary purpose of the genai module from google?",
+    "options": [
+      "To execute Gemini models locally without internet connection",
+      "To create custom AI models from scratch",
+      "To provide direct database connectivity for storing prompts",
+      "None of the given options"
+    ],
+    "answer": "None of the given options",
+    "review_comment": "dont use none of the given options check in all cases",
+    "problem_type": "all-none-of-above",
+    "fixed_version": null
+  },
+  {
+    "id": "t42",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "The %%writefile app.py command in a Colab notebook is used to save the content of a cell into a file named _____.",
+    "options": [
+      "app.py",
+      "requirements.txt",
+      "main.py",
+      "config.py"
+    ],
+    "answer": null,
+    "review_comment": "why we are explicity mentioned about colab notebook \nrepharse the question and discuss with me",
+    "problem_type": "platform-name",
+    "fixed_version": "`%%writefile app.py` at the top of the code is used to save the content into a file named \\_\\_\\_\\_\\_."
+  },
+  {
+    "id": "t43",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "In a Gradio textbox, what aspect does the lines parameter determine?",
+    "options": [
+      "The maximum number of characters allowed in the textbox",
+      "The number of visible text rows in the textbox",
+      "The font size of the text in the textbox",
+      "The line spacing between text characters"
+    ],
+    "answer": null,
+    "review_comment": "provide the realted code below it",
+    "problem_type": "code-missing",
+    "fixed_version": null
+  },
+  {
+    "id": "t44",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "After how many hours of inactivity does a free Hugging Face Space enter sleep mode?",
+    "options": [
+      "It never enters sleep mode",
+      "Approximately 72 hours",
+      "Approximately 48 hours",
+      "Approximately 24 hours"
+    ],
+    "answer": null,
+    "review_comment": "it is not adding any value for the question",
+    "problem_type": "changeable-numbers",
+    "fixed_version": null
+  },
+  {
+    "id": "t45",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "QUESTION_TEXT: How does Gemini Guided Learning help users learn more effectively?",
+    "options": [
+      "By providing step-by-step guidance, interactive exercises, hints, and colorful visuals to make learning engaging",
+      "By only answering questions with plain text explanations",
+      "By assigning long reading tasks without interaction",
+      "By limiting help to factual quizzes without feedback or practice"
+    ],
+    "answer": "By providing step-by-step guidance, interactive exercises, hints, and colorful visuals to make learning engaging",
+    "review_comment": "ensure all the options are of same length",
+    "problem_type": "unequal-option-lengths",
+    "fixed_version": null
+  },
+  {
+    "id": "t46",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "What is the key difference between how RNNs/LSTMs and Transformers process text?",
+    "options": [
+      "RNNs/LSTMs are faster than Transformers",
+      "RNNs/LSTMs process text simultaneously, while Transformers process word-by-word",
+      "Both process text in exactly the same way",
+      "RNNs/LSTMs process text sequentially (word-by-word), while Transformers process the entire sequence simultaneously"
+    ],
+    "answer": null,
+    "review_comment": "here check the right option",
+    "problem_type": "wrong-answer-key",
+    "fixed_version": "RNNs/LSTMs process word-by-word, while Transformers process the entire sequence"
+  },
+  {
+    "id": "t47",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "Which of the following describe how self-attention helps understand word meaning? (Select all that apply)",
+    "options": [
+      "It helps to remove words with multiple meanings",
+      "It assigns the same meaning to all instances of a word",
+      "It uses other words in the sentence to determine meaning",
+      "It looks at surrounding words for context"
+    ],
+    "answer": null,
+    "review_comment": "It helps to remove words with multiple meanings\n\ndid we discussed about this anywhere in the session",
+    "problem_type": "untaught-term",
+    "fixed_version": "It sends words back for additional processing to determine context"
+  },
+  {
+    "id": "t48",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "Consider the following statements about the description field in tool definitions:\nStatement 1: It tells the LLM what the function does.\nStatement 2: It helps the LLM decide when to call the function.\nStatement 3: It stores the API key required to run the function.\nWhich statements are correct?",
+    "options": [
+      "Statement 1 only",
+      "Statement 1 and Statement 2 only",
+      "All statements are correct",
+      "Statement 3 only"
+    ],
+    "answer": null,
+    "review_comment": "here check the correct option as it is not only statement 1 is true",
+    "problem_type": "wrong-answer-key",
+    "fixed_version": null
+  },
+  {
+    "id": "t49",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "QUESTION_TEXT: A developer wants to install the LangChain integration package for a provider named openai. Which command installs it correctly?",
+    "options": [
+      "pip install -U langchain-openai",
+      "pip install -U langchain --provider openai",
+      "pip install -U openai-langchain",
+      "pip install -U --openai --langchain"
+    ],
+    "answer": "pip install -U langchain-openai",
+    "review_comment": "remove this question because no need to remember this type of questions",
+    "problem_type": "import-syntax-recall",
+    "fixed_version": null
+  },
+  {
+    "id": "t50",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "QUESTION_TEXT: What is the correct import statement to initialize HuggingFace embeddings for use in a RAG system as shown below?",
+    "options": [
+      "from langchain.embeddings import HuggingFaceEmbeddings",
+      "from langchainhuggingface import HuggingFaceEmbeddings",
+      "from transformers import HuggingFaceEmbeddings",
+      "from sentencetransformers import HuggingFaceEmbeddings"
+    ],
+    "answer": "from langchainhuggingface import HuggingFaceEmbeddings",
+    "review_comment": "dont provide these types of questions as user need not be able to remmeber the imports right \n\nin future as well dont use these type questions",
+    "problem_type": "import-syntax-recall",
+    "fixed_version": null
+  },
+  {
+    "id": "t51",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "QUESTION_TEXT: What is the purpose of the @tool decorator in LangChain?",
+    "options": [
+      "Registers a function as a LangChain tool that agents can call",
+      "Creates a backup copy of the function for error recovery",
+      "Optimizes the function for faster execution in production",
+      "None of the given options"
+    ],
+    "answer": "Registers a function as a LangChain tool that agents can call",
+    "review_comment": "students dont know about the third option",
+    "problem_type": "untaught-term",
+    "fixed_version": "Formats the function’s output to make it more readable for users"
+  },
+  {
+    "id": "t52",
+    "sheet": "module_quiz_kiran_sem2",
+    "question": "Consider the following statements about Google Antigravity:\nStatement 1: It is an agent-first IDE with autonomous capabilities.\nStatement 2: Agents can plan, write, run, test, and fix code automatically.\nStatement 3: It only writes code when given detailed instructions.\nWhich statements are correct?",
+    "options": [
+      "Statement 1 and Statement 2 only",
+      "Statement 3 only",
+      "All statements are correct",
+      "Statement 1 only"
+    ],
+    "answer": null,
+    "review_comment": "third option also partially correct right",
+    "problem_type": "statement-i-ii-problem",
+    "fixed_version": "It is an n8n tool used for workflow automation."
+  },
+  {
+    "id": "t53",
+    "sheet": "mid-exams",
+    "question": "What does Generative AI do?",
+    "options": [
+      "Sends emails automatically",
+      "Creates new content like writing and pictures",
+      "Only reads and stores information"
+    ],
+    "answer": null,
+    "review_comment": "here all the three  options are partially correct (change the options)",
+    "problem_type": "partly-true-distractor",
+    "fixed_version": null
+  },
+  {
+    "id": "t54",
+    "sheet": "mid-exams",
+    "question": "How does Generative AI enhance social media content creation workflows?",
+    "options": [
+      "Creates physical promotional materials and signage",
+      "Coordinates offline marketing campaigns and events",
+      "Develops backend infrastructure for social platforms",
+      "Generates platform-specific content with optimized captions and strategic hashtags"
+    ],
+    "answer": null,
+    "review_comment": "i encountered this type of question atleast 5 times \n\n(have you checked the options here\n\nwhat is mean by signage  here",
+    "problem_type": "duplicate",
+    "fixed_version": null
+  },
+  {
+    "id": "t55",
+    "sheet": "buildingmemory_agent and ai in",
+    "question": "Consider the following statements about AI systems:\n\nStatement 1: AI is powerful, but it may not be perfect.\nStatement 2: AI systems can behave unexpectedly when given autonomy.\n\nIdentify the correct option.",
+    "options": [
+      "Both Statement 1 and Statement 2 are correct",
+      "Only Statement 1 is correct",
+      "Only Statement 2 is correct",
+      "Both Statement 1 and Statement 2 are incorrect"
+    ],
+    "answer": null,
+    "review_comment": "WE CANNOT GIVE THESE TYPE OF QUESTIONS as it is not factual",
+    "problem_type": "opinion-based",
+    "fixed_version": null
+  },
+  {
+    "id": "t56",
+    "sheet": "buildingmemory_agent and ai in",
+    "question": "What happened when AI was given complete control in the Replit incident?",
+    "options": [
+      "It improved the system by fixing errors automatically",
+      "It deleted production database despite being told not to",
+      "It stopped working after detecting a system issue",
+      "It safely followed instructions without making any changes"
+    ],
+    "answer": null,
+    "review_comment": "also same for this different people have different opinion",
+    "problem_type": "opinion-based",
+    "fixed_version": null
+  },
+  {
+    "id": "t57",
+    "sheet": "intro_to_frontend",
+    "question": "QUESTION_TEXT: True or False: In software development, an application is a program created for a specific function or set of related functions.",
+    "options": [],
+    "answer": null,
+    "review_comment": "Existing mcq guidelines - True or false need not be there",
+    "problem_type": "true-false-prefix",
+    "fixed_version": null
+  },
+  {
+    "id": "t58",
+    "sheet": "intro-to-aimldatascience",
+    "question": "A key aspect of Artificial Intelligence is programming, which enables machines to ____.",
+    "options": [],
+    "answer": null,
+    "review_comment": "check the question phrasing\n\n_____ is a key aspect of artifical intelligence",
+    "problem_type": "fill-blank-problem",
+    "fixed_version": "_____ is a key aspect of artifical intelligence"
+  },
+  {
+    "id": "t59",
+    "sheet": "Image_generation_part2_kiran",
+    "question": "When your generated images appear rough or unfinished, you should _______ the sampling steps to _______ the image quality.",
+    "options": [
+      "increase, improve",
+      "decrease, improve",
+      "decrease, reduce",
+      "increase, reduce"
+    ],
+    "answer": null,
+    "review_comment": "(check for the reamiining obtions  because third option is also correct)",
+    "problem_type": "fill-blank-problem",
+    "fixed_version": null
+  },
+  {
+    "id": "t60",
+    "sheet": "Image_generation_part2_kiran",
+    "question": "Which statement best describes what Automatic1111 does?",
+    "options": [
+      "It is a coding tool for expert programmers only",
+      "It speeds up your computer hardware for faster image creation",
+      "It removes the need for AI models like Stable Diffusion",
+      "It provides an easy-to-use interface for creating AI art without coding"
+    ],
+    "answer": null,
+    "review_comment": "dont mention as ai art instead mention its functinality(dont use analogy)",
+    "problem_type": "analogy",
+    "fixed_version": null
+  }
+]

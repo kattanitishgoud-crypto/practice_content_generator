@@ -1,0 +1,1866 @@
+[
+  {
+    "question_id": "3ce8ba4a-d031-4747-b144-bd13e27578aa",
+    "question_key": "mas_single_agent_challenge_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "As a single agent is given access to more and more tools to complete a complex task, what specific challenge tends to emerge?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "ANALYZE",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing too many tools makes it harder for the agent to make clear decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The agent's performance struggles because its context window keeps growing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent becomes unable to master any of the diverse tasks it is given",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent must set up communication channels with other agents to finish the task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tool Overload occurs specifically because managing too many tools makes it harder for a single agent to make clear decisions, which is distinct from contextual limitations (context growth) or specialization deficiency (mastering diverse tasks).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd7be58a-b26a-4180-bf56-8200d9aff370",
+    "question_key": "mas_definition_02",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does a Multi-Agent System fundamentally differ from a single-agent, multi-tool approach to solving a complex task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It consists of a single agent equipped with many tools and knowledge sources to handle every subtask itself",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It consists of a team of specialized agents that collaborate and share information to produce one final output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It consists of independent agents that each produce a separate, unrelated final output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It consists of one agent that delegates every decision to a human supervisor for approval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A Multi-Agent System is a team of AI agents with specialized roles that communicate, collaborate, share information, and delegate tasks to jointly produce a single output, unlike the single-agent, multi-tool approach where one agent does everything itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9cca3c0a-d43d-42d8-9b00-354b78a1d9cd",
+    "question_key": "mas_characteristics_03",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A trading system's Strategy Agent decides on trading actions on its own, without waiting for approval from the Monitoring or Execution Agent. Which key characteristic does this best illustrate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "APPLY",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration, since agents are interacting to share trading information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization, since the agent is designed for one specific trading task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomy, since each agent operates independently and makes its own decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability, since new agents can be added as trading needs grow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Autonomy refers to each agent operating independently and making its own decisions, which is exactly what the Strategy Agent does by deciding on trading actions without needing another agent's approval.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6b97a6f2-9289-411d-bd10-0f936213aad4",
+    "question_key": "mas_real_world_04",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the main advantage that dividing market monitoring, strategy, execution, and risk management among separate agents gives a trading system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "ANALYZE",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It removes the need for any agent to collect real-time market data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It enables faster and smarter trading than a single-agent system could achieve",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for a dedicated risk management process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It consolidates all trading decisions into one automated step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Splitting monitoring, strategy, execution, and risk management across specialized agents enables faster and smarter trading than single-agent systems, rather than removing data collection, dropping risk oversight, or merging decisions into one step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48485e3d-93be-4503-ac37-ceff9e9cbf81",
+    "question_key": "mas_single_agent_challenge_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which challenge occurs when an LLM's performance degrades as its context keeps growing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Contextual Limitations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tool Overload",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization Deficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Contextual Limitations describes how LLMs struggle with performance when the context grows too large for a single agent to handle effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0ba360c-b458-482c-aa81-4dea02572c43",
+    "question_key": "mas_single_agent_challenge_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The challenge where a single agent cannot become an expert at diverse tasks is called \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "REMEMBER",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Specialization Deficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tool Overload",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Contextual Limitations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Collaboration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Specialization Deficiency is the term used for a single agent's inability to master diverse tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15da3d19-14fc-45b2-ba66-f61f071bb6e3",
+    "question_key": "mas_single_agent_challenge_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Managing too many tools makes it harder for a single agent to make clear decisions",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "REMEMBER",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because Tool Overload arises when managing too many tools makes clear decision-making harder for the agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a671a7b-abbf-4893-89c6-9b3cb60754a4",
+    "question_key": "mas_single_agent_challenge_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Specialization Deficiency means a single agent easily masters every diverse task it is given",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false because Specialization Deficiency means a single agent cannot master diverse tasks, not that it easily masters them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9ce15f9-3059-41ba-b451-98a50b926b92",
+    "question_key": "mas_single_agent_challenge_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Tool Overload happens because managing too many tools makes decisions harder. Statement II: Contextual Limitations happen because LLMs struggle with performance as context grows. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct since Tool Overload and Contextual Limitations are each described exactly this way as challenges of single-agent systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b27c900e-b003-4ae8-a6e6-3760d6f979e3",
+    "question_key": "mas_single_agent_challenge_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are challenges faced by single-agent systems as tasks grow complex?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tool Overload",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Contextual Limitations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization Deficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tool Overload, Contextual Limitations, and Specialization Deficiency are the three challenges a single agent faces, while Scalability is a characteristic of multi-agent systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9c8d465-6832-47a3-b1d9-e8cf41b4c7ef",
+    "question_key": "mas_single_agent_challenge_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statements correctly describe challenges of single-agent systems?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing too many tools makes decisions harder for the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs struggle with performance as context grows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A single agent cannot master diverse tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements correctly describe Tool Overload, Contextual Limitations, and Specialization Deficiency, making All of the given options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c1a8e984-55b3-46b5-8310-45c3c8002b65",
+    "question_key": "mas_single_agent_challenge_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these is a challenge listed for single-agent systems as tools increase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "ANALYZE",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The agent must delegate tasks to other collaborating agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent produces multiple separate outputs instead of one",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent gains new specialized roles automatically over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of these are listed challenges; the actual challenges are Tool Overload, Contextual Limitations, and Specialization Deficiency, so None of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "28f3b9b0-3840-4260-8d0b-18326d6331e9",
+    "question_key": "mas_single_agent_challenge_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the single-agent challenge in List I with its description in List II. List I: A. Tool Overload, B. Contextual Limitations, C. Specialization Deficiency. List II: 1. Performance struggles as context grows, 2. Cannot master diverse tasks, 3. Harder to make clear decisions with many tools",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Beyond Single Agents",
+        "UNDERSTAND",
+        "challenges_of_single_agent_systems",
+        "mas_single_agent_challenge_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tool Overload matches harder decisions with many tools, Contextual Limitations matches struggling performance as context grows, and Specialization Deficiency matches inability to master diverse tasks, so A-3, B-1, C-2 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0103fb22-cd75-4a40-8aa0-9797e07c8b53",
+    "question_key": "mas_definition_02_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement best defines a Multi-Agent System?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A team of specialized AI agents that collaborate to solve complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A single AI agent that uses multiple tools to complete every task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A group of agents that operate in isolation without any communication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A human supervisor who manually coordinates several software programs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because a Multi-Agent System is a team of AI agents with specialized roles that work together to solve complex tasks efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "81b3a6a6-4c8a-4997-80ff-a7e7913a3b3d",
+    "question_key": "mas_definition_02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A Multi-Agent System is a team of AI agents with specialized roles working together to solve \\_\\_\\_\\_\\_\\_\\_ efficiently.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "REMEMBER",
+        "defining_multi_agent_systems",
+        "mas_definition_02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "single tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill is \"complex tasks\" because a Multi-Agent System is defined as a team of specialized agents working together to solve complex tasks efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "70ba26a2-b8a3-458b-8645-312402c34938",
+    "question_key": "mas_definition_02_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a Multi-Agent System, agents communicate and share information to produce a single output.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "REMEMBER",
+        "defining_multi_agent_systems",
+        "mas_definition_02_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true because agents in a Multi-Agent System communicate, collaborate, share information, and delegate tasks to jointly produce a single output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7869325e-b7f3-4857-adb2-5737c0320395",
+    "question_key": "mas_definition_02_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a Multi-Agent System, each agent works alone and produces its own separate final output.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "REMEMBER",
+        "defining_multi_agent_systems",
+        "mas_definition_02_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false because agents in a Multi-Agent System collaborate and share information to finally produce a single combined output, not separate outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b157aa47-6d7c-48bd-aea2-8e148ad084ec",
+    "question_key": "mas_definition_02_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Agents in a Multi-Agent System have a specific role and expertise. Statement II: Agents in a Multi-Agent System cannot communicate with each other.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because each agent has a specific role and expertise, while Statement II is false since agents can communicate with each other.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "43e221e3-245c-4c26-a625-6ccb379445ce",
+    "question_key": "mas_definition_02_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about a Multi-Agent System?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents have specialized roles and expertise",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents communicate and share information with each other",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents collaborate to solve complex problems together",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A single agent handles every subtask entirely alone",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct because a Multi-Agent System involves agents with specialized roles that communicate, share information, and collaborate to solve complex problems; option 4 describes a single-agent approach instead.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "14cddc74-2a70-42e1-946c-322834204691",
+    "question_key": "mas_definition_02_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a Multi-Agent System?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents have specific roles and expertise within the system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents communicate and collaborate to solve problems together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents share information and delegate tasks among themselves",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because a Multi-Agent System is defined by agents having specific roles, communicating and collaborating, and sharing information while delegating tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "249825d9-b327-4b52-9a73-868f327dcf26",
+    "question_key": "mas_definition_02_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a Multi-Agent System?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A single agent that manages every subtask entirely by itself",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents that are unable to share information with each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents that each produce a separate, unrelated final output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because a Multi-Agent System involves a team of specialized agents that communicate, share information, and collaborate to produce one single output, unlike the descriptions given.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80866c5f-8268-46ee-9682-3e16b83aa5e1",
+    "question_key": "mas_definition_02_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the key characteristic of a Multi-Agent System in List I with its description in List II. List I: A. Collaboration, B. Autonomy, C. Specialization, D. Scalability. List II: 1. Agents interact and share information to tackle complex challenges, 2. Each agent operates independently, making its own decisions, 3. Agents are designed for specific tasks, enhancing efficiency, 4. New agents can be added easily as needs grow",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Introduction to Multi-Agent Systems",
+        "UNDERSTAND",
+        "defining_multi_agent_systems",
+        "mas_definition_02_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Collaboration means agents interact and share information, Autonomy means each agent decides independently, Specialization means agents focus on specific tasks, and Scalability means new agents can be added easily.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b42eca98-0570-4974-bc7e-a3d1b2d27ef5",
+    "question_key": "mas_characteristics_03_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A new Risk Management Agent is added to a trading system as needs grow, without redesigning existing agents. Which key characteristic does this illustrate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "APPLY",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration, since agents interact and share information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomy, since each agent decides independently of others",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization, since the agent handles one specific task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability, since new agents can be added as needs grow",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Scalability means new agents can be added easily as needs grow, which matches adding a Risk Management Agent without redesigning existing agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6550987f-1f7a-44ef-99df-806572d1878b",
+    "question_key": "mas_characteristics_03_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Multi-Agent Systems show \\_\\_\\_\\_\\_\\_\\_, where agents are designed for specific tasks to boost efficiency.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Specialization refers to agents being designed for specific tasks, which enhances overall efficiency.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fdea888e-f6ba-4531-88b3-e955223cc323",
+    "question_key": "mas_characteristics_03_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Autonomy means each agent operates independently and makes its own decisions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "REMEMBER",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true, as autonomy refers to each agent operating independently and making its own decisions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c31a7adf-92fe-4cb4-963f-5da3f78774aa",
+    "question_key": "mas_characteristics_03_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Collaboration means each agent works in isolation without sharing information with other agents.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false, as collaboration means agents interact and share information to tackle complex challenges together.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aab36d6e-66f4-4831-8c6f-99fda5631f5f",
+    "question_key": "mas_characteristics_03_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Collaboration refers to agents interacting and sharing information to tackle complex challenges. Statement II: Scalability refers to agents being designed for specific tasks to enhance efficiency.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct, since collaboration involves agents interacting and sharing information; the description in Statement II actually matches specialization, not scalability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2a7fc297-a4dd-4149-a106-12679a55f95c",
+    "question_key": "mas_characteristics_03_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key characteristics of Multi-Agent Systems?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration, since agents interact and share information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Centralization, since one agent controls all other agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization, since agents are designed for specific tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomy, since each agent makes independent decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Collaboration, Specialization, and Autonomy are all key characteristics of Multi-Agent Systems; Centralization is not, since agents operate independently rather than under one controlling agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1ed93350-b8fa-4a57-a7a5-abcf45ef46ac",
+    "question_key": "mas_characteristics_03_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement about key characteristics of Multi-Agent Systems is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration lets agents interact and share information to solve problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomy lets each agent operate independently and make its own decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability lets new agents be added easily as system needs grow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct, since Collaboration, Autonomy, and Scalability are each genuine key characteristics of Multi-Agent Systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c78109f8-579b-4bba-9a10-df6f3d549673",
+    "question_key": "mas_characteristics_03_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement about key characteristics of Multi-Agent Systems is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaboration means agents work in isolation without sharing information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization means every agent can perform all tasks equally well",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability means the number of agents must stay fixed permanently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct, since Collaboration means sharing information, Specialization means designed for specific tasks, and Scalability means new agents can be added easily.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "75390881-5f3f-4b23-894e-f6e6541877cc",
+    "question_key": "mas_characteristics_03_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the key characteristics in List I with their descriptions in List II. List I: A. Collaboration, B. Autonomy, C. Specialization, D. Scalability. List II: 1. Agents operate independently and make their own decisions, 2. Agents interact and share information to solve challenges, 3. New agents can be added easily as needs grow, 4. Agents are designed for specific tasks to enhance efficiency",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Key Characteristics of Multi-Agent Systems",
+        "UNDERSTAND",
+        "key_characteristics_of_multi_agent_systems",
+        "mas_characteristics_03_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Collaboration matches sharing information, Autonomy matches independent decisions, Specialization matches specific tasks, and Scalability matches adding new agents easily, giving A-2, B-1, C-4, D-3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "073a1097-acf7-4b0c-b4b6-570a1fc6c2cb",
+    "question_key": "mas_real_world_04_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a multi-agent trading system, which agent analyzes market data and decides trading actions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "UNDERSTAND",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Monitoring Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Strategy Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Execution Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Risk Management Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Strategy Agent analyzes market data and decides trading actions, while the Monitoring, Execution, and Risk Management Agents handle data collection, trade placement, and safe trading respectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc7942be-e63a-4831-9f0a-aab22a531e3f",
+    "question_key": "mas_real_world_04_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a multi-agent trading system, the \\_\\_\\_\\_\\_\\_\\_ Agent collects real-time and historical market data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "REMEMBER",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Monitoring",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Strategy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Risk Management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Monitoring Agent collects real-time and historical market data, while Strategy, Execution, and Risk Management Agents handle decisions, trades, and safety.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3cce7929-abdc-479a-9767-b0a34f2e7faa",
+    "question_key": "mas_real_world_04_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Trading systems use multiple agents to monitor markets, analyze trends, execute trades, and manage risk.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "REMEMBER",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Trading systems use multiple specialized agents to monitor markets, analyze trends, execute trades, and manage risk, enabling faster and smarter trading.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32bac791-da86-4482-a505-f1cbd509a1fc",
+    "question_key": "mas_real_world_04_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a multi-agent trading system, the Execution Agent is responsible for collecting real-time market data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "UNDERSTAND",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because the Monitoring Agent collects real-time market data, while the Execution Agent places trades efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d8fed94-d204-4c24-b2f8-bf7905bdbe22",
+    "question_key": "mas_real_world_04_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Strategy Agent analyzes market trends and decides trading actions. Statement II: The Risk Management Agent places trades efficiently. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "ANALYZE",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because the Strategy Agent analyzes trends and decides trading actions, whereas placing trades efficiently is the Execution Agent's role, not the Risk Management Agent's.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "95899eb7-680f-4253-a198-d9f9fb293301",
+    "question_key": "mas_real_world_04_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe an agent's role in a multi-agent trading system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "ANALYZE",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Monitoring Agent collects real-time and historical market data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Strategy Agent analyzes trends and decides trading actions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Execution Agent monitors the system for safety and speed limits",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Risk Management Agent ensures safe and controlled trading",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Monitoring, Strategy, and Risk Management Agents correctly collect data, decide actions, and ensure safe trading; monitoring for safety and speed limits describes a vehicle system's Safety Agent, not the trading Execution Agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dda94fde-c7d3-431d-a648-bfa2bee1f70b",
+    "question_key": "mas_real_world_04_all",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about multi-agent trading systems is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "UNDERSTAND",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Monitoring Agent collects real-time and historical market data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Strategy Agent analyzes trends and decides trading actions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Risk Management Agent ensures safe and controlled trading",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct since the Monitoring, Strategy, and Risk Management Agents perform exactly these roles in a trading system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "693fdb5b-845a-4c14-8ef8-1523df4151c9",
+    "question_key": "mas_real_world_04_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about multi-agent trading systems is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "ANALYZE",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Monitoring Agent places trades efficiently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Strategy Agent collects real-time market data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Execution Agent ensures safe and controlled trading",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of these statements are correct because placing trades is the Execution Agent's role, collecting data is the Monitoring Agent's role, and ensuring safe trading is the Risk Management Agent's role.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "51d9a3ac-1b37-4163-b56c-965564f953b3",
+    "question_key": "mas_real_world_04_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the trading system agents in List I with their functions in List II. List I: A. Monitoring Agent, B. Strategy Agent, C. Execution Agent, D. Risk Management Agent. List II: 1. Places trades efficiently, 2. Ensures safe and controlled trading, 3. Collects real-time and historical market data, 4. Analyzes trends and decides trading actions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Multi-Agent Systems",
+        "Real World Applications - Trading Systems",
+        "UNDERSTAND",
+        "real_world_multi_agent_applications",
+        "mas_real_world_04_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-4, C-1, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct mapping is A-3, B-4, C-1, D-2 because the Monitoring Agent collects market data, the Strategy Agent decides trading actions, the Execution Agent places trades, and the Risk Management Agent ensures safe trading.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

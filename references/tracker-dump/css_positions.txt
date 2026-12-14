@@ -1,0 +1,81 @@
+CSS Positionings || Status
+-----
+In the previous unit , we have learned about CSS Grid properties. In this unit, Let's learn  a new concept called CSS Positioning
+
+change the introduction be;pw text with the above one || done
+-----
+With relative position value, if we specify both top and bottom, top wins 
+With relative position value, if we specify both left and right, left wins 
+
+
+not added the above points also code playground (in position:relative) || done
+-----
+### 5.1 Changing Element's position using **fixed**
+change this to
+### 5.1 Changing Element's position using fixed || done
+-----
+check the web code playgropund in fixed as it is not appering properly 
+add space after the ```html || done
+-----
+5.1 code playground is not working fine check that || done
+-----
+add playgrounds for fixed position various values mentioned in the ppt || done
+-----
+### 5.2 Sizing Elements using **fixed**
+replace with 
+### 5.2 Sizing Elements using fixed || done
+-----
+5.1 Changing Element's position using fixed
+add playgrounds for all the values mentuoned in the ppts || done
+-----
+add position property value images || done
+-----
+Let's fix this by **positioning** the **modal-container** class with value **fixed**.
+correct it with the above text || done
+-----
+check the functionality of code in 6.2 || done
+-----
+in code playground  for payment card "x" is not appering check that
+-----
+CSS Positionings-part2
+-----
+In the previous session, we have learned about the three different values of the CSS property position.
+
+Now, Let's another important value of this property.
+
+
+be specific like what we have learnt and what we are goping to learn
+ensure inplace of session use unit || done
+-----
+add code playground for 15th slide 
+showing the difference after adding the property called position:absolute
+(add after syntax in 2.absolute) || done
+-----
+If we specify top and **left as 0px** to the box3 then it will be positioned on the **top left corner** of the box2 (positioned ancestor).
+change this to 
+If we specify **top** and **left as 0px** to the box3 then it will be positioned on the **top left corner** of the box2 (positioned ancestor). || done
+-----
+4. Changing Positioned Ancestor
+
+here in the  example add the css properties of .box1, .box2,.box3  instead of only .box1
+it will be easy to identify what are positioned || done
+-----
+5. No Positioned Ancestor
+
+add example for this || done
+-----
+If we use `fixed` **position** value the element stays in the **asme position** even if we **scroll** which is not the expected behaviour.
+change to 
+If we use `fixed` **position** value the element stays in the **same position** even if we **scroll** which is not the expected behaviour. || done
+-----
+Let's learn the diiferent values of z-index property.
+
+change to 
+
+Let's learn the different values of z-index property.(in z-index) || done
+-----
+change the height and width to 200 px also check the code playground output with the ppt and update accordingly || done
+-----
+In this Seesion, We have learned about the CSS Positioning Property value absolute and z-index.
+
+inplace of session use keyword unit || done

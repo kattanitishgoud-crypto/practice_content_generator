@@ -1,0 +1,836 @@
+[
+  {
+    "question_key": "lcm_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`init_chat_model` is a function provided by LangChain that initializes a chat model from a chat model provider of your choice, such as Gemini or Groq.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the following import statement make available in a LangChain notebook?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "aa5ab90d-ee3b-4c3e-8efc-6fdd80ed54f2",
+        "wrong_answers": [
+          "A utility that installs provider packages at runtime",
+          "A class that represents a single chat message",
+          "A decorator that secures the API key before model calls"
+        ],
+        "output": [
+          "A function that initializes a chat model from a provider of your choice"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The material lists `api_key` as a required parameter of `init_chat_model` — the key used to authenticate with the model's provider. The call passes only the provider-prefixed model string, so the `api_key` argument is the one missing. The provider-prefixed string, the import location, and the positional model argument all match the syntax taught in the material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The code below initializes a Gemini chat model, but it omits one of the parameters the material lists as required for `init_chat_model`. Which parameter is missing?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing the Chat Model",
+      "APPLY",
+      "initializing_chat_model",
+      "lcm_005"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f73cf2ea-58c4-42de-807b-2804d1550e05",
+        "wrong_answers": [
+          "`init_chat_model` does not accept a provider-prefixed model string",
+          "The `langchain.chat_models` module must be imported after the model is initialized",
+          "Gemini requires the model name to be passed as a keyword argument, not a positional one"
+        ],
+        "output": [
+          "The `api_key` parameter is missing, so authentication with the provider cannot occur"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "model = init_chat_model(\"google_genai:gemini-2.5-flash\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`init_chat_model` takes the model string in `llm_provider_name:model-name` form. Splitting `\"google_genai:gemini-2.5-flash\"` on `:` puts the provider `google_genai` first and the model `gemini-2.5-flash` second, so printing `provider` outputs `google_genai`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing Chat Models",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "87e69fea-22d5-443b-9bd9-61919c08e0ce",
+        "wrong_answers": [
+          "gemini-2.5-flash",
+          "google_genai:gemini-2.5-flash",
+          "langchain.chat_models"
+        ],
+        "output": [
+          "google_genai"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "model_string = \"google_genai:gemini-2.5-flash\"\nprovider, model_name = model_string.split(\":\")\nprint(provider)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`init_chat_model` is indeed a function imported from `langchain.chat_models`. It initializes a chat model from a provider of your choice by accepting a provider-prefixed model string and an API key, exactly as shown in the snippet.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code imports `init_chat_model` from `langchain.chat_models`, making a function available that can initialize a chat model from a provider of your choice. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "2f7f676c-5634-4feb-9260-9f3c1e8a985f",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"my_api_key\",\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain provides `init_chat_model` (not `ChatModel`) as the function to initialize a chat model from a provider of your choice. Importing `ChatModel` will raise an `ImportError` because that name does not exist in `langchain.chat_models`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to importing the chat model initializer. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "41f56498-1b5b-4260-acd2-ff55a7f8f783",
+        "wrong_answers": [
+          "The model string `\"google_genai:gemini-2.5-flash\"` uses an incorrect separator; it should use a `/` instead of `:`",
+          "The import should come from `langchain.messages` instead of `langchain.chat_models`",
+          "The `api_key` parameter is not supported and should be removed from the call"
+        ],
+        "output": [
+          "`ChatModel` is not the correct name to import; the function provided by LangChain to initialize a chat model is `init_chat_model`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import ChatModel\nmodel = ChatModel(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"my_api_key\",\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The correct function name provided by LangChain is `init_chat_model`, not `create_chat_model`. The minimal fix is to replace `create_chat_model` with `init_chat_model` in both the import statement and the function call, leaving everything else unchanged.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code fails because of an incorrect import name for the chat model initializer. Which is the minimal fix that corrects the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "a2e1795a-8661-40c3-a18b-dd165d86792f",
+        "wrong_answers": [
+          "Replace `langchain.chat_models` with `langchain.messages` and keep `create_chat_model`",
+          "Replace `create_chat_model` with `ChatModel` in both the import and the call",
+          "Add `from langchain.messages import HumanMessage` alongside the existing import"
+        ],
+        "output": [
+          "Replace `create_chat_model` with `init_chat_model` in both the import and the call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import create_chat_model\nmodel = create_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"my_api_key\",\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The snippet imports `init_chat_model` from `langchain.chat_models` and calls it with the provider-prefixed model identifier `\"groq:llama-3.3-70b-versatile\"` and an API key. This initializes a chat model instance backed by the Groq-hosted LLaMA model, making it ready to accept requests via `invoke()`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "74182e28-0bec-45cb-aacb-c578e625c2aa",
+        "wrong_answers": [
+          "It installs the `langchain-groq` package and registers the Groq provider for future use",
+          "It creates a list of messages to be sent to the Groq provider in a later step",
+          "It authenticates with the Groq API and downloads the model weights locally"
+        ],
+        "output": [
+          "It imports `init_chat_model` from LangChain and uses it to initialize a Groq-hosted LLaMA chat model that is ready to receive requests"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=\"my_api_key\",\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_003_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The string follows the `llm_provider_name:model-name` syntax required by `init_chat_model`. The part before the colon (`google_genai`) identifies the LLM provider, and the part after (`gemini-2.5-flash`) identifies the specific model within that provider, together telling `init_chat_model` exactly which chat model to initialize.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the role of the string `\"google_genai:gemini-2.5-flash\"` passed as the first argument to `init_chat_model`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Importing Chat Model",
+      "UNDERSTAND",
+      "importing_init_chat_model",
+      "lcm_003_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8db1a3df-647e-4dbb-aba5-ca291dc985a6",
+        "wrong_answers": [
+          "It specifies the file path where the model weights are stored locally",
+          "It sets the version of the LangChain library to use for this session",
+          "It defines the name of the Colab secret that holds the API key for authentication"
+        ],
+        "output": [
+          "It identifies both the LLM provider (`google_genai`) and the specific model (`gemini-2.5-flash`) so that `init_chat_model` knows which provider and model to initialize"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"my_api_key\",\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`messages[0]` refers to `system_msg`, which is an instance of `SystemMessage`. `type(messages[0]).__name__` returns the class name `\"SystemMessage\"`, confirming that the first element in the messages list is the system prompt.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing Chat Models",
+      "UNDERSTAND",
+      "initializing_chat_model",
+      "lcm_005_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "be129a53-c4df-4a41-8662-3d79a870394b",
+        "wrong_answers": [
+          "HumanMessage",
+          "AIMessage",
+          "list"
+        ],
+        "output": [
+          "SystemMessage"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(type(messages[0]).__name__)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code follows exactly the pattern shown in the reading material for initializing a Gemini model. It retrieves the API key from Colab Secrets using `userdata.get('GEMINI_API_KEY')`, then calls `init_chat_model` with the provider-prefixed string `\"google_genai:gemini-2.5-flash\"` and the `api_key` parameter, which is the correct syntax for creating a Gemini chat model instance.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code will successfully initialize a Gemini chat model and store it in the variable `model`. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing Chat Models",
+      "UNDERSTAND",
+      "initializing_chat_model",
+      "lcm_005_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "472edcf8-4074-4b0d-8461-5b072f9afde6",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_cerr",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`init_chat_model` requires a provider-prefixed model string in the format `\"provider:model-name\"`. The correct string for this model is `\"google_genai:gemini-2.5-flash\"`. Passing only `\"gemini-2.5-flash\"` without the `google_genai:` prefix does not follow the required format shown in the reading material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to initializing a chat model. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing Chat Models",
+      "ANALYZE",
+      "initializing_chat_model",
+      "lcm_005_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f854fae6-c0c3-4dc2-89c4-4c0c324423d3",
+        "wrong_answers": [
+          "`userdata.get` is not the correct way to retrieve the API key",
+          "`model.invoke` must receive a list of messages, not a plain string",
+          "`print(response)` should be `print(response.content)` here"
+        ],
+        "output": [
+          "The model string omits the provider prefix `google_genai:`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_cfix",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The only missing element is the `api_key` parameter. Adding `api_key=api_key` to the `init_chat_model` call provides the credential needed to authenticate with Google Generative AI, which is the minimal change required to fix the initialization.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code fails to initialize the chat model correctly. What is the minimal fix that resolves the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing the Chat Model",
+      "APPLY",
+      "initializing_chat_model",
+      "lcm_005_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "cb63a8ef-f2d6-46d3-9b7d-064701ac9310",
+        "wrong_answers": [
+          "Replace \"google_genai:gemini-2.5-flash\" with just \"gemini-2.5-flash\" inside `init_chat_model`",
+          "Move the `from langchain.chat_models import init_chat_model` import above the `userdata` import",
+          "Replace `model.invoke(\"What are AI Agents?\")` with `model.invoke([\"What are AI Agents?\"])`"
+        ],
+        "output": [
+          "Add `api_key=api_key` as a parameter inside the `init_chat_model` call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_cfun",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code retrieves the Gemini API key from Colab Secrets, initializes the gemini-2.5-flash model via `init_chat_model`, constructs a list containing a `SystemMessage` and a `HumanMessage`, invokes the model with that list, and prints the text content of the response — exactly the pattern described in the reading material for making a structured request to a Gemini model.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing Chat Models",
+      "UNDERSTAND",
+      "initializing_chat_model",
+      "lcm_005_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "39b8cbe2-1577-489e-93d3-b8edb72e3f88",
+        "wrong_answers": [
+          "Installs the langchain-google-genai package and verifies the API key",
+          "Defines reusable message templates and saves them to a file for later use",
+          "Initializes two separate models for system and human roles and merges their outputs"
+        ],
+        "output": [
+          "Retrieves the API key, initializes gemini-2.5-flash, sends structured messages, and prints the response"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_005_clogic",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "A SystemMessage defines the model's behavior or role, and a HumanMessage represents the user's input. Placing both in a list and passing the list to `model.invoke` provides the model with structured, role-labeled context — the system prompt sets the assistant's persona while the human message carries the actual query.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the purpose of building the `messages` list before calling `model.invoke`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Initializing the Chat Model",
+      "APPLY",
+      "initializing_chat_model",
+      "lcm_005_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8caca014-b4ae-42a5-a2a3-c417423c17ac",
+        "wrong_answers": [
+          "It batches multiple independent API calls into a single network request to reduce latency",
+          "It converts the messages into a plain string before they are passed to `invoke`",
+          "It stores the conversation history to disk so the model can resume the session later"
+        ],
+        "output": [
+          "It combines a system-level instruction and a user query into a structured input that the model can interpret by role"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`messages` is created using square brackets `[system_msg, human_msg]`, making it a Python `list`. `type(messages).__name__` returns `\"list\"`, confirming that the messages container passed to `model.invoke()` is a list of message objects.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print to the console?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Making Requests to Models",
+      "UNDERSTAND",
+      "identify_invoke_input_forms",
+      "lcm_006_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ed5f174f-42cc-49eb-95f7-cd6f8088af79",
+        "wrong_answers": [
+          "tuple",
+          "SystemMessage",
+          "HumanMessage"
+        ],
+        "output": [
+          "list"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(type(messages).__name__)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_cotf",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke()` accepts either a plain string or a list of message objects. Here, `messages` is a list containing a `SystemMessage` and a `HumanMessage`, which is a valid input form. The code correctly passes this list to `model.invoke()`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code passes a list of message objects to `model.invoke()`, which is a valid input form accepted by LangChain's `invoke()` method. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models",
+      "Making Requests with invoke()",
+      "UNDERSTAND",
+      "identify_invoke_input_forms",
+      "lcm_006_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8cd32ef9-7b41-4cbf-a0c0-e67a2476562c",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_cerr",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke()` accepts either a plain string or a single list of message objects. Passing `system_msg` and `human_msg` as two separate positional arguments is not a valid input form. The correct approach is `model.invoke([system_msg, human_msg])`, wrapping both messages in a list.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to how input is passed to `model.invoke()`. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models and Messages",
+      "Making Requests to Models",
+      "ANALYZE",
+      "identify_invoke_input_forms",
+      "lcm_006_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f7d4fbb1-a477-41a4-91c9-28cdfaf39349",
+        "wrong_answers": [
+          "`SystemMessage` must always be passed in a separate `model.invoke()` call",
+          "`model.invoke()` only accepts a plain string, not message objects",
+          "The `api_key` must be passed inside `model.invoke()` instead of at initialization"
+        ],
+        "output": [
+          "Two message objects are passed as separate arguments instead of a single list"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(system_msg, human_msg)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_cfix",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke()` accepts a list of message objects as one of its two valid input forms. The fix is to wrap both `system_msg` and `human_msg` inside a list, giving `model.invoke([system_msg, human_msg])`. This is the minimal change that corrects the error without altering any other part of the code.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in how input is passed to `model.invoke()`. Which change is the minimal fix to make the code correct?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models",
+      "Making Requests with invoke()",
+      "UNDERSTAND",
+      "identify_invoke_input_forms",
+      "lcm_006_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c932d40d-457b-4fc5-aab5-5ef8f88f25c5",
+        "wrong_answers": [
+          "Replace `model.invoke(system_msg, human_msg)` with `model.invoke(human_msg)`",
+          "Replace `model.invoke(system_msg, human_msg)` with `model.invoke(\"You are a helpful assistant. What are AI Agents?\")`",
+          "Replace `model.invoke(system_msg, human_msg)` with `model.invoke(system_msg)`"
+        ],
+        "output": [
+          "Replace `model.invoke(system_msg, human_msg)` with `model.invoke([system_msg, human_msg])`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(system_msg, human_msg)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_cfun",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code retrieves the API key, constructs a `SystemMessage` and a `HumanMessage`, places them in a list, initializes the Gemini model via `init_chat_model()`, invokes the model with the list of messages using `model.invoke()`, and prints the response content — demonstrating the list-of-messages input form of `invoke()`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models",
+      "Making Requests with invoke()",
+      "UNDERSTAND",
+      "identify_invoke_input_forms",
+      "lcm_006_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "40f0cdf7-8b46-4d5c-9993-a3bb5c75488c",
+        "wrong_answers": [
+          "It installs the required LangChain package, configures the API key, and stores the model's response in a variable without printing it",
+          "It creates system and human message objects and stores them in a list, but does not send any request to the model",
+          "It initializes the Gemini chat model and sends only the system message to it using `invoke()`, ignoring the human message"
+        ],
+        "output": [
+          "It initializes the Gemini chat model, sends a structured list of system and human messages to it using `invoke()`, and prints the model's response content"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lcm_006_clogic",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke()` accepts a list of message objects as one of its two valid input forms. By placing `system_msg` and `human_msg` into the `messages` list, the code bundles both messages into a single list that can be passed as one argument to `model.invoke()`, providing the model with both the system context and the user query together.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the purpose of constructing the `messages` list before calling `model.invoke()`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Models",
+      "Making Requests with invoke()",
+      "UNDERSTAND",
+      "identify_invoke_input_forms",
+      "lcm_006_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "a32c88e9-5666-41cb-807e-0052605454c7",
+        "wrong_answers": [
+          "It converts the message objects into plain strings so that `model.invoke()` can process them as text",
+          "It defines the order in which the model will respond to each message individually in separate invocations",
+          "It stores the messages temporarily so they can be printed before being sent to the model"
+        ],
+        "output": [
+          "It packages multiple message objects into a single list so they can be passed together as one valid input to `model.invoke()`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  }
+]

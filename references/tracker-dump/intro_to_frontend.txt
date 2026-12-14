@@ -1,0 +1,64 @@
+Issue || description || status
+-----
+Split can be
+-----
+Till markup
+-----
+Parsing & Rendering, CSS, JS
+-----
+Remaining
+-----
+Check the question text and explanations 
+
+remove - according to the transcript
+-----
+Any specific reason for adding questions for recap
+
+it would be repeated for the students right?
+
+If needed if we can give previous session questions
+-----
+What will be the output of the following HTML code?
+
+did we explain about structure and output clearly in session
+
+mahy be students may not able to answer this
+-----
+style tag?
+
+css strcuture also not introduced right?
+-----
+Did we verify all the concepts covered
+-----
+Make sure all concepts covered
+-----
+Which of the following best describes a software application?
+
+same as default question || done
+-----
+QUESTION_TEXT: True or False: In software development, an application is a program created for a specific function or set of related functions.
+
+Existing mcq guidelines - True or false need not be there || done
+-----
+APPDEV01_v5
+
+same as defualt question
+
+sugg:
+
+____ is a software designed... || done
+-----
+APPDEV02_v4
+
+can student answer this - if needed remove || done
+-----
+APPDEV03_v4
+
+learning outcome would be different right
+
+if want to cover, it must be default question
+-----
+- Add HTML stands for in frontend chunk 2 to chunk 1
+-----
+- Add what is responsive web design question in chunk 3
+   - refer video session/ session transcript on using same terminology for what is responsive design

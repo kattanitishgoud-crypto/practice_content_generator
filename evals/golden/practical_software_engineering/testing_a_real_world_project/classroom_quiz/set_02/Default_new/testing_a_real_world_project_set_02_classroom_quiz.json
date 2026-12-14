@@ -1,0 +1,2013 @@
+[
+  {
+    "question_id": "dac1488f-3948-4813-bdec-ac2ce314ed02",
+    "question_key": "manual_testing_definition",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What best describes manual testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A process where scripts automatically check the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A process where a human tester interacts with the application to find and report bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A process where AI generates and executes test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A process where only the backend code is tested",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Manual testing involves a human tester using the application, checking expected vs actual results, and reporting issues.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2afd5b48-7b7a-460e-827e-b1f73e2c09c2",
+    "question_key": "automation_testing_definition",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary characteristic of automation testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires human testers to manually execute test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses scripts to automatically execute test cases and compare results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It relies on AI to create and run test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It only tests user interface components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Automation testing uses scripts to automatically run tests, compare expected vs actual results, and generate reports.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "02b3baef-11d0-4a3c-8a6c-7c641ff462bb",
+    "question_key": "playwright_browser_automation",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of using Playwright in automation testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Automation Testing",
+        "Playwright",
+        "UNDERSTAND",
+        "using_playwright_for_browser_automation",
+        "playwright_browser_automation"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To manually test web applications across multiple browsers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To automate browser interactions for testing web applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To generate AI-based test cases for backend systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To replace all manual testing processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Playwright is an open-source framework used to automate browser interactions for testing web applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e7b49d06-04e8-40e3-91b0-039184f1414a",
+    "question_key": "ai_assisted_testing_benefits",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does AI-assisted testing enhance the software testing process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By replacing human testers entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By boosting efficiency, accuracy, and test coverage while reducing costs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By automating only the frontend testing process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By generating test cases without requiring human review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI-assisted testing improves efficiency, accuracy, and coverage, reduces costs, and detects bugs early, but still requires human judgment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9be25d9-5a7c-4669-86a5-40f52b7eb232",
+    "question_key": "testsprite_in_cursor_features",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key feature of TestSprite MCP when used inside Cursor?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "TestSprite in Cursor",
+        "UNDERSTAND",
+        "exploring_testsprite_in_cursor",
+        "testsprite_in_cursor_features"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It only supports manual testing workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reads intent, runs tests, and identifies fixes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It generates scripts for browser automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It exclusively tests backend systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "TestSprite MCP reads the intent, executes tests, and highlights fixes, making it a powerful AI testing tool within Cursor.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9a2cd0b-77e5-4565-a390-8413b5446c99",
+    "question_key": "testsprite_cursor_connection",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is required to connect TestSprite MCP to Cursor for testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "Connecting TestSprite",
+        "UNDERSTAND",
+        "connecting_testsprite_to_cursor",
+        "testsprite_cursor_connection"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Installing a browser plugin and restarting Cursor",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding an API key and installing the MCP in Cursor",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing custom scripts for integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using TestSprite only in standalone mode",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Connecting TestSprite MCP to Cursor requires creating an API key and installing the MCP in Cursor.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9a8bac53-ac60-4db3-a80a-c04e9887883e",
+    "question_key": "testing_importance_software",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is testing critical in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It ensures software is ready as soon as it is built",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies and resolves issues to ensure reliability and functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for further development iterations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It only applies to frontend components of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Testing is essential to identify, fix, and verify issues, ensuring the software is reliable and functional.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91626dad-3579-4b6e-8d65-531d1146b669",
+    "question_key": "manual_testing_definition_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement accurately defines manual testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Testing performed by a human who interacts with the application to identify bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Testing where scripts are used to automate the process of finding bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing where AI tools generate and execute test cases automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing that focuses only on backend functionalities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because manual testing involves a human tester using the application to identify and report bugs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a1cc2a64-6854-4bb6-a472-b69562306dee",
+    "question_key": "manual_testing_definition_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Manual testing in software development involves a human tester interacting with the application to \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "find and report bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "automate test scripts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "generate test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "test only backend code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because manual testing requires a human tester to find and report bugs by interacting with the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dbba3d3a-3211-46e2-b71a-4b6a744d800a",
+    "question_key": "manual_testing_definition_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Manual testing involves a human tester using the application to check expected vs actual results and report issues.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because manual testing involves a human tester using the application, checking results, and reporting issues.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6702ea06-7454-423e-a280-4ced3294e5e0",
+    "question_key": "manual_testing_definition_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Manual testing is a process where AI tools are used to generate and execute test cases automatically.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because manual testing involves human testers, not AI tools, to interact with the application and find bugs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2bc43a5-5157-4c28-8036-1503165eaaef",
+    "question_key": "manual_testing_definition_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Manual testing requires a human tester to interact with the application.\nStatement II: Manual testing uses AI to automate the process of finding bugs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because manual testing involves human interaction with the application, while Statement II incorrectly describes automation or AI-assisted testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49db6401-79e6-4b84-9ae5-e0056288ff54",
+    "question_key": "manual_testing_definition_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of manual testing? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A human tester interacts with the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Bugs are identified and reported manually",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI tools generate and execute test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scripts automate the testing process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because manual testing involves human interaction with the application and manual reporting of bugs, unlike automation or AI-assisted testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "821f2db5-ecbc-4558-8c84-9c69df01e3c0",
+    "question_key": "manual_testing_definition_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describe manual testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A human tester interacts with the application to find bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Bugs are manually identified and reported",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tester checks expected vs actual results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because manual testing involves human interaction, identifying and reporting bugs, and comparing expected vs actual results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76ec4c3a-8061-40f5-808e-1fcb36720886",
+    "question_key": "manual_testing_definition_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following does NOT describe manual testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A human tester interacts with the application to find bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Bugs are manually identified and reported",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI tools generate and execute test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options correctly describe manual testing because Options 1 and 2 are accurate, while Option 3 describes AI-assisted testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9ba61d2-4c6f-4b4a-b2b7-0c03a278af27",
+    "question_key": "manual_testing_definition_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following aspects of testing with their descriptions:\n**List I**\nA. Manual testing\nB. Automation testing\nC. AI-assisted testing\n**List II**\n1. Uses scripts to check the application automatically\n2. Involves a human tester interacting with the application\n3. AI generates and executes test cases",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Manual Testing",
+        "UNDERSTAND",
+        "defination_manual_testing",
+        "manual_testing_definition_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because manual testing involves human interaction (A-2), automation testing uses scripts (B-1), and AI-assisted testing involves AI-generated test cases (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7073e62a-37c0-4662-b281-7cd3f4060593",
+    "question_key": "automation_testing_definition_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the main benefit of automation testing compared to manual testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It eliminates the need for human testers entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It automates test execution and provides quick pass/fail results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures 100% bug detection in all cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses only on testing the user interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because automation testing uses scripts to execute tests and instantly compare results, improving efficiency.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d603ee9c-96d7-450a-a7ca-fb71d1817dc9",
+    "question_key": "automation_testing_definition_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Automation testing uses scripts to automatically execute test cases and compare \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "interfaces",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because automation testing compares expected vs actual results to determine test outcomes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0bb0485-9c38-4235-ab12-a96e382f2184",
+    "question_key": "automation_testing_definition_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Automation testing uses scripts to automatically execute test cases and compare expected vs actual results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because automation testing relies on scripts to execute tests and compare results automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1bf5b5d2-5f28-490f-a4ab-929d11befcbc",
+    "question_key": "automation_testing_definition_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Automation testing requires human testers to manually execute test cases.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because automation testing uses scripts to execute test cases, not manual human effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "53e31b6e-2cf0-4f43-a5af-6193fae81cc8",
+    "question_key": "automation_testing_definition_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Automation testing uses scripts to execute test cases automatically.\nStatement II: Automation testing requires manual comparison of results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because automation testing uses scripts for execution, while results are compared automatically, not manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3c5d4929-1d3f-4e90-ba96-148b274d9a8f",
+    "question_key": "automation_testing_definition_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of automation testing? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses scripts to execute test cases automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It compares expected vs actual results automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires manual effort to execute every test",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides instant pass/fail reports",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct because automation testing involves scripts for execution, automatic result comparison, and instant reporting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a23ed688-a257-492c-b7de-8c9781a085fd",
+    "question_key": "automation_testing_definition_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about automation testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Traditional Testing",
+        "Automation Testing",
+        "UNDERSTAND",
+        "defination_automation_testing",
+        "automation_testing_definition_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses scripts to execute tests automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It compares expected vs actual results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides instant pass/fail reports",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because automation testing involves scripts, result comparison, and instant reporting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db156609-c430-49d5-8b21-614ebc1d7081",
+    "question_key": "automation_testing_definition_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of automation testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Automation Testing",
+        "Definition and Characteristics",
+        "Understand",
+        "Identify key features of automation testing",
+        "automation_testing_definition_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses scripts to execute test cases automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It only works for mobile applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It relies entirely on manual comparison of results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because automation testing uses scripts to execute test cases, unlike manual testing or platform-specific testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "26d246a8-7e6e-4d05-a7e0-c240e644f540",
+    "question_key": "automation_testing_definition_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following automation testing features with their descriptions:",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Automation Testing",
+        "Features and Descriptions",
+        "Apply",
+        "Match automation testing features with their corresponding descriptions",
+        "automation_testing_definition_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Script execution → Automated test case execution, Result comparison → Expected vs actual outcome analysis, Reporting → Automatic pass/fail feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Script execution → Automatic pass/fail feedback, Result comparison → Automated test case execution, Reporting → Expected vs actual outcome analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Script execution → Expected vs actual outcome analysis, Result comparison → Automatic pass/fail feedback, Reporting → Automated test case execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Script execution → Automated test case execution, Result comparison → Automatic pass/fail feedback, Reporting → Expected vs actual outcome analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because scripts execute test cases automatically, results are compared to analyze outcomes, and reports provide pass/fail feedback.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c51b0001-ca61-4246-8d35-89c1c0fe5778",
+    "question_key": "ai_assisted_testing_benefits_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the key advantages of AI-assisted testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It boosts efficiency, accuracy, and test coverage while reducing costs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for human testers entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It automates only backend testing processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It guarantees 100% bug-free software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because AI-assisted testing improves efficiency, accuracy, and coverage, reduces costs, and detects bugs early, but still requires human judgment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aef5f5eb-e056-4ec3-945b-fadd035b428b",
+    "question_key": "ai_assisted_testing_benefits_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "AI-assisted testing enhances software testing by improving efficiency, accuracy, and \\_\\_\\_\\_\\_\\_\\_, while reducing costs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "test coverage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "manual testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "human errors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "user satisfaction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct answer is \"test coverage\" because AI-assisted testing improves efficiency, accuracy, and test coverage while reducing costs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "452295df-5f45-4147-8d40-cba38baf2033",
+    "question_key": "ai_assisted_testing_benefits_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI-assisted testing enhances test coverage and reduces testing costs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because AI-assisted testing improves test coverage and reduces costs, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19ef4804-3dfb-46ad-b094-d4c40155a74f",
+    "question_key": "ai_assisted_testing_benefits_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI-assisted testing eliminates the need for human review of test results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because AI-assisted testing still requires human judgment to review its output, as noted in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb744c71-d5c8-4cb5-ba74-46a50d0f42c9",
+    "question_key": "ai_assisted_testing_benefits_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI-assisted testing can detect bugs early and improve test accuracy.\nStatement II: AI-assisted testing can completely replace manual testing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because AI-assisted testing improves accuracy and detects bugs early, but it does not replace manual testing entirely.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "73db9b81-6dbc-4e30-9809-4af28a4fb8d3",
+    "question_key": "ai_assisted_testing_benefits_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are benefits of AI-assisted testing? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Boosts efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expands test coverage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reduces testing costs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Guarantees a bug-free application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct because AI-assisted testing improves efficiency, expands test coverage, and reduces costs, but it does not guarantee a bug-free application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a61d8ea1-72f8-4f10-82c0-daadccac02a7",
+    "question_key": "ai_assisted_testing_benefits_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does AI-assisted testing improve the software testing process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It boosts efficiency and accuracy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It expands test coverage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces testing costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because AI-assisted testing improves efficiency, accuracy, test coverage, and reduces costs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2a785b52-c061-49b0-a03b-265aa541adfe",
+    "question_key": "ai_assisted_testing_benefits_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a benefit of AI-assisted testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "Benefits",
+        "Analyze",
+        "Identify limitations of AI-assisted testing",
+        "ai_assisted_testing_benefits_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It guarantees zero defects in software",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for human oversight",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It automates only manual testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the above",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because AI-assisted testing does not guarantee zero defects; it enhances testing but still requires human review.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "350a39b7-8c71-45ec-adce-d303036d5551",
+    "question_key": "ai_assisted_testing_benefits_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the benefits of AI-assisted testing in List I with their corresponding descriptions in List II.\nList I:\nA. Efficiency\nB. Accuracy\nC. Test coverage\nD. Cost reduction\nList II:\n1. Expands the range of scenarios tested\n2. Minimizes errors in test results\n3. Saves time and resources\n4. Lowers expenses of testing",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI-Assisted Testing",
+        "AI Testing Benefits",
+        "UNDERSTAND",
+        "understanding_ai_assisted_testing",
+        "ai_assisted_testing_benefits_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-1, C-2, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-4, C-3, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because efficiency saves time, accuracy minimizes errors, test coverage expands scenarios, and cost reduction lowers expenses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4772effe-2f8b-49f4-a826-64c95dd9027e",
+    "question_key": "testing_importance_software_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of testing in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure the software is functional and reliable",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To finalize the software without further reviews",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To focus only on frontend components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To avoid the need for debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because testing ensures the software is functional and reliable by identifying and resolving issues.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "51300657-9dd2-4fa6-aa24-9ad9f5fbbd46",
+    "question_key": "testing_importance_software_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Testing is critical in software development because it ensures \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "reliability and functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "elimination of all bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "focus on frontend components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "immediate readiness after building",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because testing ensures reliability and functionality by identifying and resolving issues.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91800633-8f2e-4807-8dab-b67e2ecb158c",
+    "question_key": "testing_importance_software_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Testing is essential to ensure that software is reliable and functional.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True because testing ensures the software is reliable and functional by identifying and fixing issues.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8e97978d-1b34-4a62-b1e0-9cdcabcb8262",
+    "question_key": "testing_importance_software_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Testing eliminates the need for further development iterations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False because testing identifies issues to be fixed, but it does not eliminate the need for further development iterations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "36638698-c0d4-4e87-a9dc-33a2b5fd031b",
+    "question_key": "testing_importance_software_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Testing ensures that software is reliable and functional.\nStatement II: Testing applies only to the frontend components of an application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Importance of Testing",
+        "Software Development",
+        "UNDERSTAND",
+        "importance_of_testing_in_software_development",
+        "testing_importance_software_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because Statement I is true, while Statement II is false as testing applies to all components, not just the frontend.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "840fa926-fe46-4886-a620-880a5f5a81b5",
+    "question_key": "testing_importance_software_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are reasons why testing is critical in software development? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Importance of Testing",
+        "Analyze",
+        "Identify key reasons for testing in software development",
+        "testing_importance_software_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure reliability and functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To identify and resolve issues",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To finalize the software without further reviews",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To improve software quality and trustworthiness",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct because testing ensures reliability, identifies issues, and improves software quality, while Option 3 is incorrect as testing does not finalize software without reviews.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6de14181-671b-44b8-8b15-a5c443628feb",
+    "question_key": "testing_importance_software_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is testing important in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Importance of Testing",
+        "Understand",
+        "Summarize the importance of software testing",
+        "testing_importance_software_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It ensures reliability and functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies and resolves issues",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It improves software quality and trustworthiness",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 is correct because all listed reasons highlight how testing ensures reliability, identifies issues, and improves software quality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f734f1db-b190-4a64-bffa-1361e092f610",
+    "question_key": "testing_importance_software_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a reason why testing is critical in software development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Importance of Testing",
+        "Analyze",
+        "Identify misconceptions about testing",
+        "testing_importance_software_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure software is reliable and functional",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To identify and resolve issues",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To eliminate all future bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the above",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because testing cannot eliminate all future bugs; it helps identify and resolve current issues but does not guarantee perfection.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d41ff178-abad-44d0-a240-30f11d2a855c",
+    "question_key": "testing_importance_software_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following testing purposes with their descriptions:",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Importance of Testing",
+        "Apply",
+        "Match testing purposes with their corresponding descriptions",
+        "testing_importance_software_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ensure functionality → Testing ensures the software operates as intended, Identify issues → Testing finds bugs and defects in the software, Verify reliability → Testing checks if the software meets expected behavior",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Ensure functionality → Testing checks if the software meets expected behavior, Identify issues → Testing ensures the software operates as intended, Verify reliability → Testing finds bugs and defects in the software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ensure functionality → Testing finds bugs and defects in the software, Identify issues → Testing checks if the software meets expected behavior, Verify reliability → Testing ensures the software operates as intended",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ensure functionality → Testing ensures the software operates as intended, Identify issues → Testing checks if the software meets expected behavior, Verify reliability → Testing finds bugs and defects in the software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because functionality ensures intended operation, issues relate to finding bugs, and reliability verifies expected behavior.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

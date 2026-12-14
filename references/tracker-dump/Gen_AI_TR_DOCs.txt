@@ -1,0 +1,48 @@
+Issue || description || status
+-----
+Let's not scope to Text-to-speech
+
+Build the overall scope
+ - Audio generation applications
+ - Different types based on input
+   - text-speech, speech-to-text, 
+
+check video generation
+-----
+No Code Application Building - Review
+-----
+The Solution: No-Code Application Building
+
+After this connect to what they already know
+
+In previous sessions, you might have built applications using lovable, bolt, etc right!
+
+You might have observed that within minutes you have created the applications
+
+Recently its being called as - Vibe coding
+-----
+### The Challenge
+
+Think of your workflow like a powerful music studio that's locked in a basement. You have all the equipment to create amazing podcasts, but no one can access it. We need to build a reception area where visitors can submit their requests and receive their podcasts - that's what we're doing today!
+
+set this in the intro intro
+-----
+Intead of adding webhook first
+
+It would be more connecting if we build UI first and then webhook in pedagogy POV. . Becuase without students knowing what they will be getting from frontend, they can't add all these connections and update fields in n8n nodes
+
+so now, when we submit, n8n should be triggerd
+
+How can we do that 
+
+webhook
+
+Do hands on if this is working
+-----
+Enter Webhooks - Your Workflow's Phone Number!
+
+can we explain any analogy that would be more connecting to what we are building today
+-----
+In the prompt, instead of including techical details write in simple language
+
+- do not tell it to make POST request - instead, write in natural language

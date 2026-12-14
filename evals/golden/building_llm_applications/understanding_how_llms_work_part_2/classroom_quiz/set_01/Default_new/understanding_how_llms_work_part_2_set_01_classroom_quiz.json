@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "7ae35f00-6260-4a14-aa3e-ac93e7a93a08",
+    "question_key": "enc_arch_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the encoder produce after processing input embeddings through its stacked layers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Encoder Structure",
+        "UNDERSTAND",
+        "understanding_encoder_architecture",
+        "enc_arch_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A single fixed vector summarizing the entire input sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A set of contextual embeddings representing each token's meaning shaped by its surrounding tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A probability distribution over the vocabulary for the next predicted token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A sequence of positional encodings updated by the attention mechanism",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The final output of the encoder is a set of contextual embeddings, where each token's meaning is shaped by its surrounding tokens through the stacked sub-layers of Multi-Head Attention, Add & Norm, and the Feed-Forward Network.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ed26e2b6-9be1-48f6-ac1e-e83197bac279",
+    "question_key": "mha_mech_002",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why does `Multi-Head Attention` use multiple heads rather than a single attention computation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention",
+        "UNDERSTAND",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To reduce the total number of parameters needed in the encoder layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To let each head capture a different aspect of word relationships",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To process different sentences in the input batch independently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To preserve positional encoding information across all encoder layers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because multiple heads are used so that each head focuses on a slightly different aspect of word relationships, enabling the mechanism to capture diverse syntactic, semantic, and emotional relationships within the input sentence simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d93c7f8e-e039-40fc-b4af-c6d9756e8100",
+    "question_key": "self_attn_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does `Self-Attention` resolve the meaning of an ambiguous word like \"bat\" in a sentence?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Self-Attention",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It assigns a fixed meaning based on the word's position in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the word with the most statistically frequent meaning from training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It computes focus weights toward every other word to derive meaning from context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It splits the word into multiple tokens, each representing one possible meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because Self-Attention computes, for each word, how much focus it should give to every other word in the same sentence — so \"bat\" becomes associated with cricket-related words in a sports context or animal-related words in a nocturnal-animals context, disambiguating its meaning through surrounding tokens.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "374021cf-d2af-49f4-a2fd-19859fc3b490",
+    "question_key": "add_norm_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What distinct problem does each operation in the `Add & Norm` sub-layer address?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Add and Norm",
+        "UNDERSTAND",
+        "understand_add_norm_functions",
+        "add_norm_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Add captures long-range dependencies; Norm converts embeddings to probability scores",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add retains original input by combining it with attention outputs; Norm sets mean to 0 and standard deviation to 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add merges feed-forward outputs with positional encodings; Norm scales values to vocabulary size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add increases representation dimensionality; Norm reduces it back to the original size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because the Add operation preserves original information by combining the attention outputs with the input, while Normalization maintains values within a working range by setting mean to 0 and standard deviation to 1.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "57bf9f76-d3ff-4d42-ab20-7185a99e4756",
+    "question_key": "ffn_purpose_005",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What role does the Feed-Forward Network play after the attention sub-layer in the encoder?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Feed-Forward Network",
+        "UNDERSTAND",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It recomputes attention scores to refine which tokens are most relevant to each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts the contextual embeddings directly into output token probabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It further mixes and transforms the attention output while expanding the representation to capture richer features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It normalizes the attention weights so that they sum to one across all tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Feed-Forward Network further mixes and transforms the processed information from the attention layer and expands the representation to capture richer and better features — for example, expanding \"bat\" into features like \"cricket, game, sport\" or \"mammal, wings, night\" depending on context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d16bbbf3-5b2e-47ab-95f7-f2cbdb7f7f58",
+    "question_key": "enc_arch_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A sentence contains the word \"bank,\" which could mean a financial institution or a riverbank. Which encoder sub-layer is primarily responsible for determining the correct meaning of \"bank\" based on surrounding words?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understanding_encoder_architecture",
+        "enc_arch_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Multi-Head Attention, by computing focus weights toward surrounding words",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add & Norm, by normalizing the embedding values to a working range",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Feed-Forward Network, by expanding the token into richer feature sets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional Encoding, by marking the position of \"bank\" in the sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Multi-Head Attention uses Self-Attention to compute how much focus each word gives to every other word in the sentence, allowing the model to use surrounding context to disambiguate the meaning of \"bank.\" Add & Norm handles normalization, the FFN expands representations after attention, and Positional Encoding operates before the encoder layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a2d9a484-f038-42fc-9ec6-fa24f850a25d",
+    "question_key": "enc_arch_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A model's intermediate values have grown very large during processing, causing unstable computations. Which operation in the Add & Norm sub-layer is specifically designed to correct this, and what does it achieve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understanding_encoder_architecture",
+        "enc_arch_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Normalization — it rescales values so they stay within a stable working range",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Add operation — it combines outputs with the input to reduce large values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Self-Attention — it redistributes focus weights to dampen extreme activations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Feed-Forward Network — it compresses expanded representations back down",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Normalization in the Add & Norm sub-layer sets mean to 0 and standard deviation to 1, keeping values within the working range of [-1, 1] and preventing unstable computations. The Add operation preserves original information rather than rescaling values, and Self-Attention and the FFN serve entirely different purposes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "70763ba2-fe31-4e2d-9d8b-8fe2f8b83ca4",
+    "question_key": "enc_arch_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If Self-Attention were removed from the encoder, the model would lose its ability to use surrounding words to determine the meaning of an ambiguous word like \"bat.\"",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "understanding_encoder_architecture",
+        "enc_arch_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because Self-Attention is the mechanism that computes how much focus each word gives to every other word in the sentence, enabling context-dependent meaning. Without it, the model cannot use surrounding words to disambiguate \"bat\" as a cricket bat versus a nocturnal animal.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "228a45c4-1944-48f6-aa2f-9f91c9dd3346",
+    "question_key": "enc_arch_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If the Feed-Forward Network were replaced with a second Add & Norm sub-layer, the encoder would retain its ability to expand word representations into richer, context-dependent features.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "understanding_encoder_architecture",
+        "enc_arch_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because the Feed-Forward Network has a unique role: it further mixes and transforms the attention output and expands representations to capture richer features. Add & Norm only normalizes values and preserves original information — it cannot substitute for the FFN's feature-expansion function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c3455360-f584-4913-a6ca-a4215eb21d3a",
+    "question_key": "enc_arch_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Add & Norm sub-layer prevents information loss by combining attention outputs with the original input before passing the result forward.\\n\\nStatement II: The Feed-Forward Network operates on the output of the Add & Norm sub-layer to further transform and enrich the token representations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understanding_encoder_architecture",
+        "enc_arch_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because both statements are accurate and independently verifiable. Statement I correctly describes the Add operation preserving original information by combining inputs with attention outputs. Statement II correctly identifies that the FFN receives the processed output from Add & Norm and further transforms and expands the representations — these are distinct, sequential claims about different sub-layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3084bba-4564-47f3-9fcd-72969fb14753",
+    "question_key": "enc_arch_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A word \"python\" appears in two sentences: one about programming and one about snakes. Which of the following outcomes would the Feed-Forward Network contribute to after Self-Attention has processed the context? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understanding_encoder_architecture",
+        "enc_arch_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Expanding \"python\" into features like \"code, language, programming\" in the first sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding \"python\" into features like \"reptile, scales, predator\" in the second sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Computing focus weights from \"python\" toward every other word in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Normalizing the \"python\" embedding to keep values within the working range",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because the Feed-Forward Network expands representations to capture richer, context-dependent features — analogous to how \"bat\" expands into sport-related or animal-related features depending on context. Option 3 describes Self-Attention's role, and Option 4 describes the Normalization step in Add & Norm.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1dfbfe00-c939-4fa2-a7e2-5e11f740adf5",
+    "question_key": "enc_arch_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An engineer notices that after the attention step, some token values have drifted far from a useful range and the original input signal is being lost. Which sub-layer directly addresses both of these problems, and how?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understanding_encoder_architecture",
+        "enc_arch_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Add & Norm — the Add step reintroduces the original input and Norm rescales values to a stable range",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Multi-Head Attention — it recomputes attention weights to correct drifted values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Feed-Forward Network — it compresses inflated values back to their original scale",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because the Add & Norm sub-layer directly solves both problems: the Add operation combines attention outputs with the original input to prevent information loss, and Normalization sets mean to 0 and standard deviation to 1 to keep values within the working range of [-1, 1]. Multi-Head Attention and the FFN do not perform these stabilization functions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bc93cbbc-6922-43ff-8ff4-ec5ababd5de9",
+    "question_key": "enc_arch_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the final output produced by the encoder after all its layers have processed the input?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "UNDERSTAND",
+        "understanding_encoder_architecture",
+        "enc_arch_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A single compressed vector summarising the entire input sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A set of token embeddings each updated to reflect surrounding-word context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A probability distribution over the vocabulary for the next predicted word",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because the encoder produces a set of contextual embeddings — one per token — where each token's representation is shaped by its surrounding tokens. Option 1 is incorrect because the output is per-token, not a single vector. Option 3 describes a decoder output step, not the encoder. Option 4 is therefore not needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e731b166-3acc-4df1-8ae1-cfff6919e615",
+    "question_key": "enc_arch_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each encoder sub-layer with its primary function.\\n\\n| Sub-layer | Function |\\n|---|---|\\n| A. Multi-Head Attention | |\\n| B. Add & Norm | |\\n| C. Feed-Forward Network | |\\n\\n**Functions**\\n1. Preserves original information and stabilises value ranges\\n2. Captures diverse syntactic, semantic, and emotional word relationships\\n3. Transforms attention output into richer, expanded token representations",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understanding_encoder_architecture",
+        "enc_arch_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct. Multi-Head Attention (A) captures diverse syntactic, semantic, and emotional relationships between words. Add & Norm (B) preserves original information via the Add step and stabilises value ranges via Normalization. The Feed-Forward Network (C) further transforms the attention output and expands representations to capture richer features.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8da85b59-8d8c-4322-94cc-f1beff2e069f",
+    "question_key": "mha_mech_002_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What kinds of relationships can Multi-Head Attention capture within an input sentence?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention",
+        "UNDERSTAND",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only syntactic relationships between adjacent words",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Syntactic, semantic, and emotional relationships simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only semantic relationships determined by word frequency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional relationships encoded during the embedding stage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because Multi-Head Attention, through its multiple heads each focusing on a different aspect, captures diverse syntactic, semantic, and emotional relationships within the input sentence simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f02d9198-16ff-4a57-ba3e-f25d14126619",
+    "question_key": "mha_mech_002_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A sentence is processed by Multi-Head Attention. Head 1 captures grammatical subject-verb agreement, while Head 2 captures emotional tone. This division of labour is possible because each head focuses on a different \\_\\_\\_\\_\\_\\_\\_ of word relationships, allowing the mechanism to capture syntactic, semantic, and emotional patterns simultaneously.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Aspect — enabling parallel capture of diverse relationship types",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Layer — so each head processes a separate encoder layer independently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Token — so each head is assigned a distinct word in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Vocabulary — so each head specialises in a different word frequency range",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because each head in Multi-Head Attention focuses on a slightly different aspect of word relationships, which is precisely why the mechanism can simultaneously capture syntactic, semantic, and emotional patterns. Options 2, 3, and 4 describe divisions by layer, token, or vocabulary that are not how Multi-Head Attention operates.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19a7a616-7077-44ea-bb67-fd45acc767cc",
+    "question_key": "mha_mech_002_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If Multi-Head Attention used only a single head instead of multiple heads, it would be less capable of simultaneously capturing both the grammatical structure and the emotional tone of a sentence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because multiple heads are specifically designed so each can focus on a different aspect of word relationships — such as syntactic, semantic, or emotional patterns — simultaneously. A single head can only focus on one aspect at a time, reducing the mechanism's ability to capture diverse relationship types in parallel.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "53a3dee6-7eab-4309-a148-1ee760feb672",
+    "question_key": "mha_mech_002_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Multi-Head Attention uses multiple heads so that each head processes a different sentence in the input batch independently.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention",
+        "UNDERSTAND",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because multiple heads are not used to process different sentences independently; instead, each head focuses on a different aspect of word relationships within the same input sentence.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1b75627f-6877-485a-93e2-41741d3cd250",
+    "question_key": "mha_mech_002_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Self-Attention determines how much focus each word gives to every other word in the sentence to build a context-aware representation.\\n\\nStatement II: The reason the encoder can capture both syntactic structure and emotional tone from the same sentence is that multiple attention heads each specialise in a different type of word relationship.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because both statements are accurate and independently verifiable. Statement I describes Self-Attention's core computation — assigning focus weights between words to build context-aware representations. Statement II explains the distinct architectural reason for using multiple heads — each specialises in a different relationship type, enabling simultaneous capture of syntactic, semantic, and emotional patterns. These are separate, verifiable claims about different aspects of the mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4fd24844-4508-4ec7-ad7e-0fd2383274a4",
+    "question_key": "mha_mech_002_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about Multi-Head Attention? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention",
+        "UNDERSTAND",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Each head focuses on a slightly different aspect of word relationships",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It can capture syntactic, semantic, and emotional relationships",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces the encoder to a single attention computation per layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Self-Attention is the core mechanism within Multi-Head Attention",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. Each head focuses on a different aspect of word relationships; the mechanism captures syntactic, semantic, and emotional relationships; and Self-Attention is explicitly described as the core mechanism within Multi-Head Attention. Option 3 is incorrect because multiple heads are used, not a single computation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e2ec18b-7aed-4a83-82c9-fd903ab57abd",
+    "question_key": "mha_mech_002_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A sentence contains both a grammatical dependency (subject-verb agreement) and an emotional cue (the word \"unfortunately\"). Which of the following best explains why Multi-Head Attention can capture both patterns from the same sentence in a single pass?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Each head focuses on a different aspect of word relationships, so different heads can specialise in grammar and emotion simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Add & Norm sub-layer separates grammatical and emotional signals before attention runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Feed-Forward Network assigns separate processing paths for syntactic and emotional features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Multi-Head Attention uses multiple heads, each focusing on a slightly different aspect of word relationships, enabling simultaneous capture of diverse patterns such as syntactic structure and emotional tone. Options 2 and 3 incorrectly attribute this capability to Add & Norm and the FFN respectively, which serve entirely different purposes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "268eaf7e-3cf1-4571-ac00-ed6920778789",
+    "question_key": "mha_mech_002_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the purpose of using multiple heads in Multi-Head Attention?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "UNDERSTAND",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To process each sentence in the batch on a separate attention head",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To allow each head to specialise in a different aspect of word relationships",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the total number of encoder layers needed in the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because multiple heads are used so that each head can focus on a slightly different aspect of word relationships, enabling the mechanism to capture diverse syntactic, semantic, and emotional patterns simultaneously. Option 1 conflates heads with batch processing, and Option 3 incorrectly links head count to layer reduction — neither is supported by the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d0032da-1794-45cd-911a-685348477861",
+    "question_key": "mha_mech_002_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Multi-Head Attention concept with its correct description.\\n\\n| Concept | Description |\\n|---|---|\\n| A. Self-Attention | |\\n| B. Multiple heads | |\\n| C. Multi-Head Attention output | |\\n\\n**Descriptions**\\n1. Enables simultaneous capture of diverse syntactic, semantic, and emotional relationships\\n2. Computes how much focus each word gives to every other word in the sentence\\n3. Passes enriched contextual information to the Add & Norm sub-layer",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understand_multi_head_attention_purpose",
+        "mha_mech_002_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct. Self-Attention (A) computes how much focus each word gives to every other word in the sentence. Multiple heads (B) enable simultaneous capture of diverse syntactic, semantic, and emotional relationships by each specialising in a different aspect. The Multi-Head Attention output (C) passes the enriched contextual information forward to the Add & Norm sub-layer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "03b43a64-7e4c-48ea-87a0-319df1824bd3",
+    "question_key": "self_attn_003_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Self-Attention compute for each word to understand its meaning in context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Self-Attention",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "How much focus that word should give to every other word in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A fixed positional score that ranks the word within the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The most frequent co-occurrence pattern from the training vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A single summary vector averaged across all tokens in the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Self-Attention computes, for each word, how much focus it should give to every other word in the same sentence, allowing the model to derive meaning from surrounding context rather than from position, frequency, or averaging.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8cbfff2-e99a-45ff-843b-053e04106c58",
+    "question_key": "self_attn_003_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Self-Attention disambiguates the meaning of a word by computing focus weights toward \\_\\_\\_\\_\\_\\_\\_ in the same sentence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Self-Attention",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "every other word",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "only the immediately adjacent words",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "the highest-frequency tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "the positional encoding values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Self-Attention computes, for each word, how much focus it should give to every other word in the same sentence, which is what allows it to resolve ambiguous meanings through surrounding context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a7f92b5d-7753-46ce-8e9e-e19ebda9c1ee",
+    "question_key": "self_attn_003_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Self-Attention can assign different contextual meanings to the same word depending on the other words present in the sentence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Self-Attention",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because Self-Attention computes focus weights toward every other word in the sentence, so a word like \"bat\" becomes associated with cricket-related words in a sports context or animal-related words in a nocturnal-animals context, yielding different meanings based on surrounding tokens.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ee3d433-bab4-4089-b07e-d147db1e024e",
+    "question_key": "self_attn_003_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Self-Attention resolves word ambiguity by assigning a fixed meaning to each word based on its position in the sentence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Self-Attention",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because Self-Attention does not use positional assignment to fix meaning; instead it computes focus weights toward every other word in the sentence, deriving meaning dynamically from surrounding context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9e1ebb0f-3371-4584-b566-a4cbaec776ac",
+    "question_key": "self_attn_003_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Self-Attention computes a focus weight from each word toward every other word in the same sentence.\\n\\nStatement II: Without Self-Attention, an encoder processing \"I deposited money at the bank\" would be unable to distinguish whether \"bank\" refers to a financial institution or a riverbank.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because both statements are accurate and independently verifiable. Statement I describes Self-Attention's core computation — assigning focus weights between every pair of words. Statement II is a distinct evaluative claim: since Self-Attention is the mechanism that uses surrounding words to resolve ambiguity, removing it would prevent the encoder from disambiguating \"bank\" using context words like \"deposited\" and \"money.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8f7684b5-d5ce-40bb-b677-5084fe30f655",
+    "question_key": "self_attn_003_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "The word \"crane\" appears in two sentences: \"The crane lifted the steel beam\" and \"The crane stood motionless by the lake.\" Which of the following outcomes does Self-Attention enable in this scenario? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "\"crane\" receives high focus weights from words like \"lifted\" and \"steel\" in the first sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "\"crane\" receives high focus weights from words like \"stood\" and \"lake\" in the second sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "\"crane\" is assigned the same representation in both sentences regardless of context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The surrounding words shift the meaning of \"crane\" toward machinery or bird depending on context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. Self-Attention computes focus weights from each word toward every other word in the sentence, so \"crane\" will draw high attention from construction-related words in the first sentence and nature-related words in the second. This mechanism allows the same word to carry different meanings based on surrounding context. Option 3 is incorrect because Self-Attention produces context-dependent representations, not fixed ones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62c68469-0f6c-40f3-b0de-b376882152e5",
+    "question_key": "self_attn_003_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student claims: \"The word 'spring' should mean the same thing in every sentence because it is always the same token.\" Which of the following best explains why this claim is incorrect, based on how Self-Attention works?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Self-Attention computes focus weights toward surrounding words, so \"spring\" takes on different meanings depending on context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Positional Encoding assigns different values to \"spring\" in each sentence, changing its meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Feed-Forward Network replaces \"spring\" with the most contextually appropriate synonym",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Self-Attention computes how much focus each word gives to every other word in the sentence, allowing the same token \"spring\" to be associated with different surrounding words — such as \"coil\" and \"mechanism\" versus \"flowers\" and \"season\" — producing different contextual representations. Positional Encoding marks order but does not change meaning, and the FFN does not substitute synonyms.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c78349a-368c-4e5d-a1de-ecca2164b12e",
+    "question_key": "self_attn_003_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how Self-Attention resolves the ambiguity of a word like \"bat\" in a sentence?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "UNDERSTAND",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It assigns meaning based on the word's fixed position in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It computes focus weights from \"bat\" toward surrounding words to derive contextual meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces \"bat\" with the most statistically frequent meaning across the training corpus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because Self-Attention resolves ambiguity by computing how much focus \"bat\" gives to every other word in the sentence — surrounding words like \"cricket\" or \"nocturnal\" then shape its contextual meaning. Option 1 incorrectly attributes disambiguation to positional information, and Option 3 describes a frequency-based substitution that Self-Attention does not perform.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c47e6024-bcd6-4b9e-8eee-dd6c899f52e6",
+    "question_key": "self_attn_003_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The word \"bat\" appears in two different sentences. Match each scenario with the outcome Self-Attention would produce.\\n\\n| Scenario | Self-Attention Outcome |\\n|---|---|\\n| A. \"bat\" in a sentence about a cricket match | |\\n| B. \"bat\" in a sentence about nocturnal animals | |\\n| C. Core computation enabling both outcomes | |\\n\\n**Outcomes**\\n1. High focus weights toward surrounding words to derive context-dependent meaning\\n2. Strong contextual association with mammal, wings, and night features\\n3. Strong contextual association with cricket, game, and sport features",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_self_attention_disambiguation",
+        "self_attn_003_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct. In a cricket-match context (A), Self-Attention associates \"bat\" with sport-related features such as cricket, game, and sport. In a nocturnal-animals context (B), it associates \"bat\" with animal-related features such as mammal, wings, and night. The core computation enabling both outcomes (C) is Self-Attention computing focus weights toward surrounding words to derive context-dependent meaning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a14d7233-f53e-4694-ba2d-ea6d439797de",
+    "question_key": "add_norm_004_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of the Normalization step in the Add & Norm sub-layer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Add and Norm",
+        "UNDERSTAND",
+        "understand_add_norm_functions",
+        "add_norm_004_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It sets mean to 0 and standard deviation to 1 to keep values in range",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It converts token values into probability scores across the vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It expands token representations to capture richer contextual features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It combines attention outputs with the original input embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Normalization maintains numbers within the working range of [-1, 1] by setting the mean to 0 and the standard deviation to 1.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e7b4efc-4f97-4d0e-95dc-449703633e2b",
+    "question_key": "add_norm_004_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After the attention step, a token's values have become very large. The Add & Norm sub-layer applies \\_\\_\\_\\_\\_\\_\\_ to correct this, ensuring the encoder's computations remain stable across all layers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_add_norm_functions",
+        "add_norm_004_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Normalization — it rescales values to a stable range by setting mean to 0 and standard deviation to 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Add operation — it dilutes large values by averaging them with the original input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Self-Attention — it redistributes attention weights to reduce extreme token values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Feed-Forward Network — it clips values that exceed the working range",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Normalization in the Add & Norm sub-layer specifically addresses value instability by setting mean to 0 and standard deviation to 1, keeping values within the working range of [-1, 1]. The Add operation preserves original information rather than rescaling values, and Self-Attention and the FFN do not perform this stabilisation function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9210181f-f9f6-40ad-bea8-80267e616961",
+    "question_key": "add_norm_004_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If the Add operation in the Add & Norm sub-layer were removed, the encoder would risk losing the original input signal as it passes through multiple stacked layers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "understand_add_norm_functions",
+        "add_norm_004_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because the Add operation specifically combines attention outputs with the original input to preserve original information. Without it, only the transformed attention output would be passed forward, and the original input signal would be lost as the representation is modified across multiple stacked encoder layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "037a618f-60ee-4a65-af0c-5a9410bb3a1b",
+    "question_key": "add_norm_004_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If the Normalization step in Add & Norm were replaced with the Add operation applied twice, the encoder would still maintain stable value ranges across all its layers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "understand_add_norm_functions",
+        "add_norm_004_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because the Add operation combines outputs with the original input to preserve information — it does not rescale values. Normalization is the specific operation that sets mean to 0 and standard deviation to 1 to keep values within the working range of [-1, 1]. Applying Add twice would not stabilise value ranges and could actually amplify them further.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4cea5373-509b-40c1-a9f9-f61367d1da72",
+    "question_key": "add_norm_004_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Add operation in the Add & Norm sub-layer prevents information loss by reintroducing the original input alongside the attention output.\\n\\nStatement II: Without the Norm operation, values passing through multiple stacked encoder layers could grow unstable and fall outside a useful computational range.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understand_add_norm_functions",
+        "add_norm_004_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because both statements are accurate and independently verifiable. Statement I describes the Add operation's distinct purpose — preventing information loss by combining the original input with attention outputs. Statement II describes the Norm operation's distinct purpose — preventing value instability across stacked layers by keeping values within the working range of [-1, 1]. These are separate claims about two different operations with different consequences.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c8bee6a-75c1-4f55-bedb-a26dd13d073c",
+    "question_key": "add_norm_004_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe operations performed in the Add & Norm sub-layer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Add and Norm",
+        "UNDERSTAND",
+        "understand_add_norm_functions",
+        "add_norm_004_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Add operation combines attention outputs with the input to retain original information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Norm operation sets mean to 0 and standard deviation to 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Add operation converts token representations into probability distributions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Norm operation expands representations to capture richer features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct. The Add operation preserves original information by combining attention outputs with the input, and the Norm operation maintains values in the working range [-1, 1] by setting mean to 0 and standard deviation to 1. Options 3 and 4 describe functions not associated with Add & Norm.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4b037e2a-80b8-448f-9618-7cca0403752e",
+    "question_key": "add_norm_004_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An encoder is processing a long sentence through multiple stacked layers. After each attention step, the original token signal weakens and values become increasingly large. Which sub-layer is specifically designed to address both of these problems, and which of its operations handles each one?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "understand_add_norm_functions",
+        "add_norm_004_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Add & Norm — the Add operation restores the original signal and Norm rescales values to a stable range",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Multi-Head Attention — it reweights tokens to prevent signal loss and value inflation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Feed-Forward Network — it compresses inflated values and reintroduces earlier token features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because the Add & Norm sub-layer directly addresses both problems: the Add operation combines attention outputs with the original input to prevent the original signal from weakening, and Normalization sets mean to 0 and standard deviation to 1 to keep values within the working range of [-1, 1]. Multi-Head Attention and the FFN do not perform these stabilisation functions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "958aedf5-5cbf-48be-adaa-a9be2c07aabf",
+    "question_key": "add_norm_004_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a function of the Add & Norm sub-layer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Add and Norm",
+        "UNDERSTAND",
+        "understand_add_norm_functions",
+        "add_norm_004_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Add operation converts attention outputs into probability scores over the vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Norm operation expands token representations to capture richer contextual features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Add operation merges feed-forward outputs with positional encodings only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 (None of the given options) is correct. The Add operation preserves original information by combining attention outputs with the input — not converting to probability scores or merging with positional encodings. Normalization sets mean to 0 and standard deviation to 1; it does not expand representations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "155b2009-4319-49ff-a4b9-3ffd85901f5d",
+    "question_key": "add_norm_004_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each operation in the Add & Norm sub-layer with the specific problem it solves in the encoder.\\n\\n| Operation | Problem It Solves |\\n|---|---|\\n| A. Add | |\\n| B. Norm | |\\n\\n**Problems**\\n1. Token values growing too large or too small, causing unstable computations across layers\\n2. Original input signal being lost as attention transforms the token representation",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "understand_add_norm_functions",
+        "add_norm_004_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct. The Add operation (A) solves the problem of the original input signal being lost by combining attention outputs with the original input to preserve original information. The Norm operation (B) solves the problem of unstable value ranges by setting mean to 0 and standard deviation to 1 to keep values within the working range of [-1, 1].",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c254d74-4270-4f71-b6ea-9beeeb6b7f6a",
+    "question_key": "ffn_purpose_005_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes what the Feed-Forward Network does to the representation of a word like \"bat\" after the attention layer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Feed-Forward Network",
+        "UNDERSTAND",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It expands the word into context-dependent features such as \"cricket, game, sport\" or \"mammal, wings, night\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It assigns attention scores to \"bat\" relative to every other token in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It normalizes the embedding of \"bat\" so its values stay within the range [-1, 1]",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It maps the embedding of \"bat\" directly to a probability over the output vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Feed-Forward Network expands the representation to capture richer features — for example, expanding \"bat\" into \"cricket, game, sport\" or \"mammal, wings, night\" depending on context. Attention scoring, normalization, and vocabulary probability mapping are handled by other sub-layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f912389-e708-4f54-a9ec-e69a3536c1a1",
+    "question_key": "ffn_purpose_005_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After Self-Attention has determined that \"bat\" in a cricket sentence should focus on sport-related words, the Feed-Forward Network takes this contextualised representation and \\_\\_\\_\\_\\_\\_\\_ it into features like \"cricket, game, sport\" to build a richer token representation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Expands — transforming the attention output into a richer set of context-dependent features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Normalises — rescaling the attention output to keep values within a working range",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compresses — reducing the attention output to a single summary vector for the token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Replaces — substituting the attention output with a fixed vocabulary embedding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because the Feed-Forward Network expands the representation to capture richer and better features — for example, expanding \"bat\" in a cricket context into features like \"cricket, game, sport.\" Normalisation is performed by the Add & Norm sub-layer, and the FFN neither compresses to a single vector nor replaces the attention output with a fixed embedding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc31a711-80f9-412e-beb6-25a012ab3d6d",
+    "question_key": "ffn_purpose_005_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If the Feed-Forward Network were removed from the encoder, the token representations produced after Multi-Head Attention would not be further transformed into richer, context-dependent feature sets.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because the Feed-Forward Network's specific role is to further mix and transform the processed information from the attention layer and expand the representation to capture richer and better features. Without it, the encoder would output only the attention-processed representations without this additional enrichment step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0463d1c-bd52-4f96-8405-885a3f9b02bb",
+    "question_key": "ffn_purpose_005_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Feed-Forward Network computes attention scores between tokens to determine how much focus each word should give to every other word.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Feed-Forward Network",
+        "UNDERSTAND",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Computing attention scores between tokens is the role of Self-Attention within Multi-Head Attention, not the Feed-Forward Network. The FFN's role is to mix, transform, and expand the representation to capture richer features.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8f6c9d92-142a-4a3d-a502-193a32907d57",
+    "question_key": "ffn_purpose_005_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Feed-Forward Network transforms and expands the attention output to capture richer features.\\nStatement II: The Feed-Forward Network produces the final contextual embeddings by computing relationships between all tokens in the input.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Feed-Forward Network",
+        "UNDERSTAND",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I accurately reflects the FFN's purpose — transforming and expanding the attention output to capture richer features. Statement II is false; computing relationships between tokens is the role of Self-Attention, not the FFN. The final contextual embeddings are the output of the full encoder stack, not the FFN alone.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0cd258c-51da-437c-a840-4405cab6e0d4",
+    "question_key": "ffn_purpose_005_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "The word \"mercury\" appears in two sentences: one about the planet and one about the chemical element. After Self-Attention has processed the context, which of the following outcomes would the Feed-Forward Network contribute to? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "APPLY",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Expanding \"mercury\" into features like \"planet, orbit, solar system\" in the astronomy sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding \"mercury\" into features like \"element, liquid, metal\" in the chemistry sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Computing focus weights from \"mercury\" toward every other word in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Normalising the \"mercury\" embedding to keep values within the working range of [-1, 1]",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because the Feed-Forward Network expands representations to capture richer, context-dependent features — analogous to how \"bat\" expands into sport or animal features depending on context. Option 3 describes Self-Attention's role, and Option 4 describes the Normalization step in the Add & Norm sub-layer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e8eff391-e3d7-4bcc-9b2a-a3758a80fb5b",
+    "question_key": "ffn_purpose_005_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student argues: \"Once Self-Attention has determined which words to focus on, the encoder has all the information it needs — no further transformation is necessary.\" Which response best refutes this claim using the Feed-Forward Network's role?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "EVALUATE",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The FFN is still needed because it further transforms the attention output and expands it into richer, context-dependent features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The FFN is still needed because it recomputes the attention weights to refine which words to focus on",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The FFN is still needed because it normalises the attention output to prevent value instability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because the Feed-Forward Network's role is to further mix and transform the processed information from the attention layer and expand the representation to capture richer and better features — a step that is distinct from and complementary to what Self-Attention does. Option 2 incorrectly attributes attention recomputation to the FFN, and Option 3 incorrectly attributes normalisation to the FFN rather than the Add & Norm sub-layer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e87b9f03-a899-4bb7-a5ec-b8866b7a0e84",
+    "question_key": "ffn_purpose_005_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the Feed-Forward Network's contribution to the encoder's processing of a contextualised token representation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "UNDERSTAND",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It recomputes positional encodings to refresh token order information after attention",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It further transforms the attention output and expands it into richer feature representations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It converts contextual embeddings into probability scores over the vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because the Feed-Forward Network further mixes and transforms the processed information from the attention layer and expands the representation to capture richer and better features — for example, expanding \"bat\" into sport-related or animal-related features depending on context. Option 1 describes Positional Encoding, and Option 3 describes a decoder output step, not the FFN.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7dd266ef-24b2-493a-bcb2-f00389a09cad",
+    "question_key": "ffn_purpose_005_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A token passes sequentially through the three encoder sub-layers. Match each sub-layer with the specific transformation it applies to the token representation.\\n\\n| Sub-layer | Transformation Applied |\\n|---|---|\\n| A. Multi-Head Attention | |\\n| B. Add & Norm | |\\n| C. Feed-Forward Network | |\\n\\n**Transformations**\\n1. Expands the representation into richer, context-dependent features\\n2. Rescales values to a stable range and reintroduces the original input signal\\n3. Assigns context-aware focus weights by relating the token to every other token",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding How LLMs Work",
+        "Transformer Architecture: The Encoder",
+        "ANALYZE",
+        "feed_forward_network_purpose",
+        "ffn_purpose_005_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct. Multi-Head Attention (A) assigns context-aware focus weights by relating each token to every other token in the sentence. Add & Norm (B) rescales values to a stable range via Normalization and reintroduces the original input signal via the Add operation. The Feed-Forward Network (C) expands the representation into richer, context-dependent features such as sport or animal associations for an ambiguous word.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,46 @@
+The AI News Summarizer is designed to deliver a \_________ email with the most relevant AI news. || blank should in place of ai news summaraizer || done
+-----
+OPTION_1: It works like a news delivery system where updates come directly to the user
+OPTION_2: It makes sure the content is secure and private
+OPTION_3: It sends you emails every time a website updates
+OPTION_4: It automatically translates content into multiple languages || here insted of this add functinality not the anology || done
+-----
+Statement I: RSS feeds deliver website updates directly to users.
+Statement II: Instead of visiting many websites, the updates come directly to the user. || two statements should be individual it should not be connected || done
+-----
+QUESTIONTEXT: \_________ is a news delivery system that sends website updates directly to users. || dont use anology instead explain their defuinations || done
+-----
+What is the primary purpose of an RSS feed?
+
+
+It sends you emails every time a website updates
+It works like a news delivery system where updates come directly to the user(its the anology not the answer right) || done
+-----
+It separates multiple pieces of data into individual components
+
+It bundles multiple pieces of data together into a single piece
+
+It splits a single piece of data into multiple parts
+
+It filters data based on predefined criteria || changes the option clearly || done
+-----
+CQ2
+-----
+only 11 question? || 3 base questions 
+
+merge
+merge vs aggregate
+merge image related
+-----
+MCQ
+-----
+In the n8n workflow, what is the primary function of the Aggregate node?
+
+dont start with n8n workflkow (instead change ) || done
+-----
+To combine data from multiple sources into a unified structure
+
+what is meant by unified structure || done
+-----
+RSS is like a _______ delivery system.
+dont use anology questions || done

@@ -1,0 +1,621 @@
+Integrating MCP Servers in LangChain Agents(Reading Material)
+-----
+In our previous sessions, we learned about Context Engineering, Context Engineering vs Prompt Engineering, four core techniques, and common failures and fixes. || here it is looking like incomplete need to mention that context engineering technics,in a short sentence recap || already mentioned  as four core techniques
+-----
+We built the SkillMap Agent that provides current market insights, real job openings, and easy to apply links — all in one response. It uses:
+
+LangChain + Gemini — AI reasoning
+Tavily Search — Getting Skill Demand Information
+JSearch — Getting Live Jobs Link
+We also built the DocuChat RAG application with the following pipeline:
+
+Load Document → Split Document → Create Embeddings → Save to Vector Store
+
+We also built an AI Powered Conversational Interview Assistant. || merge all these in to 2 sentences like
+
+We also built the DocuChat RAG application with the following pipeline:
+
+ We also built an AI Powered Conversational Interview Assistant.
+
+it is kind of reduandant here || done
+-----
+How to Integrate External Tools Using MCP in SkillMap Agent || check the font size looking like big size comapared to main heading || no the font size is correct
+-----
+How to Integrate External Tools Using MCP in SkillMap Agent
+Initial Code
+SkillMap Agent Colab
+Integrating MCP || hee mention that integrating mcp to skillmap agent || done
+-----
+MCP Servers List
+MCP servers are available from multiple sources:
+
+Composio
+Smithery
+Pipedream
+MCP
+MCP.so || provide the links for the remaining 3 as well || have doubt with links fo mcp
+-----
+async def skill_map_agent():
+    mcp_tools = await client.get_tools()
+
+    agent = create_agent(...)
+    ... || here dont provide any dots (applicable in all the sessions for reading material)
+instead provide the entire code || done
+-----
+"url": "https://mcp.tavily.com/mcp/?...", || provide entire url || done
+-----
+when handson for the code is done in reading material ensure after copy pasting the same code from material should provide the output(sub parts of code must be completed dont provide partla code )
+-----
+Integrating MCP Servers in LangChain Agents(MCQ Practice)
+-----
+QUESTION_TEXT: What is the role of an MCP Client in Model Context Protocol?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingmcpclientrole
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Maintains a dedicated connection to one MCP server to access tools, resources or prompts
+OPTION_2: Contains the language model that processes user queries
+OPTION_3: Provides external tools and capabilities to agents
+OPTION_4: Stores conversation history and context information || Ensure the length of reamining options should be same || TOPIC: Integrating MCP Servers in LangChain Agents
+SUB_TOPIC: MCP Core Components
+QUESTION_KEY: mcp_client_role_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the role of an MCP Client in Model Context Protocol?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_client_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Maintains connection to one MCP server to access tools
+OPTION_2: Contains the language model that processes user queries
+OPTION_3: Provides external tools and capabilities to agents
+OPTION_4: Stores conversation history and context information
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The MCP Client maintains a dedicated connection to one MCP server to access the tools, resources, or prompts provided by that server. It acts as the bridge between the MCP Host (containing the LLM) and the MCP Server (providing the tools).
+BLOOM_LEVEL: UNDERSTAND
+-END-
+-----
+QUESTION_TEXT: Which of the following are primary ways to communicate with an MCP server? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingmcpcommunicationmethods
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Streamable HTTP
+OPTION_2: STDIO
+OPTION_3: MultiServerMCPClient
+OPTION4: client.gettools()
+CORRECTOPTION: OPTION1, OPTION_2 || check the correct option also for the remaining options why we are putting the methods (because in the question we haven't asked for it right) || done
+-----
+QUESTIONTEXT: Why is the client.gettools() method asynchronous?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingasync_operations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It makes network requests and needs to be non-blocking
+OPTION_2: It processes large amounts of data locally
+OPTION_3: It requires sequential execution of multiple steps
+OPTION_4: It needs to wait for user input before proceeding || did we mention anywhere about asynchronous || yes we mentioned it in ppt 
+slide 30
+-----
+QUESTION_TEXT: Why should ainvoke() be used instead of invoke() when executing agents with MCP tools?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingainvoke_usage
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The agent may need to make network calls to MCP servers during execution
+OPTION_2: ainvoke() provides better error handling for all operations
+OPTION_3: invoke() is deprecated and no longer supported
+OPTION_4: ainvoke() executes faster than invoke() in all cases
+CORRECTOPTION: OPTION1 || OPTION_1: The agent may need to make network calls to MCP servers during execution
+
+here why may is there also is this is the correct option || done
+-----
+QUESTION_TEXT: In MultiServerMCPClient configuration, what does the "url" parameter specify? || provide rel;avent code below this || done
+-----
+QUESTION_TEXT: What is the correct way to execute the following async function in Google Colab? || dont explicity mention as google colab || done
+-----
+Building Multi Agent Systems Using Crew AI | Reading Material
+-----
+In our previous session, we learned about integrating MCP Servers in LangChain Agents — integrating MCP in LangChain, using MultiServerMCPClient, Tavily MCP Server, and retrieving tools from MCP using get_tools().
+Now in this unit, we will understand Multi-Agent Systems, and learn how to build multi-agent systems using CrewAI and the core components of Crew AI. || it is reading material do dont be redandant what ever already explaned
+-----
+Building Multi Agent Systems
+Frameworks
+There are multiple frameworks that allow us to build multi-agent systems:
+
+CrewAI — Team-based AI agents working together
+AutoGen — AI agents that talk to each other
+OpenAI Swarm — Graph-based multi-step agent workflows
+LangChain — Building LLM-powered applications || provide the links of all the framework || no where mentioned the links , eitherin the ppt or and handson doc
+-----
+Mental Model
+
+While building multi-agent systems, think of yourself as a manager/leader:
+
+What is the Goal?
+What kind of people would I need to hire to get this done?
+What is the Process? || is it really a mental model?
+
+check properly || it is mentioned in ppt as Mental model
+-----
+Building Multi Agent Systems Using Crew AI | MCQs
+-----
+OPTION_1: LLMs struggle with performance
+OPTION_2: The agent becomes more accurate
+OPTION_3: Processing speed increases significantly
+OPTION_4: Tool selection becomes easier || in the option 1 is it llm or agent check properly || OPTION_1: “LLMs struggle with performance” is technically correct
+It should be LLMs, not Agent.
+-----
+LEARNINGOUTCOME: identifyingmultiagentcharacteristics
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Each agent has a specific role and expertise
+OPTION_2: Agents can communicate with each other
+OPTION_3: They collaborate to solve complex problems
+OPTION_4: Agents work completely independently without interaction || repharse the text and change the option || done
+-----
+Building a Game Development Crew | Reading Material
+-----
+Have you ever played a video game and thought, "I want to make my own game!"? || for quick question do we use the warning symbol check other formattings if possible || just to highlight the question i used this tag so that i can change the heading  , for this tag we will be having warning symbol
+
+i will remove it
+-----
+CrewAI allows us to integrate with multiple LLM providers: || here provide page of the crew ai with these providers || done
+-----
+Some available tools:
+
+SerperDev Tool — Allows the agent to fetch up-to-date information from the internet
+DallE Tool — Creates images based on text descriptions
+FileRead Tool — Retrieves information from an external source || same here as above || done
+-----
+regarding the final and initial code are we maintaining the official folder || yes
+-----
+Building a Game Development Crew | MCQ
+-----
+QUESTION_TEXT: Which of the following are ways to create agents in CrewAI? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingagentcreationmethods
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Using YAML Configuration File
+OPTION_2: Defining directly in code
+OPTION_3: Using JSON Configuration File
+OPTION_4: Using XML Schema Definition
+CORRECTOPTION: OPTION1, OPTION_2 || please check the options for remaining 3,4th option as well || CORRECT OPTIONS:
+
+✅ OPTION_1: Using YAML Configuration File (CORRECT - mentioned in material)
+✅ OPTION_2: Defining directly in code (CORRECT - mentioned in material)
+
+WRONG OPTIONS:
+
+❌ OPTION_3: Using JSON Configuration File
+❌ OPTION_4: Using XML Schema Definition
+-----
+QUESTION_TEXT: What does the role parameter define in a CrewAI agent?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingagentroleparameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Title of the agent
+OPTION_2: Objective the agent must achieve
+OPTION_3: Context that shapes agent behavior
+OPTION_4: Capabilities the agent can use
+CORRECTOPTION: OPTION1 || check the correct option i think the correct option is 2
+
+also check the 3rd option it is also conveying the same meaning || The question is CORRECT as written:
+
+✅ OPTION_1 is the ONLY correct answer
+❌ OPTION_2 describes the "goal" parameter (not "role")
+❌ OPTION_3 describes the "backstory" parameter (not "role")
+❌ OPTION_4 describes the "tools" parameter (not "role")
+-----
+TOPIC: Building Game Development Crew with CrewAI
+SUB_TOPIC: CrewAI Tools
+QUESTIONKEY: crewaitoolsinstallation001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the correct command to install CrewAI tools?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: rememberingtoolsinstallationcommand
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: pip install 'crewai[tools]'
+OPTION_2: pip install crewai-tools
+OPTION_3: pip install crew-tools
+OPTION_4: npm install crewai-tools
+CORRECTOPTION: OPTION1
+EXPLANATION: The correct command to install CrewAI tools is pip install 'crewai[tools]'. This provides access to built-in tools from the CrewAI Toolkit that can be used to enhance agent capabilities.
+BLOOM_LEVEL: REMEMBER
+-END- || no need to add this type of question becasue we dont want students to remeber the code || TOPIC: Building Game Development Crew with CrewAI
+SUB_TOPIC: CrewAI Tools
+QUESTION_KEY: tools_installation_purpose_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does the given installation command provide access to?
+
+```python
+!pip install 'crewai[tools]'
+```
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: CODE_ANALYSIS
+LEARNING_OUTCOME: understanding_tools_installation_purpose
+CODE: NA
+CODE_LANGUAGE: SHELL
+OPTION_1: Built-in tools from the CrewAI Toolkit to enhance capabilities
+OPTION_2: Additional language models for agent processing
+OPTION_3: Database connections for storing agent data
+OPTION_4: Visualization tools for monitoring agent performance
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Installing CrewAI with the tools package provides access to built-in tools from the CrewAI Toolkit that can be used to enhance agent capabilities. These tools include SerperDev Tool for web search, DallE Tool for image generation, and FileRead Tool for file access.
+BLOOM_LEVEL: ANALYZE
+-END-
+
+
+
+instead using this
+-----
+TOPIC: Building Game Development Crew with CrewAI
+SUB_TOPIC: Crew Code Analysis
+QUESTIONKEY: crewprocessparameteranalysis_001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What does Process.sequential specify in the given crew code?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: CODEANALYSIS
+LEARNINGOUTCOME: analyzingcrewprocessparameter
+CODE: game_crew = Crew(
+    agents=[gamedesigner, seniorengineer, qa_engineer],
+    tasks=[taskdesign, taskcode, task_review],
+    process=Process.sequential,
+    verbose=True
+)
+CODE_LANGUAGE: PYTHON
+OPTION_1: Agents work one after another in order
+OPTION_2: One agent manages all other agents
+OPTION_3: All agents work simultaneously
+OPTION_4: Agents work based on task priority || check the formatting || done
+-----
+dont keep the questions which are need to remember explicitly
+-----
+Introduction to LLM Evaluation Part 1 | Reading Material
+-----
+clear and neat
+-----
+Introduction to LLM Evaluation Part 1 | MCQ
+-----
+Introduction to LLM Evaluation Part 2 | MCQ
+-----
+QUESTION_TEXT: Which of the following are characteristics of LLM-generated answers? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingllmresponsecharacteristics
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Open-ended responses
+OPTION_2: Diverse outputs
+OPTION_3: Context-dependent
+OPTION_4: All of the given options
+CORRECTOPTION: OPTION4 || these are not characteristics right?
+repharse the text || done
+-----
+QUESTION_TEXT: What is LLM-as-a-Judge in the context of LLM evaluation?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllmasjudge_definition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Using LLMs to evaluate LLM system outputs
+OPTION_2: Training LLMs to become evaluation experts
+OPTION_3: Comparing different LLM models side by side
+OPTION_4: Testing LLMs with standardized benchmark datasets || repharse the text as llm output instead of system output || done
+-----
+TOPIC: Evaluating LLM Applications
+SUB_TOPIC: Manual Evaluation Limitations
+QUESTIONKEY: manualevaluationlimitations001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: Which of the following are limitations of building evaluation from scratch? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingmanualevaluationlimitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Manual Parsing
+OPTION_2: Inconsistent Format
+OPTION_3: No Batch Processing
+OPTION_4: All of the given options
+CORRECTOPTION: OPTION4
+EXPLANATION: Limitations of building evaluation from scratch include Manual Parsing (extracting scores from text is tedious), Inconsistent Format (LLM might vary output format), No Batch Processing (hard to test many questions efficiently), and No Reports (just raw text output).
+BLOOM_LEVEL: REMEMBER
+-END- || keep it as multiple options because all of the given is more || done
+-----
+QUESTION_TEXT: What is DeepEval in the context of LLM evaluation?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingdeepeval_definition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Open-source framework using LLM-as-a-Judge for evaluation
+OPTION_2: Proprietary evaluation service from OpenAI
+OPTION_3: Traditional metric similar to BLEU or BERTScore
+OPTION_4: Dataset for training evaluation models || no input provided
+-----
+TOPIC: Evaluating LLM Applications
+SUB_TOPIC: DeepEval Installation
+QUESTIONKEY: deepevalinstallationpurpose001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What does the given installation command provide access to?
+
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: CODEANALYSIS
+LEARNINGOUTCOME: understandingdeepevalinstallationpurpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Open-source evaluation framework using LLM-as-a-Judge
+OPTION_2: Training datasets for language model development
+OPTION_3: Pre-trained language models for text generation
+OPTION_4: Database management system for storing results
+CORRECTOPTION: OPTION1
+EXPLANATION: The command pip install -q deepeval installs the DeepEval package, which is an open-source evaluation framework that uses LLM-as-a-Judge to evaluate LLMs and LLM Applications. The -q flag makes the installation quiet (minimal output). DeepEval provides built-in metrics, custom metric creation, structured scores, and batch testing capabilities.
+BLOOM_LEVEL: ANALYZE
+-END- || dont provide these questions if we have multiple questions 
+
+discuss with me || removed this question
+-----
+Running Modals Locally Reading Material MCQ
+-----
+TOPIC: Running Models Locally
+SUB_TOPIC: Popular Local Models
+QUESTIONKEY: llama3characteristics_001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is LLaMA 3 good at?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllama3_capabilities
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: General conversations, Coding, and Reasoning
+OPTION_2: Fast responses and Efficiency
+OPTION_3: Being smart for its small size
+OPTION_4: Writing and explaining code specifically
+CORRECTOPTION: OPTION1
+EXPLANATION: LLaMA 3, made by Facebook/Meta, is available in 8B and 70B sizes and is good at general conversations, coding, and reasoning. It's a versatile model suitable for various tasks.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+TOPIC: Running Models Locally
+SUB_TOPIC: Popular Local Models
+QUESTIONKEY: mistralcharacteristics_001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is Mistral model good at?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingmistral_capabilities
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Fast responses and Efficient performance
+OPTION_2: General conversations and Coding
+OPTION_3: Being smart for its small size
+OPTION_4: Writing and explaining code specifically
+CORRECTOPTION: OPTION1
+EXPLANATION: Mistral, made by Mistral AI (a French company), is a 7B model known for fast responses and efficient performance. It provides quick, quality responses with good resource efficiency.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+TOPIC: Running Models Locally
+SUB_TOPIC: Popular Local Models
+QUESTIONKEY: codellamacharacteristics_001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is CodeLlama specialized in?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingcodellama_specialization
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Writing code and Explaining code
+OPTION_2: General conversations and Reasoning
+OPTION_3: Fast responses and Efficiency
+OPTION_4: Being smart for its small size
+CORRECTOPTION: OPTION1
+EXPLANATION: CodeLlama, made by Meta, is a 7B model specifically designed for writing code and explaining code. It's optimized for programming-related tasks and provides high-quality code generation and explanation.
+BLOOM_LEVEL: UNDERSTAND
+-END- || CAN YOU MERGE ALL THESE Questions in to one because these can be changed and students might not remember these || done
+-----
+seen alot of options are like all of the given instead change that in different formats like ask in statement wise,true or false because anywhy we are not giving classroom quizes let add the differnt formats as well || done
+-----
+TOPIC: Running Models Locally
+SUB_TOPIC: Ollama Pull Command
+QUESTIONKEY: ollamapullcommand001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the purpose of the given command?
+
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingollamapullcommand
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Downloads the deepseek-r1:8b model to your computer
+OPTION_2: Runs the deepseek-r1:8b model for chat
+OPTION_3: Lists all available models in Ollama
+OPTION_4: Removes the deepseek-r1:8b model from system
+CORRECTOPTION: OPTION1
+EXPLANATION: The ollama pull command downloads the specified model (deepseek-r1:8b) to your computer. This command fetches the model from Ollama's repository and stores it locally for later use. The download time depends on internet speed.
+BLOOM_LEVEL: ANALYZE
+-END- || only give one question related to it || done
+-----
+Finetuning the llm Applications Reading material
+-----
+Scenario: NDFC Bank Chat
+Imagine working as an AI engineer at a bank called NDFC. Customers are asking questions. If we use a plain LLM (like GPT, Llama, etc.) without any specific technique, it gives us a generic answer.
+
+Challenges
+It doesn't know what kind of credit card the customer has
+It doesn't know who the customer is
+No brand-specific tone — just a straight, impersonal answer
+Adding System Prompt (Prompt Engineering)
+We add a system prompt: "Answer in a polite, professional way as an NDFC bank assistant. If you don't know, say you don't know."
+
+The tone is polite and professional. But the answer is still vague — it doesn't know the actual late fee amount.
+
+Prompt Engineering = Formatting and style control. 
+
+It guides how the model answers, but doesn't give it new knowledge. || here provide the question and answer 
+
+refer the ppt for the chat(we have diagram of question and answer in the chat ui refer that)
+
+same for adding system prompt and adding the rag || done
+-----
+provide entire finetuning code at the end of reading material (provide the colab notebook) || do handson before intergarting the notebook in to the reading material
+-----
+QUESTION_TEXT: What is fine-tuning in the context of LLMs?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingfinetuningdefinition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Taking pre-trained model and training it on specialized dataset
+OPTION_2: Training a new language model from scratch on large datasets
+OPTION_3: Optimizing inference speed of existing models for production
+OPTION_4: Compressing models to reduce storage and memory requirements || unable to understand the option 3 what is mean by inference speed || done
+-----
+TOPIC: Fine-Tuning the LLMs
+SUB_TOPIC: Applications of Fine-Tuning
+QUESTIONKEY: finetuningapplications001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: Which of the following are applications of fine-tuning? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingfinetuningapplications
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Domain Adaptation
+OPTION_2: Task Specialization
+OPTION_3: Language/Style Customization
+OPTION_4: Requires cloud-based processing only
+CORRECTOPTION: OPTION1, OPTION2, OPTION3
+EXPLANATION: Applications of fine-tuning include Domain Adaptation (adapting to medical, legal, finance), Task Specialization (improving performance on specific tasks like sentiment analysis), Language/Style Customization (handling specific languages, dialects, or writing styles), Personalization, Data Efficiency, and Edge Deployment. Cloud-based processing is NOT required.
+BLOOM_LEVEL: REMEMBER
+-END- || here we are talking about applications
+change the 4th option as it is reflecting the fucntinality || done
+-----
+TOPIC: Fine-Tuning the LLMs
+SUB_TOPIC: SFTTrainer
+QUESTIONKEY: sfttrainerdefinition_001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the primary purpose of SFTTrainer in fine-tuning?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingsfttrainer_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Supervised Fine-Tuning - shows dataset to model repeatedly until it learns
+OPTION_2: System Fine-Tuning - configures system settings
+OPTION_3: Speed Fine-Tuning - makes training faster
+OPTION_4: Storage Fine-Tuning - reduces model size
+CORRECTOPTION: OPTION1 || better we remove this question because we haven't focused more on this we mentioned these are some types of methods || done
+-----
+QUESTIONTEXT: What does numtrain_epochs represent in fine-tuning?
+
+ 
+PYTHON
+Expand
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingepochs
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Number of complete passes through the entire dataset
+OPTION_2: Number of model parameters to update
+OPTION_3: Number of training examples in dataset
+OPTION_4: Number of GPUs used for training || did we mentioned this in the ppt (regarding epoches) || yes explained in 68 slide
+-----
+QUESTIONTEXT: What does the loadin_4bit parameter do in the given code?
+
+PYTHON
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: analyzingloadin4bit_parameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Compresses model weights to 4-bit to use less memory
+OPTION_2: Loads 4 billion parameters
+OPTION_3: Uses 4-bit precision for calculations
+OPTION_4: Loads model 4 times faster || change the third option as it is unable to understand || done
+-----
+QUESTION_TEXT: What does split="train" specify in the given code?
+
+dataset = load_dataset("bebechien/MobileGameNPC", "martian", split="train")
+
+
+PYTHON
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: analyzingdatasetsplitparameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Load only the training portion of the dataset
+OPTION_2: Split the dataset into training parts
+OPTION_3: Train the model immediately after loading
+OPTION_4: Separate the dataset by categories || check the partial correctness of option 2 || done
+-----
+QUESTIONTEXT: What does the learningrate parameter control in the given code?
+python
+args = SFTConfig(
+    per_device_train_batch_size = 2,
+    num_train_epochs = 30,
+    learning_rate = 2e-4,
+)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: analyzinglearningrateparameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: How much the model weights change based on the error
+OPTION_2: Speed at which the model learns new languages
+OPTION_3: Rate of data loading from storage
+OPTION_4: Frequency of model evaluation
+CORRECTOPTION: OPTION1
+EXPLANATION: The learning_rate parameter controls how much the model weights are adjusted based on the error during training. A value of 2e-4 (0.0002) means small, careful updates to avoid overshooting the optimal solution.
+BLOOM_LEVEL: ANALYZE
+-END- || remove this question we haven't mentioned these parameters in detail || actually explained about them
+-----
+TOPIC: Fine-Tuning the LLMs
+SUB_TOPIC: LoRA and QLoRA
+QUESTIONKEY: loraqlorastatements001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: Consider the following statements:
+
+Statement 1: LoRA freezes original model weights and adds small trainable adapter matrices alongside them.
+Statement 2: QLoRA stores model weights using 4-bit compression and then applies 16-bit LoRA adapters on top for even less memory usage. || we haven't mentioned in detail about qlora so its better to change the statement || done
+-----
+TOPIC: Fine-Tuning the LLMs
+SUB_TOPIC: Training Configuration
+QUESTIONKEY: batchsizeparameter001
+BASEQUESTIONKEYS: NA
+QUESTIONTEXT: What does `perdevicetrainbatch_size` specify in the given code?
+python
+args = SFTConfig(
+    dataset_text_field = "text",
+    per_device_train_batch_size = 2,
+    gradient_accumulation_steps = 4,
+)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: analyzingbatchsizeparameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Number of training examples processed together on each device
+OPTION_2: Total number of devices used for training
+OPTION_3: Size of each training example in bytes
+OPTION_4: Number of parameters per batch
+CORRECTOPTION: OPTION1
+EXPLANATION: The perdevicetrainbatchsize parameter specifies how many training examples are processed together on each GPU/device before updating weights. A value of 2 means processing 2 examples at a time, which saves memory.
+BLOOM_LEVEL: ANALYZE
+-END- || did we explaned this in our ppt?
+
+check clearly because some aare not explaned in the ppt
+-----
+haven't added questions related to chat template check everything clearly and only keep the questions which are actually explaned in the ppt

@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCQ Practice</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14161c;--muted:#687083;--line:#e4e7ec;--accent:#3b5bdb;--ok:#1f9d55;--bad:#d9480f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font:15px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:#cfe3f5}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hud{position:fixed;top:14px;left:16px;right:16px;display:flex;gap:10px;align-items:center;pointer-events:none;z-index:3}
+.pill{background:rgba(255,255,255,.92);border-radius:99px;padding:7px 14px;font-weight:600;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.dots{display:flex;gap:5px;margin-left:auto;background:rgba(255,255,255,.92);padding:9px 12px;border-radius:99px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#d5d9e0}.dots i.ok{background:var(--ok)}.dots i.miss{background:#f0a35e}.dots i.now{outline:2px solid var(--accent);outline-offset:1px}
+.panel{position:fixed;right:18px;top:64px;bottom:18px;width:min(max(470px,44vw),620px,calc(100% - 36px));background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(15,20,40,.18);display:flex;flex-direction:column;z-index:4;transform:translateX(120%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.panel.show{transform:none}
+.pbody{padding:20px 22px;overflow:auto;flex:1}
+.pfoot{padding:12px 22px 18px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center}
+.zoneTag{font-size:12px;color:var(--accent);font-weight:600;letter-spacing:.02em}
+.stem{font-weight:600;font-size:16.5px;margin:6px 0 10px;white-space:pre-line}
+.stem.lines{white-space:normal}
+.stem .sl{display:block;font-weight:500;font-size:15.5px;color:#3d4352}.stem .sl+.sl{margin-top:5px}
+.stem .sl.ask,.stem .sl:only-child{font-weight:650;font-size:17px;color:var(--ink)}
+.stem .sl:not(.ask)+.sl.ask{margin-top:12px}
+.fsbtn{pointer-events:auto;border:0;cursor:pointer;font:600 15px Inter;width:34px;height:34px;padding:0;display:grid;place-items:center}
+.verdict{border-radius:14px;padding:14px 16px;margin:10px 0 4px;text-align:left}
+.verdict b{display:block;font-size:20px}.verdict span{font-weight:600}.verdict small{display:block;opacity:.85;margin-top:2px}
+.verdict.pass{background:#eaf7ef;color:#11603c}.verdict.fail{background:#fff4e5;color:#8a4b00}
+.fq{font-weight:700;margin:14px 0 8px;text-align:left}.fq span{font-weight:500;color:var(--muted);font-size:13px}
+.faces{display:flex;gap:8px}.face{flex:1;font-size:28px;padding:8px 0;border-radius:14px;border:0;background:#f1f3f7;filter:grayscale(1);opacity:.55;cursor:pointer}
+.face.on{filter:none;opacity:1;background:#fff4d6}.face.pick{box-shadow:0 0 0 2px #f2b544}
+.prt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:7px 0;border-bottom:1px solid var(--line);text-align:left}.prt .pn{flex:1;font-weight:600;font-size:14px}
+.thumbs button{font-size:16px;width:36px;height:32px;border-radius:9px;border:0;background:#f1f3f7;filter:grayscale(1);opacity:.6;cursor:pointer}.thumbs button.on{filter:none;opacity:1;background:#fff4d6;box-shadow:0 0 0 2px #f2b544}
+.iss{width:100%;display:none;flex-wrap:wrap;gap:6px}.prt.open .iss{display:flex}
+.chipb{font:600 12.5px Inter;padding:6px 10px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer}.chipb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg{display:flex;gap:6px}.seg button{flex:1;padding:9px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font:600 13px Inter;cursor:pointer}.seg button.on{background:var(--ink);color:#fff}
+.ftext{width:100%;margin-top:12px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);font:500 14px Inter}
+/* student sign-in (same NIAT accounts as the escape rooms) */
+.signcard{max-width:440px!important;text-align:left!important}
+.signcard .kick{font:700 11px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.signcard h3{font:800 20px Inter;margin:14px 0 6px}.signcard .lead{color:var(--muted)}
+.signcard .big{display:block;width:100%;margin-top:16px;font:600 15px Inter;border:0;border-radius:12px;padding:13px;background:var(--accent);color:#fff;cursor:pointer}.signcard .big:disabled{opacity:.6}
+.signcard .ghost{font:600 14px Inter;border:0;border-radius:10px;padding:11px 16px;background:#f1f3f7;cursor:pointer}
+.signcard form label{display:block;font:600 13px Inter;color:#3d4352;margin-top:10px}
+.signcard form input{display:block;width:100%;margin-top:4px;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);font:500 15px Inter;color:var(--ink)}
+.signcard form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px #3b5bdb22}
+#signForm[data-tab=login] .su{display:none}
+.pw{position:relative;display:block}.pw input{padding-right:42px}
+.eyebtn{position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:15px;opacity:.5;padding:4px;border:0;background:none;cursor:pointer}.eyebtn.on{opacity:1}
+.signerr{color:var(--bad);font:600 13px Inter;margin-top:10px;min-height:1px}
+.galt{text-align:center;font:500 14px Inter;color:var(--muted);margin-top:12px}
+.linkbtn{color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;border:0;background:none;cursor:pointer;padding:0}
+.gnote{text-align:center;font:500 12px Inter;color:var(--muted);margin-top:8px}
+.whorow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font:500 13px Inter;color:#3d4352;background:#f1f3f7;border-radius:10px;padding:9px 12px;margin:12px 0 4px;text-align:left}
+.whorow:empty{display:none}
+.runs{margin:10px 0 14px;text-align:left}
+.runs-h{font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}.runs-h b{color:var(--ink)}
+.runchips{display:flex;gap:6px;flex-wrap:wrap;padding-top:6px}
+.runchip{position:relative;display:flex;flex-direction:column;align-items:center;min-width:62px;padding:7px 8px 6px;border-radius:12px;background:#f1f3f7;border:1.5px solid transparent;opacity:.5;line-height:1.2}
+.runchip i{font:600 10.5px 'JetBrains Mono',monospace;font-style:normal;color:var(--muted)}
+.runchip span{font:800 16px Inter}.runchip span.p{color:var(--ok)}.runchip span.f{color:#C2410C}.runchip span.x{color:var(--muted)}
+.runchip small{font:500 10.5px Inter;color:var(--muted)}
+.runchip.best{opacity:1;background:#FFF4D6;border-color:#FFB547;box-shadow:0 6px 16px #FFB54744;transform:scale(1.06);padding-top:12px}
+.runchip.best em{position:absolute;top:-9px;left:50%;transform:translateX(-50%);font:800 9px Inter;font-style:normal;letter-spacing:.06em;background:#FFB547;color:#14161C;padding:2px 6px;border-radius:99px;white-space:nowrap}
+.runchip.now:not(.best){opacity:.8;border-color:#C5CAD6}
+.skip{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:8px;font:600 13px Inter}
+code{font-family:"JetBrains Mono",monospace;background:#f1f3f7;border-radius:5px;padding:1px 5px;font-size:.9em}
+pre{background:#0f1420;color:#e6e9f2;border-radius:10px;padding:12px 14px;font:12.5px/1.5 "JetBrains Mono",monospace;overflow:auto;max-height:240px;margin:0 0 12px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;font:inherit;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px;cursor:pointer;transition:.15s}
+.opt:hover:not(:disabled){border-color:var(--accent);background:#f5f7ff}
+.opt b{color:var(--muted)}
+.opt.right{border-color:var(--ok);background:#eaf7ef}.opt.wrong{border-color:#f3c4ad;background:#fff5ef;opacity:.75;cursor:default}
+.opt.gone{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;cursor:grab;user-select:none;touch-action:none;max-width:100%}
+.chip.sel{border-color:var(--accent);background:#eef1ff}
+.chip.wrong{border-color:#f3c4ad;background:#fff5ef;opacity:.6;cursor:not-allowed}
+.chip.drag{position:fixed;z-index:50;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.2);cursor:grabbing}
+.slot{border:2px dashed #b9c2d6;border-radius:12px;padding:16px;text-align:center;color:var(--muted);margin:8px 0;transition:.15s}
+.slot.hot{border-color:var(--accent);background:#eef1ff;color:var(--accent)}
+.slot.filled{border-style:solid;border-color:var(--ok);background:#eaf7ef;color:var(--ink)}
+.blank{display:inline-block;min-width:110px;border-bottom:2px dashed var(--accent);padding:0 6px;color:var(--accent);text-align:center}
+.blank.hot{background:#eef1ff}.blank.filled{border-bottom-style:solid;border-color:var(--ok);color:var(--ok)}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.door{font:700 18px Inter;border:0;border-radius:14px;padding:26px 0;cursor:pointer;color:#fff;transition:.15s}
+.door.t{background:linear-gradient(#2f9e6a,#237a51)}.door.f{background:linear-gradient(#d0583a,#a8432a)}
+.door:hover:not(:disabled){transform:translateY(-2px)}.door.wrong{opacity:.35;cursor:default}
+.fb{border-radius:12px;padding:11px 14px;margin-top:10px;font-size:14px}
+.fb.ok{background:#eaf7ef}.fb.no{background:#fff3ea}
+.btn{font:600 14px Inter;border:0;border-radius:10px;padding:11px 18px;cursor:pointer;background:var(--accent);color:#fff}
+.btn.ghost{background:#f1f3f7;color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.hint{position:relative}
+.nudge{position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:22px;animation:bob 1s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,-6px)}}
+.shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.talk{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#fff;border-radius:16px;padding:16px 20px;max-width:min(560px,calc(100% - 32px));box-shadow:0 14px 40px rgba(15,20,40,.18);z-index:5;display:none;cursor:pointer}
+.talk.show{display:block}
+.talk b{color:var(--accent)}.talk small{display:block;color:var(--muted);margin-top:6px;font-size:12px}
+.over{position:fixed;inset:0;display:none;place-items:center;background:rgba(14,20,36,.45);z-index:6;padding:20px}
+.over.show{display:grid}
+.over .box{background:#fff;border-radius:20px;padding:28px 30px;max-width:620px;width:100%;max-height:88vh;overflow:auto;text-align:center}
+.over h1{margin:0 0 8px;font-size:26px}.over p{color:var(--muted)}
+.rev{text-align:left;margin-top:16px;border-top:1px solid var(--line)}
+.rev div{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.rev .m{color:#b45309;font-weight:600}
+@media (max-width:760px){.panel{top:auto;left:10px;right:10px;width:auto;height:62vh;bottom:10px;transform:translateY(110%)}.panel.show{transform:none}.talk{bottom:auto;top:64px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+/* Student accounts: the SAME accounts as the escape rooms (Supabase project govwscrkfuyelwvlukkp).
+   Only the publishable key is here. It is safe in a web page. */
+window.ESCAPE_DB = { url: 'https://govwscrkfuyelwvlukkp.supabase.co', anonKey: 'sb_publishable_zeN-vQeU-lmjx5TUtrJ2XQ_pu3CEhES' };
+/* Student account + progress tracking with Supabase (database/schema.sql + database/accounts.sql).
+   Needs window.ESCAPE_DB = { url, anonKey } from shared/config.js and supabase-js loaded before this file.
+   Without the config TRACK.on is false (practice mode: nothing is saved).
+   Students log in with their NIAT number + password; the login email is niat@students.escape-rooms.app. */
+window.TRACK = (function () {
+  const C = window.ESCAPE_DB || {};
+  const on = !!(C.url && C.anonKey && !/YOUR[-_]/i.test(C.url + C.anonKey));
+  const MAIL = '@students.escape-rooms.app';
+  // own storage key, so a dashboard login on the same site never becomes the student login
+  const sb = on && window.supabase ? window.supabase.createClient(C.url, C.anonKey, { auth: { storageKey: 'escape-rooms-student', persistSession: true, autoRefreshToken: true } }) : null;
+  const queue = [];
+  let run = null, flushing = false;
+
+  async function rpc(fn, args) {
+    const { data, error, status } = await sb.rpc(fn, args);
+    if (error) { const e = new Error(error.message || 'Server error'); e.status = status || 0; throw e; }
+    return data;
+  }
+  const offline = e => !e.status || e.status >= 500;
+
+  /* progress events go through a queue, so a short network drop loses nothing */
+  async function flush() {
+    if (flushing) return;
+    flushing = true;
+    while (queue.length) {
+      try { await rpc(queue[0][0], queue[0][1]); queue.shift(); }
+      catch (e) { if (offline(e)) await new Promise(r => setTimeout(r, 4000)); else queue.shift(); }
+    }
+    flushing = false;
+  }
+  function send(fn, args) { if (!sb || !run) return; queue.push([fn, Object.assign({ p_run_id: run }, args)]); flush(); }
+  async function drained(ms = 12000) { const end = Date.now() + ms; while (queue.length && Date.now() < end) await new Promise(r => setTimeout(r, 200)); }
+
+  /* Supabase error text → one clear line for the student */
+  function authError(m) {
+    m = m || '';
+    if (/registered|already exists/i.test(m)) return 'An account with this NIAT number already exists. Log in instead.';
+    if (/database error|students_email_unique/i.test(m)) return 'Another account already uses this email.';
+    if (/invalid login/i.test(m)) return 'NIAT number or password is wrong.';
+    if (/not confirmed/i.test(m)) return 'Accounts are not switched on yet. Ask your instructor.';
+    if (/rate|too many/i.test(m)) return 'Too many tries. Wait a minute and try again.';
+    if (/fetch|network/i.test(m)) return 'Can’t reach the server. Check your internet and try again.';
+    return m;
+  }
+
+  return {
+    on,
+    ready: !!sb,                                   // false: config is set but supabase-js did not load
+    async session() { if (!sb) return null; const { data } = await sb.auth.getSession(); return data.session; },
+    /* the database creates the login (already confirmed, no email sent), then we log in with it */
+    async signUp(niat, name, email, password) {
+      const { error } = await sb.rpc('create_student_account', { p_niat: niat, p_name: name, p_email: email, p_password: password });
+      if (error) throw new Error(authError(error.message));
+      return this.signIn(niat, password);
+    },
+    async signIn(niat, password) {
+      const r = await sb.auth.signInWithPassword({ email: niat.toLowerCase() + MAIL, password });
+      if (r.error) throw new Error(authError(r.error.message));
+      return r.data.session;
+    },
+    async changePassword(current, next) {
+      const { data: { user } } = await sb.auth.getUser();
+      const chk = await sb.auth.signInWithPassword({ email: user.email, password: current });
+      if (chk.error) throw new Error(/invalid login/i.test(chk.error.message) ? 'Your current password is wrong.' : authError(chk.error.message));
+      const { error } = await sb.auth.updateUser({ password: next });
+      if (error) throw new Error(authError(error.message));
+    },
+    signOut: () => sb ? sb.auth.signOut({ scope: 'local' }) : Promise.resolve(),
+    check: room => rpc('my_status', { p_room: room }),
+    async start(room, total, locksTotal) {
+      const j = await rpc('start_my_run', { p_room: room, p_total: total, p_locks_total: locksTotal });
+      if (j && j.run_id) run = j.run_id;
+      return j;
+    },
+    answer: (objectId, idx, question, correct, firstTry, tryNo) =>
+      send('log_answer', { p_object_id: objectId, p_question_idx: idx, p_question: question, p_correct: correct, p_first_try: firstTry, p_try_no: tryNo }),
+    update: (locksOpened, currentLock, elapsed) => send('update_run', { p_locks_opened: locksOpened, p_current_lock: currentLock, p_elapsed_sec: elapsed }),
+    async finish(elapsed) {
+      if (!sb || !run) return null;
+      await drained();
+      try { return await rpc('finish_run', { p_run_id: run, p_elapsed_sec: elapsed }); } catch (e) { return null; }
+    }
+  };
+})();
+
+</script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="hud"><span class="pill" id="title"></span><span class="pill" id="score" title="Right on the first try. 80% qualifies.">✓ 0</span><div class="dots" id="dots"></div><button class="pill fsbtn" id="fsBtn" title="Full screen">⛶</button></div>
+<aside class="panel" id="panel"><div class="pbody" id="pbody"></div><div class="pfoot" id="pfoot"></div></aside>
+<div class="talk" id="talk"></div>
+<div class="over" id="signOv"><div class="box signcard" id="signBox"></div></div>
+<div class="over" id="startOv"><div class="box"><h1 id="sTitle"></h1><p id="sPitch"></p><p id="sGoal" style="color:var(--ink)"></p><p style="font-size:13px">Only your first try counts. 80% qualifies. 10 tries.</p><div class="whorow" id="whoRow"></div><div id="runsStart"></div><button class="btn" id="startBtn">Start</button></div></div>
+<div class="over" id="fbOv"><div class="box" id="fbBox"></div></div>
+<div class="over" id="endOv"><div class="box" id="endBox"></div></div>
+
+<script type="module">
+import * as THREE from 'three';
+const DATA = /*__GAME_DATA__*/null;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const untag = (s) => String(s ?? '').replace(/\s*\[F\d+[^\]]*\]/g, '').trim();
+const fmt = (s) => esc(untag(s)).replace(/`([^`]+)`/g, '<code>$1</code>');
+const L = ['A','B','C','D'];
+// one sentence per line; the actual ask (from the last sentence ending in "?") stands out
+function stemHTML(stem) {
+  const lines = String(stem ?? '').split('\n').filter((x) => x.trim());
+  const parts = [];
+  lines.forEach((line) => {
+    const raw = /^\s*(?:[A-E]|\d{1,2})[.)]\s/.test(line) ? [line] : line.split(/(?<=[.?!]["”]?)\s+(?=[A-Z"“`'])/); // keep "A. …" / "1. …" list lines whole
+    raw.forEach((p) => { const prev = parts[parts.length - 1]; if (prev !== undefined && prev.sameLine && (prev.t.split('"').length - 1) % 2) prev.t += ' ' + p; else parts.push({ t: p, sameLine: true }); });
+    if (parts.length) parts[parts.length - 1].sameLine = false;
+  });
+  let ask = -1; parts.forEach((p, i) => { if (/\?$/.test(p.t.trim())) ask = i; });
+  if (ask < 0 && lines.length === 1 && parts.length > 1) ask = parts.length - 1;
+  return `<div class="stem lines">${parts.map((p, i) => `<span class="sl${ask >= 0 && i >= ask && parts.length > 1 ? ' ask' : ''}">${fmt(p.t)}</span>`).join('')}</div>`;
+}
+const PASS = 0.8;   // qualifying score: 80% right on the FIRST try
+const FEEDBACK = { url: 'https://govwscrkfuyelwvlukkp.supabase.co', key: 'sb_publishable_zeN-vQeU-lmjx5TUtrJ2XQ_pu3CEhES', table: 'game_feedback' };
+
+// order questions by zone
+const QS = [];
+DATA.zones.forEach((z, zi) => z.question_ids.forEach((id) => { const q = DATA.questions.find((x) => x.id === id); if (q) QS.push({ ...q, zone: zi }); }));
+const result = QS.map(() => ({ tries: 0, ok: false }));
+
+// ── 3D world ─────────────────────────────────────────────────────────
+const canvas = $('#c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#cfe3f5');
+scene.fog = new THREE.Fog('#cfe3f5', 40, 120);
+const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 300);
+scene.add(new THREE.HemisphereLight('#ffffff', '#b7c7a0', 1.1));
+const sun = new THREE.DirectionalLight('#fff4e0', 1.6);
+sun.position.set(20, 40, 15); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -60, right: 60, top: 60, bottom: -60, far: 150 });
+scene.add(sun);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshStandardMaterial({ color: '#a9c98a', roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+// winding road through all gates
+const GAP = 14;
+const pts = [];
+for (let i = -1; i <= QS.length + 1; i++) pts.push(new THREE.Vector3(Math.sin(i * 0.7) * 7, 0, -i * GAP));
+const curve = new THREE.CatmullRomCurve3(pts);
+const roadGeo = new THREE.TubeGeometry(curve, 400, 2.6, 4, false);
+const road = new THREE.Mesh(roadGeo, new THREE.MeshStandardMaterial({ color: '#e9e4d8', roughness: .9 }));
+road.scale.y = 0.02; road.position.y = 0.02; road.receiveShadow = true; scene.add(road);
+const tAt = (i) => (i + 1) / (QS.length + 2);
+
+const zoneColors = ['#3b5bdb', '#0ca678', '#f08c00', '#ae3ec9', '#e8590c', '#1098ad'];
+const gates = QS.map((q, i) => {
+  const t = tAt(i), p = curve.getPointAt(t), tan = curve.getTangentAt(t);
+  const g = new THREE.Group();
+  const col = new THREE.MeshStandardMaterial({ color: zoneColors[q.zone % zoneColors.length], roughness: .5 });
+  for (const s of [-1, 1]) { const post = new THREE.Mesh(new THREE.BoxGeometry(.5, 4.2, .5), col); post.position.set(s * 3.4, 2.1, 0); post.castShadow = true; g.add(post); }
+  const top = new THREE.Mesh(new THREE.BoxGeometry(7.4, .6, .6), col); top.position.y = 4.3; top.castShadow = true; g.add(top);
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(6.4, .3, .3), new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#ff6b6b', emissiveIntensity: .25 }));
+  bar.position.y = 1.2; g.add(bar); g.userData.bar = bar;
+  g.position.copy(p); g.lookAt(p.clone().add(tan));
+  scene.add(g);
+  return g;
+});
+
+// trees and rocks for depth
+const treeMat = new THREE.MeshStandardMaterial({ color: '#4f8f4a', roughness: .9 });
+const trunkMat = new THREE.MeshStandardMaterial({ color: '#8a6a4a' });
+for (let i = 0; i < 160; i++) {
+  const z = 20 - Math.random() * (QS.length * GAP + 50), side = Math.random() < .5 ? -1 : 1;
+  const x = Math.sin((-z / GAP) * .7) * 7 + side * (7 + Math.random() * 30);
+  const tr = new THREE.Group();
+  const h = 1.5 + Math.random() * 2.5;
+  const trunk = new THREE.Mesh(new THREE.CylinderGeometry(.18, .25, h * .5), trunkMat); trunk.position.y = h * .25;
+  const crown = new THREE.Mesh(new THREE.ConeGeometry(h * .45, h, 7), treeMat); crown.position.y = h * .5 + h * .45;
+  crown.castShadow = true; tr.add(trunk, crown); tr.position.set(x, 0, z); scene.add(tr);
+}
+
+// rover (the learner)
+const rover = new THREE.Group();
+const body = new THREE.Mesh(new THREE.BoxGeometry(1.8, .8, 2.6), new THREE.MeshStandardMaterial({ color: '#f8f9fa', roughness: .4 }));
+body.position.y = .8; body.castShadow = true; rover.add(body);
+const cab = new THREE.Mesh(new THREE.BoxGeometry(1.5, .6, 1.1), new THREE.MeshStandardMaterial({ color: '#3b5bdb', roughness: .3 }));
+cab.position.set(0, 1.45, -.3); rover.add(cab);
+const wheelGeo = new THREE.CylinderGeometry(.42, .42, .35, 16); wheelGeo.rotateZ(Math.PI / 2);
+const wheelMat = new THREE.MeshStandardMaterial({ color: '#2b2f36' });
+const wheels = [];
+for (const [x, z] of [[-1, .9], [1, .9], [-1, -.9], [1, -.9]]) { const w = new THREE.Mesh(wheelGeo, wheelMat); w.position.set(x, .42, z); rover.add(w); wheels.push(w); }
+scene.add(rover);
+
+// Loomi: hovering guide orb
+const loomi = new THREE.Group();
+const orb = new THREE.Mesh(new THREE.SphereGeometry(.6, 32, 32), new THREE.MeshStandardMaterial({ color: '#ffd43b', emissive: '#ffb703', emissiveIntensity: .35, roughness: .3 }));
+loomi.add(orb);
+const eyeMat = new THREE.MeshBasicMaterial({ color: '#1c1f26' });
+for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(.09, 12, 12), eyeMat); e.position.set(s * .2, .1, .55); loomi.add(e); }
+const ring = new THREE.Mesh(new THREE.TorusGeometry(.85, .05, 8, 40), new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#fff3bf', emissiveIntensity: .6 }));
+ring.rotation.x = Math.PI / 2; loomi.add(ring);
+scene.add(loomi);
+
+let pos = 0, target = 0;   // curve parameter
+let panelOpen = false, lookX = 0;
+function placeRover() {
+  const p = curve.getPointAt(Math.min(pos, .999)), tan = curve.getTangentAt(Math.min(pos, .999));
+  rover.position.copy(p); rover.lookAt(p.clone().add(tan));
+  const time = performance.now() / 1000;
+  loomi.position.set(p.x - 2.2, 3 + Math.sin(time * 2) * .25, p.z + 1.4);
+  loomi.rotation.y = Math.sin(time) * .3;
+  // Keep the rover in the left part of the screen while the question panel is open.
+  const side = panelOpen && innerWidth > 760 ? 4.5 : 0;
+  lookX += ((p.x + side) - lookX) * .06;
+  const camPos = p.clone().add(new THREE.Vector3(-7 + side, 7.5, 11));
+  camera.position.lerp(camPos, .08);
+  camera.lookAt(lookX, 1.5, p.z - 5);
+}
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+let arriveCb = null;
+function loop() {
+  requestAnimationFrame(loop);
+  if (Math.abs(target - pos) > 1e-4) {
+    const step = Math.sign(target - pos) * Math.min(Math.abs(target - pos), .0028);
+    pos += step; wheels.forEach((w) => (w.rotation.x -= .25));
+    if (Math.abs(target - pos) <= 1e-4) { pos = target; const cb = arriveCb; arriveCb = null; cb && cb(); }
+  }
+  gates.forEach((g) => { const b = g.userData.bar; if (g.userData.open && b.position.y < 3.6) b.position.y += .06; });
+  placeRover();
+  renderer.render(scene, camera);
+}
+camera.position.set(-7, 8, 20);
+loop();
+function driveTo(t, cb) { target = t; arriveCb = cb; }
+
+// ── HUD ──────────────────────────────────────────────────────────────
+$('#title').textContent = DATA.title;
+$('#dots').innerHTML = QS.map(() => '<i></i>').join('');
+function hud(cur) {
+  const stars = result.filter((r) => r.ok && r.tries === 1).length;
+  $('#score').textContent = `✓ ${stars} / ${QS.length} first try`;
+  [...$('#dots').children].forEach((d, i) => { d.className = result[i].ok ? (result[i].tries === 1 ? 'ok' : 'miss') : i === cur ? 'now' : ''; });
+}
+
+// ── talk bubbles ─────────────────────────────────────────────────────
+function say(lines, done) {
+  let i = 0;
+  const el = $('#talk');
+  const show = () => {
+    if (i >= lines.length) { el.classList.remove('show'); el.onclick = null; done && done(); return; }
+    const l = lines[i++];
+    el.innerHTML = `<b>${esc(l.speaker)}</b> ${esc(l.text)}<small>Click to continue</small>`;
+    el.classList.add('show');
+  };
+  el.onclick = show; show();
+}
+
+// ── questions ────────────────────────────────────────────────────────
+let idleTimer = null;
+function armHint() {
+  clearTimeout(idleTimer);
+  document.querySelector('.nudge')?.remove();
+  idleTimer = setTimeout(() => { const h = $('#hintBtn'); if (h && !h.disabled) h.insertAdjacentHTML('beforeend', '<span class="nudge">👇</span>'); }, 20000);
+}
+
+function ask(i) {
+  hud(i);
+  const q = QS[i], r = result[i];
+  const zone = DATA.zones[q.zone];
+  const panel = $('#panel');
+  const wrongs = new Set();
+  let removed = null;
+  const body = $('#pbody'), foot = $('#pfoot');
+  const head = `<div class="zoneTag">${esc(zone.name)} · Question ${i + 1} of ${QS.length}</div>`;
+  const code = q.code ? `<pre>${esc(q.code)}</pre>` : '';
+
+  const finish = () => {
+    r.ok = true; clearTimeout(idleTimer); document.querySelector('.nudge')?.remove();
+    logTries(i, r.tries - 1);
+    gates[i].userData.open = true;
+    body.insertAdjacentHTML('beforeend', `<div class="fb ok"><b>${r.tries === 1 ? 'Right first time!' : 'Right.'}</b> ${fmt(q.explanation)}</div>`);
+    foot.innerHTML = `<button class="btn" id="nextBtn">${i + 1 < QS.length ? 'Drive on' : 'Finish'}</button>`;
+    $('#nextBtn').onclick = () => next(i);
+    $('#nextBtn').focus();
+    hud(i);
+    body.scrollTop = body.scrollHeight;
+  };
+  const miss = (k, el) => {
+    wrongs.add(k);
+    el?.classList.add('shake');
+    const why = q.why_wrong?.[k];
+    const old = body.querySelector('.fb.no'); old && old.remove();
+    body.insertAdjacentHTML('beforeend', `<div class="fb no"><b>Not this one.</b> ${why ? fmt(why) : 'Look at the question again.'}</div>`);
+    rover.position.z += .4;
+    armHint();
+  };
+  const pick = (k, el) => {
+    if (r.ok || wrongs.has(k)) return;
+    r.tries++;
+    if (k === q.answer) finish(); else miss(k, el);
+    render();
+  };
+
+  function render() {
+    const kind = q.kind;
+    let html = head;
+    if (kind === 'drag_into_blank') {
+      const parts = esc(q.stem).split(/_{3,}/);
+      html += `<div class="stem">${parts[0].replace(/`([^`]+)`/g, '<code>$1</code>')}<span class="blank slot-drop ${r.ok ? 'filled' : ''}">${r.ok ? fmt(q.options[q.answer]) : 'drop here'}</span>${(parts[1] || '').replace(/`([^`]+)`/g, '<code>$1</code>')}</div>${code}`;
+      html += chips();
+    } else if (kind === 'drag_to_gate') {
+      html += `${stemHTML(q.stem)}${code}`;
+      html += `<div class="slot slot-drop ${r.ok ? 'filled' : ''}">${r.ok ? fmt(q.options[q.answer]) : 'Drag the right answer onto the gate'}</div>`;
+      html += chips();
+    } else if (kind === 'two_doors') {
+      html += `${stemHTML(q.stem)}${code}<div class="doors">${q.options.map((o, k) => `<button class="door ${k === 0 ? 't' : 'f'} ${wrongs.has(k) ? 'wrong' : ''}" data-k="${k}" ${r.ok || wrongs.has(k) ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`;
+    } else {
+      html += `${stemHTML(q.stem)}${code}`;
+      html += q.options.map((o, k) => `<button class="opt ${r.ok && k === q.answer ? 'right' : ''} ${wrongs.has(k) ? 'wrong' : ''} ${removed === k ? 'gone' : ''}" data-k="${k}" ${r.ok || wrongs.has(k) ? 'disabled' : ''}><b>${L[k]}</b><span>${fmt(o)}</span></button>`).join('');
+    }
+    const fbs = [...body.querySelectorAll('.fb')].map((x) => x.outerHTML).join('');
+    body.innerHTML = html + fbs;
+    body.querySelectorAll('[data-k]').forEach((b) => (b.onclick = () => pick(+b.dataset.k, b)));
+    wireDrag();
+    if (!r.ok) foot.innerHTML = `<span class="hint"><button class="btn ghost" id="hintBtn" ${removed !== null || q.options.length < 4 ? 'disabled' : ''}>Need a hint?</button></span><span style="color:var(--muted);font-size:13px;margin-left:auto">${q.kind === 'tap' || q.kind === 'order_tiles' || q.kind === 'match_lines' ? 'Tap an answer' : q.kind === 'two_doors' ? 'Pick a door' : 'Drag, or tap a chip then the slot'}</span>`;
+    const hb = $('#hintBtn');
+    if (hb) hb.onclick = () => {
+      const cands = q.options.map((_, k) => k).filter((k) => k !== q.answer && !wrongs.has(k));
+      if (!cands.length) return;
+      removed = cands[0]; wrongs.add(removed); render();
+    };
+  }
+  function chips() {
+    return `<div class="chips">${q.options.map((o, k) => r.ok && k === q.answer ? '' : `<div class="chip ${wrongs.has(k) ? 'wrong' : ''} ${removed === k ? 'gone' : ''}" data-chip="${k}" style="${removed === k ? 'display:none' : ''}">${fmt(o)}</div>`).join('')}</div>`;
+  }
+  let selected = null;
+  function wireDrag() {
+    const drop = body.querySelector('.slot-drop');
+    body.querySelectorAll('[data-chip]').forEach((c) => {
+      const k = +c.dataset.chip;
+      if (wrongs.has(k)) return;
+      c.onclick = () => { selected = k; body.querySelectorAll('.chip').forEach((x) => x.classList.toggle('sel', x === c)); };
+      c.onpointerdown = (e) => {
+        if (r.ok) return;
+        const ghost = c.cloneNode(true); ghost.classList.add('drag'); document.body.appendChild(ghost);
+        const rect = c.getBoundingClientRect(); const dx = e.clientX - rect.left, dy = e.clientY - rect.top;
+        ghost.style.width = rect.width + 'px';
+        let moved = false;
+        const move = (ev) => {
+          moved = moved || Math.hypot(ev.clientX - e.clientX, ev.clientY - e.clientY) > 6;
+          ghost.style.left = ev.clientX - dx + 'px'; ghost.style.top = ev.clientY - dy + 'px';
+          const d = drop.getBoundingClientRect();
+          drop.classList.toggle('hot', ev.clientX > d.left && ev.clientX < d.right && ev.clientY > d.top && ev.clientY < d.bottom);
+        };
+        const up = (ev) => {
+          removeEventListener('pointermove', move); removeEventListener('pointerup', up);
+          ghost.remove();
+          const hot = drop.classList.contains('hot'); drop.classList.remove('hot');
+          if (moved && hot) pick(k, c);
+        };
+        move(e);
+        addEventListener('pointermove', move); addEventListener('pointerup', up);
+      };
+    });
+    if (drop) drop.onclick = () => { if (selected !== null) pick(selected, body.querySelector(`[data-chip="${selected}"]`)); };
+  }
+
+  body.innerHTML = '';
+  render();
+  panel.classList.add('show');
+  panelOpen = true;
+  armHint();
+}
+
+function next(i) {
+  $('#panel').classList.remove('show');
+  panelOpen = false;
+  if (i + 1 >= QS.length) { driveTo(.999, end); return; }
+  const z = QS[i + 1].zone !== QS[i].zone ? DATA.zones[QS[i + 1].zone] : null;
+  driveTo(tAt(i + 1) - .012, () => {
+    if (z) say([{ speaker: 'Loomi', text: `${z.name}. ${z.scene}` }], () => ask(i + 1));
+    else ask(i + 1);
+  });
+}
+
+function end() {
+  hud(-1);
+  const first = result.filter((r) => r.tries === 1).length;
+  const pct = Math.round(first / QS.length * 100), qualified = first / QS.length >= PASS, need = Math.ceil(PASS * QS.length);
+  const secs = Math.round((performance.now() - T_START) / 1000);
+  if (CUR_ATT) { const lr = localRuns(), rr = lr.find((x) => x.n === CUR_ATT); if (rr) { Object.assign(rr, { score: first, done: true, secs }); saveRuns(lr); } }
+  if (TRACK.on && RUN_ON) TRACK.finish(secs);
+  say([{ speaker: 'Loomi', text: DATA.win }], () => feedback({ first, pct, qualified }, () => {
+    $('#endBox').innerHTML = `<h1>${esc(DATA.title)} complete</h1>
+      <div class="verdict ${qualified ? 'pass' : 'fail'}"><b>${qualified ? '✓ Qualified' : 'Not qualified yet'}</b><span>${first} / ${QS.length} right on the first try · ${pct}%</span><small>${qualified ? 'You passed the 80% mark.' : `You need ${need} of ${QS.length} (80%). Review the marked questions and play again.`}</small></div>
+      <div class="rev">${QS.map((q, i) => `<div><span class="${result[i].tries > 1 ? 'm' : ''}">Q${i + 1} ${result[i].tries > 1 ? '· review this' : '✓'}</span><br>${fmt(q.stem.split('\n')[0])}<br><small style="color:var(--muted)">Answer: ${fmt(q.options[q.answer])}</small></div>`).join('')}</div>
+      <div id="runsEnd"></div>
+      <p><button class="btn" id="againBtn">Play again</button></p>`;
+    $('#againBtn').onclick = () => location.reload();
+    const showRuns = (a) => { const runs = normRuns(a), left = MAX_ATTEMPTS - runs.length; $('#runsEnd').innerHTML = runsStrip(runs, 'Your attempts'); $('#againBtn').textContent = left > 0 ? `↻ Play again · ${left} ${left === 1 ? 'try' : 'tries'} left` : 'No tries left'; $('#againBtn').disabled = left <= 0; };
+    showRuns(STUDENT && STUDENT.att);
+    if (TRACK.on && STUDENT) setTimeout(() => TRACK.check(ROOM).then((a) => { STUDENT.att = a; showRuns(a); }).catch(() => {}), 1500);
+    $('#endOv').classList.add('show');
+  }));
+}
+
+// ── feedback card (10 seconds), saved to Supabase game_feedback with the score ──
+const FACES = [['😣', 'Bad'], ['🙁', 'Not great'], ['😐', 'Okay'], ['🙂', 'Good'], ['🤩', 'Loved it']];
+const PARTS = [
+  { id: 'questions', name: 'The questions', issues: ['Wording unclear', 'Too long to read', 'Not taught in class', 'Too easy'] },
+  { id: 'drive', name: 'The game', issues: ['Too slow', 'Unclear what to click', 'Something broke', 'Too long'] },
+  { id: 'help', name: 'Hints & explanations', issues: ["Hints didn't help", 'Explanations unclear', 'Too much text'] },
+];
+async function sendFeedback(row) {
+  try { const all = JSON.parse(localStorage.getItem('mcq_feedback') || '[]'); all.push(row); localStorage.setItem('mcq_feedback', JSON.stringify(all.slice(-50))); } catch (e) {}
+  if (!FEEDBACK.url || !FEEDBACK.key) return;
+  const post = (b) => fetch(`${FEEDBACK.url}/rest/v1/${FEEDBACK.table}`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: FEEDBACK.key, Prefer: 'return=minimal' }, body: JSON.stringify(b) });
+  try { const r = await post(row); if (r.status === 400) { const b = { ...row }; ['score_correct', 'score_total', 'score_pct', 'qualified', 'closed_early', 'user_id', 'name'].forEach((k) => delete b[k]); await post(b); } } catch (e) {}
+}
+let SENT = false, SCORE = null;
+const baseRow = (extra) => ({ game: 'mcq:' + String(DATA.session || DATA.title).toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 60), created_at: new Date().toISOString(),
+  score_correct: SCORE.first, score_total: QS.length, score_pct: SCORE.pct, qualified: SCORE.qualified, stars: SCORE.first, max_stars: QS.length,
+  questions: QS.map((q, i) => ({ n: i + 1, id: q.id, format: q.format, first_try: result[i].tries === 1, tries: result[i].tries })),
+  user_id: STUDENT ? STUDENT.user_id : null, name: STUDENT ? STUDENT.name : null, attempt: CUR_ATT, ...extra });
+addEventListener('pagehide', () => { if (SCORE && !SENT) { SENT = true; sendFeedback(baseRow({ skipped: true, closed_early: true })); } });
+function feedback(score, done) {
+  SCORE = score;
+  const st = { overall: 0, parts: {}, difficulty: '' }, box = $('#fbBox');
+  box.innerHTML = `<p style="margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#c2410c;font-weight:700">10 seconds · helps us fix this game</p><h1>How was it?</h1>
+    <div class="fq">Overall, how was this practice?</div><div class="faces">${FACES.map(([e, t], k) => `<button class="face" data-k="${k + 1}" title="${t}">${e}</button>`).join('')}</div>
+    <div class="fq">Rate each part <span>(tap 👍 or 👎)</span></div>
+    ${PARTS.map((p) => `<div class="prt" data-p="${p.id}"><span class="pn">${p.name}</span><span class="thumbs"><button data-v="down">👎</button><button data-v="ok">😐</button><button data-v="up">👍</button></span><div class="iss">${p.issues.map((x) => `<button class="chipb">${x}</button>`).join('')}</div></div>`).join('')}
+    <div class="fq">The difficulty was</div><div class="seg">${['Too easy', 'Just right', 'Too hard'].map((d) => `<button>${d}</button>`).join('')}</div>
+    <input class="ftext" id="fbText" maxlength="300" placeholder="Anything else? (optional)">
+    <p><button class="btn" id="fbSend" disabled style="width:100%;margin-top:14px">Send &amp; see my results</button><br><button class="skip" id="fbSkip">Skip</button></p>`;
+  box.querySelectorAll('.face').forEach((b) => (b.onclick = () => { st.overall = +b.dataset.k; box.querySelectorAll('.face').forEach((x) => { x.classList.toggle('on', +x.dataset.k <= st.overall); x.classList.toggle('pick', +x.dataset.k === st.overall); }); $('#fbSend').disabled = false; }));
+  box.querySelectorAll('.prt').forEach((row) => {
+    const id = row.dataset.p; st.parts[id] = { rating: '', issues: [] };
+    row.querySelectorAll('.thumbs button').forEach((b) => (b.onclick = () => { st.parts[id].rating = b.dataset.v; row.querySelectorAll('.thumbs button').forEach((x) => x.classList.toggle('on', x === b)); row.classList.toggle('open', b.dataset.v !== 'up'); }));
+    row.querySelectorAll('.chipb').forEach((c) => (c.onclick = () => { const a = st.parts[id].issues, x = a.indexOf(c.textContent); x < 0 ? a.push(c.textContent) : a.splice(x, 1); c.classList.toggle('on', x < 0); }));
+  });
+  box.querySelectorAll('.seg button').forEach((b) => (b.onclick = () => { st.difficulty = b.textContent; box.querySelectorAll('.seg button').forEach((x) => x.classList.toggle('on', x === b)); }));
+  const finish = (skipped) => { SENT = true; sendFeedback(baseRow({ skipped, overall: st.overall || null, parts: st.parts, difficulty: st.difficulty || null, comment: ($('#fbText').value || '').trim() || null })); $('#fbOv').classList.remove('show'); done(); };
+  $('#fbSend').onclick = () => finish(false); $('#fbSkip').onclick = () => finish(true);
+  $('#fbOv').classList.add('show');
+}
+
+// ── full screen: opens on Start, Esc leaves, the top button toggles ──
+function goFull(on) { try { if (on && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {}); else if (!on && document.fullscreenElement) document.exitFullscreen(); } catch (e) {} }
+$('#fsBtn').onclick = () => goFull(!document.fullscreenElement);
+document.addEventListener('fullscreenchange', () => { $('#fsBtn').textContent = document.fullscreenElement ? '🗗' : '⛶'; $('#fsBtn').title = document.fullscreenElement ? 'Exit full screen (Esc)' : 'Full screen'; });
+if (!document.fullscreenEnabled) $('#fsBtn').style.display = 'none';
+
+// ── student account: the same NIAT login as the escape rooms and Pipeline Rally ──
+const ROOM = 'mcq-' + String(DATA.session || DATA.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+let STUDENT = null, RUN_ON = false, T_START = performance.now(), CUR_ATT = null;
+const ov = (sel, on) => $(sel).classList.toggle('show', on);
+function logTries(i, mistakes) {
+  if (!TRACK.on || !RUN_ON) return; const text = String(QS[i].stem).slice(0, 400);
+  for (let t = 1; t <= mistakes; t++) TRACK.answer('q' + (i + 1), i, text, false, t === 1, t);
+  TRACK.answer('q' + (i + 1), i, text, true, mistakes === 0, mistakes + 1);
+  TRACK.update(result.filter((x) => x.ok).length, i + 1, Math.round((performance.now() - T_START) / 1000));
+}
+// 10 tries per student; the best one is highlighted, the rest fade into the background
+const MAX_ATTEMPTS = 10;
+const runsKey = () => 'mcq_runs:' + ROOM + ':' + (STUDENT ? STUDENT.user_id : 'guest');
+const localRuns = () => { try { return JSON.parse(localStorage.getItem(runsKey())) || []; } catch (e) { return []; } };
+const saveRuns = (r) => { try { localStorage.setItem(runsKey(), JSON.stringify(r.slice(-50))); } catch (e) {} };
+function normRuns(a) {
+  let runs = a && Array.isArray(a.runs) && a.runs.length ? a.runs.map((r) => ({ n: r.attempt_no, score: r.score || 0, total: r.total || QS.length, done: ['escaped', 'finished', 'timeout', 'done'].includes(r.status), secs: r.elapsed_sec || 0 })) : localRuns();
+  const mine = localRuns().find((r) => r.n === CUR_ATT);
+  if (mine) runs = runs.filter((r) => r.n !== CUR_ATT).concat(mine).sort((x, y) => x.n - y.n);
+  return runs;
+}
+const bestOf = (runs) => runs.filter((r) => r.done).sort((a, b) => b.score - a.score || a.secs - b.secs)[0] || null;
+const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+function runsStrip(runs, title) {
+  if (!runs.length) return '';
+  const best = bestOf(runs);
+  return `<div class="runs"><div class="runs-h">${title}${best ? ` · best <b>${Math.round(best.score / best.total * 100)}%</b>` : ''}</div><div class="runchips">${runs.slice(-MAX_ATTEMPTS).map((r) => {
+    const pct = Math.round(r.score / r.total * 100), isBest = best && r.n === best.n, pass = r.done && pct >= PASS * 100;
+    return `<div class="runchip${isBest ? ' best' : ''}${r.n === CUR_ATT ? ' now' : ''}" title="${isBest ? 'Your best attempt' : r.done ? '' : 'Not finished'}">${isBest ? '<em>★ BEST</em>' : ''}<i>#${r.n}</i><span class="${r.done ? (pass ? 'p' : 'f') : 'x'}">${r.done ? pct + '%' : '–'}</span><small>${r.done ? `${r.score}/${r.total}${r.secs ? ' · ' + mmss(r.secs) : ''}` : 'not finished'}</small></div>`;
+  }).join('')}</div></div>`;
+}
+const SIGN_HEAD = `<div class="kick">${esc(DATA.session || '')} · Practice</div><h1>${esc(DATA.title)}</h1>`;
+function gate(msg) {
+  const box = $('#signBox');
+  box.innerHTML = SIGN_HEAD + `
+    <div id="gStart"><p class="lead">Log in with your NIAT number. Your score is saved to your account.</p>
+      <button class="big" type="button" data-t="signup">Create your account</button>
+      <p class="galt">Already have an account? <button type="button" class="linkbtn" data-t="login">Log in</button></p></div>
+    <form id="signForm" novalidate hidden>
+      <h3 id="gh"></h3>
+      <label>NIAT number<input name="niat" autocomplete="username" spellcheck="false" maxlength="30" placeholder="e.g. NIAT24A1234"></label>
+      <label class="su">Full name<input name="fullname" autocomplete="name" maxlength="60" placeholder="As on your NIAT ID"></label>
+      <label class="su">Email<input name="mail" type="email" autocomplete="email" maxlength="120" placeholder="For password resets"></label>
+      <label>Password<span class="pw"><input name="pw" type="password" maxlength="72" placeholder="At least 8 characters"><button type="button" class="eyebtn" aria-label="Show password">👁</button></span></label>
+      <label class="su">Confirm password<span class="pw"><input name="pw2" type="password" maxlength="72" placeholder="Type it again"><button type="button" class="eyebtn" aria-label="Show password">👁</button></span></label>
+      <div class="signerr" id="signErr" role="alert"></div>
+      <button class="big" id="signGo" type="submit"></button>
+      <p class="galt" id="gswitch"></p>
+      <p class="gnote">Forgot your password? Ask your instructor to reset it.</p>
+    </form>`;
+  const f = $('#signForm'); let tab = '';
+  const setTab = (t) => {
+    tab = t; f.dataset.tab = t; $('#gStart').hidden = !!t; f.hidden = !t;
+    $('#gh').textContent = t === 'signup' ? 'Create your account' : 'Welcome back';
+    $('#gswitch').innerHTML = t === 'signup' ? 'Already have an account? <button type="button" class="linkbtn" data-t="login">Log in</button>' : 'New here? <button type="button" class="linkbtn" data-t="signup">Create an account</button>';
+    $('#signGo').textContent = t === 'signup' ? 'Create account →' : 'Log in →';
+    f.pw.autocomplete = t === 'signup' ? 'new-password' : 'current-password'; $('#signErr').textContent = '';
+  };
+  box.onclick = (e) => {
+    const eye = e.target.closest('.eyebtn'); if (eye) { const i = eye.previousElementSibling, show = i.type === 'password'; i.type = show ? 'text' : 'password'; eye.classList.toggle('on', show); return; }
+    const b = e.target.closest('[data-t]'); if (b) { setTab(b.dataset.t); f.niat.focus(); }
+  };
+  setTab(msg ? 'login' : ''); if (msg) $('#signErr').textContent = msg;
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const niat = f.niat.value.trim(), name = f.fullname.value.trim().replace(/\s+/g, ' '), mail = f.mail.value.trim().toLowerCase(), pw = f.pw.value;
+    const err = (m) => { $('#signErr').textContent = m; };
+    if (!/^[A-Za-z0-9_-]{3,30}$/.test(niat)) return err('Enter your NIAT number (letters and digits only).');
+    if (tab === 'signup' && name.length < 2) return err('Enter your full name.');
+    if (tab === 'signup' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) return err('Enter your email. We use it only to help you reset your password.');
+    if (pw.length < 8) return err('Passwords are at least 8 characters.');
+    if (tab === 'signup' && pw !== f.pw2.value) return err('The two passwords don’t match.');
+    const go = $('#signGo'); go.disabled = true; go.textContent = tab === 'signup' ? 'Creating your account…' : 'Logging in…';
+    try { if (tab === 'signup') await TRACK.signUp(niat, name, mail, pw); else await TRACK.signIn(niat, pw); }
+    catch (er) { go.disabled = false; setTab(tab); return err(er.message); }
+    go.textContent = 'Loading…'; afterLogin();
+  };
+}
+async function afterLogin() {
+  try {
+    const a = await TRACK.check(ROOM);
+    STUDENT = { user_id: a.user_id, name: a.name, att: a };
+    const usedN = Math.max(a.attempts_used || 0, localRuns().length), maxN = Math.min(a.max_attempts || MAX_ATTEMPTS, MAX_ATTEMPTS);
+    if ((usedN >= maxN || (a.attempts_left !== undefined && a.attempts_left <= 0)) && !a.is_test) {
+      $('#signBox').innerHTML = SIGN_HEAD + `<p class="lead">${esc(a.name)}, you have used all ${maxN} tries for this practice.</p>${runsStrip(normRuns(a), 'Your attempts')}<p class="gnote">Ask your instructor if you need more tries.</p><p class="galt"><button type="button" class="linkbtn" id="gOut">Not you? Log out</button></p>`;
+      $('#gOut').onclick = logOut; return;
+    }
+    $('#whoRow').innerHTML = `<span>👤 <b>${esc(a.name)}</b> · ${esc(a.user_id)}${a.is_test ? ' · TEST' : ` · try ${usedN + 1} of ${maxN}`}</span><button type="button" class="linkbtn" id="whoOut">Log out</button>`;
+    $('#whoOut').onclick = logOut;
+    $('#runsStart').innerHTML = runsStrip(normRuns(a), 'Your attempts');
+    ov('#signOv', false); ov('#startOv', true);
+  } catch (er) {
+    if (/no student account/i.test(er.message)) { await TRACK.signOut(); return gate('This login is not a student account. Log in with your NIAT number.'); }
+    $('#signBox').innerHTML = SIGN_HEAD + `<p class="lead">Can’t reach the server. Check your internet.</p><div class="signerr">${esc(er.message)}</div><p><button class="big" id="gRetry">Try again</button></p><p class="galt"><button class="linkbtn" id="gOut">Log out</button></p>`;
+    $('#gRetry').onclick = afterLogin; $('#gOut').onclick = logOut;
+  }
+}
+function logOut() { STUDENT = null; ov('#startOv', false); ov('#signOv', true); $('#signBox').innerHTML = SIGN_HEAD + '<p class="lead">Logging out…</p>'; TRACK.signOut().finally(() => gate()); }
+if (!TRACK.on) ov('#startOv', true);
+else if (!TRACK.ready) { ov('#signOv', true); $('#signBox').innerHTML = SIGN_HEAD + '<p class="lead">Couldn’t load the sign-in. Check your internet and reload the page.</p>'; }
+else { ov('#signOv', true); $('#signBox').innerHTML = SIGN_HEAD + '<p class="lead">Loading…</p>'; TRACK.session().then((ses) => (ses ? afterLogin() : gate())); }
+
+$('#sTitle').textContent = DATA.title;
+$('#sPitch').textContent = DATA.pitch;
+$('#sGoal').textContent = DATA.goal;
+$('#startBtn').onclick = async () => {
+  goFull(true);
+  if (TRACK.on) {
+    const b = $('#startBtn'); b.disabled = true; b.textContent = 'Starting…'; $('#startErr')?.remove();
+    try {
+      const j = await TRACK.start(ROOM, QS.length, QS.length); RUN_ON = true;
+      CUR_ATT = (j && j.attempt_no) || ((STUDENT && STUDENT.att ? Math.max(STUDENT.att.attempts_used || 0, localRuns().length) : localRuns().length) + 1);
+      const lr = localRuns().filter((x) => x.n !== CUR_ATT); lr.push({ n: CUR_ATT, score: 0, total: QS.length, done: false, secs: 0 }); saveRuns(lr);
+    } catch (er) { b.disabled = false; b.textContent = 'Start'; $('#whoRow').insertAdjacentHTML('afterend', `<div class="signerr" id="startErr">${esc(/attempt/i.test(er.message) ? 'No attempts left. Ask your instructor.' : 'Can’t save this run: ' + er.message)}</div>`); return; }
+  }
+  T_START = performance.now();
+  $('#startOv').classList.remove('show');
+  say(DATA.intro, () => {
+    const z = DATA.zones[QS[0].zone];
+    driveTo(tAt(0) - .012, () => say([{ speaker: 'Loomi', text: `${z.name}. ${z.scene}` }], () => ask(0)));
+  });
+};
+</script>
+</body>
+</html>

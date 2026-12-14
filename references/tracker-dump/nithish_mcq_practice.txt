@@ -1,0 +1,210 @@
+MCQ Practice
+-----
+review inputs
+-----
+Which LangGraph building block is the shared information that every node can read from and update? || rephrase the questions
+-----
+Which requirement is the strongest reason to choose LangGraph over plain, sequential LangChain code? || Rephrase the question
+you can rephrase it something like this
+"Which requirement is a strong reason to use LangGraph instead of a simple sequential LangChain workflow?"
+-----
+Which statement about pausing and resuming is correct?
+
+- ⬜ After `interrupt()` pauses the graph, calling `graph.invoke()` again with the original input and the same `thread_id` continues from the pause.
+- ✅ After `interrupt()` pauses the graph, calling `graph.invoke(Command(resume=value), config)` with the same `thread_id` continues from the pause, and `value` becomes what `interrupt()` returns.
+- ⬜ After `interrupt()` pauses the graph, `Command(resume=value)` can continue it from any `thread_id`, as long as the graph object is the same.
+- ⬜ After `interrupt()` pauses the graph, the value passed to `Command(resume=...)` replaces the whole State before the node continues. || Avoid providing the options beyond what was explained
+-----
+In add_conditional_edges("grade_essay", route_after_grading, {...}), what does route_after_grading itself do? || Whenever you create mcqs on coding, always include a complete, fully runnable code snippet directly below each question.
+
+this is applicable for all the questions where the code based questions are asked
+-----
+n our essay workflow, which part comes from LangChain rather than from LangGraph? || Rephrase the question to represent the given code
+-----
+Which statements about State are true? || question feels incomplete, rephrase the question
+-----
+Which statements about State are true?
+
+- ✅ A node returns only the fields it changes, and fields it does not return keep their current values.
+- ✅ Nodes in one run can pass data to each other through State even when no checkpointer is used.
+- ✅ With a checkpointer, each `thread_id` keeps its own separate saved history of State.
+- ⬜ State written under one `thread_id` is automatically visible under every other `thread_id`.
+- ⬜ If a node returns a key that is not declared in the State schema, that key is added to State as a new field. || the number of options should 4, kindly check and update it for all the questions
+-----
+Our routing function is state["score"] < 80 and state["attempts"] < 3, and write_draft_node returns attempts + 1. Which single changes can make the graph run forever when the essay keeps scoring below 80? || same here code should be added
+-----
+Which statements about memory are true?
+
+- ✅ A student's weak topic remembered in a brand-new conversation weeks later is long-term memory.
+- ⬜ Adding a `preferences` field to `EssayState` makes it available automatically in every new `thread_id`.
+- ✅ Short-term memory needs no separate store beyond a checkpointer and the thread's State.
+- ⬜ Long-term memory is cleared each time a thread ends.
+- ⬜ Short-term memory works only if the graph contains an `interrupt()`. || Avoid providing the options beyond what was explained, update the options
+-----
+In the essay workflow, the retry count is kept in State instead of a local variable inside write_draft_node.
+R: Each node call is a separate function call, so a local variable would not carry its value into the next node call or the next loop pass. || Modify the question
+
+Avoid expecting students to infer behavior that was not explained. Rephrase the question around the material's statement
+-----
+check all the assertipon and resoning questions, the questions framed out of the material context, create questions only on what was explained, and check the technical correctness for that questions
+
+Provide the code in the questions where ever required
+-----
+rephrase all the code snippet related questions, the questions feel incomplete
+-----
+Scenario-Based Questions also requires rephrasing, please do check and update the questions
+-----
+### Q22. Symptom → likely cause
+
+| # | Symptom | ✅ Likely cause |
+| --- | --- | --- |
+| 1 | The resume call fails with a message about a missing checkpointer. | D — Graph compiled without a checkpointer |
+| 2 | The resume call does not continue the original paused run and pauses again from the start. | F — A different `thread_id` used in the resume config |
+| 3 | The retry loop never stops. | B — `attempts` never increases |
+| 4 | A rejected essay still ends the workflow. | A — No conditional edge after `human_review_node` |
+| 5 | Two users' conversations get mixed. | C — The same `thread_id` reused for both | || where is the question mentioned??
+
+match the following....
+-----
+**Q24.** True or False: A graph compiled without a checkpointer raises an error the first time it reaches a node that calls `interrupt()`.
+
+- ⬜ True || this was not explained in the material
+
+dont create questions on the information that was not explained to students
+-----
+If a node returns a key that is not declared in the State schema (for example, a typo like "scroe"), LangGraph raises an error. || add the code and make sure that the question is clear enough for answering
+-----
+do check the partial correctness of the options
+-----
+Production RAG
+-----
+CQ-A
+-----
+In what order do the steps of a RAG application run? || rephrase the question
+-----
+"Retrieve and Generate are part of the indexing phase." || the question feels incomplete
+mention in Rag ...
+-----
+A teammate's app embeds the whole PDF *before* splitting it into chunks. Which two steps are in the wrong order? Why does the order matter?
+-----
+A user asks: "What does this paper say about attention?" What happens to the query first? || complete the question- make the question clear that attention is all you need is a document when we ask question related to it like "what does..."
+-----
+"Only the most relevant chunks are added to the prompt, not every chunk in the vector store." || mention in rag applicationation ...
+-----
+A query has just come in. Put these in the order they happen: || make the question in detail
+-----
+Scenario (short answer) || check the poratl feasibility
+-----
+- A short query like "attention?" finds weak chunks, and our app searches only **________**.
+- Search by meaning may not put an exact word, code or name like "Table 3" near the **________** of the results.
+- Before generating, nothing **________** whether the retrieved chunks really answer the query. || provide the blank to the exact learning outcome
+-----
+CQ-B
+-----
+A user asks about "Table 3". Search by meaning ranks the chunk with the exact name "Table 3" too low. Which ability fixes this? || table 3 means , how students know about this , mkae the question detailed
+-----
+- **________** tests the app on a fixed set of queries with known good answers, before each release.
+- **________** watches the live app during real use, and tracks errors, time, cost and search results. || chnage this question to actual outcome
+-----
+NxtFlux's IT team maintains VPN instructions, password rules, the MFA policy, software installation rules, laptop troubleshooting guides and service-desk runbooks. Why do employees still raise the same tickets again and again?
+
+- A. Employees can't find the right document, keyword search returns too many results, and some documents are outdated.
+- B. There are no IT documents at all.
+- C. The IT team answers every ticket by phone.
+- D. Employees never use search. || check the technical correctness
+-----
+Which of these are reasons employees keep raising the same tickets? Choose all that apply.
+
+- A. They don't know where the correct document is.
+- B. Keyword search returns too many results.
+- C. Some internal documents are incomplete or outdated.
+- D. Some questions need current information from the software maker, which is on the public web. || - B. Keyword search returns too many results.
+make this option clear keyword search in documents
+-----
+A **________** is an assistant that answers employees' IT queries from the right sources. Its sources are NxtFlux's own **________**, and the public **________** when the answer is public.
+
+**Answer:** copilot · documents · web || the actual learning outcome should have the exact blank
+-----
+Explain these three terms, in one line each: **evidence**, **grade the evidence**, **agentic RAG**. || change the question
+-----
+mcq
+-----
+Our research-paper app runs six steps. Put them in order. || rephrase the question
+-----
+the six steps belong to 2 phases put each step || rephrase the question and dont mention number six
+-----
+ehat does this paper say about attention || add the pdf name attention is all you need , add pdf image\
+rephrase the question in detail 
+
+change  options as well
+-----
+query comes in. drag the steops into flow
+-----
+our rag app passed every test where does ecah thing belonh || rephrase the question
+-----
+in our reasearch paper the table.... || add the animation
+-----
+we upload version 2 of our opaer.... || our paper means?? make clean version of it
+-----
+a user ask about table 3...
+-----
+5 USER  asks the same query..... || rephrase the question on it attention means???
+
+discussed
+-----
+Fling each card to triue or false || update the oprtion 
+to fix navie rag we throe it away
+-----
+"when will the it help desk..." || specify it as query
+-----
+LAST LOCK
+-----
+data Ingestion pipepline
+-----
+CQ A
+-----
+"content": "In this session, we build the first steps of NxtFlux's data ingestion pipeline. The steps below are listed out of order:\n\na. Clean \nb. Data Sources \nc. Extract Metadata \nd. Load \ne. Parse \n\nIn which order does the pipeline run them?", || dont use in this session word - while creating the questions
+-----
+"content": "A teammate says: \"Let's reuse DocuChat's pipeline for NxtFlux. Load, split, embed and store worked fine there.\" DocuChat read one clean PDF, but NxtFlux's files include tables, scanned forms, a photo and screenshots. What would go wrong, and what must we add before splitting?", || dont use teamate, instead change it to friend
+-----
+"content": "Every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, is a PDF.", || remove this question
+-----
+"content": "In NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, the scanned forms, the photo and the screenshots are only pictures of text. A basic PDF reader finds no stored \\_\\_\\_\\_\\_\\_\\_ inside these files, so it cannot read them.", || remove this question
+-----
+"content": "NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, has 11 files. Match each of these four files to what makes it hard to read.\n\n| File | What makes it hard |\n|---|---|\n| 1. IT Service Catalogue | a. A picture of a laptop screen |\n| 2. NXF-FRM-102 access request | b. Tables, with a header and footer on every page |\n| 3. CR-2026-0142 firewall change request | c. A form filled in by hand, then scanned |\n| 4. Wi-Fi notice | d. Typed, with a scanned approval page at the end |\n\nWhich option matches every file correctly?", || remove this question
+-----
+"content": "IT adds a new screenshot of an error message (a `.png` file) to NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. A teammate says: \"It's just another file, so pypdf can read it like a PDF.\" What is wrong with this?", || remove the question
+-----
+"content": "In the load step, `collect_files()` lists every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. The folder keeps its 11 files in two sub-folders, `01-pdf-parsing` and `02-ocr`.\n\n```python\ndef collect_files(folder):\n return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n```\n\nWhat does `folder.rglob(\"*\")` find?", || not adding the value revove the question
+-----
+"content": "In the load step, `collect_files()` lists every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. The folder keeps its 11 files in two sub-folders, `01-pdf-parsing` and `02-ocr`.\n\n```python\ndef collect_files(folder):\n return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n```\n\nIf we removed `if path.is_file()`, the list would also include the sub-folders `01-pdf-parsing` and `02-ocr`.", || remove thos qiestion
+-----
+"content": "In the load step, `collect_files()` lists every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. The folder keeps its 11 files in two sub-folders, `01-pdf-parsing` and `02-ocr`.\n\n```python\ndef collect_files(folder):\n return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n```\n\n`collect_files()` wraps the generator expression in \\_\\_\\_\\_\\_\\_\\_, so the list of files comes back in the same order on every run.", || collect_files() remopve questions related to this
+-----
+"content": "In the load step, `collect_files()` lists every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. The folder keeps its 11 files in two sub-folders, `01-pdf-parsing` and `02-ocr`.\n\n```python\ndef collect_files(folder):\n return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n```\n\nMatch each part of `collect_files()` to what it does.\n\n| Part | What it does |\n|---|---|\n| 1. `sorted()` | a. Finds every file and folder, at any depth |\n| 2. `folder.rglob(\"*\")` | b. Keeps only files |\n| 3. `path.is_file()` | c. Returns the list in the same order on every run |\n\nWhich option matches every part correctly?",
+-----
+review 2
+-----
+"content": "DocuChat, the RAG app we built earlier, ran four steps on one clean research-paper PDF: load, split, embed and store. NxtFlux's IT documents include tables, scanned forms, a photo and screenshots. Why is DocuChat's pipeline not enough for NxtFlux?", || rephrse this question with clear understadaing- dont use docuchats pipeline- basic rag ingestion pipeline
+-----
+"content": "In this session, we build the first steps of NxtFlux's data ingestion pipeline. The steps below are listed out of order:\n\na. Clean \nb. Data Sources \nc. Extract Metadata \nd. Load \ne. Parse \n\nIn which order does the pipeline run them?", || in this session 
+
+dont frame the questions useing above 
+
+input repeated twice
+-----
+"content": "A teammate says: \"Let's reuse DocuChat's pipeline for NxtFlux. Load, split, embed and store worked fine there.\" DocuChat read one clean PDF, but NxtFlux's files include tables, scanned forms, a photo and screenshots. What would go wrong, and what must we add before splitting?", || dont use teamamte, and also change th esentence from Docuchats pipeline to basic rag pipeline
+-----
+"content": "NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, has PDFs, scanned forms, a photo of a Wi-Fi notice and screenshots of error messages. Why can't DocuChat's load step read the scanned forms, the photo and the screenshots?", || same here
+-----
+"content": "Every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, is a PDF.", || no outcome from this question - change the question completely
+-----
+"content": "NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, has 11 files. Match each of these four files to what makes it hard to read.\n\n| File | What makes it hard |\n|---|---|\n| 1. IT Service Catalogue | a. A picture of a laptop screen |\n| 2. NXF-FRM-102 access request | b. Tables, with a header and footer on every page |\n| 3. CR-2026-0142 firewall change request | c. A form filled in by hand, then scanned |\n| 4. Wi-Fi notice | d. Typed, with a scanned approval page at the end |\n\nWhich option matches every file correctly?", || remove this question change the question completely
+-----
+"content": "In NxtFlux's IT knowledge base folder, `nxtflux-it-kb`, the scanned forms, the photo and the screenshots are only pictures of text. A basic PDF reader finds no stored \\_\\_\\_\\_\\_\\_\\_ inside these files, so it cannot read them.", || remove this question- create the questions that have a valued learning outcome
+-----
+"content": "In the load step, `collect_files()` lists every file in NxtFlux's IT knowledge base folder, `nxtflux-it-kb`. The folder keeps its 11 files in two sub-folders, `01-pdf-parsing` and `02-ocr`.\n\n```python\ndef collect_files(folder):\n return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n```\n\nWhat does `folder.rglob(\"*\")` find?", || provide code for this question
+-----
+First provid ethe default questions on this then proceed to create varients for it
+-----
+same applies to classroom quiz b

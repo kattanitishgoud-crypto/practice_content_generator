@@ -1,0 +1,247 @@
+[
+  {
+    "question_id": "792f7d88-a430-4a4d-81a9-8e502541c74b",
+    "question_key": "gradio_interface_class_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the `gr.Interface` class in Gradio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building UI for Study Assistant with Gradio",
+        "Creating the Gradio Interface",
+        "UNDERSTAND",
+        "understanding_interface_class",
+        "gradio_interface_class_003"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To manage API authentication between the Python function and external AI models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To quickly create a demo UI for a Python function",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To define the system prompt and temperature settings for a language model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To package a Python function as a deployable web service with a database backend",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`gr.Interface` is a special class provided by Gradio specifically to quickly create a demo for a Python function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "79e29e4a-fc40-4741-b29e-0db770d17589",
+    "question_key": "gradio_fn_param_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `fn` parameter in `gr.Interface()` specify?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building UI for Study Assistant with Gradio",
+        "Creating the Gradio Interface",
+        "UNDERSTAND",
+        "interface_fn_parameter",
+        "gradio_fn_param_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The filename where Gradio saves the generated UI configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The formatting style applied to the output displayed in the UI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Python function that Gradio runs when the user interacts with the UI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The function that initializes the Gradio web server on a specified port",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `fn` parameter tells Gradio which Python function to execute when the user interacts with the UI.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "59ddca3f-85bf-4881-921e-0b04eb399350",
+    "question_key": "gradio_inputs_param_005",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `inputs` parameter of `gr.Interface()` define?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building UI for Study Assistant with Gradio",
+        "Creating the Gradio Interface",
+        "UNDERSTAND",
+        "interface_inputs_parameter",
+        "gradio_inputs_param_005"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The list of allowed user roles that can submit data to the function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How to take input for the function from the user interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The default values pre-populated in the function's arguments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The validation rules applied to the function's return value",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `inputs` parameter defines how user input is collected for the function, using components such as `gr.Textbox` or `gr.Radio`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e3aa7f4-8e1a-46b1-b32e-f93c6bc5a40e",
+    "question_key": "gradio_outputs_param_006",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `outputs` parameter of `gr.Interface()` control?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building UI for Study Assistant with Gradio",
+        "Creating the Gradio Interface",
+        "UNDERSTAND",
+        "interface_outputs_parameter",
+        "gradio_outputs_param_006"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The number of concurrent requests the Gradio server can handle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The file format used when saving the function's return value to disk",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How the return value of the function is displayed in the UI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The maximum length of text the function is permitted to return",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `outputs` parameter defines how the function's output is displayed to the user, using components such as `gr.Textbox` or `gr.Image`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a39e96cb-662e-4e3c-a1cb-b391ae9e71a0",
+    "question_key": "gradio_launch_009",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does calling `demo.launch()` do?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building UI for Study Assistant with Gradio",
+        "Launching the App",
+        "UNDERSTAND",
+        "launching_gradio_app",
+        "gradio_launch_009"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It compiles the `gr.Interface` configuration into a static HTML file",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It registers the Gradio interface with an external cloud hosting service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It starts the Gradio web server, making the application accessible",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It validates all input and output component types before rendering the UI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`demo.launch()` starts the Gradio web server, which makes the application run and be accessible to users.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

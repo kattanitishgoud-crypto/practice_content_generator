@@ -1,0 +1,701 @@
+[
+  {
+    "question_id": "ea2cb9c9-bde4-4b38-b4a5-9ecdfa1945a0",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A hospital deploys an AI system that flags which patients receive urgent care. A colleague argues this is purely a technical decision, not an ethical one. Why is that reasoning flawed?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "What is AI Ethics",
+        "UNDERSTAND",
+        "identify_ai_ethical_decisions",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI is ethical by default because it follows rules without personal bias",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI makes choices about how it treats people, which is what ethics examines",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The decision becomes ethical only if the hospital charges patients for the service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ethics applies only when a human deliberately intends to cause harm",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because AI ethics is defined as the study of which AI systems are right or wrong to build and how they should treat the people they affect — any AI making consequential decisions about people falls squarely within the domain of ethics, regardless of whether the chooser is human or software.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e29f4843-344a-4dc4-a7a0-032b0cd94f7f",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Unlike a human decision-maker who can pause and reconsider, an AI system operates without hesitation and at \\_\\_\\_\\_\\_\\_\\_, which is why existing human-oriented ethics rules are insufficient on their own.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "Why AI Ethics Needs Its Own Field",
+        "UNDERSTAND",
+        "explain_ai_scale_and_speed",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "a single fixed output per query, affecting only one user at a time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "massive scale and speed, affecting millions of people per second",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "lower accuracy than human judgment, requiring constant manual correction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "a fully transparent reasoning process that humans can audit in real time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because AI's distinguishing characteristics are scale (millions of people affected), speed (millions of decisions per second), and no hesitation — a combination that makes ethics rules written for individual human decision-makers insufficient on their own.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e57565eb-2461-4e2f-8786-bdce697cb45a",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Belmont principle of Respect for Persons requires that individuals who have diminished capacity to decide for themselves — due to age, illness, or other reasons — receive additional protections, not merely the same standard treatment as everyone else.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Belmont Report Principles",
+        "UNDERSTAND",
+        "belmont_respect_for_persons",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Respect for Persons explicitly states that people who cannot fully decide for themselves need extra protection, going beyond the baseline consent requirement applied to all participants.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "05d79678-d3d8-4226-9d68-858aab821f7f",
+    "question_key": "q04_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Belmont principle of Beneficence obligates AI builders to protect people's safety and well-being, drawing directly from the medical maxim \"do no harm.\"\nStatement II: Beneficence concerns itself only with harms that are visible and intentional; harms that arise quietly through algorithmic bias fall outside its scope.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Belmont Report Principles",
+        "ANALYZE",
+        "belmont_beneficence_principle",
+        "q04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Beneficence does require protecting safety and well-being and originates from \"do no harm,\" but it explicitly covers invisible harms too — algorithms can quietly amplify bias around race, gender, and age even when no harm is intended.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "05f5f3fa-ae22-4464-974f-68a3a54c0058",
+    "question_key": "q05_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An AI credit-scoring model is trained on data from low-income communities, but its financial benefits flow exclusively to the lending institution. Which Belmont principle does this most directly violate, and why?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "Principles for AI Ethics",
+        "UNDERSTAND",
+        "apply_belmont_justice_principle",
+        "q05_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Respect for Persons, because the model makes automated decisions without any human reviewer in the loop",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Beneficence, because the model was not tested for accuracy before deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Justice, because data subjects bear the costs while another party collects the benefit",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Beneficence, because the model amplifies bias against a vulnerable population",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because the Belmont principle of Justice holds that the good and the harm should fall on the same people — not on different ones — so a model where the communities whose data built it bear the burden while a separate institution reaps the benefit is a direct violation of Justice. The other options misidentify the principle: Respect for Persons concerns consent and autonomy, not the distribution of decision-making authority; and while Beneficence covers harm and bias, neither formulation here captures the core issue of who bears costs versus who receives benefits.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94bfce95-f124-4709-96c8-63606209275e",
+    "question_key": "q06_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An AI recruiting tool trained exclusively on historical hiring data is inherently fair, because it reflects real past decisions made by human professionals rather than introducing any new bias.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Primary Ethical Considerations — Fairness",
+        "ANALYZE",
+        "fairness_in_ai_systems",
+        "q06_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Amazon's recruiting tool showed that training on historical data can encode and amplify existing human bias — the tool systematically scored women lower because the historical resume pool was drawn largely from men, demonstrating that historical data is not a neutral baseline for fairness.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "149d9f44-96ee-4430-aadc-59ce3cf9726e",
+    "question_key": "q07_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each privacy-related action in **List I** with the correct description it illustrates in **List II**.\n**List I**\nA. Clearview AI scraping over 30 billion photos from social media without user knowledge\nB. An AI system collecting only the personal data it genuinely requires for its function\nC. Giving users the ability to view, correct, or request deletion of their personal data\n**List II**\n1. Limiting data collection to only what is necessary for the AI's purpose\n2. Preserving individual control over how personal information is seen, used, and removed\n3. Using personal data without the knowledge or permission of the people it belongs to",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "Privacy",
+        "UNDERSTAND",
+        "apply_privacy_principles",
+        "q07_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because Clearview AI's unauthorised scraping illustrates using data without permission (3), collecting only necessary data matches limiting collection to what is needed (1), and allowing users to manage their own records reflects preserving individual control over personal information (2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e8f843b3-6293-4171-b292-b01757b12e7c",
+    "question_key": "q08_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following practices genuinely advance transparency in an AI system? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Primary Ethical Considerations — Transparency",
+        "APPLY",
+        "transparency_in_ai",
+        "q08_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clearly disclosing to users when content or a decision has been generated by an AI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Documenting the data sources the model was trained on so regulators and reviewers can audit them",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Deploying the AI without any labelling so users engage with it more naturally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Explaining how the AI reaches its outputs so users can understand and appropriately trust it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Transparency means being open about when AI is being used, what data it learned from, and how it reaches its outputs — making options 1, 2, and 4 correct, while deploying AI without labelling actively undermines transparency.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd67dd6c-eb09-4821-963c-acd08378b0d1",
+    "question_key": "q09_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Robert Williams was wrongfully arrested after a facial-recognition system matched him to a theft he did not commit. What does this case most clearly demonstrate about human oversight in AI-assisted decisions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "Human Oversight",
+        "UNDERSTAND",
+        "explain_human_oversight_role",
+        "q09_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Facial-recognition technology should be banned entirely from law enforcement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A human with authority to question and overrule the AI must stay in the decision loop",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI failed because it was not trained on a sufficiently large dataset",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Accountability rests solely with the vendor who supplied the facial-recognition software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the Williams case illustrates that human oversight means a real person stays in charge of important AI decisions — able to review, question, and overrule the AI — since acting on an unverified algorithmic match without human review led directly to a wrongful arrest.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87b36f33-7cec-4f71-a0e4-13650d51ff15",
+    "question_key": "q10_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the Mata v. Avianca case, the judge sanctioned the lawyer who submitted AI-generated fictitious citations rather than the AI model itself, illustrating that accountability in AI means a named \\_\\_\\_\\_\\_\\_\\_ owns what the AI does and can be held answerable when it goes wrong.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Primary Ethical Considerations — Accountability",
+        "UNDERSTAND",
+        "accountability_for_ai_errors",
+        "q10_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "algorithm or automated pipeline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "person, team, or company",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "regulatory body or government agency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "dataset or training corpus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Accountability means a named person, team, or company owns what the AI does and can be held answerable when it goes wrong — which is why the lawyer, not the model, bore the legal and financial consequences.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "46489a95-368e-4f37-9b9e-111e5187dec8",
+    "question_key": "q11_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following groups must be considered when evaluating whether an AI system meets the safety and well-being standard?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Primary Ethical Considerations — Safety and Well-being",
+        "UNDERSTAND",
+        "safety_and_wellbeing",
+        "q11_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The workers involved in building, labelling, or training the AI system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The end users who interact with the deployed AI product",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Bystanders or third parties who may be affected by the AI's outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Safety and well-being means the AI doesn't harm anyone in its chain — not the workers who built it, not the users, and not the bystanders — so all three groups must be considered.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "de74fc07-0b10-4f77-a3a4-081a90bf473d",
+    "question_key": "q12_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In the Mata v. Avianca case, the lawyer was fined $5,000 because he submitted a court brief containing six legal citations that ChatGPT had fabricated, and the judge held him — not the AI — responsible.\nStatement II: The case established that AI models such as ChatGPT bear direct legal liability when they generate false information used in official proceedings.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Real-World Cases — Accountability",
+        "ANALYZE",
+        "lawyer_chatgpt_case",
+        "q12_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The judge did fine the lawyer $5,000 for the fictitious citations, but ChatGPT faced no consequences — the case demonstrated human accountability for AI outputs, not AI legal liability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a800da4f-39ba-428f-9ecf-ef2d92ca8710",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Clearview AI obtained the billions of photos used to build its facial-recognition database by purchasing them through licensed agreements with social media platforms.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Real-World Cases — Privacy",
+        "UNDERSTAND",
+        "clearview_ai_privacy_case",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Clearview AI copied over 30 billion photos from social media without asking anyone — there were no licensed agreements — which is why the company faced tens of millions in court settlements across multiple jurisdictions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e78aba3-1fe8-49a6-8ecd-10a2d7b9f7c5",
+    "question_key": "q14_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon's AI recruiting tool systematically scored women lower than men. What was the root cause of this bias, and what key risk does it reveal in AI development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Ethics",
+        "Fairness",
+        "UNDERSTAND",
+        "identify_training_data_bias",
+        "q14_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Engineers deliberately programmed the tool to favour male candidates over female ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tool learned from a decade of resumes drawn largely from men, encoding historical patterns as neutral benchmarks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The tool lacked sufficient computing power to evaluate female candidates accurately",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tool was tested only on a small pilot group, making statistical errors unavoidable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because Amazon's tool was trained on a resume pool drawn largely from men over the previous ten years, causing it to treat male-dominated patterns as the standard and systematically disadvantage women — illustrating how biased training data produces biased outcomes even without deliberate intent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "178ad6e9-d966-466c-b584-533d65597149",
+    "question_key": "q15_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are genuine business or engineering advantages of building AI ethically? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to AI Ethics",
+        "Advantages of Ethical AI",
+        "EVALUATE",
+        "advantages_of_ethical_ai",
+        "q15_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Catching ethics issues early prevents costly lawsuits, fines, and reputational damage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Ethical AI earns user trust and long-term loyalty by being clear about its limits and treating users fairly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Ethical review guarantees that an AI product will never require any future updates or regulatory changes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designing for diverse and vulnerable users during development produces products that work better for everyone",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Ethical AI delivers risk mitigation (catching issues early avoids costs like Clearview's settlements), trust and adoption (transparency and fairness build loyalty), and better products (designing for edge-case users improves the product broadly) — but no ethical process can guarantee a product will never need future updates.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

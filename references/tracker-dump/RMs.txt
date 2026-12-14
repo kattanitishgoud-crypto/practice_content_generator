@@ -1,0 +1,243 @@
+More CSS Selectors
+-----
+Add Intro
+
+Format:
+
+What we have learned in the previous session and what we are going to learn in this session
+-----
+Different Types of Selectors
+-----
+update the format of syntax
+-----
+Add explanations for example codes added
+
+Before Example: Button Hover
+
+Let's update background color and text color of the button in our web page when the user hovers on it
+-----
+add code playgrounds
+-----
+Format:
+
+Heading
+Description
+Syntax
+Sample Example with only whatever we add
+Complete example - with HTML, CSS - code playground
+-----
+Matrices
+-----
+Matrices in Python
+
+
+remove code snippet below this
+-----
+Now -> In this unit || done
+-----
+about more CSS selectors
+
+- learn some more css Selectors || done
+-----
+CSS selectors are used to select the HTML elements that we want to style.
+
+this part may not come in same line
+
+Add a heading as CSS Selectors
+- Def
+- Different Types of Selectors || done
+-----
+Selectors -> Simple Selectors || doubt
+-----
+2.1 Simple Selectors
+
+why this heading again || done
+-----
+Consider a sample Webpage 
+
+what are we trying to tell here. Can add some description
+
+Let's understand psuedo selectors using a simple web application 
+
+and then code for that || done
+-----
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+body {
+  margin: 0;
+  font-family: Roboto;
+}
+.main-container {
+  padding: 20px;
+}
+.section-heading {
+  margin: 0px;
+  margin-bottom: 15px;
+}
+.sub-heading {
+  margin: 0px;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+a {
+  text-decoration: none;
+}
+.button {
+  font-family: "Roboto";
+  border: 1px solid darkviolet;
+  color: darkviolet;
+  border-radius: 6px;
+  font-size: 16px;
+  padding: 12px;
+  background-color: #ffffff;
+}
+
+
+.a:visited {
+  color: brown;
+} || Check the code
+
+code doesnt' contain classname with a
+
+it should be styled using tag 
+
+a:visited/// || done
+-----
+The : first-child pseudo class allows us to select and style the element if it is the first child of its parent element
+
+
+whenever referring to any keyword or syntax in sentences.. wrap them between back ticks`` || done
+-----
+check formatting || done
+-----
+2.6 Common Mistake
+
+this may not the another section || done
+-----
+li::before {
+  content: "★ ";
+  color: darkviolet;
+} || students might now know this star * || corrected
+-----
+make sure to update the cloudinary urls with s3 urls
+-----
+Introduction to Flask
+-----
+Update intro in below lines.. as students don't know about Flask yet
+
+In the previous units, you've been writing python programs that run in our code playuground/terminal and did things like processing data, performing calculations, or maybe working with files. 
+
+In this unit, you will learn about building web applications using python using a popular framework called Flask
+
+By the end of this tutorial, you will learn about ... what Flask is ..... || done
+-----
+This image is not needed as it only conveyes whatever we have added above || done
+-----
+Publishing your own website
+-----
+- 4. AWS Used In Different Industries
+
+ - just add the pointers - detailing is not much needed here || done
+-----
+2. AWS Significance
+ - 3. Companies Leveraging AWS for Growth
+ - 4. AWS Used In Different Industries
+- 5. Indian Government
+- 6. Aerospace Industry
+- 7. Career Opportunities
+
+
+3, 4, 5, 6, 7, can be added under 2nd section itself as 2.1, 2.2, ... || done
+-----
+Make sure to add new cheat sheet by removing EC2 
+
+in zip folder, only frontend part should come
+-----
+Building AI - POwered interview Assistant
+-----
+keep the file path above the code
+
+File: backend/app.py
+
+Keep the file paths whereever you are adding code || done
+-----
+const evaluateApiUrl = "http://127.0.0.1:5001/evaluate";
+
+
+this won't be there in initial code right!
+
+only variable with empty string will be there || done
+-----
+const questionsApiUrl = "http://127.0.0.1:5000/questions";
+
+this will also be there in initial code with empty string || done
+-----
+Update the initial and final codes and let;s discuss
+-----
+8.1 Send the Question and Answer to the Backend
+
+Let's add the evaluate API URL in frontend 
+
+and then mention, here we are already making api call... || done
+-----
+15. Integrating Other APIs
+
+
+this will come under Future Enhancements section itself
+
+common: We will divide into section if new concept altogether || done
+-----
+Deploying a backend
+-----
+- 3. EC2(Elastic Compute Cloud)
+
+
+why is this a separate section. This will come under key AWS services right!
+
+First divide into sections || done
+-----
+7. Preparing Flask Application Code
+
+this is 6.1 right!
+-----
+Create a Lambda Function:
+
+We will start by creating the basic Lambda function that will handle our application.
+Upload the Deployment Package:
+
+Next, we’ll take the deployment package we created earlier and upload it to Lambda.
+Configure AWSGI:
+
+Here, we'll set up something called AWSGI. Don't worry if you're unfamiliar with it—will get you know soon what AWSGI is and why it’s necessary for our application.
+Upload Dependencies Using Layers:
+
+Finally, we’ll add the required dependencies and link them to the Lambda function using Layers.
+terms like "Layers" and "AWSGI configuration" might sound a bit technical right now, but don’t worry! We’ll go through each step in detail
+
+why is this needed after 8. section
+
+Remove above and start expalining each step || done
+-----
+6. Deploying a Backend Application
+Let’s use AWS Lambda to deploy our flask application
+
+Deployement Process
+
+step 1: Prepare Your Code
+step 2: Create Lambda Function
+step3: Setup API Gateway
+step4:  Setup CloudWatch
+
+keep each one as a section and then sub steps in it
+
+Step1: Prepare Your code
+
+1. 
+2. 
+3. 
+4. 
+... || done
+-----
+https://learning.ccbp.in/course?c_id=9a61a9bc-411b-49f0-80f1-ba505154b3ba&s_id=b6db05c4-536a-4981-afbc-259f4f410ad6&t_id=8d5341b4-7e0e-49d7-b8e5-df0d9a97eb71
+
+write the steps and hands on like this || done

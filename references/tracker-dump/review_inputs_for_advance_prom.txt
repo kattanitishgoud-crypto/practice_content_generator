@@ -1,0 +1,24 @@
+Advance prompting Technics
+-----
+What characterizes zero-shot prompting in terms of examples provided to the AI model?
+
+here students dont know  for pattern recognition dont use keywords which are complex
+-----
+instead you can also directly add one question as what is zeroshot prompting similarly for 3 more questions as 
+what is one shot,etc
+-----
+What is the primary benefit of Chain-of-Thought prompting for complex problem solving?
+
+It eliminates the need for any examples in prompts
+
+partially correct answer
+It reduces the processing time for simple tasks
+dont know about this right
+-----
+AI's tendency to repeat training data verbatim
+
+what exactly it is
+-----
+Which prompting technique would be most appropriate for a complex pattern recognition task requiring consistent formatting?
+
+what is meant by formnatting here?

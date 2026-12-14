@@ -1,0 +1,1888 @@
+Deploying llm applications  Reviews || Status
+-----
+The %%writefile app.py command in a Colab notebook is used to save the content of a cell into a file named _____.
+
+app.py
+
+requirements.txt
+
+main.py
+
+config.py || why we are explicity mentioned about colab notebook 
+repharse the question and discuss with me || 1.0 || Updated in all questions || `%%writefile app.py` at the top of the code is used to save the content into a file named \_\_\_\_\_.
+-----
+Consider the following statements about the Gradio Radio component code:
+Statement I: The choices argument in gradio.Radio(choices=list(personalities.keys()), value="Friendly", label="Personality") controls which personality names appear as radio button options.
+Statement II: The value argument in the same code sets the default radio selection to "Friendly". || repharse the text
+
+also is choice is an argument or parameter || 1.0
+-----
+What are the two main components needed to make a code-based application accessible to others?
+
+HTML file and CSS stylesheet
+
+User interface and Deployment platform
+
+API key and database connection
+
+Python code and JavaScript functions || check the partial correctness || 1.0
+-----
+What is Hugging Face Spaces primarily used for?
+
+Training machine learning models on GPUs
+
+Storing large datasets and model files
+
+Free hosting service specifically for AI applications
+
+Collaborative code editing for teams || check the partial correctness for the remaing options || 1.0
+-----
+Gradio takes user input before creating a visual interface, displays the result before passing it to the Python function, and finally creates the interface last. || unable to undertsand the question here what we are trying to convey || 1.0
+-----
+What method launches a Gradio interface after it has been created? || repharse the text like which method is used to launches the gradio interface || 1.0
+-----
+What does the %%writefile app.py command do in a Colab notebook? || dont explicity mention  as colab notebook 
+
+repharse the text || 1.0
+-----
+Which two components are essential to make a code-based application accessible to users?
+
+API key and database connection
+
+User interface and Deployment platform
+
+Python code and JavaScript functions
+
+HTML file and CSS stylesheet || are these really compoenents also the remaining options are also partially correct right || 1.0
+-----
+Consider the following statements about the %%writefile command in a Colab notebook:
+Statement I: The %%writefile command saves the content of the cell into a specified file.
+Statement II: The %%writefile command executes the Python code in the cell after saving it to the file.
+
+Neither Statement I nor Statement II is correct
+
+Only Statement I is correct
+
+Both Statement I and Statement II are correct
+
+Only Statement II is correct || why again explicity mentioning it || 1.0
+-----
+In a Gradio textbox, what aspect does the lines parameter determine?
+
+The maximum number of characters allowed in the textbox
+
+The number of visible text rows in the textbox
+
+The font size of the text in the textbox
+
+The line spacing between text characters || provide the realted code below it || 1.0
+-----
+The %%writefile app.py command in a Colab notebook saves the entire cell content into a file named app.py. || dont explicity mention about the colab notebook || 1.0
+-----
+Which technologies are traditionally required to build a web application interface?
+
+JavaScript
+
+Python
+
+CSS
+
+HTML || with the python as well we can create the web interfcaes right || 1.0
+-----
+To deploy the Study Assistant on Hugging Face Spaces, you must upload the app.py file and the _____ file.
+
+main.py
+
+requirements.txt
+
+Dockerfile
+
+Colab notebook (.ipynb) || here i can also upload the remaining fikes right || 1.0
+-----
+Consider the following statements about technologies traditionally required to build a web application interface:
+Statement I: HTML and CSS are essential for creating the structure and styling of a web application interface.
+Statement II: Python is a necessary tool for building the interface of a web application. || did we have these topic in the session || 1.0
+-----
+Gradio first creates a visual interface for input, then takes user input, passes it to the Python function, and finally displays the result. || unable to understand || 1.0
+-----
+Consider the following statements about the behavior of free Hugging Face Spaces after inactivity:
+Statement I: Free Hugging Face Spaces enter sleep mode after approximately 48 hours of inactivity.
+Statement II: When a free hosting Hugging Face Space wakes from sleep mode, it experiences a loading delay of around 20 seconds on the first visit. || did we mention anywhere in our ppt || 1.0
+-----
+Consider the following statements about code changes needed for retrieving the API key when deploying to Hugging Face:
+Statement I: Using os.getenv("GOOGLE_API_KEY") ensures that the API key is securely retrieved from environment variables during deployment.
+Statement II: Keeping userdata.get("GEMINI_API_KEY") from google.colab will work seamlessly after deployment. || remove seemlessly keyword || 1.0
+-----
+Which parameter in the given code snippet specifies the Python function to wrap with a UI?
+
+import gradio as gr
+
+def greet(name):
+    return f"Hello, {name}!"
+
+demo = gr.Interface(
+    fn=greet,
+    inputs="text",
+    outputs="text"
+) || discuss with me || 1.0
+-----
+Which Space SDK should you select when creating a Gradio application on Hugging Face? || repharse the question || 1.0
+-----
+What are the required files to upload for deploying the Study Assistant on Hugging Face Spaces?
+
+app.py and requirements.txt
+
+Only the app.py file
+
+The entire Colab notebook (.ipynb)
+
+app.py, requirements.txt, and a Dockerfile || not aware of the docker file || 1.0
+-----
+Running LLM application code only in a coding environment makes it easily usable by everyone, regardless of coding knowledge. || unable to udnerstand the question || 1.0
+-----
+In a Colab notebook, what is the purpose of the %%writefile command when used with a file name like app.py? || same here dont use the colab note book || 1.0
+-----
+To make a code-based application accessible to others, you need a deployment platform and a simple _____.
+
+user interface
+
+programming language
+
+database
+
+API key || here we can also make the deploy the remaining ones right? || 1.0
+-----
+Consider the following statements about the limitations of running LLM application code only in a coding environment:
+Statement I: Applications running only in coding environments are not accessible to users without coding knowledge.
+Statement II: Applications running only in coding environments cannot connect to external APIs. || unable to undertsand the question || 1.0
+-----
+The primary limitation of running LLM application code exclusively in a _____ is restricted accessibility for others.
+
+coding environments
+
+advanced algorithms
+
+expensive hardware
+
+external APIs || check the wrong options does it have any meaning to it || 1.0
+-----
+Which of the following technologies are essential for building the interface of a traditional web application?
+
+CSS
+
+JavaScript
+
+Python
+
+HTML || here python is also correct option right || 1.0
+-----
+Hugging Face Spaces is a free hosting service specifically for _____ applications.
+
+collaborative
+
+financial
+
+gaming
+
+AI || here check the wrong option for partiall correctness here gaming also correct right || 1.0
+-----
+Which of the following best describes the primary purpose of Hugging Face Spaces?
+
+A platform for collaborative code editing
+
+A tool for training machine learning models on GPUs
+
+A storage solution for large datasets and model files
+
+A free hosting service specifically for AI applications || check the remaining options as well because here the ramaining are also partially correct right || 1.0
+-----
+After how many hours of inactivity does a free Hugging Face Space enter sleep mode?
+
+It never enters sleep mode
+
+Approximately 72 hours
+
+Approximately 48 hours
+
+Approximately 24 hours || it is not adding any value for the question || 1.0
+-----
+The requirements.txt file is used to list the _____ that Hugging Face will automatically install during deployment.
+
+server configuration details
+
+main application logic
+
+API keys and credentials
+
+packages required for the app || check the partial correctness here raming options are also correcr right || 1.0
+-----
+It determines the API endpoints that receive user requests
+
+It defines the visual components users interact with to provide data
+
+It specifies the database inputs required for the application
+
+It lists the function parameters passed to "fn" || 1.0
+-----
+Which technologies are traditionally required to build a web application interface?
+
+Python
+
+HTML
+
+CSS
+
+JavaScript || 1.0
+-----
+QUESTION_TEXT: What is the main limitation of running LLM application code only in a coding environment?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: explainllmuineed_limitation
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION1ID: f36cadf8-06c5-47c5-90ac-9ba93a39e12d
+OPTION_1: It cannot generate accurate responses
+OPTION2ID: ea8f0407-cbe0-44db-995b-70c32b4ec501
+OPTION_2: Only people with coding environments can use it
+OPTION3ID: 66330deb-5f36-4dfd-95bf-853a4e348a0f
+OPTION_3: It requires expensive hardware to run
+OPTION4ID: ab25609f-17c7-4341-b935-dcf8dff630f0
+OPTION_4: It cannot connect to external APIs || unable to understand the code
+-----
+QUESTION_TEXT: In what order does Gradio process user interactions?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: tracegradioinputworkflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION1ID: b5488944-dc20-4735-b79e-aa04ee4c1f46
+OPTION_1: Displays result → Takes input → Passes to function → Creates interface
+OPTION2ID: 8427d74f-3a7c-4836-8238-80a611f8a9ad
+OPTION_2: Creates interface → Takes input → Passes to function → Displays result
+OPTION3ID: c9eb1329-0d7b-4eaa-86cf-4e19eebf1ea7
+OPTION_3: Takes input → Creates interface → Displays result → Passes to function
+OPTION4ID: 6d9a6281-8f4f-4e6b-b474-90561d1ba2ee
+OPTION_4: Passes to function → Takes input → Creates interface → Displays result
+-----
+QUESTION_TEXT: Where do you configure the API key secret in Hugging Face Spaces?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: configurehfspacessecrets
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION1ID: d88af949-1dce-4c0f-8ce3-7b6787ddde57
+OPTION_1: In the app.py file at the top with imports
+OPTION2ID: 4946b032-c201-48cf-b0a4-f4041bf78396
+OPTION_2: In the requirements.txt file as a dependency
+OPTION3ID: 12299fa1-2c1a-4854-95a0-472965b7ecb7
+OPTION_3: In Settings under Variables and secrets section
+OPTION4ID: 90dd1cbe-c4ac-480c-a5ee-24c000d11c8c
+OPTION_4: In the README.md documentation file || what is the use of this question
+-----
+Which files must you upload to Hugging Face Spaces to deploy the Study Assistant? || what it means
+-----
+QUESTION_TEXT: What happens to a free hosting Hugging Face Space after approximately 48 hours of inactivity? || not adding any value
+-----
+Understanding How LLMs Work | Part 1 Module quiz review default
+-----
+TOPIC: How LLMs Work
+SUB_TOPIC: Introduction to LLMs
+QUESTION_KEY: llm_pattern_learning_q3
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: How are LLMs able to predict the next word?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_pattern_recognition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: By recognizing patterns learned from large amounts of text during training
+OPTION_2: By performing complex mathematical calculations for each word
+OPTION_3: By searching through a dictionary to find matching words
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+EXPLANATION: LLMs predict the next word by recognizing patterns learned from training on large amounts of text. They do not calculate or search; they simply recognize patterns, similar to how humans recognize familiar phrases without thinking.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || here the second and third question outcome are same right?only repharsing question is happening
+
+instead of this change the question similar to (not exactly repharse the question)
+
+what are the different types of llm architectures we have 
+
+options are rnn,lstm,trandformers ,all of the given || 1.0 || TOPIC: How LLMs Work
+SUB_TOPIC: Introduction to LLMs
+QUESTION_KEY: llm_architecture_q1
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What are the different types of LLM architectures?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_llm_architectures
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: RNN
+OPTION_2: LSTM
+OPTION_3: Transformers
+OPTION_4: All of the given
+CORRECT_OPTION: OPTION_4
+EXPLANATION: Large Language Models have evolved using different neural network architectures, including Recurrent Neural Networks (RNNs), Long Short-Term Memory (LSTM) networks, and Transformers. Modern LLMs primarily use Transformer architecture, but all listed options represent types of architectures used in language modeling.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+add one more question as what are the components of transformer architecture || options as encoders and decoders
+refer the 26 slide || 1.0 || TOPIC: Transformer Architecture
+SUB_TOPIC: Overview
+QUESTION_KEY: transformer_components_q1
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What are the main components of Transformer architecture?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_transformer_structure
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Encoders
+OPTION_2: RNNs
+OPTION_3: Decoders
+OPTION_4: LSTMs
+CORRECT_OPTION: OPTION_1, OPTION_3
+EXPLANATION: The Transformer architecture consists of **encoders** that process the input and **decoders** that generate the output. Both components work together to handle sequence-to-sequence tasks efficiently.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Understanding How LLMs Work | Part 2 Module quiz review default
+-----
+TOPIC: Transformer Architecture
+SUB_TOPIC: Encoder - Multi-Head Attention
+QUESTION_KEY: multi_head_purpose_q17
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Why does multi-head attention use multiple heads?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_multi_head_functionality
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To focus on different aspects of the sentence at the same time
+OPTION_2: To reduce the processing time for words
+OPTION_3: To create backup copies of attention values
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Multi-head attention performs the attention process multiple times in parallel, allowing the model to simultaneously focus on different aspects of the sentence. For example, one head may focus on the topic, another on emotion, and another on who is involved.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || instead change the question to what is multihead attention || 1.0 || TOPIC: Transformer Architecture
+SUB_TOPIC: Encoder - Multi-Head Attention
+QUESTION_KEY: multi_head_definition_q17
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is multi-head attention?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_multi_head_functionality
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It runs multiple attention operations in parallel to focus on different parts of a sentence
+OPTION_2: A method used to reduce the number of parameters in a model
+OPTION_3: A technique for storing multiple copies of input data
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Multi-head attention is a mechanism in the Transformer architecture that performs multiple attention operations in parallel. Each head can focus on different aspects of the input, allowing the model to capture various relationships within the sentence simultaneously.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+QUESTION_TEXT: What does normalization do in the Add and Norm layer?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_normalization_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Maintains numbers within a working range of -1 to 1
+OPTION_2: Makes all words in the sentence equally important
+OPTION_3: Converts embeddings back to text format
+OPTION_4: Rounds attention scores to whole numbers || unable to understand the question instead ask 2 more questions like 
+
+what is the use of add in add and norm layer
+similarly 
+what is the use of Norm in add and norm layer || 1.0 || Added two questions
+-----
+QUESTION_TEXT: What does the Feed-Forward Network do in the encoder?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ffn_purpose
+CODE: NA
+OPTION_1: Refines each token and create final embeddings based on context
+OPTION_2: Removes unnecessary words from the input
+OPTION_3: Converts embeddings back into tokens
+OPTION_4: Calculates the final attention scores || ensure the remaining options are of same length || 1.0 || Options Adjusted
+-----
+QUESTION_TEXT: How do the encoder and decoder work together in a transformer to generate responses?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_encoder_decoder_integration
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The encoder reads and understands the input; the decoder uses that understanding to predict the next token one at a time
+OPTION_2: None of the given options
+OPTION_3: Both encoder and decoder work independently without sharing information
+OPTION_4: The encoder generates the output directly without using the decoder
+CORRECT_OPTION: OPTION_1 || ensure the remaining options are of same length || 1.0 || Options Adjusted
+-----
+Enhancing Productivity with AI
+-----
+QUESTION_TEXT: What is the main benefit of creating Claude Skills?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_claude_skills_reusability
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Set up instructions once and use a simple command to trigger the full task
+OPTION_2: Skills automatically improve without any user input
+OPTION_3: Skills can be shared with unlimited users instantly
+OPTION_4: None of the given options || instead rephrase the question as fetures of claude skills, || 1.0 || What are the key features of `Claude Skills`?
+-----
+QUESTION_TEXT: How does Gemini Guided Learning help users learn more effectively?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_gemini_guided_learning_features
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: By providing step-by-step guidance, interactive exercises, hints, and colorful visuals to make learning engaging
+OPTION_2: By only answering questions with plain text explanations
+OPTION_3: By assigning long reading tasks without interaction
+OPTION_4: By limiting help to factual quizzes without feedback or practice
+CORRECT_OPTION: OPTION_1 || ensure all the options are of same length || 1.0 || Options Adjusted
+-----
+Module quiz review
+-----
+What is the key difference between how RNNs/LSTMs and Transformers process text?
+
+RNNs/LSTMs are faster than Transformers
+
+RNNs/LSTMs process text simultaneously, while Transformers process word-by-word
+
+Both process text in exactly the same way
+
+RNNs/LSTMs process text sequentially (word-by-word), while Transformers process the entire sequence simultaneously || here check the right option || 1.0 || RNNs/LSTMs process word-by-word, while Transformers process the entire sequence
+-----
+What are the advantages of how Transformers process text compared to RNNs? (Select all that apply)
+
+They avoid memory fading issues
+
+They only work with short sentences
+
+They train much faster through parallel processing
+
+They can understand relationships between words || have we discussed about memory || 0.0 || Yes, discussed about memory fading issues of RNN
+
+Slide no - 21
+-----
+The key difference between RNNs/LSTMs and Transformers is that RNNs/LSTMs process text ________, while Transformers process text ________.
+
+randomly, sequentially
+
+word-by-word, word-by-word
+
+sequentially, simultaneously
+
+simultaneously, sequentially || check the correct option properly || 1.0 || Removed
+-----
+Claude Skills automatically improve without any user input or setup.
+
+False
+
+True || repharse the text what it will improve || 1.0 || Removed
+-----
+Which of the following describe how self-attention helps understand word meaning? (Select all that apply)
+
+It helps to remove words with multiple meanings
+
+It assigns the same meaning to all instances of a word
+
+It uses other words in the sentence to determine meaning
+
+It looks at surrounding words for context || It helps to remove words with multiple meanings
+
+did we discussed about this anywhere in the session || 1.0 || No, replaced with wrong option
+
+It sends words back for additional processing to determine context
+-----
+Which of the following describe the purpose of the Norm operation? (Select all that apply)
+
+Keeps values within a stable range
+
+Helps maintain stable training
+
+Prevents numbers from becoming extremely large or small
+
+Multiplies attention scores together || options should be elobarative what it will do || 1.0 || Removed
+-----
+Consider the following statements about Google Antigravity:
+Statement 1: It is an agent-first IDE with autonomous capabilities.
+Statement 2: Agents can plan, write, run, test, and fix code automatically.
+Statement 3: It only writes code when given detailed instructions.
+Which statements are correct?
+
+Statement 1 and Statement 2 only
+
+Statement 3 only
+
+All statements are correct
+
+Statement 1 only || third option also partially correct right || 1.0 || It is an n8n tool used for workflow automation.
+-----
+Which of the following describe what the encoder produces as its final output? (Select all that apply)
+
+Contextual embeddings shaped by surrounding tokens
+
+The final text response for the user
+
+Representations passed to the decoder
+
+Context-rich representations for each input word || make the third option clear unable to understand || 1.0 || Representations sent to the decoder for output generation
+-----
+Tool use & Function Calling Default questions
+-----
+An LLM was trained with data up to December 2023. A user asks it about a sports event that happened in March 2025. What will the LLM most likely do?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllmknowledgecutoff
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Fetch the event details from the internet automatically
+OPTION_2: Provide an answer based on its training data, which may be outdated or missing
+OPTION_3: Refuse to answer and ask the user to search manually
+OPTION_4: Generate a real-time response by guessing the outcome || repharse the question text instead of do provide as what it will provide as response 
+
+OPTION_1: Fetch the event details from the internet automatically
+OPTION_2: Provide an answer based on its training data, which may be outdated or missing
+OPTION_3: Refuse to answer and ask the user to search manually
+OPTION_4: Generate a real-time response by guessing the outcome
+
+
+here change the option 4 as students not aware of the terminology outcome 
+
+here real time response also correct || 1.0 || Updated the question text as given.
+
+Modified option 4 to None
+-----
+QUESTION_TEXT: What is tool calling in the context of large language models (LLMs)?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingtoolcallingdefinition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Providing LLMs with more training data to extend their knowledge
+OPTION_2: Connecting LLMs to external services or APIs to fetch real-time updates
+OPTION_3: Increasing the number of parameters in the LLM to improve its reasoning ability
+OPTION_4: None of the given options || unable to understand the meaning of 3rd option || 1.0 || Contacting another LLM to generate a better response by default
+-----
+QUESTION_TEXT: Which of the following components are typically included in an API request when using function (tool) calling with an LLM?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingapirequestcomponentsforfunction_calling
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Tools Data
+OPTION_2: All the given options
+OPTION_3: System Prompt or Instructions
+OPTION_4: User's Query || please check the terminology wether they are components are not || 1.0 || Checked and those are components only, but we did not mentioned anything in the session.
+-----
+QUESTION_TEXT: When defining a tool for an LLM using a JSON schema, what is the role of the description field? || provide the code snippet and ask the same question users will relate to it clearly || 1.0 || Added required code
+-----
+A user asks: What is the weather in Paris?
+Which of the following shows what the tool call from the LLM would look like? || remove this because students might not able to understand and they might need to remember || 1.0 || Updated and discussed
+-----
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: CODEANALYSIS
+LEARNINGOUTCOME: understandingtoolchoiceparameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It forces the LLM to always use a tool for every request
+OPTION_2: It lets the LLM decide on its own whether to use a tool or answer directly
+OPTION_3: It randomly selects which tool to use from the tools list
+OPTION_4: It disables tool use and lets the LLM answer from training data only || Third option is also partially correct right || 1.0 || Changed to None
+-----
+QUESTION_TEXT: When an LLM makes a tool call, what is the next step a developer must take to handle it? || dont explicity mention as developer || 1.0 || Removed
+-----
+QUESTION_TEXT: What is structured prompting?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingstructured_prompting
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Writing prompts in long paragraphs without any clear format
+OPTION_2: Method of writing prompts in a structured format like JSON
+OPTION_3: Prompting the LLM to generate random outputs without guidance
+OPTION_4: Using prompts to make the LLM bypass safety filters || what is meaning of 4th option || 1.0 || Changed to None
+-----
+QUESTION_TEXT: In the following example, why is this considered prompt chaining? || repharse the text to easily understanble way || 1.0 || What makes the given code an example of prompt chaining?
+-----
+Tool use & Function Calling Varients review
+-----
+The code is prompt chaining because all three steps are sent to the model in a single API call to save tokens. || haven't mentioned about code ? which one we are reffaring || 1.0 || Removed
+-----
+In the context of LLMs, what is a tool call?
+
+A special response from the LLM indicating it needs to use a tool to answer
+
+The LLM generating a final answer without using any external resources
+
+The LLM updating its training data based on the user prompt
+
+A system prompt that guides the LLM’s behavior || check the correct answer here || 1.0 || Updated Option 1 as Correct answer
+-----
+In the context of LLM function calling, what is a tool?
+
+A dataset used to retrain the LLM
+
+A larger version of the language model
+
+A system prompt that controls the model’s behavior
+
+A function that the LLM can call || check the defination correct or wrong clearly
+-----
+Consider the following statements about the description field in tool definitions:
+Statement 1: It tells the LLM what the function does.
+Statement 2: It helps the LLM decide when to call the function.
+Statement 3: It stores the API key required to run the function.
+Which statements are correct?
+
+Statement 1 only
+
+Statement 1 and Statement 2 only
+
+All statements are correct
+
+Statement 3 only || here check the correct option as it is not only statement 1 is true || 1.0 || Changed 2 statement to wrong one 
+
+It defines the input parameters and their types for the function
+-----
+Consider the following statements about when to use structured prompting:
+Statement 1: For sending AI output to backend APIs or databases.
+Statement 2: For extracting data for automation.
+Statement 3: For unstructured creative text generation only.
+Which statements are correct?
+
+Statement 1 and Statement 2 only
+
+Statement 3 only
+
+Statement 1 only
+
+All statements are correct || unable to understand the question please check properly || 1.0 || Modified question text 
+
+QUESTION_TEXT: Consider the following statements about `structured prompting`:  
+Statement 1: It is used for sending AI output to backend APIs or databases.  
+Statement 2: It is used for extracting data for automation.  
+Statement 3: It is used for unstructured text generation only.  
+Which statements are correct?
+-----
+The required field sets a default value for the location parameter if none is given. || clearly mention where exactly we are using the required field || 1.0 || Removed
+-----
+Consider the following statements about tool calls:
+Statement 1: A tool call is a special response from the LLM.
+Statement 2: Tool calls indicate the LLM needs to use a tool to answer.
+Statement 3: Tool calls update the LLM's training data.
+Which statements are correct? || here check the statements in first option itself we are using A for the remaining we are not using || 1.0 || Updated and Maintained consistency accross 3 statements as 
+Tool call
+-----
+Consider the following statements about handling tool calls:
+Statement 1: Execute the specified function with provided parameters.
+Statement 2: Return the results to the LLM.
+Statement 3: Ignore the tool call and generate a direct response.
+Which statements are correct? || make the statement 1 and 2 bit clear || 1.0 || Updated 
+
+QUESTION_TEXT: Consider the following statements about how to handle `tool calls`:  
+Statement 1: Execute the requested function or API call using the parameters provided by the LLM.  
+Statement 2: Pass the output or results from the function or API call back to the LLM for further response generation.  
+Statement 3: Ignore the tool call and generate a direct response.  
+Which statements are correct?
+-----
+Consider the following statements about benefits of structured prompting:
+Statement 1: Makes AI answers organized and predictable.
+Statement 2: Minimizes errors and misinterpretations.
+Statement 3:Ssaves time in parsing and debugging.
+Which statements are correct? || Ssaves 
+
+check this || 1.0 || Updated
+-----
+In the given tool definition, what is the purpose of the required field inside the parameters object?
+
+
+It defines the expected output format of the function
+
+It sets a default value for the location parameter if none is given
+
+It restricts the function from being called more than once
+
+It tells the LLM which parameters must be included when calling the function || which one is correct answer here i believe cofrrect answer is not present || 1.0 || Option 4 is correct here.
+
+The `required` field in the tool's parameter schema tells the LLM which parameters are mandatory when making a tool call
+-----
+The description field sets the data type of the function's return value. || elobarate the question clearly else keep the relavent code || 1.0 || Question text updated
+
+The `description` field in a tool definition determines the details about each parameter.
+-----
+Consider the following statements about the required field: || Consider the following statements about the required field in the Tool Definition Structure || 1.0 || Updated as given
+-----
+A tool definition primarily consists of training data and model weights. || repharse the text as students dont know about modal weights || 1.0 || Updated 
+
+A `tool` is a technique to re-train model with updated traning data to improve model performance.
+-----
+Which of the following are components of a proper tool call output? (Select all that apply) || unable tro understand the question discuss with me || 1.0 || Removed
+-----
+The required field tells the LLM which parameters must be included when calling the function. || rephrase the text as discussed || 1.0 || Updated
+
+In the context of a tool definition structure, the `required` field tells the LLM which parameters must be included when calling the function.
+-----
+When a user asks about weather in Paris, the LLM generates a tool call with the function name get_weather and location argument Paris. || provide the relavent code below it || 1.0 || Removed
+-----
+The code is prompt chaining because all three steps are sent to the model in a single API call to save tokens. || which code did we add any code here unable to see that || 1.0 || Removed
+-----
+In the context of LLMs, what is a tool call?
+
+A system prompt that guides the LLM’s behavior
+
+The LLM updating its training data based on the user prompt
+
+A special response from the LLM indicating it needs to use a tool to answer
+
+The LLM generating a final answer without using any external resources || check the correct answer option || 1.0 || Same as the first input
+
+Updated
+-----
+A user asks: What is the weather in Paris?
+Which of the following best represents the tool call output generated by the LLM? || below this add the relavent function code such that students will identify it clearly because without that remaining options are also correct || 1.0 || Removed
+-----
+in the statement wise question i observed mostly the correct options are 1 and 2 
+
+also we can add few more questions related to tool schema as currently it is focused on the require parameter we can also add the other parameters such that we will get more questions 
+
+also add the match the following type of question like (tool call,tool call output etc) definations 
+
+content types must be increased || 1.0 || Newly added questions are below
+
+
+TOPIC: Tool Use & Function Calling in LLMs
+SUB_TOPIC: Function / Tool Calling
+QUESTION_ID: 291a42e0-b930-4d18-b3ec-02ad23cdaf6e 
+QUESTION_KEY: tool_def_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: In a tool definition, what is the purpose of the `name` field?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_definition_fields
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: 28bbb880-4e2e-4c5c-b4c4-b1d8bcfa567e
+OPTION_1: It describes what the function does so the LLM knows when to call it
+OPTION_2_ID: 8c2937fc-7f5b-4413-8393-8ffb36efc193
+OPTION_2: It identifies the function that the LLM will call when it decides to use the tool
+OPTION_3_ID: c3afb146-d43c-4658-aa7f-e446c38aa067
+OPTION_3: It specifies which parameters are mandatory for the function to run
+OPTION_4_ID: 86eb1a36-9e6c-4515-a48c-e390306238f4
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The `name` field in a tool definition is the identifier the LLM uses to refer to and call the function. When the LLM decides a tool is needed, it returns this name in the tool call response so the developer knows which function to execute.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+
+
+
+
+TOPIC: Tool Use & Function Calling in LLMs
+SUB_TOPIC: Function / Tool Calling
+QUESTION_ID: 715557c5-3b93-4136-8e9b-2e48b849a148 
+QUESTION_KEY: tool_def_003
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does the `parameters` field in a tool definition tell the LLM?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_definition_fields
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: e96b49c1-3b93-4e31-a769-1484d70aeec2
+OPTION_1: The name of the function the LLM should call
+OPTION_2_ID: 754ae0d9-38a9-4a4c-950d-6a232c2e8b1b
+OPTION_2: None of the given options
+OPTION_3_ID: e78b24cf-79d5-4aa8-aa62-6b66e709b8b1
+OPTION_3: The inputs the function needs to run including their details
+OPTION_4_ID: 8044673b-6f61-44a2-a3cf-e3cc7151217d
+OPTION_4: The format in which the function will return its output
+CORRECT_OPTION: OPTION_3
+EXPLANATION: The `parameters` field defines what inputs the function expects. It includes the type of the parameters object, the `properties` that describe each input, and the `required` list that tells the LLM which inputs are mandatory. This helps the LLM pass the right arguments when making a tool call.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+
+
+
+
+TOPIC: Tool Use & Function Calling in LLMs
+SUB_TOPIC: Function / Tool Calling
+QUESTION_ID: ed143ecb-1ca9-442f-b231-ebac43c237a7 
+QUESTION_KEY: tool_def_004
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: In the given tool definition, what does the `properties` field define?
+
+```python
+"parameters": {
+    "type": "object",
+    "properties": {
+        "location": {
+            "type": "string",
+            "description": "City name like Mumbai, London"
+        }
+    },
+    "required": ["location"]
+}
+```
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_definition_fields
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: ca9bdca7-3a45-4ba7-b39e-d713714e572e
+OPTION_1: The list of function names that must be included in every tool call
+OPTION_2_ID: 78a7f6b7-3817-44d4-8038-96bdeb3ae127
+OPTION_2: The details of each individual input parameter, including its type and description
+OPTION_3_ID: 810a8183-9d27-449a-88fc-571cb8e4d63f
+OPTION_3: The expected output format of the function after it runs
+OPTION_4_ID: de24be4a-36fd-45d3-8d1b-b3d69e1c2643
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The `properties` field contains the details of each individual input parameter. For each parameter, it specifies the data type (like `string`) and a description to help the LLM understand what value to provide. In this case, `location` is described as a city name string.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+
+
+
+
+TOPIC: Tool Use & Function Calling in LLMs
+SUB_TOPIC: Function / Tool Calling
+QUESTION_ID: 4e55986e-ba48-4230-9f2e-b1ea71ea5049 
+QUESTION_KEY: tool_def_match_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Match each tool definition field with its correct purpose.
+
+| Field | Purpose               |
+| ---------------- | ---------------------------------- |
+| A. name         | 1. Function name the LLM will call |
+| B. description  | 2. Details about each parameter      |
+| C. parameters   | 3. Which parameters are mandatory            |
+| D. properties   | 4. What the function does  |
+| E. required     | 5. What inputs it needs  |
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_definition_fields
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: 5dd7ebbf-b3a2-4aef-a057-0ce7a47d5f53
+OPTION_1: A-1, B-4, C-5, D-2, E-3
+OPTION_2_ID: 3d1b7804-2d3b-4f55-8352-1fa245c35405
+OPTION_2: A-2, B-3, C-4, D-5, E-1
+OPTION_3_ID: 4ab33583-5f9d-41d7-b55a-77ec387f7f66
+OPTION_3: A-2, B-1, C-5, D-4, E-3
+OPTION_4_ID: 935484d2-0619-466c-851d-223c23f436ad
+OPTION_4: A-3, B-2, C-4, D-1, E-5
+CORRECT_OPTION: OPTION_1
+EXPLANATION: `name` (A) is the function name the LLM will call (4). `description` (B) tells the LLM what the function does (1). `parameters` (C) defines what inputs the function needs (5). `properties` (D) provides details about each individual parameter such as its type and description (2). `required` (E) specifies which parameters are mandatory in every tool call (3).
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Intro Langchain
+-----
+TOPIC: Introduction to LangChain
+SUB_TOPIC: The Provider Problem
+QUESTIONKEY: langchain001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: When switching from Groq to a different LLM provider like Claude or Gemini, what is the main challenge developers face?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllmproviderswitching_challenges
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The new provider charges higher API costs
+OPTION_2: Significant portions of code must be rewritten for each provider
+OPTION_3: The model accuracy drops with every provider change
+OPTION_4: Tool schemas must be manually rewritten for each provider's format
+CORRECTOPTION: OPTION2
+EXPLANATION: Each LLM provider has different API structures, response formats, tool calling methods, and message formatting requirements. This means switching providers requires rewriting significant portions of code, which is the core problem LangChain solves.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || here the last option is also partially correct right please check and provide the || 1.0 || option changed to None
+-----
+TOPIC: Introduction to LangChain
+SUB_TOPIC: What is LangChain
+QUESTIONKEY: langchain002
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What does LangChain provide to help developers build LLM applications quickly?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinglangchain_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A cloud platform to host trained AI models
+OPTION_2: A database to store large language model weights
+OPTION_3: Pre-built, modular components and standardized interfaces
+OPTION_4: A visual drag-and-drop tool to design AI workflows
+CORRECTOPTION: OPTION3
+EXPLANATION: LangChain provides pre-built, modular components and standardized interfaces that allow developers to build LLM-powered applications efficiently without writing repetitive boilerplate code for each provider.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || dont explicity mention as developer use the terminologyu as users || 1.0 || What does LangChain offer for building LLM apps quickly?
+-----
+TOPIC: LangChain Core Components
+SUB_TOPIC: Models
+QUESTIONKEY: langchain003
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: A developer wants to install the LangChain integration package for a provider named openai. Which command installs it correctly?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: applyinglangchainproviderinstallation
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: pip install -U langchain-openai
+OPTION_2: pip install -U langchain --provider openai
+OPTION_3: pip install -U openai-langchain
+OPTION_4: pip install -U --openai --langchain
+CORRECTOPTION: OPTION1
+EXPLANATION: The LangChain syntax for installing a provider integration follows the pattern pip install -U langchain-[provider-name]. For OpenAI, the correct command is pip install -U langchain-openai.
+BLOOM_LEVEL: APPLYING
+-END- || remove this question because no need to remember this type of questions || 1.0 || Removed
+-----
+TOPIC: LangChain Core Components
+SUB_TOPIC: Messages
+QUESTIONKEY: langchain007
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: In LangChain, what are the pieces of information a Message object contains?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinglangchainmessagestructure
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Role
+OPTION_2: Content
+OPTION_3: Metadata
+OPTION_4: All the given options
+CORRECTOPTION: OPTION4
+EXPLANATION: In LangChain, a Message object contains three parts: Role (identifies the message type), Content (the actual message text), and Metadata (optional fields like response information, message IDs, and token usage).
+BLOOM_LEVEL: UNDERSTANDING
+-END- || create three more questions like 
+
+what defines role,content,metadata(repharse the text)
+
+
+add the question || 1.0 || Added 3 questions
+
+TOPIC: LangChain Core Components
+SUB_TOPIC: Messages
+QUESTION_KEY: langchain_008
+BASE_QUESTION_KEYS: langchain_007
+QUESTION_TEXT: In LangChain, which component of a Message object is responsible for identifying the type or source of the message (e.g., human, AI, or system)?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_message_role_component
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Content
+OPTION_2: Metadata
+OPTION_3: Role
+OPTION_4: Token Usage
+CORRECT_OPTION: OPTION_3
+EXPLANATION: The Role component of a LangChain Message object identifies the type or origin of the message. Common roles include "human" (user input), "ai" (model response), and "system" (instructions to the model). This helps LangChain distinguish who is speaking in a conversation.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+
+TOPIC: LangChain Core Components
+SUB_TOPIC: Messages
+QUESTION_KEY: langchain_009
+BASE_QUESTION_KEYS: langchain_007
+QUESTION_TEXT: In a LangChain Message object, which part holds the actual text of the message being exchanged between the user and the model?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_message_content_field
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Role
+OPTION_2: Content
+OPTION_3: Metadata
+OPTION_4: Message ID
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The Content component of a LangChain Message object stores the actual message text or payload. This is the core information being communicated — such as a user's question or the model's reply — making it the primary data field within a message.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+
+TOPIC: LangChain Core Components
+SUB_TOPIC: Messages
+QUESTION_KEY: langchain_010
+BASE_QUESTION_KEYS: langchain_007
+QUESTION_TEXT: In LangChain, which component of a Message object stores optional supplementary details such as message IDs, token usage, and response information?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_message_metadata_field
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Role
+OPTION_2: Content
+OPTION_3: Metadata
+OPTION_4: Response Header
+CORRECT_OPTION: OPTION_3
+EXPLANATION: The Metadata component of a LangChain Message object contains optional supplementary fields like message IDs, token usage statistics, and other response-related information. Unlike Role and Content, Metadata is not required for every message but provides useful context for tracking and debugging.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Solution 
+
+We Need a Framework
+
+Standardize working with different LLM providers
+Provides pre-built components for common tasks
+Enable easy switching between models and tools
+Handle repetitive code automatically
+Be well-tested and community-maintained || can include one more question what are the advantages of framework
+
+
+add the question || 1.0 || TOPIC: LangChain Core Components
+SUB_TOPIC: Introduction to LangChain
+QUESTIONKEY: langchain011
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What are the advantages of using a framework like LangChain when building LLM-powered applications?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingtheneedforalangchainframework
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It standardizes working with different LLM providers and enables easy switching between models and tools
+OPTION_2: It provides pre-built components for common tasks and handles repetitive code automatically
+OPTION_3: It is well-tested and community-maintained, ensuring reliability and shared improvements
+OPTION_4: All the given options
+CORRECTOPTION: OPTION4
+EXPLANATION: LangChain offers multiple advantages: it standardizes interactions across different LLM providers and makes switching between models and tools seamless, it offers pre-built components that handle repetitive boilerplate code automatically, and it benefits from being well-tested and community-maintained. Together, these advantages make LangChain a powerful framework for building LLM-powered applications efficiently.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+LangChain
+
+LlamaIndex
+
+Haystack
+
+many more...
+
+Semantic Kernel
+
+CrewAI || can add question related to this || 0.0 || Can be ignored
+-----
+Modular and Flexible
+
+Comprehensive Documentation
+
+Extensive tutorials and active community support
+Langchain Docs
+
+Use what you need, 
+extend when necessary || add one more question like what are the features of langchain
+
+add the question || 1.0 || TOPIC: LangChain Core Components
+SUB_TOPIC: Introduction to LangChain
+QUESTIONKEY: langchain012
+BASEQUESTIONKEYS: langchain011
+QUESTION_TEXT: What are the key features that make LangChain a preferred choice for developers building LLM-powered applications? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTISELECTCORRECT
+LEARNINGOUTCOME: understandingkeyfeaturesoflangchain
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is modular and flexible, allowing developers to use only what they need and extend when necessary
+OPTION_2: It offers comprehensive documentation along with extensive tutorials and an active community support
+OPTION_3: It automatically trains and fine-tunes LLM models based on user interactions
+OPTION_4: It replaces the need for any external LLM provider by hosting its own built-in language model
+CORRECTOPTION: OPTION1,OPTION2
+EXPLANATION: LangChain is known for two standout features: its modular and flexible design that lets developers plug in only the components they need and extend functionality as required, and its comprehensive documentation backed by extensive tutorials and an active community that supports developers at every stage. Options 3 and 4 are incorrect — LangChain does not train or fine-tune LLM models, nor does it host its own built-in language model; it works alongside external LLM providers.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+model = init_chat_model(
+	<llm_provider_name>:<model-name>,	
+  	api_key=api_key,
+) || what is the correct syntax for the langchain model || 1.0 || TOPIC: LangChain Core Components
+SUB_TOPIC: Model Initialization
+QUESTION_KEY: langchain_013
+BASE_QUESTION_KEYS: langchain_011
+QUESTION_TEXT: Which of the following represents the correct syntax to initialize a chat model in LangChain using the `init_chat_model()` function?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_langchain_model_initialization_syntax
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: 
+
+```python
+model = init_chat_model(
+    "<llm_provider_name>:<model-name>", 
+    api_key=api_key
+)
+```
+OPTION_2: 
+
+```python
+model = init_chat_model(
+    model_name="<model-name>", 
+    provider="<llm_provider_name>", 
+    key=api_key
+)
+```
+OPTION_3: 
+
+```python
+model = ChatModel.initialize(
+    "<llm_provider_name>", 
+    "<model-name>", 
+    api_key
+)
+```
+OPTION_4: 
+
+```python
+model = load_chat_model(
+    "<llm_provider_name>/<model-name>", 
+    api_key=api_key
+)
+```
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The correct syntax to initialize a chat model in LangChain is: model = init_chat_model("<llm_provider_name>:<model-name>", api_key=api_key). Here, the model is provided as a single string using a colon (":") to separate the provider and model name, and the API key is passed as a keyword argument. The other options are incorrect due to the use of wrong parameter names, function names, or formatting.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+System Message
+
+Human Message
+
+AI Message
+
+Tool Message || what are the different messages types in langchain(repharse the text)
+
+add the question || 1.0 || TOPIC: LangChain Core Components
+SUB_TOPIC: Messages
+QUESTION_KEY: langchain_014
+BASE_QUESTION_KEYS: langchain_007
+QUESTION_TEXT: Which of the following are the different types of messages supported in LangChain?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_langchain_message_types
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: System Message, Human Message, AI Message, Tool Message
+OPTION_2: Input Message, Output Message, Error Message, Debug Message
+OPTION_3: Request Message, Response Message, Prompt Message, Query Message
+OPTION_4: User Message, Bot Message, Server Message, Client Message
+CORRECT_OPTION: OPTION_1
+EXPLANATION: LangChain supports four distinct message types: System Message (provides instructions or context to guide the model's behavior), Human Message (represents input or queries from the user), AI Message (captures the model's response to the human), and Tool Message (carries results returned from external tools or functions). These four types together enable structured and meaningful conversations within LangChain applications.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Intro RAG
+-----
+TOPIC: Introduction to RAG
+SUB_TOPIC: Solutions to Overcome LLM Limitations
+QUESTIONKEY: rag002
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the main disadvantage of giving context directly in a prompt to overcome LLM limitations?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinggivecontextinpromptlimitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It requires expensive hardware to run the model
+OPTION_2: It permanently modifies the LLM's training data
+OPTION_3: It miss the context when documents are long or multiple
+OPTION_4: It forces the model to ignore its existing knowledge
+CORRECTOPTION: OPTION3
+EXPLANATION: While giving context in a prompt works immediately and requires no setup, it becomes impractical when documents are very long or when there are multiple documents, because LLMs have a limited context window and cannot process everything at once.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || here students need to recall what are llm limitations to understand this question that is not ideal case change the question
+
+instead use the below question and change the options as 
+
+What is the main disadvantage of giving context directly in a prompt 
+
+
+Disadvantages
+
+Documents can be very long, you cannot paste everything
+LLMs have limited context size
+Not practical when you have multiple documents
+
+
+also similarly ask one more question for the advantages || 1.0 || Updated
+
+Added question for disadvantages
+-----
+QUESTION_TEXT: A team fine-tunes an LLM on their company's internal documents. Six months later, the documents are updated. What is the main problem they will face?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingfinetuninglimitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The model will start generating responses in a different language
+OPTION_2: The model will lose access to its original training data
+OPTION_3: The model must be fine-tuned again to reflect the updated documents
+OPTION_4: None od the given options || here we are asking || 1.0 || TOPIC: Introduction to RAG
+SUB_TOPIC: Solutions to Overcome LLM Limitations
+QUESTION_KEY: rag_003
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: A team fine-tunes an LLM on their company's internal documents. Six months later, the documents are updated. What is the main problem they will face?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_fine_tuning_limitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The model will begin generating responses in an entirely different language
+OPTION_2: The model becomes permanently corrupted and cannot be used anymore
+OPTION_3: The model becomes outdated and no longer reflects the updated documents
+OPTION_4: The model loses the ability to understand natural language queries
+CORRECT_OPTION: OPTION_3
+EXPLANATION: When source documents are updated after fine-tuning, the model retains only what it learned during its last training run and has no awareness of the new changes. This makes the model outdated and misaligned with the current state of the documents, which is the core problem with fine-tuning in dynamic, frequently changing environments. Options 1, 2, and 4 describe scenarios that do not occur as a result of document updates.
+BLOOM_LEVEL: APPLYING
+-END-
+-----
+Enhanced Accuracy
+
+Increased User Trust
+
+Decreased Hallucinations
+
+Benefits of Retrieval 
+Augmented Generation
+
+Domain - Specific
+
+Current Information || add this question || 1.0 || TOPIC: Introduction to RAG
+SUB_TOPIC: Benefits of Retrieval-Augmented Generation
+QUESTION_KEY: rag_004
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What are the key benefits of using Retrieval-Augmented Generation (RAG) in LLM-powered applications?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_benefits_of_rag
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It enhances accuracy and increases user trust by grounding responses in retrieved data
+OPTION_2: It decreases hallucinations and provides domain-specific, current information
+OPTION_3: It automatically retrains the model whenever new data is introduced
+OPTION_4: All the given options
+CORRECT_OPTION: OPTION_4
+EXPLANATION: RAG offers several key benefits: it enhances accuracy by grounding model responses in retrieved, relevant documents; it increases user trust since responses are backed by verifiable sources; it decreases hallucinations by reducing the model's reliance on its internal memory alone; and it enables access to domain-specific and current information without requiring the model to be retrained. Option 3 is incorrect as RAG does not retrain the model — it retrieves information at inference time instead. Since Options 1 and 2 are both valid, the correct answer is All the given options.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Enterprise Knowledge Search
+
+Legal Research Assistant
+
+Banking Policy Assistant
+
+Medical Diagnosis Support
+
+Employee Onboarding Assistant
+
+Financial Report Analysis
+
+Educational Tutoring
+
+Applications of 
+RAG
+
+Customer Support Chatbots
+
+Video Content Chat || add this question || 0.0 || Can be ignored
+-----
+Intro Langchain Review 2
+-----
+TOPIC: LangChain Core Components
+SUB_TOPIC: Models
+QUESTIONKEY: langchain004
+BASEQUESTIONKEYS: NA
+QUESTIONTEXT: What is the purpose of the `initchat_modelfunction in LangChain?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_init_chat_model_function
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To train a new chat model from scratch using custom data
+OPTION_2: To initialize a chat model from a provider of your choice
+OPTION_3: To connect a chat model directly to a database
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_2
+EXPLANATION: LangChain providesinitchatmodel` to initialize a chat model from any supported chat model provider of your choice, such as Gemini, OpenAI, or Anthropic, using a standardized interface.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || check the formattings
+-----
+TOPIC: LangChain Core Components
+SUB_TOPIC: Models
+QUESTIONKEY: langchain005
+BASEQUESTIONKEYS: NA
+QUESTIONTEXT: A developer initializes a model with `initchatmodel("googlegenai:gemini-2.5-flash", apikey=apikey)and later wants to switch to GPT-4. What change is needed?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: applying_model_switching_in_langchain
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Rewrite the entire application logic to match OpenAI's API structure
+OPTION_2: Install a new framework because LangChain only supports Google models
+OPTION_3: Change the model identifier string toopenai:gpt-4and corresponding OpenAI API key
+OPTION_4: Create a separate invoke function compatible with OpenAI
+CORRECT_OPTION: OPTION_3
+EXPLANATION: To switch providers and models in LangChain, update the model identifier string (e.g., toopenai:gpt-4) ininitchatmodel` and make sure to provide the correct API key for the new provider. Thanks to LangChain's unified interface, no other code changes are required.
+BLOOM_LEVEL: APPLYING
+-END- || here also check the formattings
+-----
+RAG Part - 2(review)
+-----
+QUESTION_TEXT: What is a Vector Store and what are its key characteristics?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingvectorstorepurpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A vector store is a specialized storage system that stores vectors along with their metadata and allows quick searching by similarity
+OPTION_2: A vector store is a regular database that stores only raw text and retrieves documents by exact keyword matching
+OPTION_3: A vector store is a file system that compresses and encrypts document content before saving it to disk
+OPTION_4: None of the given options || split in to two questions || 1.0 || Splitted into 2
+-----
+QUESTIONTEXT: In the given ChromaDB setup, what is the role of the `collectionname` parameter?
+
+
+vector_store = Chroma(
+
+
+PYTHON
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: analyzingchromadbcollectionname_parameter
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It provides a logical grouping for documents inside the vector store
+OPTION_2: It points to the embedding model used to convert text to vectors
+OPTION_3: It defines the folder path where the vector store is saved on disk
+OPTION_4: It limits the number of documents that can be stored in the collection
+CORRECTOPTION: OPTION1 || can remove this question unable to understand || 0.0 || Discussed
+-----
+TOPIC: RAG Indexing
+SUB_TOPIC: Initialize Embeddings
+QUESTIONKEY: rag2010
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the correct import statement to initialize HuggingFace embeddings for use in a RAG system as shown below?
+
+PYTHON
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingimportforembeddings_initialization
+CODE: NA
+CODE_LANGUAGE: PYTHON
+OPTION_1: from langchain.embeddings import HuggingFaceEmbeddings
+OPTION2: from langchainhuggingface import HuggingFaceEmbeddings
+OPTION_3: from transformers import HuggingFaceEmbeddings
+OPTION4: from sentencetransformers import HuggingFaceEmbeddings
+CORRECTOPTION: OPTION2
+EXPLANATION: The correct import is from langchain_huggingface import HuggingFaceEmbeddings when initializing HuggingFace embeddings in LangChain, as shown in the code example.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || dont provide these types of questions as user need not be able to remmeber the imports right 
+
+in future as well dont use these type questions || 1.0 || Removed
+-----
+AI Agents using LangChain Module Quiz
+-----
+QUESTION_TEXT: What are tools in the context of LangChain agents?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNINGOUTCOME: understandinglangchaintoolsconcept
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Components that agents call to perform actions, extending model capabilities through well-defined inputs and outputs
+OPTION_2: Pre-built templates that generate responses without any external data sources
+OPTION_3: Configuration files that define the visual appearance of agent interfaces
+OPTION_4: None of the given options
+CORRECTOPTION: OPTION1 || consise the corret option also make sure every option should have same length || 1.0 || Updated
+-----
+QUESTION_TEXT: What is the purpose of the @tool decorator in LangChain?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNINGOUTCOME: understandingcustomtooldecorator_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Registers a function as a LangChain tool that agents can call
+OPTION_2: Creates a backup copy of the function for error recovery
+OPTION_3: Optimizes the function for faster execution in production
+OPTION_4: None of the given options
+CORRECTOPTION: OPTION1 || students dont know about the third option || 1.0 || Changed to 
+
+Formats the function’s output to make it more readable for users
+-----
+add question related to below one 
+
+
+The agent’s decision-making process
+
+Determining which tools to call
+
+Models are the reasoning engine of agents
+
+How to interpret results
+
+When to provide a final answer || add the question || 1.0 || Added
+-----
+can add question like different between buildin tool and custom tool add this question || add the question || 1.0 || Added
+
+TOPIC: Building AI Agents with LangChain
+SUB_TOPIC: Built-in vs. Custom Tools
+QUESTION_KEY: built_in_vs_custom_tools_q8
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the difference between built-in tools and custom tools in LangChain, and how is the `@tool` decorator used?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNING_OUTCOME: understanding_built_in_vs_custom_tools_difference
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Built-in tools are pre-defined by LangChain, while custom tools are user-created functions registered with the @tool decorator for agent use
+OPTION_2: Built-in tools are created with the @tool decorator, while custom tools are automatically available without registration
+OPTION_3: Built-in tools require manual coding each time, while custom tools are permanently embedded inside the model
+OPTION_4: Built-in tools and custom tools both require retraining the model before agents can use them
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Built-in tools are pre-defined by LangChain, while custom tools are user-created functions registered with the @tool decorator for agent use. The @tool decorator is used to register a function as a LangChain tool that agents can call.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+-----
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: CODEANALYSIS
+LEARNINGOUTCOME: understandinggetmethodbehavior
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Sends an HTTP GET request to the specified URL with headers and query parameters
+OPTION_2: Retrieves a value from a Python dictionary safely
+OPTION_3: Converts the API response into JSON format
+OPTION_4: Stores the API response permanently in memory
+EXPLANATION: In this code, .get() refers to the requests.get() method from the requests library. It sends an HTTP GET request to the specified URL, including headers and query parameters, and returns a response object containing the server’s reply.
+BLOOM_LEVEL: UNDERSTAND
+-END- || where is the option? || 1.0 || Added
+-----
+Understanding Tool Syntax(slide 46) || can add question related to tool syntax || 1.0 || Added
+-----
+Memory Agents Module Quiz
+-----
+QUESTION_TEXT: What is the relationship between LangChain and LangGraph?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNINGOUTCOME: understandinglangchainvslanggraph_relationship
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION1: LangChain's `createagent()` is built on top of LangGraph
+OPTION_2: LangGraph is a simplified version of LangChain for beginners
+OPTION_3: LangChain and LangGraph are competing frameworks with no connection
+OPTION_4: LangGraph is a database connector exclusively used by LangChain || here second option is also partially correct right? || 1.0 || No it's not. But I did changed the option to None
+-----
+can add one more question related to (differnce between short term and long term memory) || add the question || 1.0 || Added
+-----
+Short Term Memory: Context Overflow 
+
+Context Overflow Strategies
+
+Trim Messages
+Remove first few messages & retain last N messages & system message (before calling LLM)
+
+Delete Messages
+Delete messages from LangGraph state permanently
+
+Summarize Messages
+Summarize earlier messages in the history and replace them with summary
+
+Custom Strategies
+Custom strategies (e.g., message filtering, etc.) || add the question related to this || 1.0 || Added
+-----
+Memory Agents Module Quiz
+-----
+QUESTION_TEXT: Which of the following components make up the agent architecture used in ChatGPT Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNINGOUTCOME: understandingagentarchitecturecomposition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: LLM, Tools
+OPTION_2: Tools
+OPTION_3: Autonomous Decision Making
+OPTION_4: All the given options
+CORRECTOPTION: OPTION4 || unable to understand the question || 1.0 || Removed & Added this
+
+TOPIC: AI In The Real World
+SUB_TOPIC: AI Agent Architecture
+QUESTION_KEY: ai_agent_architecture_q6
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What components make up an AI agent that can take actions autonomously in the real world?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: THEORETICAL
+LEARNING_OUTCOME: understanding_ai_agent_architecture
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: An AI agent combines an LLM, tools, and autonomous decision-making
+OPTION_2: An AI agent only consists of tools without any language model or memory
+OPTION_3: An AI agent requires manual input for every step and cannot act autonomously
+OPTION_4: An AI agent is only a visual interface without any underlying decision-making
+CORRECT_OPTION: OPTION_1
+EXPLANATION: An AI agent combines an LLM, tools, and autonomous decision-making to perform actions like browsing websites or booking reservations.
+BLOOM_LEVEL: REMEMBER
+-END-
+-----
+AI-Powered Conversational Interview Assistant & RAG Agents
+-----
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingrequestjsonpurpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To access files sent with an HTTP request
+OPTION_2: To read data sent from the frontend in JSON format || here first option is also partially correct right || 1.0 || Actually the does not contain anything related to HTTP request, so ideally it is wrong. But I did chnaged it to None
+-----
+QUESTIONTYPE: CODEANALYSIS
+LEARNINGOUTCOME: understandingyieldinstreaming
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To return all chunks at once after processing
+OPTION_2: To send each audio piece immediately without waiting for all
+OPTION_3: To validate the chunk size before sending
+OPTION_4: To compress the audio chunks for faster transmission || felt as incomplete for the correct option || 1.0 || To send each audio piece immediately as it is created
+-----
+TOPIC: AI-Powered Conversational Interview Assistant
+SUB_TOPIC: Murf Falcon Features
+QUESTIONKEY: murffalconkeymetrics_v1
+BASEQUESTIONKEY: NA
+QUESTION_TEXT: What are the three key pillars that Murf Falcon is built around?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingmurffalcondesign_principles
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Speed, Scale, and Savings
+OPTION_2: Accuracy, Quality, and Performance
+OPTION_3: Security, Privacy, and Compliance
+OPTION_4: Bandwidth, Storage, and Compression || repharse the text as what are the features ... || 1.0 || What are the key features of the `Murf Falcon` platform?
+-----
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinggetusermedia_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To convert audio files to different formats
+OPTION_2: To request microphone access and start capturing audio
+OPTION_3: To validate audio quality before recording
+OPTION_4: To compress audio data for transmission || check the partiall correctness of remaining options || 1.0 || Changed 3rd option to none, rest are not correct as it asking about specific function
+-----
+QUESTION_TEXT: What does the delete=False parameter accomplish in the given code?
+LEARNINGOUTCOME: analyzingtemporaryfileparameters
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Prevents automatic deletion after creation
+OPTION_2: Disables file compression
+OPTION_3: Removes file extension validation
+OPTION_4: Stops duplicate file creation || repharse the text dont use accomplish keyword
+
+also options are incomplete (after creation of what?) || 1.0 || Question text and options updated accordingly
+-----
+QUESTION_TEXT: What are the key steps an Agentic RAG system performs when processing a user question?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingagenticragworkflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Agent retrieve once, generate answer, and close the session
+OPTION_2: Agent thinks what it needs, decides which tool to use, executes tools, and reasons to generate answer
+OPTION_3: Agent load document, split text, create embeddings, and store in vector database
+OPTION_4: Agent convert PDF to text, extract metadata, and return raw content || carefully check all the options here remaining options are also correct(discuss with me if you have any doubts) || 1.0 || Removed
+-----
+QUESTION_TEXT: Why must a retrieval function be converted to a tool for agent usage?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingtoolconversionrequirement
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To improve the speed of document retrieval
+OPTION_2: To use Python functions directly without tool metadata
+OPTION_3: To reduce memory consumption during execution
+OPTION_4: To enable vector database storage capabilities || here the correct answer is wrong check that properly and update || 1.0 || Updated
+-----
+QUESTION_TEXT: What does the @tool decorator accomplish in the given code? || repharse the text dont use accomplish keyword here || 1.0 || What is the role of the `@tool` decorator in the given code?
+-----
+QUESTION_TEXT: Which of the following is the correct syntax to create a RAG agent in LangChain?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingcorrectagentsyntax
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: 
+python
+agent = create_agent(
+  model = model,
+  tools = [//list of tools],
+  system_prompt = system_prompt,
+)
+OPTION_2: 
+python
+agent = create_agent(
+  model = model,
+  tools = tools
+)
+OPTION_3: 
+python
+agent = create_agent(
+  model = model,
+  tools = [//list of tools],
+  prompt = system_prompt,
+)
+OPTION_4: 
+python
+agent = create_agent(
+  model = model,
+  tools = tools,
+  prompt = system_prompt,
+)
+CORRECTOPTION: OPTION3
+EXPLANATION: The correct syntax uses the createagent function from LangChain, passing the model, the list of tools, and the systemprompt as keyword arguments.
+BLOOM_LEVEL: APPLYING
+-END- || check the markdown format || 1.0 || Formatted
+-----
+Context Engineering Module Quizz
+-----
+OPTION_1: A technique for writing longer prompts to improve AI response accuracy
+OPTION_2: A method for increasing the size of an LLM's context window
+OPTION_3: A framework for training LLMs on domain-specific datasets
+OPTION_4: The practice of filling an LLM's context window with the right information, in the right format, at the right time || ensure the wrong options are of same length || 1.0 || Options Updated
+-----
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It helps train models on larger datasets for better accuracy
+OPTION_2: It manages what information flows into the LLM's limited context window for better task performance
+OPTION_3: It increases the size of the context window to fit more tokens
+OPTION_4: It reduces the number of API calls needed to complete a task || same here || 1.0 || Options Updated
+-----
+QUESTION_TEXT: What is a fix for context poisoning?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: applyingcontextpoisoningprevention_strategies
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Validate information accuracy before saving and restrict memory writes to trusted sources
+OPTION_2: Increase the context window size to accommodate more information
+OPTION_3: Summarize all stored information periodically to compress incorrect data
+OPTION_4: Split work across multiple agents to distribute the bad data || dont use terminology as bad data || 1.0 || Changed to None
+-----
+can add questions related to fixes for context clash,context confusion and distraction
+-----
+MCP
+-----
+QUESTION_TEXT: What is MCP (Model Context Protocol)?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingmcp_definition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A protocol that standardizes how AI applications interact with external systems for accessing prompts, tools, and resources
+OPTION_2: The internal architecture of large language models for inference optimization
+OPTION_3: A training data format used to fine-tune language models
+OPTION_4: An output format that language models must follow when generating text || repharse the right option such that all the options length should be same || 1.0 || Rephrased
+-----
+QUESTIONTEXT: Why is `client.gettools()` an asynchronous method?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingasyncgettools_rationale
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Because it parses large JSON schemas locally
+OPTION_2: Because it compiles tool definitions into executable code at runtime
+OPTION_3: Because it validates tools against a security policy
+OPTION_4: Because it makes HTTP network requests to fetch tools from the MCP server || unable to understand this (discuss with me) || 1.0 || Discussed & Resolved
+-----
+from langchain.agents import create_agent
+
+def skill_map_agent():
+
+  agent = create_agent(
+    model=model,
+  tools=[skill_demand_tool, search_jobs],
+  system_prompt=system_prompt,
+  debug=True
+
+  )
+  user_query = "What's the demand for generative ai in the industry and show me related job openings in India"
+
+  response = agent.invoke({
+    "messages": [{"role": "user", "content": user_query}]
+  })
+  print(response["messages"][-1].content[0]["text"])
+
+
+skill_map_agent() || here where we are defining the mcp server logic with out how can we answer this || 1.0 || Added required code
+-----
+Multi Agent System
+-----
+can include on more question on application of multi agent system || 0.0 || No need I guess
+-----
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingcrewai_framework
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A cloud hosting platform for deploying AI models
+OPTION_2: An open-source Python framework for building collaborative AI agent teams
+OPTION_3: A database management system for storing agent outputs
+OPTION_4: A visualization tool for monitoring agent performance || check the partial correctness for the remaining option
+-----
+can include the question related to task also related to the crew (add these two questions) || 1.0 || Added
+-----
+Game Development Crew
+-----
+can ask question related to creating task syntax || 1.0 || Added
+-----
+LLM Evaluation
+-----
+QUESTION_TEXT: What is LLM Evaluation?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingllmevaluationconcept
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The process of deploying LLMs to production servers
+OPTION_2: The process of assessing the performance and capabilities of LLM applications
+OPTION_3: The process of training LLMs on new datasets
+OPTION_4: The process of converting LLMs to different programming languages || change the last option because ideallly we dont have that process right || 1.0 || Changed to  None
+-----
+QUESTION_TEXT: What are the two main approaches for evaluating LLM systems?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingevaluation_approaches
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Unit Testing and Integration Testing
+OPTION_2: Human Evaluation and Automated Evaluation
+OPTION_3: BLEU and BERTScore
+OPTION_4: None of the given options || here third option is also correct right || 1.0 || Removed
+-----
+add one more questioin on human evaluation pros and cons || 1.0 || Added
+-----
+add qquestion related to recall and precision || 1.0 || Added
+-----
+LLM Evaluation Part - 2
+-----
+Where Would We Use LLM as Judge?
+
+add this question || 1.0 || Added
+-----
+Running Models Locally
+-----
+TOPIC: Running Models Locally
+SUB_TOPIC: Ollama - Downloading and Running Models
+QUESTIONKEY: ollamapullruncommands_v1
+BASEQUESTIONKEY: NA
+QUESTION_TEXT: What is the correct sequence of Ollama commands to download and then chat with a model?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: usingollamatorunmodelslocally
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: ollama download deepseek-r1:8b then ollama start deepseek-r1:8b
+OPTION_2: ollama install deepseek-r1:8b then ollama chat deepseek-r1:8b
+OPTION_3: ollama pull deepseek-r1:8b then ollama run deepseek-r1:8b
+OPTION_4: ollama get deepseek-r1:8b then ollama execute deepseek-r1:8b
+CORRECTOPTION: OPTION3
+EXPLANATION: In Ollama, you first download a model using ollama pull <model-name> and then start chatting with it using ollama run <model-name>. The other commands (download, start, install, chat, get, execute) are not valid Ollama commands for these operations.
+BLOOM_LEVEL: APPLYING
+-END- || remove these type of questions as it is not adding any value(how can we add this?) || 1.0 || Removed
+-----
+QUESTIONTEXT: LM Studio is best suited for users who prefer ``
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: comparingtoolsforrunningmodelslocally
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Writing Python scripts to interact with models programmatically
+OPTION_2: A visual graphical interface over typing terminal commands
+OPTION_3: Running multiple models simultaneously on a GPU
+OPTION_4: Fine-tuning models with custom datasets || is it fill in the blank? or something 
+(looks like incomplete question) || 1.0 || Blank added
+-----
+Fine-Tuning LLMs
+-----
+QUESTION_TEXT: What changes in an LLM during the fine-tuning process?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingfinetuningandits_applications
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The model's architecture is redesigned with new layers
+OPTION_2: The model's parameters are updated using a specialized dataset
+OPTION_3: The model's training data is replaced with new data
+OPTION_4: The model's tokenizer is retrained from scratch || unable to understand the meaning of option4.(discuss with me) || 1.0 || Changed to None
+-----
+QUESTION_TEXT: What are the two main methods of fine-tuning an LLM?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: comparingfullfinetuningand_peft
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Supervised Fine-Tuning
+OPTION_2: Full Fine-Tuning
+OPTION_3: Parameter Efficient Fine-Tuning (PEFT)
+OPTION_4: Pre-Training
+CORRECTOPTION: OPTION2, OPTION_3 || here the first option is also correct right? check the partiall correctness and please confirm with me || 1.0 || Changed to Reversed Fine---
+-----
+QUESTION_TEXT: What makes QLoRA different from standard LoRA?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingloraandqlora
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: QLoRA uses more trainable parameters for better accuracy
+OPTION_2: QLoRA compresses the base model to 4-bit before applying LoRA adapters on top
+OPTION_3: QLoRA trains all model weights while LoRA only trains adapters
+OPTION_4: QLoRA works only on cloud GPUs while LoRA works locally || change the third option as students might not aware of the adaptners clearly || 1.0 || Changed to None
+-----
+QUESTION_TEXT: In the Gemma 3 chat template below, what do <bos> and <eos> represent? || code is not present please check and update || 1.0 || Code Added
+-----
+What does the combination of finetune_vision_layers = False and `finetunelanguage_layers = True` indicate in this LoRA configuration? || check the formattinbg of highlights here || 1.0 || Format is correct
+-----
+QUESTIONTEXT: What does `learningrate = 2e-4` control in the given SFTTrainer configuration? || check the formatting properly || 1.0 || Format is correct
+-----
+QUESTIONTEXT: What does `datasettext_field = "text"` tell the SFTTrainer? || same here || 1.0 || Format is correct
+-----
+QUESTION_TEXT: What is the correct order of steps when fine-tuning a model using Unsloth?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingtheendtoendfinetuning_workflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Configure LoRA → Load Model → Prepare Dataset → Train → Test After Fine-Tuning
+OPTION_2: Load Model → Test Before Fine-Tuning → Configure LoRA → Prepare Dataset → Train and Test
+OPTION_3: Prepare Dataset → Load Model → Configure LoRA → Train → Test After Fine-Tuning
+OPTION_4: Load Model → Prepare Dataset → Configure LoRA → Train → Test After Fine-Tunin || the sequence can be different as well please change the question || 1.0 || Removed
+-----
+TOPIC: Fine-Tuning LLMs
+SUB_TOPIC: Why Test Before Fine-Tuning
+QUESTIONKEY: testbeforefinetuningv1
+BASEQUESTIONKEY: NA
+QUESTION_TEXT: Why do we test the model before fine-tuning?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: testingmodelsbeforeandafterfinetuning
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To check if the model is compatible with our GPU hardware
+OPTION_2: To establish a baseline so we can compare the model's behavior after fine-tuning
+OPTION_3: To verify that the training dataset is correctly formatted
+OPTION_4: To ensure the model has enough memory to load the dataset
+CORRECTOPTION: OPTION2
+EXPLANATION: Testing the model before fine-tuning gives us a baseline to compare against later. For example, the base Gemma model responds with normal English ("Hello! How can I help you today?"), but after fine-tuning on the Martian dataset, it responds with the alien speaking style. Without the baseline, we wouldn't know how much the model's behavior changed.
+BLOOM_LEVEL: UNDERSTANDING
+-END- || is this reaally required not adding much value || 1.0 || Removed
+-----
+QUESTION_TEXT: What is SFTTrainer used for in the fine-tuning process? || provide the relavent code to identify also mention what exactlly the SFTTrainer here(parameter or argument etc) || 1.0 || Added

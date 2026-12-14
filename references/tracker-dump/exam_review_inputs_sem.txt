@@ -1,0 +1,104 @@
+AI News Podcast Generator
+-----
+In this project, let's build an AI News Podcast Generator using n8n. This workflow gathers the latest tech news and events from multiple sources, uses Generative AI to write an engaging podcast script, converts that script into lifelike audio using Murf.ai.
+(description should noyt follow this tone instead it shoul;d be like , wokflow should gather (tense should be proper instead of telling what it does make the students to achive it so should must bne present check the descriptions of the coding practices) || done
+-----
+Have API keys and credentials ready for:
+Google Gemini
+Murf.ai API
+SerpApi
+
+(why google gemini is not having the link) || done
+-----
+Your workflow should consist of these core node groups:
+(what is mean by groups here) || done
+-----
+Data Aggregator: Bundles all individual items into a single JSON array so the LLM can read them all at once.
+(did students know about json array) || done
+-----
+Resources
+API Documentation & Tutorials
+n8n RSS Feed Read Node
+n8n HTTP Request Documentation
+n8n basic LLM Chain Documentation
+n8n Merge Node
+n8n Aggregate Node
+SerpApi Google Events Documentation
+Murf.ai API Documentation
+
+(hold) || done
+-----
+also make sure to tell the students that if they want to attempt the next question they have feasabilkity to go back also ex-plicitly mention to instructors to convey to students 
+
+to get the the crediantials in prioror of what ever we have used in all the coding practices
+-----
+AI Workflow: AI Song Generation
+-----
+In this project, let's build an AI Song Generation using n8n. This workflow accepts a song idea via a Webhook, uses Google Gemini to write creative lyrics, generates a full musical track using the Suno API.
+
+(description should noyt follow this tone instead it shoul;d be like , wokflow should gather (tense should be proper instead of telling what it does make the students to achive it so should must bne present check the descriptions of the coding practices) || done
+-----
+Have API keys and credentials ready for:
+Google Gemini
+Suno API
+You should need to create a frontend using Lovable that accepts the song idea and post to the webhook.
+
+(why there is not lik for gemini api) || done
+-----
+Use Google Gemini to write full lyrics (Verses, Chorus, Bridge) based on the idea.
+Send the lyrics to the Suno API to generate the music track in a chosen style (e.g., Classical).
+
+dont be specific about lyrics like verse choruoys bridge || done
+-----
+AI Workflow: Automated Historical Post Generator
+-----
+In this project, let's build an Automated Historical Post Generator using n8n. This workflow automatically finds an interesting historical event for the current date, drafts a professional LinkedIn post, generates a relevant AI image using the Freepik API, and publishes the combined content to your LinkedIn profile.
+
+Set Up Instructions
+Click to view
+Have API keys and credentials ready for:
+Google Gemini
+Freepik API
+LinkedIn
+
+
+same review inputs as above one
+-----
+AI Content Generation
+Google Gemini Chat Model: The intelligence engine.
+Basic LLM Chain: Contains the prompt to generate the LinkedIn script to post and the Prompt to generate the image.
+Structured Output Parser: Forces the AI to separate the "LinkedIn Post" text from the "Image Generation Prompt" so they can be used in different nodes.
+how i know this ?
+-----
+AI Speech-to-Speech Translator
+-----
+In this project, let's build an AI Speech-to-Speech Translator workflow using n8n. This workflow takes an audio URL via chat, transcribes it using Groq, translates the text into Hindi using Google Gemini,and generates a new spoken audio file in Hindi using Murf.ai.
+
+Set Up Instructions
+Click to view
+Have API keys and credentials ready for:
+Groq API
+Google Gemini
+Murf.ai
+-----
+AI Travel Planner Agent
+-----
+In this project, let's build an AI Travel Planner Agent using n8n. Unlike linear chains, this workflow uses an AI Agent that can think and decide which tools to use. It receives travel requests via Telegram, uses SerpApi to check flights, maps, and directions, and returns a complete itinerary.
+descriptions needs to be changed 
+
+Click to view
+Have API keys and credentials ready for:
+Google Gemini
+SerpApi
+Telegram Bot
+
+
+same here
+
+Create and connect 4 Custom Tools using SerpApi:
+Google Search: To find general info and airport codes.
+Google Flights: To find real flight options.
+Google Maps: To find hotels and attractions.
+Google Maps Directions: To calculate travel times between spots.
+
+did students know aboyt maps itenary

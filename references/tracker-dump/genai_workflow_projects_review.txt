@@ -1,0 +1,293 @@
+Issue || Reference || Status || Remarks
+-----
+General Inputs
+-----
+add proper titles for each
+inlucde the note explanations whcih are note used in the session 
+include the images along with videos
+check the keywords and sentence formation
+-----
+LinkedIn Job Application with n8n
+-----
+provide the proper title || 0.0
+-----
+add the flow diagram || 0.0
+-----
+also add sample data if required || 1.0
+-----
+add quick note section when students dont know about the node(like output parser) || 0.0
+-----
+(PaLM API)(what it means) || 1.0
+-----
+Prevent duplicate entries by matching on job titles.
+
+
+(what it means) || 1.0
+-----
+where students will get the linkedin rss feed exact;y?
+-----
+Structured Output Parser: To format AI responses into consistent JSON structure.
+
+
+add quick note (about output parser as provided below one)
+-----
+Internship Applier
+-----
+# AI Workflow: Automated Internship Application Emailer with n8n
+
+In this project, let's build an **Automated Internship Application Emailer** using n8n and Google's Gemini generative AI model. This workflow should trigger whenever a new row is added to a Google Sheet, automatically drafting and sending a personalized internship application email based on the data in that row.
+
+### Refer to the workflow diagram below:
+
+<br/>
+<div style="text-align: center;">
+    <img src="https://res.cloudinary.com/dpvbaiyus/image/upload/v1751536910/internship-applier_ukai2y.png" alt="n8n-internship-applier-workflow" style="max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
+</div>
+<br/>
+
+### Set Up Instructions
+
+<details>
+<summary>Click to view</summary>
+
+- Have API keys and credentials ready for:
+  - Google Gemini
+  - Google Sheets
+  - Gmail
+- Create a Google Sheet with the following columns: `Full Name`, `Email`, `Position Applied`, `Details`, `Experience (Years)`, and `Skills`.
+
+</details>
+
+### Completion Instructions
+
+<details>
+<summary>Functionality to be implemented</summary>
+<br/>
+
+Your workflow should implement the following functionality:
+
+- Trigger automatically when a new row is added to your Google Sheet.
+- Fetch the new applicant's details from the sheet.
+- Use a generative AI model to draft a personalized, formal, and confident email.
+- The email should be based on the details provided in the sheet.
+- Automatically send the generated email to the specified recipient using Gmail.
+- Ensure the email is ready-to-send without any placeholders.
+
+</details>
+
+<details>
+<summary>Workflow Structure</summary>
+
+Your workflow should consist of these core node groups:
+
+1. **Trigger Node**
+
+   - **Google Sheets Trigger:** Starts the workflow when a sheet is updated.
+
+2. **Content Generation Nodes**
+
+   - **Google Gemini Chat Model:** The AI model that will generate the email content.
+   - **Basic LLM Chain:** To structure the prompt with data from the Google Sheet.
+   - **Structured Output Parser:** To format the AI's response into a clean JSON object (`to`, `subject`, `body`).
+
+3. **Action Node**
+   - **Gmail Node:** To send the final email.
+
+</details>
+
+### Important Note
+
+<details>
+<summary>Click to view</summary>
+
+<br/>
+
+**The following instructions are required for the tests to pass**
+
+- Your workflow must use a generative AI model for email generation.
+- The trigger must be a Google Sheets node.
+- The final action must be a Gmail node to send the email.
+- The workflow should be exportable as a valid n8n workflow JSON file.
+
+</details>
+
+### Resources
+
+<details>
+<summary>API Documentation & Tutorials</summary>
+
+- [n8n Documentation](https://docs.n8n.io/)
+- [n8n Google Sheets Trigger Node](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/)
+- [n8n Gmail Node Guide](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/)
+- [Google Gemini API](https://aistudio.google.com/apikey)
+
+</details>
+
+<details>
+<summary>Prompt to be used</summary>
+
+Here is the core prompt used in this workflow for generating the application email. You can adapt it to change the tone or content.
+
+```
+You are a B.Tech student applying for a software development internship.
+Given your name, the internship role you're applying for, and optionally your Details, experience, and skills — write a short, polite, confident and ready-to-send email introducing yourself and expressing interest in the internship opportunity.
+Keep the tone enthusiastic but formal. Mention that you're eager to learn and contribute, and that you're looking forward to hearing back. End the email with a thank you and your name.
+Use "Dear Hiring Manager" as the greeting. Do not include any placeholder text, brackets, or variables that need to be filled in. The email should be complete and ready to send as-is.
+
+Here is your information:
+Name:  {{ $json['Full Name'] }}
+to:  {{ $json.Email }}
+Internship Role:  {{ $json['Position Applied'] }}
+Details:  {{ $json.Details }}
+Experience:  {{ $json['Experience (Years)'] }}
+Skills:{{ $json.Skills }}
+```
+
+</details>
+
+### Quick tips
+
+<details>
+<summary>Click to view</summary>
+
+- The `Structured Output Parser` is a key part of this workflow. It takes the text generated by the AI and converts it into a structured JSON format. This makes it reliable to use the AI's output in later steps, like sending an email, because you can access each piece of data (like the subject or body) with a specific key.
+
+  You must provide a JSON schema in the parser so it knows what to expect. Your prompt should also guide the AI to generate output that matches this schema.
+
+  Here is the JSON schema example used in this workflow:
+
+  ```json
+  {
+    "to": "hr@examplecompany.com",
+    "subject": "Application for Frontend Developer Internship",
+    "body": "Dear HR Team,\n\nI hope this message finds you well. My name is Ananya Reddy, and I am currently pursuing my B.Tech. I am writing to express my interest in the Frontend Developer Internship position at your company.\n\nI'm learning HTML, CSS, and JavaScript, and I’m excited to build web apps and strengthen my development skills. Although I have about 0.5 years of hands-on practice, I am eager to contribute, learn, and grow in a real-world development environment.\n\nThank you for considering my application. I look forward to the opportunity to contribute and learn as part of your team.\n\nBest regards,\nAnanya Reddy"
+  }
+  ```
+
+- In the Gmail node, make sure to reference the correct fields from the output parser (e.g., `{{ $json.output.to }}`, `{{ $json.output.subject }}`, `{{ $json.output.body }}`).
+
+</details>
+
+### Submission Requirements
+
+<details>
+<summary>Click to view</summary>
+
+Submit the following:
+
+1. Exported JSON file of your complete n8n workflow.
+2. Screenshots of your workflow in the n8n editor.
+3. A sample output from your AI content generation step (the JSON object with `to`, `subject`, and `body`).
+4. Brief documentation explaining your workflow design and any challenges you faced.
+5. A screenshot of a test email received in your inbox (with sensitive information redacted).
+
+</details>
+
+> ### _Things to Keep in Mind_
+>
+> - Try running each node before executing the entire workflow to ensure it works as expected.
+> - Ensure your Google Sheet permissions are set up correctly for n8n to access it.
+> - Use descriptive node names to make your workflow easy to understand.
+> - Remember that a well-crafted AI prompt is crucial for generating high-quality, personalized emails.
+-----
+if some notes are not know try to add in the quick note as mentioned above || 0.0
+-----
+Test email generation with various student profiles to ensure quality output.
+
+
+what is menat by this? || 1.0 || 1.0
+-----
+prvide proper title || 0.0 || 0.0
+-----
+This workflow monitors a Google Sheet for new internship applications, uses AI to generate personalized application emails based on student information, and automatically sends professionally crafted emails to potential employers.
+
+
+
+description is noty conveying the what exactly students is going to do (. This workflow monitors a Google Sheet for new internship applications)what it means the functinality is not appropiate to the provided description || 1.0
+-----
+provide the workflow image(along with video) applicable in all the  cases || 0.0
+-----
+(PaLM API)what it means || 1.0
+-----
+Create a Google Sheet with columns: Full Name, Email, Position Applied, Details, Experience (Years), Skills
+
+
+add the sameple data examples || 1.0 || 1.0
+-----
+Set up Gmail account with appropriate sending permissions
+
+include how to setup the gmail instructions || 0.0
+-----
+Maintain professional tone while showcasing student enthusiasm and qualifications.
+
+
+(you are telling students to implement y explicity mentioning it) || 1.0
+-----
+check all the links(as they are not working) in all the cases || 0.0
+-----
+Set appropriate polling intervals for the Google Sheets trigger (every minute may be too frequent for production).
+
+
+is the above term student knows? || 1.0 || 1.0
+-----
+Test email generation with various student profiles to ensure quality output.
+ what it means? || 1.0 || 1.0
+-----
+The quality of generated emails depends on the completeness of student data in the sheet.
+
+
+dopnt explicity mention as student || 1.0 || 1.0
+-----
+Consider adding error handling for failed email sends or invalid data entries.
+
+as the above one is not required because we not telling students about error handling || 1.0 || 1.0
+-----
+Automated Study Notes Generator from PDF Documents with n8n
+-----
+Ensure PDF files are text-based (not scanned images) for optimal extraction
+
+
+not getting what exactly conveying here || 1.0 || 1.0
+-----
+Set up appropriate folder permissions for automated processing
+
+include how to provide permissions and google setup || 1.0
+-----
+here students dont know how to downl;oad and how to extract the content (include all those in the quick note) such that students should know about this node || 0.0
+-----
+learning aids.
+
+what it means? || 1.0
+-----
+Create new Google Docs documents with descriptive titles based on original filenames.
+
+
+not getting what exactly it is? || 1.0
+-----
+AI Agent: Specialized education assistant for creating structured study notes.
+
+why agents ?(we are using work flows right) || 1.0
+-----
+The workflow must be triggered automatically by new PDF file uploads to Google Drive.
+
+
+check the sentence formation || 1.0
+-----
+PDF content must be extracted with joined pages for comprehensive text processing.
+
+what is meant by joined pages || 1.0
+-----
+designated folder
+what is meant by designated folder || 1.0
+-----
+formatting is missed
+-----
+Gamma
+-----
+This workflow will read news articles from a Google Sheet, use a generative AI model to summarize them, and then draft engaging posts for LinkedIn and X/Twitter.
+
+This workflow should
+-----
+In the project description, can we give overview of what the workflow should do
+
+sugg: In this project, let's build an Automated Social Media Content Generation Workflow using n8n that transforms news articles into engaging social media content.

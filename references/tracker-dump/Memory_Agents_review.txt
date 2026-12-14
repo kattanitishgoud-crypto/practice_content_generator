@@ -1,0 +1,160 @@
+classroom quiz 1 (31)
+-----
+TOPIC: AI Agents with Memory
+SUB_TOPIC: Memory Definition
+QUESTION_KEY: agent_memory_definition_003
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What are agents with memory?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_agent_memory
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: AI systems that can store and use past information to make better decisions
+OPTION_2: AI systems that only work with current information
+OPTION_3: Storage devices for AI models
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Agents with memory are AI systems that can store and use past information to make better decisions in the present and future.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+check the [artial correctness of the 3rd option(because it is also correct right) || done
+-----
+TOPIC: AI Agents with Memory
+SUB_TOPIC: Short-Term Memory
+QUESTION_KEY: short_term_memory_definition_008_negative
+BASE_QUESTION_KEYS: short_term_memory_definition_008
+QUESTION_TEXT: Which of the following is NOT a characteristic of short-term memory?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_short_term_memory
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Remembering information across multiple years
+OPTION_2: Remembering information relevant to the current conversation
+OPTION_3: Remembering information relevant to the current session
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+
+(the option one is out of box right because we are dont talking about the years we are using the term as current session so change the terminology acocrdingly) || done
+-----
+TOPIC: AI Agents with Memory
+SUB_TOPIC: Short-Term Memory
+QUESTION_KEY: short_term_memory_definition_008_mtom
+BASE_QUESTION_KEYS: short_term_memory_definition_008
+QUESTION_TEXT: Which of the following are characteristics of short-term memory in AI agents?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_short_term_memory
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Remembering information relevant to the current conversation
+OPTION_2: Remembering information relevant to the current session
+OPTION_3: Maintaining context within an ongoing interaction
+OPTION_4: Storing information permanently across years
+CORRECT_OPTION: OPTION_1, OPTION_2, OPTION_3
+
+check for the other options as well same as the first option || done
+-----
+Statement I: Short-term memory stores information permanently across multiple years.
+Statement II: Short-term memory maintains task context during the current session.
+
+same || done
+-----
+TOPIC: AI Agents with Memory
+SUB_TOPIC: Context Window
+QUESTION_KEY: context_window_definition_010
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is a context window in an LLM?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_context_window
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The maximum amount of text the model can process at once to generate a response
+OPTION_2: A physical window in the computer
+OPTION_3: A time period for processing
+OPTION_4: A storage limit for files
+CORRECT_OPTION: OPTION_1
+
+
+what is physical window in the computer (did that have any meaning) || done
+-----
+Context window is a physical storage device in the computer.
+
+same with this || done
+-----
+The model may forget earlier parts of the conversation
+
+it is not may (it is should right) || done
+-----
+TOPIC: AI Agents with Memory
+SUB_TOPIC: Short-Term Memory Limitations
+QUESTION_KEY: short_term_memory_limitations_014
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What are the limitations of short-term memory?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_short_term_limitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Limited by context window size and doesn't remember beyond the session
+OPTION_2: No limitations at all
+OPTION_3: Only limited by storage space
+OPTION_4: Only limited by processing speed
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Short-term memory is bound by the size of the context window and doesn't remember information beyond the session, making it unsuitable for long-term personalization or learning.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+(did students know about the terminologies of 3 and 4th option) || done
+-----
+Short-term memory remembers information permanently across all sessions.(replace with this for the above mentioned comments on the years part) || done
+-----
+classroom quiz 2 (39)
+-----
+Fixed instructions given to the model at startup
+
+what is the emaning of fixed instruction at startup || done
+-----
+TOPIC: Building an Agent with Memory
+SUB_TOPIC: AI Shopping Assistant with Memory
+QUESTION_KEY: ai_memory_mcq_004
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What happens when memory is added to our AI Shopping Assistant?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_memory_in_shopping_agent
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It stores conversation history and preferences to give personalized suggestions
+OPTION_2: It forgets all previous interactions after each session
+OPTION_3: It only focuses on product price comparisons
+OPTION_4: It reduces the accuracy of recommendations
+CORRECT_OPTION: OPTION_1
+EXPLANATION: With memory, the AI Shopping Assistant can remember user preferences, understand their style, and provide personalized product suggestions in future sessions.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+dont have varients for this question
+-----
+MCQ Practice (15)
+-----
+TOPIC: Building an Agent with Memory  
+SUB_TOPIC: Memory Storage Tools  
+QUESTION_KEY: ai_memory_mcq_014  
+BASE_QUESTION_KEYS: NA  
+QUESTION_TEXT: Which tools can be used to implement long-term memory?  
+CONTENT_TYPE: MARKDOWN  
+QUESTION_TYPE: MULTIPLE_CHOICE  
+LEARNING_OUTCOME: identifying_memory_storage_tools  
+CODE: NA  
+CODE_LANGUAGE: NA  
+OPTION_1: Figma and Canva  
+OPTION_2: Airtable, Pinecone, or Google Sheets  
+OPTION_3: MongoDB Compass only  
+OPTION_4: VS Code and GitHub  
+
+is students knows about mongo db compass

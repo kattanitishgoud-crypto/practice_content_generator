@@ -1,0 +1,1 @@
+we'll create an Automated LinkedIn Job Tracker with AI using n8n. || instead of we'll create use let's build  an

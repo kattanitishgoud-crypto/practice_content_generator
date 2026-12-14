@@ -1,0 +1,468 @@
+[
+  {
+    "question_id": "30c73095-de97-40b2-854a-2c277ea7630e",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer needs to protect credit card numbers so that only the last four digits remain visible to the model. Which PIIMiddleware strategy should they choose?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "PII Middleware Strategies",
+        "APPLY",
+        "understanding_pii_middleware_strategies",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "redact",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "mask",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "hash",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "block",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `mask` strategy partially obscures the value — for example, showing only the last four digits of a card number — while `redact` replaces the entire value, `hash` replaces it with a deterministic hash, and `block` raises an exception.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c3024bf7-bc96-4779-bec5-434f52229863",
+    "question_key": "q03_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A regex-based deterministic guardrail is fully sufficient to detect all prompt injection attacks because injection attempts always follow a fixed, predictable pattern.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Detecting Prompt Injection Attacks",
+        "UNDERSTAND",
+        "detecting_prompt_injection_attacks",
+        "q03_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Prompt injection does not follow one fixed pattern — attackers can express the same malicious intent in many different ways — so regex-based rules can miss attacks, making a model-based classifier necessary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "868116e2-0272-4717-9f78-273f3236efab",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Consider the following two statements about the `deberta-v3-base-prompt-injection-v2` classifier used as a guardrail.\n**Statement I:** The classifier runs locally on CPU and does not require an API key, making it free to use after the one-time model download.\n**Statement II:** A threshold of 0.8 is recommended because it is low enough to block all messages that mention ignoring instructions, including benign ones like \"please ignore the previous email\".",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Classifier-Based Guardrail Setup",
+        "ANALYZE",
+        "classifier_based_guardrail_setup",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct — the classifier is free, open-source, and runs locally on CPU without an API key; Statement II is false because the 0.8 threshold is chosen to be high enough to *avoid* false alarms on benign phrases like \"please ignore the previous email\", not to block them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16b62c95-8d16-44f3-b415-5327afaf0d78",
+    "question_key": "q06_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Human-in-the-Loop middleware is needed when an agent action is not a content-safety problem but an \\_\\_\\_\\_\\_\\_\\_ problem, because the action creates an irreversible external impact that requires human review before execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Human-in-the-Loop Purpose",
+        "UNDERSTAND",
+        "human_in_the_loop_purpose",
+        "q06_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "authentication workflow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "approval workflow",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "data validation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "rate-limiting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Sending an email is an irreversible external action, so the problem is classified as an approval workflow problem — not a content-safety issue — which is exactly what `HumanInTheLoopMiddleware` is designed to address.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "500951c9-8dfb-42c4-98db-efc3420acf10",
+    "question_key": "q07_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the behaviour of the `\"edit\"` decision type in `HumanInTheLoopMiddleware`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Human-in-the-Loop Middleware",
+        "UNDERSTAND",
+        "identify_hitl_decision_behaviours",
+        "q07_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The tool call is executed with the human's modifications applied to the arguments",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The tool call is executed exactly as the model originally proposed it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tool call is blocked and an explanation is added to the conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tool execution is skipped and the human's message becomes the tool result",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `\"edit\"` decision type executes the tool call with the human's modifications applied — the human supplies an `edited_action` containing the revised `name` and `args`, which replace the model's original proposal. `\"approve\"` runs the call as-is, `\"reject\"` blocks it with an explanation, and `\"respond\"` skips execution and uses the human's message as the tool result.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4d413cc4-5b0b-46fa-bf70-9291b2094be2",
+    "question_key": "q08_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When `HumanInTheLoopMiddleware` pauses an agent mid-execution, a checkpointer is required so the agent can save the paused state — including the user request, selected tool, tool arguments, and the exact pause point — and resume correctly after a human decision is received.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Checkpointer Role",
+        "UNDERSTAND",
+        "checkpointer_role_explained",
+        "q08_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The checkpointer saves the complete paused state when HITL interrupts execution; without it the agent cannot identify which paused conversation to resume or reconstruct the context needed to continue.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32a6db35-fa09-4421-b5ab-1bcbe232f14c",
+    "question_key": "q12_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When resuming a paused HITL agent with an `\"edit\"` decision, which of the following are required fields inside the `\"edited_action\"` object for the tool call to execute correctly with the human's modifications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Human-in-the-Loop Middleware",
+        "UNDERSTAND",
+        "identify_edit_decision_required_fields",
+        "q12_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Both `name` and `args` — `name` identifies the tool and `args` supplies the modified arguments",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only `args` — the middleware infers the tool name from the paused state automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only `name` — the original model arguments are reused unless explicitly overridden elsewhere",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both `name` and `thread_id` — `thread_id` is needed inside `edited_action` to locate the paused state",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `edited_action` object requires both `name` to identify which tool to run and `args` to supply the human-modified arguments that replace the model's original ones. `thread_id` belongs to the separate `config` object, not inside `edited_action`, and the middleware does not infer the tool name automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b14d115-40d3-4363-97bd-75c1a4c8d94f",
+    "question_key": "q14_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about the `@after_model` output guardrail implemented for the email assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Output Guardrail Configuration",
+        "UNDERSTAND",
+        "output_guardrail_configuration",
+        "q14_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reads the latest message from `state[\"messages\"][-1].content` to access the model's most recent reply",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts the reply to lowercase before checking for forbidden phrases, making the detection case-insensitive",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It raises a `ValueError` to stop the run when a forbidden refund-commitment phrase is found in the reply",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `block_refund_commitments` function reads `state[\"messages\"][-1].content`, calls `.lower()` for case-insensitive matching, and raises a `ValueError` to abort the run when any forbidden phrase is detected — all three behaviours are present in the implementation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a973356b-63b2-486c-a709-50618af7cb13",
+    "question_key": "q15_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer must choose between a deterministic guardrail and a model-based guardrail. Which criterion best determines when a deterministic guardrail is the appropriate choice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Guardrail Selection Criteria",
+        "EVALUATE",
+        "guardrail_selection_criteria",
+        "q15_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The threat can be expressed in many different natural-language phrasings, making fixed rules unreliable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The harmful content follows a known, fixed pattern that can be reliably detected with rules such as regex",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The guardrail must run after the model generates its reply rather than before the model call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The application requires a confidence score to tune the sensitivity of detection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Deterministic guardrails are appropriate when the harmful content follows a known, fixed pattern — such as credit card numbers detectable by regex — whereas threats like prompt injection, which can be phrased in many ways, require a model-based classifier.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49e581d1-0a79-4951-8f62-c0e4864c4c0e",
+    "question_key": "q16_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "You want a guardrail that inspects the model's generated reply and blocks it if it promises a refund, before that reply is returned to the user. Which middleware hook should this logic run in?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building AI Guardrails",
+        "Middleware Hooks",
+        "APPLY",
+        "selecting_middleware_hooks",
+        "q16_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`before_model` — it runs before the model produces output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`after_model` — it runs after the model generates its response, so the output can be inspected and blocked",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`before_agent` — it runs once at the very start before any processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`after_agent` — it runs only after the entire agent has finished all its steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "An output content-policy check needs to see the text the model just produced, so it belongs in the `@after_model` hook — exactly where `block_refund_commitments` scans the reply and raises a `ValueError` when a forbidden phrase appears. `before_model` runs on the input before generation, and the `*_agent` hooks bracket the whole agent run rather than a single model call.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

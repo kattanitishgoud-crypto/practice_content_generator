@@ -1,0 +1,2798 @@
+[
+  {
+    "question_id": "e0b3b48d-3b54-40b9-9e67-0fcff90abbbd",
+    "question_key": "planning_phase_deliverables_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During the `planning phase`, requirements are converted into which set of project artifacts?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Wireframes, screen prototypes, and technical system architectures",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Pages, components, API structure, folder layout, and state design",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scope, timeline, budget, team composition, and risk register",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Routes, database schemas, deployment pipelines, and test plans",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the planning phase specifically converts requirements into pages of the application, reusable components, API structure, folder organization, and state management design — not visual prototypes or project-management artifacts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "75af35ea-ff81-46ed-9834-75db80baa71b",
+    "question_key": "routes_components_state_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the traditional planning approach, which three elements are manually identified to produce a blueprint of the application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pages, layouts, and user flows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Wireframes, components, and API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Routes, components, and state",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scope, components, and database schemas",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Traditional planning requires developers to manually identify routes, components, and state, which together form the blueprint of the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c6b76ef8-f97e-4f64-86d1-2f7bfb4cdbd1",
+    "question_key": "ai_assisted_planning_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does a developer provide as input when using `AI-assisted planning` to obtain a structured system design output?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A completed Figma prototype and a list of reusable components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The SRS document with a prompt for a full project structure plan",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A manually defined route table and state management diagram",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A folder organization template and an API structure document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because AI-assisted planning works by providing the SRS document along with a prompt requesting a complete project structure and implementation plan, replacing the need for fully manual design effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "681c5744-3795-4610-a7a4-ea34fa3092dd",
+    "question_key": "design_phase_roles_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which two roles are responsible for the `design phase`, and what is each role's primary responsibility?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Project Managers defining scope and Senior Engineers writing implementation plans",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI/UX Designers creating wireframes and System Architects defining technical structure",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Frontend Developers building screens and Backend Developers designing APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stakeholders providing requirements and QA Engineers validating prototypes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because in the design phase, UI/UX Designers are responsible for wireframes, layouts, and user flow, while System Architects define technical structure and scalability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "329b4ca9-8af6-48aa-914d-6df57341685f",
+    "question_key": "traditional_vs_ai_design_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement most accurately distinguishes `AI-assisted design` from the `traditional design` approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI-assisted design needs no follow-up prompts; traditional design requires multiple iterations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design uses automated asset export; AI-assisted design requires manual drawing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design means manually drawing every screen, which can take days to weeks; AI-assisted design is faster and beginner-friendly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted design produces finalized production-ready code; traditional design only produces static mockups",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because traditional design requires manually drawing every screen in tools like Figma or Canva and iterating on feedback — a process that can take days to weeks — while AI-assisted design generates UI faster and is beginner-friendly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9b879b9c-8ff1-4316-a57a-023fc5054aed",
+    "question_key": "ai_design_tools_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which AI design tool is selected for this project, and what makes it suitable for bridging the design-to-development gap?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Uizard, because it specializes in professional UI design and team collaboration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Canva, because it generates complete system architectures from text prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Figma, because it converts SRS documents directly into deployable frontend code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stitch, because it generates UI and code from prompts and is beginner-friendly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because Stitch is the selected tool; it generates UI and code from prompts, produces a usable frontend structure, and is beginner-friendly — features that collectively help bridge the design-to-development gap.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0100e71d-3d1d-47bf-9616-479b1f9a0449",
+    "question_key": "planning_phase_deliverables_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes what the planning phase produces from the project requirements?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pages, reusable components, API structure, folder layout, and state design",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Wireframes, screen mockups, and exported visual assets for developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Scope definition, budget allocation, and a project risk register",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database schemas, deployment pipelines, and automated test plans",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the planning phase converts requirements into pages of the application, reusable components, API structure, folder organization, and state management design — not visual assets, project-management documents, or infrastructure artifacts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e0a22ac-77ae-462f-ab6f-289ec507e3b2",
+    "question_key": "planning_phase_deliverables_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During the planning phase, requirements are converted into pages, components, API structure, folder organization, and \\_\\_\\_\\_\\_\\_\\_ design.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "State management",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Visual prototype",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deployment pipeline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the planning phase explicitly lists state management design as one of the five artifacts produced from requirements, alongside pages, components, API structure, and folder organization.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bd649753-afa4-421d-b4eb-a9cb8852174f",
+    "question_key": "planning_phase_deliverables_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The planning phase converts requirements into artifacts that include API structure and folder organization.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the planning phase explicitly converts requirements into pages, reusable components, API structure, folder organization, and state management design — API structure and folder organization are both named deliverables of this phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "226df266-3861-47d3-9d3d-abe9cf015449",
+    "question_key": "planning_phase_deliverables_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Wireframes and screen prototypes are among the artifacts produced during the planning phase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because wireframes and screen prototypes are produced during the design phase, not the planning phase. The planning phase produces pages, components, API structure, folder organization, and state management design.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d056299e-2075-4117-9632-02270d077ce1",
+    "question_key": "planning_phase_deliverables_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** The planning phase converts requirements into reusable components, API structure, and state management design.\\n\\n**Statement II:** Folder organization is an artifact produced during the design phase, not the planning phase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects that the planning phase converts requirements into reusable components, API structure, and state management design. Statement II is false — folder organization is explicitly a planning phase deliverable, not a design phase artifact.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8034e432-8874-415b-a5a4-a290a5215214",
+    "question_key": "planning_phase_deliverables_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are artifacts that the planning phase produces from requirements? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pages of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reusable components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Wireframes and visual screen mockups",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "API structure and folder organization",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the planning phase explicitly converts requirements into pages, reusable components, API structure, folder organization, and state management design. OPTION_3 is incorrect — wireframes and visual mockups are produced in the design phase, not the planning phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb268814-e13a-455f-939e-82ca4fa1c20a",
+    "question_key": "planning_phase_deliverables_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are explicitly listed as artifacts that the planning phase converts requirements into?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pages of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reusable components and API structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Folder organization and state management design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because the planning phase converts requirements into all five artifacts: pages of the application, reusable components, API structure, folder organization, and state management design — each of which is represented across OPTION_1, OPTION_2, and OPTION_3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5d5f05c4-ac2e-4cc8-837f-5eb1d75df5dc",
+    "question_key": "planning_phase_deliverables_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is an artifact produced by the planning phase when converting requirements?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Planning Phase",
+        "UNDERSTAND",
+        "identify_planning_phase_deliverables",
+        "planning_phase_deliverables_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Wireframes and interactive screen prototypes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Exported visual assets for developer handoff",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deployment pipelines and automated test plans",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because wireframes and prototypes belong to the design phase, exported visual assets are a design phase output, and deployment pipelines with test plans are not planning phase deliverables. The planning phase produces pages, components, API structure, folder organization, and state management design.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a34d860a-f697-4aab-8ddd-ede712274e8b",
+    "question_key": "planning_phase_deliverables_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each planning phase artifact in **Column A** with its correct description in **Column B**.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Pages of the application | 1. Defines how data flows and is managed across components |\\n| B. API structure | 2. Identifies the screens that make up the application |\\n| C. State management design | 3. Outlines the endpoints and data communication layer |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "UNDERSTANDING",
+        "Identify the key artifacts produced during the planning phase and their purposes",
+        "planning_phase_deliverables_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Identifies screens, B → Outlines endpoints, C → Defines data flow",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Defines data flow, B → Identifies screens, C → Outlines endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Outlines endpoints, B → Defines data flow, C → Identifies screens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Identifies screens, B → Defines data flow, C → Outlines endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Pages of the application refers to identifying the screens that make up the application, API structure outlines the endpoints and data communication layer, and State management design defines how data flows and is managed across components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c6d5e68e-0039-4e2c-971a-d6a248b9aa8e",
+    "question_key": "routes_components_state_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the traditional planning process produce after manually identifying routes, components, and state?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A blueprint of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A deployed version of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A completed SRS document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A set of Figma wireframes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A blueprint of the application is the output of traditional planning — manually identifying routes, components, and state gives developers a structural blueprint before any code is written.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a301da16-abd3-467e-9363-d0ec8d35f7c3",
+    "question_key": "routes_components_state_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the traditional planning approach, developers manually identify routes, \\_\\_\\_\\_\\_\\_\\_, and state to produce a blueprint of the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "wireframes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "database schemas",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Components is the correct fill-in — traditional planning requires developers to manually identify routes, components, and state, which together form the application blueprint.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bccec35e-698c-43a1-92cb-fa8cfa7ac519",
+    "question_key": "routes_components_state_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the traditional planning approach, identifying routes, components, and state requires deep thinking and manual effort.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True — traditional planning explicitly requires deep thinking and manual effort to identify routes, components, and state, as stated in the planning phase description.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fbd005c-e40b-4843-91fb-bc060bd48857",
+    "question_key": "routes_components_state_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the traditional planning approach, state management design is automatically generated without any manual effort from developers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False — in the traditional planning approach, state (along with routes and components) must be manually identified by developers, requiring deep thinking and manual effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb16a7be-7736-48ec-94da-cca8b5dddce4",
+    "question_key": "routes_components_state_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In traditional planning, developers manually identify routes, components, and state to create an application blueprint.\\n\\nStatement II: The ChatDrawer component tracks messages, input, and sending as its state in the traditional planning example.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "UNDERSTAND",
+        "defining_routes_components_state",
+        "routes_components_state_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct — Statement I accurately describes the traditional planning process, and Statement II correctly identifies messages, input, and sending as the state tracked by the ChatDrawer component.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9dfe5d17-ca3a-4b38-9d72-594f86d73b57",
+    "question_key": "routes_components_state_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are elements that developers manually identify during the traditional planning approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Traditional Way of Planning",
+        "REMEMBER",
+        "defining_routes_components_state",
+        "routes_components_state_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Routes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "State",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Figma wireframes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Routes, components, and state are the three elements manually identified by developers in the traditional planning approach. Figma wireframes belong to the design phase, not traditional planning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "35872b2d-8c19-4058-b974-6cfc971058e6",
+    "question_key": "routes_components_state_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about the traditional planning approach are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "REMEMBERING",
+        "Describe what developers manually identify during the traditional planning approach",
+        "routes_components_state_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Developers manually identify routes, components, and state to build the application blueprint",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Developers use AI tools to automatically generate routes and component hierarchies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Developers rely on SRS documents to auto-populate the application's state design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the traditional planning approach requires developers to manually identify routes, components, and state — together forming the blueprint of the application. Options 2 and 3 describe AI-assisted or automated approaches, which are not part of the traditional method.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "08bcbe77-3006-4ffc-a199-10b5a77a6474",
+    "question_key": "routes_components_state_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is following the traditional planning approach to structure a new application. Which of the following tasks would they perform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "APPLYING",
+        "Identify the tasks performed by developers during the traditional planning approach",
+        "routes_components_state_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Manually define the routes for each page of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Use an AI prompt to generate the full project structure from an SRS document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Import a Figma prototype to auto-generate the component hierarchy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because in the traditional planning approach, developers manually identify routes, components, and state. Option 2 describes AI-assisted planning, and Option 3 describes a design-phase activity — neither belongs to traditional planning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b7e5a6ad-ec90-4991-a103-c8f80b20f456",
+    "question_key": "routes_components_state_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is reviewing the state table from their traditional planning document. Based on the planning example, which option correctly maps each component in **Column A** to its associated state in **Column B**?\\n\\n| Column A | Column B |\\n|---|---|\\n| A. FloatingChatButton | 1. messages, input, sending |\\n| B. ChatDrawer | 2. chatOpen |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "APPLYING",
+        "Apply knowledge of the traditional planning state table to map components to their managed state",
+        "routes_components_state_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → chatOpen, B → messages, input, sending",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → messages, input, sending, B → chatOpen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → messages, input, sending, B → messages, input, sending",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → chatOpen, B → chatOpen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because FloatingChatButton manages the chatOpen state to track whether the chat is open or closed, while ChatDrawer manages messages, input, and sending to handle the full chat interaction — as defined in the traditional planning state table.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3cb9ef5d-1136-445a-b7cc-a1ffa019019b",
+    "question_key": "ai_assisted_planning_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary advantage of using AI-assisted planning over the traditional manual planning approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It eliminates the need for any project documentation entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces deep thinking and manual effort with structured AI output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically writes and deploys the application code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It assigns team roles and manages stakeholder communication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because AI-assisted planning replaces the deep thinking and manual effort required to identify routes, components, and state by generating a structured system design output from the SRS document.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "615ca11d-5771-4ad8-b21f-d2dbfba32023",
+    "question_key": "ai_assisted_planning_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In AI-assisted planning, the developer provides the \\_\\_\\_\\_\\_\\_\\_ along with a prompt to generate a complete project structure and implementation plan.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SRS document",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Figma prototype",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Folder organization template",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manually defined route table",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because AI-assisted planning requires the developer to provide the SRS document paired with a prompt asking for a complete project structure and implementation plan.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3efa2aa2-0722-41da-ae6b-baeb5954af47",
+    "question_key": "ai_assisted_planning_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In AI-assisted planning, the AI is instructed not to make any changes until it has 98% confidence in what needs to be built, and it may ask follow-up questions to reach that confidence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the AI-assisted planning prompt explicitly instructs the AI not to make any changes until it has 98% confidence and to ask follow-up questions until that confidence level is reached.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c801095a-fc45-4289-ba1b-2a07be482b2e",
+    "question_key": "ai_assisted_planning_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In AI-assisted planning, the developer must manually define all routes and components before providing input to the AI tool.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because AI-assisted planning is specifically designed to avoid manual identification of routes and components — the developer provides the SRS document and a prompt, and the AI generates the structured system design output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a5ab1492-45a4-4cf5-955f-292d7560cd7a",
+    "question_key": "ai_assisted_planning_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** AI-assisted planning converts the SRS document into a complete project structure including pages, components, API structure, and state management design.\\n\\n**Statement II:** Traditional planning requires developers to manually identify routes, components, and state, which demands deep thinking and significant manual effort.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are accurate — AI-assisted planning uses the SRS document to produce a structured output covering pages, components, API structure, and state management, while traditional planning requires developers to manually identify routes, components, and state through deep thinking and manual effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8dfe2968-f7f2-4959-a6a0-777cdf678d1f",
+    "question_key": "ai_assisted_planning_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are outputs that planning converts requirements into, according to the planning phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pages of the application and reusable components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "API structure and folder organization",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Deployed production builds and release notes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "State management design",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because planning converts requirements into pages of the application, reusable components, API structure, folder organization, and state management design. Deployed production builds and release notes are not listed as planning outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4af7987e-0012-4dc2-9cdd-a280f06cfb70",
+    "question_key": "ai_assisted_planning_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key roles involved in the Planning phase of a software project?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI-Assisted Planning",
+        "UNDERSTAND",
+        "identify_ai_planning_inputs",
+        "ai_assisted_planning_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Project Managers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Senior Engineers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stakeholders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because the planning phase identifies Project Managers, Senior Engineers, and Stakeholders as the key roles involved.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c746cf1b-c693-479b-b3e8-b00eacf803bd",
+    "question_key": "ai_assisted_planning_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to use AI-assisted planning to generate a complete project structure. Which of the following correctly describes what they should provide as input?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "UNDERSTANDING",
+        "Identify the correct input used in AI-assisted planning to generate a project structure",
+        "ai_assisted_planning_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The SRS document paired with a structured prompt requesting a project plan",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A completed Figma prototype with annotated screens and exported assets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A manually drawn route table and component hierarchy from a prior sprint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because AI-assisted planning requires providing the SRS document along with a structured prompt asking for a complete project structure and implementation plan. A Figma prototype belongs to the design phase, and a manually drawn route table is part of the traditional planning approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0768df88-d6f7-48a2-aebf-961cdf06c1b2",
+    "question_key": "ai_assisted_planning_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is reviewing what planning converts requirements into. Match each planning output in **Column A** with its correct description in **Column B**.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Pages of the application | 1. Defines how data flows and is managed across components |\\n| B. State management design | 2. Identifies the screens and views the application will contain |\\n| C. API structure | 3. Outlines the endpoints and data exchange layer of the system |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 02 — Planning",
+        "APPLYING",
+        "Apply understanding of planning outputs to correctly match each artifact with its purpose",
+        "ai_assisted_planning_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Identifies screens and views, B → Defines data flow, C → Outlines endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Defines data flow, B → Outlines endpoints, C → Identifies screens and views",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Outlines endpoints, B → Identifies screens and views, C → Defines data flow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Identifies screens and views, B → Outlines endpoints, C → Defines data flow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Pages of the application identifies the screens and views the application will contain, State management design defines how data flows and is managed across components, and API structure outlines the endpoints and data exchange layer of the system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a695325-63be-477c-9506-826f6ce633b7",
+    "question_key": "design_phase_roles_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary responsibility of a System Architect in the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating wireframes, layouts, and user flow for the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Defining technical structure and scalability of the system",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing implementation plans and managing project timelines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Validating prototypes and ensuring design meets requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because System Architects are responsible for defining the technical structure and scalability of the system during the design phase, while UI/UX Designers handle wireframes and user flow.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eef0e4ce-0991-45a8-882b-6c8cdd0ad6f9",
+    "question_key": "design_phase_roles_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the design phase, \\_\\_\\_\\_\\_\\_\\_ are responsible for creating wireframes, layouts, and user flow.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "UI/UX Designers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System Architects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Project Managers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Senior Engineers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because UI/UX Designers are explicitly assigned the responsibility of creating wireframes, layouts, and user flow in the design phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aeca9790-8ba9-4f74-826d-b74da0b4f75c",
+    "question_key": "design_phase_roles_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "System Architects in the design phase are responsible for defining technical structure and scalability.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the design phase explicitly assigns System Architects the responsibility of defining technical structure and scalability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "732fecc5-6f98-46f4-bfef-a01ee1f24577",
+    "question_key": "design_phase_roles_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the design phase, Project Managers are responsible for creating wireframes and defining technical structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because wireframes are created by UI/UX Designers and technical structure is defined by System Architects — Project Managers are not listed as key roles in the design phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fffb61b4-7cb1-4e0d-b815-9bc365cf9207",
+    "question_key": "design_phase_roles_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: UI/UX Designers are responsible for creating wireframes, layouts, and user flow in the design phase.\\n\\nStatement II: System Architects are responsible for writing code and managing deployment in the design phase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "identify_design_phase_roles",
+        "design_phase_roles_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects that UI/UX Designers handle wireframes, layouts, and user flow. Statement II is false — System Architects define technical structure and scalability, not code writing or deployment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b41524b-92a4-4dc2-a258-636b21b3bdeb",
+    "question_key": "design_phase_roles_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the responsibilities of key roles in the design phase? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "REMEMBERING",
+        "Identify the responsibilities assigned to each key role in the design phase",
+        "design_phase_roles_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "UI/UX Designers create wireframes, layouts, and user flow",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System Architects define technical structure and scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "UI/UX Designers are responsible for exporting final code to developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System Architects are responsible for drawing screen layouts and user journeys",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because the design phase explicitly assigns UI/UX Designers to create wireframes, layouts, and user flow, and System Architects to define technical structure and scalability. Option 3 is incorrect because exporting code is not listed as a UI/UX Designer responsibility, and Option 4 is incorrect because drawing screen layouts belongs to UI/UX Designers, not System Architects.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a99077a0-0060-431e-ba9f-057bfc5dbd5d",
+    "question_key": "design_phase_roles_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about the traditional design approach are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "UNDERSTANDING",
+        "Identify the challenges and characteristics of the traditional design approach",
+        "design_phase_roles_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Traditional design requires manually drawing every screen in a tool like Figma or Canva",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design involves iterating based on feedback before sharing assets with developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design can take days to weeks due to manual effort and multiple iterations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because all three preceding statements are independently accurate — traditional design requires manually drawing screens, involves feedback-driven iteration, and can take days to weeks, all of which are explicitly described as characteristics of the traditional design approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "862ee9f3-c0a1-4e03-adeb-251f914e31ab",
+    "question_key": "design_phase_roles_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the responsibility of a key role in the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "REMEMBERING",
+        "Identify the responsibilities of key roles in the design phase",
+        "design_phase_roles_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "UI/UX Designers create wireframes, layouts, and user flow",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System Architects write application code and manage deployments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI/UX Designers define technical structure and system scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because UI/UX Designers are explicitly responsible for creating wireframes, layouts, and user flow in the design phase. Option 2 is incorrect because System Architects define technical structure, not code or deployments. Option 3 is incorrect because defining technical structure and scalability is the responsibility of System Architects, not UI/UX Designers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2eee6029-850a-4d60-a1ea-f9832121e1fe",
+    "question_key": "design_phase_roles_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A new team member is reviewing the design phase documentation. Match each role in **Column A** with its primary responsibility in **Column B** to help them understand who does what.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. UI/UX Designers | 1. Define technical structure and scalability |\\n| B. System Architects | 2. Create wireframes, layouts, and user flow |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "APPLYING",
+        "Apply knowledge of design phase roles to correctly match each role with its primary responsibility",
+        "design_phase_roles_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Create wireframes, layouts, and user flow; B → Define technical structure and scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Define technical structure and scalability; B → Create wireframes, layouts, and user flow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Define technical structure and scalability; B → Define technical structure and scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Create wireframes, layouts, and user flow; B → Create wireframes, layouts, and user flow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because UI/UX Designers are responsible for creating wireframes, layouts, and user flow, while System Architects are responsible for defining technical structure and scalability — as explicitly stated in the design phase role table.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0319fada-73ba-4afe-bf70-ca176addb644",
+    "question_key": "traditional_vs_ai_design_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key challenge associated with the traditional design approach that AI-assisted design helps overcome?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Small changes require redesign and the process can take days to weeks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design cannot produce wireframes or screen layouts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design tools like Figma do not support team collaboration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Traditional design skips the prototyping stage entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly lists challenges of traditional design including that small changes require redesign and the overall process can take days to weeks — challenges that AI-assisted design addresses by being faster and more iterative.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8ac1fc7-100e-44f1-9598-df5c19b1c495",
+    "question_key": "traditional_vs_ai_design_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the AI-assisted design approach, tools like Stitch generate UI from \\_\\_\\_\\_\\_\\_\\_, making the process faster and beginner-friendly.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "exported assets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "manually drawn screens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SRS approval gates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Stitch is described as offering \"Fast UI generation from prompts,\" meaning the AI-assisted design workflow starts with a text prompt to generate UI, replacing the manual drawing process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e336146-46dd-4140-8705-c127ff638096",
+    "question_key": "traditional_vs_ai_design_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI-assisted design is described as iterative, meaning follow-up prompts can be used to refine and improve the generated UI.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the reading material explicitly states \"AI is iterative — design is not one-shot\" and provides an example follow-up prompt to improve the design, confirming that refinement through follow-up prompts is part of the AI-assisted design process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8ed7f516-226f-4171-8010-f365a27a3424",
+    "question_key": "traditional_vs_ai_design_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the traditional design approach, assets are automatically exported and shared with developers without any manual effort.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the reading material describes traditional design as requiring manual steps including opening Figma or Canva, manually drawing every screen, iterating on feedback, and then exporting assets to share with developers — none of which is automatic.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2a3207a1-a7a3-487a-a032-fda4bb98d8df",
+    "question_key": "traditional_vs_ai_design_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** Traditional design requires manually drawing every screen in tools like Figma or Canva and can take days to weeks.\\n\\n**Statement II:** AI-assisted design eliminates the need for any iteration or follow-up refinement once the initial UI is generated.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects the reading material, which states traditional design involves manually drawing every screen and the process can take days to weeks. Statement II is false because the material explicitly states AI design is iterative and follow-up prompts are used to improve results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "560d4ba7-38f2-4a68-a8c1-0a68f9c57a82",
+    "question_key": "traditional_vs_ai_design_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are stated advantages of AI-assisted design over traditional design? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is faster than the traditional manual drawing process",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is beginner-friendly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It produces designs that never require further refinement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It bridges the design-to-development gap",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the reading material lists AI-assisted design as faster, beginner-friendly, and notes that Stitch \"helps bridge the design → development gap.\" OPTION_3 is incorrect because the material explicitly states AI design is iterative and follow-up prompts are needed to improve results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b5cdf0d6-2965-4233-a3b8-686452f1d502",
+    "question_key": "traditional_vs_ai_design_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe challenges of the traditional design approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It takes a lot of time and involves many iterations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Small changes require redesigning affected screens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designs must be manually converted to code by developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because the reading material explicitly lists all three as challenges of traditional design: it takes a lot of time, involves many iterations, small changes require redesign, and the design must be manually converted to code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d685f690-fc70-4eea-a8dc-89a82c67b243",
+    "question_key": "traditional_vs_ai_design_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements accurately describes AI-assisted design as presented in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "Design Phase",
+        "UNDERSTAND",
+        "compare_design_approaches",
+        "traditional_vs_ai_design_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI-assisted design requires no prompts and generates UI from uploaded code files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted design produces finalized production-ready code with no further input needed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted design is slower than traditional design but more accurate",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because all three preceding options are false. AI-assisted design uses text prompts, not uploaded code files; it is iterative and not one-shot; and it is described as faster than traditional design, not slower.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "afe97e66-e86c-439c-b342-5892b216449c",
+    "question_key": "traditional_vs_ai_design_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each design approach characteristic in **Column A** with its correct description in **Column B**.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Traditional design — time requirement | 1. Iterative; improved through follow-up prompts |\\n| B. AI-assisted design — accessibility | 2. Beginner-friendly |\\n| C. Traditional design — cost of changes | 3. Small changes require full redesign |\\n| D. AI-assisted design — working style | 4. Can take days to weeks |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "UNDERSTANDING",
+        "Distinguish between traditional and AI-assisted design approaches by their key characteristics",
+        "traditional_vs_ai_design_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Days to weeks, B → Beginner-friendly, C → Small changes need redesign, D → Iterative via prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Iterative via prompts, B → Small changes need redesign, C → Days to weeks, D → Beginner-friendly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Days to weeks, B → Small changes need redesign, C → Beginner-friendly, D → Iterative via prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Beginner-friendly, B → Days to weeks, C → Iterative via prompts, D → Small changes need redesign",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because traditional design can take days to weeks (A), AI-assisted design is beginner-friendly (B), small changes in traditional design require full redesign (C), and AI-assisted design is iterative and improved through follow-up prompts (D) — all explicitly stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7627d530-d41f-467a-8f6d-6b459ff2465a",
+    "question_key": "ai_design_tools_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is one of the key features of Stitch that makes it useful during the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It generates UI and usable frontend structure directly from prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It converts SRS documents into database schemas automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It exports Figma designs into production-ready backend APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It creates system architecture diagrams from team collaboration inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Stitch generates UI and code from prompts and produces a usable frontend structure, which directly bridges the design-to-development gap.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd51287b-6320-42ed-8234-a5cc48797497",
+    "question_key": "ai_design_tools_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Among the AI design tools listed, \\_\\_\\_\\_\\_\\_\\_ is selected for this project because it is beginner-friendly and generates UI along with code from prompts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Stitch",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Uizard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Canva",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Figma",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Stitch is the selected tool; it is explicitly described as beginner-friendly and capable of generating UI and code from prompts to bridge the design-to-development gap.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "85e5855f-fba6-485e-b99f-ec1730dd7c0c",
+    "question_key": "ai_design_tools_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Stitch is described as beginner-friendly and capable of producing a usable frontend structure from prompts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because Stitch is explicitly listed as beginner-friendly, capable of fast UI generation from prompts, and able to produce a usable frontend structure that bridges the design-to-development gap.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "635b264d-2a90-4b72-88c7-6b7079653298",
+    "question_key": "ai_design_tools_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Figma is the AI design tool selected for this project because it generates UI and code directly from prompts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because Figma is listed as a professional UI design and collaboration tool, not the selected tool. Stitch is the chosen tool for this project due to its prompt-based UI and code generation capabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d36a5e7d-520d-4df4-8c26-18ac8be496eb",
+    "question_key": "ai_design_tools_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Stitch is selected for this project because it generates UI and code from prompts and is beginner-friendly.\\n\\nStatement II: Uizard is described as a tool for professional UI design and team collaboration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately describes Stitch as the selected tool with prompt-based UI and code generation that is beginner-friendly. Statement II is false — Figma, not Uizard, is described as the professional UI design and collaboration tool.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8de4bac-11c5-4b5d-89a2-a131d0ab5f9d",
+    "question_key": "ai_design_tools_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features of Stitch as described in the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Fast UI generation from prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Produces a usable frontend structure",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Converts database schemas into API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Beginner-friendly output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because Stitch is explicitly described as offering fast UI generation from prompts, producing a usable frontend structure, and providing beginner-friendly output. Converting database schemas into API endpoints is not a feature attributed to Stitch.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "52d15bed-f6b2-415d-964e-69012ecddf78",
+    "question_key": "ai_design_tools_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about AI-assisted design are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "UNDERSTANDING",
+        "Identify the advantages of AI-assisted design over the traditional design approach",
+        "ai_design_tools_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI-assisted design is faster than manually drawing every screen in traditional tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted design supports iterative refinement through follow-up prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-assisted design is more beginner-friendly than traditional design methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because all three preceding statements are independently accurate — AI-assisted design is explicitly described as faster, iterative through follow-up prompts, and beginner-friendly, each being a distinct advantage over the traditional design approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c12e24d-d0f1-47a3-adfa-7e84427ed7b3",
+    "question_key": "ai_design_tools_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a feature of Stitch as stated in the design phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Lifecycle",
+        "AI Design Tools",
+        "UNDERSTAND",
+        "identify_selected_ai_design_tool",
+        "ai_design_tools_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Stitch requires a completed Figma file before generating any output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stitch is exclusively used for creating database architecture diagrams",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stitch converts SRS documents directly into deployable backend services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because none of the other options reflect Stitch's described features. Stitch generates UI and code from prompts, is beginner-friendly, and produces a usable frontend structure — it does not require Figma files, create database diagrams, or deploy backend services.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ced5c2f-e980-4ce4-886b-7e8269a288d6",
+    "question_key": "ai_design_tools_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each AI design tool in **Column A** with its described use in **Column B**.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Stitch | 1. Professional UI design and team collaboration |\\n| B. Uizard | 2. Simple mockups and visuals |\\n| C. Canva | 3. Text-to-UI generation |\\n| D. Figma | 4. Prompt-based UI and code generation |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Phase 03 — Design",
+        "REMEMBERING",
+        "Identify the correct use case for each AI design tool listed in the design phase",
+        "ai_design_tools_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Prompt-based UI and code generation, B → Text-to-UI generation, C → Simple mockups, D → Professional UI design",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Text-to-UI generation, B → Prompt-based UI and code generation, C → Professional UI design, D → Simple mockups",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Prompt-based UI and code generation, B → Simple mockups, C → Text-to-UI generation, D → Professional UI design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Professional UI design, B → Text-to-UI generation, C → Simple mockups, D → Prompt-based UI and code generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Stitch is described as prompt-based UI and code generation, Uizard as text-to-UI generation, Canva as simple mockups and visuals, and Figma as professional UI design and team collaboration — matching the tool descriptions exactly as listed in the design phase.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

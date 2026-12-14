@@ -1,0 +1,379 @@
+CSS-GRID-PART1
+-----
+status
+-----
+include layout heading and defination also add images || done
+-----
+add 
+methods to design layout and their types || done
+-----
+add about css flexbox and include example gifs || done
+-----
+also add complex layouts images and explain 
+with the css flexbox it can be difficult to use. || done
+-----
+It provides greater control over the design and layout of a webpage.
+This session will guide you through the foundational aspects of CSS Grid and how it compares to other layout methods.
+
+_________________________
+
+in the above case we are not explaning how it can provide control and layout of the webpage better to remove that point 
+and in the second case , (and how it compares to other layout methods.)in this case we are not comparing with other layouts 
+just keep as 
+
+
+This session will guide you through the foundational aspects of CSS Grid.
+
+
+CSS Grid (heading)
+
+
+CSS Grid is  an advanced, powerful, two-dimensional layout system that allows you to structure and organize web elements in rows and columns simultaneously.
+With the CSS Grid, we can place the elements in a specific row and column || done
+-----
+for explaning the features use the descriptions which are explaned in the ppt itself 
+becuase in the ppt they are elobarated more compared to the current one || done
+-----
+try to include images for 
+grid ,gridlines,grid cells,gridtrack,grid area
+
+
+highlight the keywords with **keywords** || done
+-----
+add css-grid example along with images (gallery application and online magazine) || done
+-----
+Let's start with Creating a Gallery Layout with CSS Grid:
+change the above with 
+Let's start building the Gallery application || done
+-----
+<!DOCTYPE html>
+<html>
+ <head> </head>
+ <body>
+   <h1 class="heading">Gallery</h1>
+   <div>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-mountain-with-pond-img.png" alt="nature-img"/>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-sunset-img.png" alt="nature-img"/>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-mountain-with-ocean-img.png" alt="nature-img"/>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-mountain-with-forest-img.png" alt="nature-img"/>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-leaves-img.png" alt="nature-img"/>
+     <img class="image" src="https://assets.ccbp.in/frontend/react-js/nature-tree-img.png" alt="nature-img"/>
+   </div>
+ </body>
+</html>
+
+`
+______________
+
+.heading {
+  color: #282a36;
+  font-family: Roboto;
+  text-align: center;
+}
+
+.image {
+  width: 200;
+}
+`
+______________
+
+remove extra ` from html and css code || done
+-----
+add actual vs expected outputrs images with description || done
+-----
+skipped the bestpractice here you can add in the below format 
+
+Steps to Follow for any application 
+
+- Identify the Layout
+- Identify the number of Rows and Columns (by placing them in a grid structure)
+- Implement CSS Properties
+
+for above each you need to add the respective images followed by description as mentioned in the ppt
+
+in the Implement CSS Properties
+here try to add the || done
+-----
+CSS Grid Properties & Functions || done
+-----
+**`display: grid;`**
+
+instead use #### display:grid || done
+-----
+explain about grid container 
+The HTML element with this CSS Property is called Grid Container. || done
+-----
+explain about grid items
+The direct children of Grid Container 
+are called Grid Items || done
+-----
+add about implicit grid in detail 
+try to add every point || done
+-----
+add actual vs expected output images also || done
+-----
+add about identifying number of rows and columns
+
+ Let’s see how can we explicitly 
+define the no. of columns and 
+rows in a grid
+make it iteractive to the user || done
+-----
+ty to elobarate the grid template rows and columns if any syntax is present then folllow the below approach
+
+grid template columns
+
+This property is used to define the **number and width of columns**
+
+
+#### Syntax
+```
+.boxes-container {
+  display: grid;
+  grid-template-columns: width width ...;
+  ...
+}
+
+```
+#### Example
+
+```css
+.gallery-container{
+  display: grid;
+//3 Columns with equal width where width can be in any unit (px, %, etc)
+
+  grid-template-columns: 33% 33% 33%;
+}
+
+
+```
+recheck the code weather the output is same as expected or not || done
+-----
+for grid-template-rows try elobarate same as above || done
+-----
+Adding Space between Images
+try to explaoin it along with the example || done
+-----
+for gap also these elobarate it clearly also include image ,syntax,example || done
+-----
+make the tutorial sequentially because after gap we have Fractional Unit (fr) || done
+-----
+elobarate fractional unit in detail along with images,syntax,example and webcode playground || done
+-----
+elobarate repeat in detail along with images,syntax,example and webcode playground
+-----
+css-grid-part1 review inputs
+-----
+y 1 is appering
+-----
+### Rows and Columns use this instead of #### 1. Rows and Columns aplicable for grid line,grid cell,grid track,grid area || done
+-----
+Here, Element 1 (**EL1**) is in between:
+**Row Grid Lines**: 1 and 2
+**Column Grid Lines**: 1 and 2
+
+
+check the alignment it should be like above || done
+-----
+remove the extra colon
+
+
+ @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.heading{
+    color: #282a36;
+    font-family: Roboto;
+    text-align: center;
+}
+
+.image {
+  width: 200px;
+}
+`
+
+for both html and css || done
+-----
+Here is the output we get. 
+
+
+but below we have image related to  actual and expected output so keep the sentence in that way || done
+-----
+### 5.2 grid-template-columns`and`grid-template-rows
+no need to add `and` instead use normal || done
+-----
+Add the same in your codeplayground and run it.
+remove this || done
+-----
+Now Lets check grid-template-rows
+
+instead make it as subheading 
+grid-template-rows 
+same applicable to columns also || done
+-----
+Let's implement this in code playground.
+maintain consistency || done
+-----
+remove summary
+-----
+done
+-----
+css-grid-part1-review-inputs2
+-----
+1.2 **YouTube Layout**  instead of this use 
+
+### 1.2 YouTube Layout
+same applicable to remaining
+-----
+update images with s3
+-----
+css-grid-part2-review-inputs1
+-----
+remove extra comma for inswtial code in both (html and css) || done
+-----
+Add this Grid properties to the css
+here change this to 
+Add the below Grid properties to the css || done
+-----
+3. Spanning Grid Items across Multiple Columns
+
+use ## instead ### || done
+-----
+.header {
+  ...
+  box-shadow: 0px 4px 16px 0px #DBDBDB;
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+instead of ... provide entire header css || done
+-----
+.header {
+  ...
+  box-shadow: 0px 4px 16px 0px #DBDBDB;
+  grid-column: 1/4;
+  grid-row: 1;
+}
+
+same goes here instead ... provide entire code 
+
+check for remaining also and change accordigly || done
+-----
+in short-hand expression code missed the start tag < in html change that || done
+-----
+To tackle thia issue, Let's learn another property
+check spelling mistakes || done
+-----
+check the code in auto property || done
+-----
+`grid-area' change it to `grid-area` || done
+-----
+.header { ...
+  grid-area: header;
+}
+.sidebar-container { ...
+  grid-area: sidebar;
+}
+.blog-content-container { ...
+  grid-area: blog;
+}
+.ads-container { ...
+  grid-area: ads;
+}
+.footer { ...
+  grid-area: footer;
+}
+
+remove the above dots present in example and add entire code || done
+-----
+Short-hand for grid-area here syntax keyword is missed || done
+-----
+CSS-GRID PART3  REVIEW-INPUTS-1
+-----
+In some cases, columns and rows don’t need to be stretched. For example, if we define two columns with a width of 90px each, there may be extra space left at the end.
+
+in the above case add extra space image for clarity
+-----
+Start with the initial code provide in the code playground.
+Run it.
+
+change the sentence like (don't be specific like runit and codeplayground)
+consider the code below || done
+-----
+Let's implement `justify-content: space-around' in code playground.
+change into Let's implement `justify-content: space-around`  in code playground. || done
+-----
+.layout {
+  display: grid;
+  grid-template-rows: repeat(2, 150px);
+  grid-template-columns: repeat(3, 150px);
+  font-size: 50px;
+  justify-content: start;
+}
+
+
+check the syntax instead of justify-content,replace with align-content
+
+.layout {
+  display: grid;
+  grid-template-rows: repeat(2, 150px);
+  grid-template-columns: repeat(3, 150px);
+  font-size: 50px;
+  height: 95vh;
+  border: 1px solid;
+  align-content: start;
+} || done
+-----
+align-content: start & align-content: end   here add the numberings like 2.2.1 similarly for all 2.2.2, 2.2.3 like this (in align-content heading) || done
+-----
+2.1 justify-content
+similarly for jsutify-content also (2.1.1,2.1.2 etc ) || done
+-----
+3. Aligning Content within Grid Items
+
+for explanation of property-value use the 3.1.1 justify-items: stretch & justify-items: start similarly repeat for others (3.1.2,3..1.3) || done
+-----
+similarly with align-items also use the numberings (3.2.1,3.2.2,etc) || done
+-----
+CSS-GRID PART4  REVIEW-INPUTS-1
+-----
+missed the introduction recap || done
+-----
+Let's start with some initial code in our Code Playground.
+change the sentence to 
+consider the below initial code in our code playground || done
+-----
+## 2.2 Media Queries
+
+change to 
+###  2.2 Media Queries || done
+-----
+Width < 600px
+Width > 600px
+Width > 900px
+Width > 1200px
+
+explain outputs for the above one in one sentence || done
+-----
+Code Snippet
+
+replace that with example in (auto-fit) || done
+-----
+Let's begin with some initial code in our Code Playground.
+replace with the 
+consider the below initial code in our code playground || done
+-----
+Alignment of Items in New Rows & Columns
+2 Dimensions vs 1 Dimension
+Layout First vs Content First Approach
+
+add images below this || done
+-----
+Grid for Layout and Flex for Alignment
+not added the above point || done
+-----
+CSS-GRID PART4 REVIEW-INPUTS-2
+-----
+change the code in Placing the First Element at Right End
+such that it should be similar to the ppt || done

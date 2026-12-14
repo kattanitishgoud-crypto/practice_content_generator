@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "04cc3328-81d6-432a-9e63-5cc914433871",
+    "question_key": "tokenization_subword_split_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why might a single word like \"Playing\" be represented as more than one token?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tokenizers always split words at vowel boundaries to reduce vocabulary size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tokenization breaks text into smaller chunks such as subwords, so \"Playing\" becomes \"Play\" and \"ing\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Each character in a word is always assigned its own token regardless of word length",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Words are split only when they exceed a fixed character limit set by the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tokenization splits text into tokens that can be entire words, subwords, or single characters, so \"Playing\" is broken into the subword tokens \"Play\" and \"ing\" for easier processing and pattern recognition.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "56434066-20a6-439c-baec-10341c176b99",
+    "question_key": "embeddings_semantic_relationships_q2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What property of `embeddings` allows a model to understand relationships between words such as \"King\", \"Queen\", \"Man\", and \"Woman\"?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings assign unique prime numbers so arithmetic comparisons reveal word frequency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings store character counts, making length-based similarity calculations possible",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings place words in a multi-dimensional space where similar relationships point in the same direction",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings record each token's sentence position, enabling detection of grammatical roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because embeddings are not random numbers — they place words in a multi-dimensional space where similar relationships point in the same direction, which is why the vector difference between \"King\" and \"Queen\" is comparable to that between \"Man\" and \"Woman\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "afe1dacd-f83c-43f9-878d-8b086c8ca2b9",
+    "question_key": "positional_encoding_word_order_q3",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Without positional encoding, how would a Transformer treat \"The dog chased the ball\" versus \"The ball chased the dog\"?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "As sentences with different embeddings because each word occupies a distinct vector slot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "As identical inputs because it would see only the collection of words, not their sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "As inputs of different lengths because token counts would differ after subword splitting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "As semantically opposite inputs because subject and object embeddings would be reversed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Because Transformers process the entire input simultaneously, without positional encoding they see only the collection of words and not their order, making both sentences appear identical despite having different meanings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3da4b24b-39b3-4efa-be65-ee923d5816ba",
+    "question_key": "encoder_decoder_distinct_roles_q4",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How do the encoder and decoder differ in their roles within a Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "High-Level Transformer Architecture",
+        "Encoder and Decoder Roles",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The encoder generates output tokens sequentially, while the decoder reads and compresses the input into a fixed vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The encoder reads and processes contextual embeddings to understand meaning and intent, while the decoder uses that understanding to generate the next output token sequentially",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The encoder applies positional encoding to raw tokens, while the decoder converts those tokens back into plain text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The encoder selects the most probable next token from the vocabulary, while the decoder refines that selection using grammatical rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The encoder is responsible for reading and processing contextual embeddings to understand the meaning and intent of the input, while the decoder uses the encoder's understanding to decide what token to generate next, producing output sequentially.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f0e333a7-0468-4049-a042-4a1de352805f",
+    "question_key": "preprocessing_pipeline_order_purpose_q5",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why must text go through tokenization, embedding, and positional encoding before reaching a Transformer's core components?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Pre-processing Pipeline Overview",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs operate on numbers, so text must be converted into numerical representations that also carry meaning and word-order information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Transformers require plain text to be compressed into a single fixed-length string before parallel processing can begin",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Pre-processing removes stop words and punctuation so the model focuses only on content-bearing tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tokenization encrypts the input text, and embeddings then decrypt it into a format the attention mechanism can read",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs do not directly understand text and operate on numbers, so the pre-processing pipeline converts text into tokens, maps those tokens to meaning-bearing numeric vectors (embeddings), and then adds positional data — producing numerical representations that the Transformer's encoder and decoder can process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fe947dc-6909-47e9-b31d-b83ffd0c96ad",
+    "question_key": "tokenization_subword_split_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes what a token can be in the tokenization process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A token can be an entire word, a subword part, or a single character",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A token is always a complete word and never smaller than that",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A token is a fixed-length sequence of exactly five characters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A token is a numerical vector assigned to each sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because tokenization splits text into tokens that can be entire words (e.g., \"I\", \"love\"), subword parts (e.g., \"Play\" + \"ing\"), or even single characters (e.g., \"?\").",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2794584-1508-4687-8b3f-774b631b7dde",
+    "question_key": "tokenization_subword_split_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is building an LLM pipeline and notices that the word \"Playing\" is split into \"Play\" and \"ing\" before being converted to numbers. Which pre-processing step is responsible for this splitting, and what are the resulting units called \\_\\_\\_\\_\\_\\_\\_?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "APPLY",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tokenization; the resulting units are called tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Embedding; the resulting units are called vectors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional Encoding; the resulting units are called encodings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tokenization; the resulting units are called embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because tokenization is the step that splits text into smaller units called tokens — including subword splits like \"Play\" and \"ing\" from \"Playing\". Embedding converts tokens to numeric vectors, and positional encoding adds order information; neither performs the splitting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ba6740a9-d8c6-4f92-9510-2a67826a8354",
+    "question_key": "tokenization_subword_split_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A single word can sometimes be broken into multiple tokens during the tokenization process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because tokenization can split a single word into subword tokens — for example, \"Playing\" is broken into \"Play\" and \"ing\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b2f58e99-9d05-4211-9040-09e87bf1f018",
+    "question_key": "tokenization_subword_split_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Tokenization always assigns exactly one token per word, regardless of the word's structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because a single word can be split into multiple tokens — for example, \"Playing\" becomes two tokens: \"Play\" and \"ing\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4f3abd7f-9703-45ee-91f7-7e8bf5765478",
+    "question_key": "tokenization_subword_split_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Tokens can be subword parts, meaning a single word may produce more than one token.\\nStatement II: Different models always use the same tokenizer and produce identical tokens for the same input.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I is true — tokens can be subwords and a word like \"Playing\" splits into \"Play\" and \"ing\". Statement II is false because different models use different tokenizers and techniques.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7972fc3f-d8eb-49bd-9397-a51e5ef6d1fe",
+    "question_key": "tokenization_subword_split_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid examples of tokens that can result from tokenization?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A single character such as \"?\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A subword part such as \"ing\" from \"Playing\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A complete sentence treated as one token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An entire word such as \"love\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because tokens can be single characters (e.g., \"?\"), subword parts (e.g., \"ing\"), or entire words (e.g., \"love\"). A complete sentence treated as one token is not described in the tokenization process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8133e6d0-f84b-4aca-a100-2f21173c904a",
+    "question_key": "tokenization_subword_split_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about tokenization are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tokenization breaks text into smaller units for easier processing and pattern recognition",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tokens can be entire words, subword parts, or single characters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A word like \"Playing\" can be split into subword tokens such as \"Play\" and \"ing\"",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because all three preceding statements are accurate: tokenization breaks text into smaller units, tokens can be words, subwords, or characters, and \"Playing\" is a direct example of subword splitting into \"Play\" and \"ing\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "89152b48-39ea-4a14-bbd0-af83cb94126e",
+    "question_key": "tokenization_subword_split_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about tokenization is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Tokenization",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tokenizers split words strictly at vowel boundaries to reduce vocabulary size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Every word is always tokenized into exactly one token regardless of its structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All models share a universal tokenizer that produces identical tokens for any input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because all three preceding options are false: tokenizers do not split at vowel boundaries, a single word can produce multiple tokens, and different models use different tokenizers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fb9b8f20-e1a8-4228-9f64-e951f2862e1d",
+    "question_key": "tokenization_subword_split_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each example in **List I** with the token type it represents in **List II**.\\n\\n| **List I** | **List II** |\\n|---|---|\\n| A. \"?\" | 1. Entire word token |\\n| B. \"Play\" (from \"Playing\") | 2. Single character token |\\n| C. \"love\" | 3. Subword token |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "UNDERSTAND",
+        "understanding_tokenization_process",
+        "tokenization_subword_split_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Single character token, B → Subword token, C → Entire word token",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Subword token, B → Entire word token, C → Single character token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Entire word token, B → Single character token, C → Subword token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Single character token, B → Entire word token, C → Subword token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because \"?\" is a single character token, \"Play\" is a subword token produced by splitting \"Playing\", and \"love\" is an entire word token — all consistent with the three token types described in the tokenization step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd69ca2f-c0e4-4e70-9257-af7b4e3809d1",
+    "question_key": "embeddings_semantic_relationships_q2_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why are embeddings described as \"not random numbers\"?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They encode the token's position in the sentence for ordering purposes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They capture the meaning of a token so similar words cluster meaningfully",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They store the character frequency of each token for pattern matching",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They record grammatical labels such as noun or verb for each token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because embeddings capture the meaning of a token in numeric form, placing words in a multi-dimensional space where similar relationships point in the same direction — making them meaningful rather than arbitrary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c34830ff-ed1c-4c38-a9a8-6cfc8c4c4417",
+    "question_key": "embeddings_semantic_relationships_q2_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Embeddings place words in a \\_\\_\\_\\_\\_\\_\\_ where similar relationships point in the same direction, enabling the model to understand word relationships.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "multi-dimensional space",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "sequential token list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "positional encoding table",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "character frequency matrix",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because embeddings place words in a multi-dimensional space where similar relationships point in the same direction, allowing the model to understand relationships between words.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af0fb9b0-2c61-4045-821c-2a1708ed7a19",
+    "question_key": "embeddings_semantic_relationships_q2_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The vector difference between \"King\" and \"Queen\" is comparable to the vector difference between \"Man\" and \"Woman\" because embeddings capture semantic relationships in a multi-dimensional space.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because embeddings place words in a multi-dimensional space where similar relationships point in the same direction, which is why the vector difference between \"King\" and \"Queen\" is similar to that between \"Man\" and \"Woman\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "34e4c3c9-7eb1-41c8-a31f-71484c9c4795",
+    "question_key": "embeddings_semantic_relationships_q2_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Embeddings are random numbers assigned to tokens that have no relationship to the meaning of the words they represent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because embeddings are explicitly not random numbers — they capture the meaning of a token in numeric form and place words in a multi-dimensional space where similar relationships point in the same direction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a123210-d485-47f2-a2c5-1b4dcfdaae3e",
+    "question_key": "embeddings_semantic_relationships_q2_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Embeddings place tokens in a multi-dimensional space where words with similar relationships point in the same direction.\\n\\nStatement II: The numeric values that make up an embedding are assigned based on token meaning, not on the token's position in the input sequence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are independently accurate. Statement I reflects that embeddings place words in a multi-dimensional space where similar relationships point in the same direction. Statement II reflects that embedding values are derived from token meaning — a property distinct from positional encoding, which handles sequence position separately.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1dad61de-6784-4bda-a80c-d6dee986c0d9",
+    "question_key": "embeddings_semantic_relationships_q2_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe embeddings? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings capture the meaning of a token in numeric form",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings place words in a multi-dimensional space for relational understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings store the sentence position of each token for ordering",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings assign numbers based on character count within each token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because embeddings capture the meaning of a token in numeric form and place words in a multi-dimensional space where similar relationships point in the same direction. OPTION_3 describes positional encoding, not embeddings, and OPTION_4 is not supported by the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2bd4a43-7e32-475f-8811-96164d0c8d18",
+    "question_key": "embeddings_semantic_relationships_q2_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about embeddings?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings convert each token into a list of numbers called a vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings capture the meaning of a token in numeric form",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings place words so similar relationships point in the same direction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because all three preceding options are accurate descriptions of embeddings — they convert tokens to vectors, capture meaning numerically, and position words in a multi-dimensional space where similar relationships align directionally.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48c0f873-42ec-4c28-bc3f-ad7bb250060f",
+    "question_key": "embeddings_semantic_relationships_q2_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how embeddings enable understanding of word relationships?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Pre-processing",
+        "Embeddings",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings assign prime numbers to tokens so arithmetic reveals word frequency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings record character counts to enable length-based similarity scoring",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings store each token's sentence position to detect grammatical roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because all preceding options are false — embeddings work by placing words in a multi-dimensional space where similar relationships point in the same direction, none of which is described by the other options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "10b4f06b-e88b-4dd2-9700-4f1c677328f5",
+    "question_key": "embeddings_semantic_relationships_q2_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each pre-processing step in **List I** with its correct description in **List II**.\\n\\n| **List I** | **List II** |\\n|---|---|\\n| A. Tokenization | 1. Adds order information to each vector so word sequence is preserved |\\n| B. Embedding | 2. Converts each token into a numeric vector that captures its meaning |\\n| C. Positional Encoding | 3. Splits input text into smaller units such as words or subwords |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "UNDERSTAND",
+        "understand_embedding_semantic_properties",
+        "embeddings_semantic_relationships_q2_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Splits text into smaller units, B → Converts tokens to meaning-bearing vectors, C → Adds order information to each vector",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Converts tokens to meaning-bearing vectors, B → Adds order information to each vector, C → Splits text into smaller units",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Adds order information to each vector, B → Splits text into smaller units, C → Converts tokens to meaning-bearing vectors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Splits text into smaller units, B → Adds order information to each vector, C → Converts tokens to meaning-bearing vectors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Tokenization splits text into smaller units such as words or subwords, Embedding converts each token into a numeric vector that captures its meaning, and Positional Encoding adds order information to each vector so the model understands word sequence.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13d38493-9938-4d8f-b010-668d79aa78d9",
+    "question_key": "positional_encoding_word_order_q3_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What specific information does positional encoding add to each token embedding before it enters the Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The token's frequency of occurrence across the entire input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The token's position within the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The token's semantic similarity to neighbouring tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The token's subword split index from tokenization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Positional encoding adds positional data to each embedding, informing the model about where in the sentence each word appears, which is essential because Transformers process all tokens simultaneously and cannot infer order on their own.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "584ee868-8453-4bb9-be76-fa41f768548a",
+    "question_key": "positional_encoding_word_order_q3_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Without positional encoding, a Transformer would consider \"The dog chased the ball\" and \"The ball chased the dog\" to be \\_\\_\\_\\_\\_\\_\\_, because it sees only the collection of words and not their sequence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "identical inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "semantically opposite inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "inputs of different lengths",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "inputs with different embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Without positional encoding, a Transformer processes only the set of words present, not their order, so both sentences appear as identical inputs despite having different meanings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "028d583f-c50c-4103-ad63-3f6ea0b5f3aa",
+    "question_key": "positional_encoding_word_order_q3_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Positional encoding is necessary because Transformers process the entire input simultaneously and cannot otherwise determine word order.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Transformers process all tokens in parallel rather than sequentially, so positional encoding is required to supply each token with its position in the sentence; without it, word order would be invisible to the model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "470a37a6-dd9b-496f-a936-35e4b007af83",
+    "question_key": "positional_encoding_word_order_q3_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Positional encoding is unnecessary because Transformers process tokens sequentially and naturally track word order.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Transformers process the entire input simultaneously, not sequentially, which means they cannot naturally track word order — positional encoding must be explicitly added to each embedding to supply that information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ee882aec-2521-4e4f-9291-3801e3d85afd",
+    "question_key": "positional_encoding_word_order_q3_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Positional encoding adds order information to each token embedding so the Transformer can distinguish word sequence.\\n\\nStatement II: Embeddings alone, before positional encoding is applied, do not carry information about where a token appears in the input sequence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are independently verifiable. Statement I directly describes what positional encoding does — it adds order data to embeddings. Statement II is a separate, independently supported claim: embeddings capture token meaning but not sequence position, which is precisely why positional encoding must be added as a distinct step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "071e382f-a77f-4a63-b9cc-57fc142aad22",
+    "question_key": "positional_encoding_word_order_q3_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about positional encoding in Transformers? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Positional data is added to each token embedding to convey word order",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Without it, sentences with the same words in different orders look identical",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It enables the Transformer to process tokens one at a time sequentially",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It allows the model to distinguish \"The dog chased the ball\" from \"The ball chased the dog\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. Positional encoding adds position data to each embedding, ensures same-word differently-ordered sentences are not treated as identical, and allows the model to differentiate sentences like the two examples given. OPTION_3 is incorrect because Transformers process the entire input simultaneously, not sequentially.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13081412-578c-4c5c-8868-398ed9d6b0cb",
+    "question_key": "positional_encoding_word_order_q3_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe what happens when positional encoding is applied to token embeddings?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Each embedding is updated with data about the token's position in the sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Transformer can distinguish sentences that share the same words but differ in order",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Word sequence becomes visible to a model that otherwise processes all tokens in parallel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Positional encoding adds position data to every embedding, enables the model to tell apart same-word differently-ordered sentences, and makes word sequence available to a Transformer that processes all tokens simultaneously — all three descriptions are accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8b12aaff-4004-43c7-bdf3-c278c6c50580",
+    "question_key": "positional_encoding_word_order_q3_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the role of positional encoding in a Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Positional Encoding",
+        "UNDERSTAND",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It converts tokens into embeddings by mapping each word to a numeric vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It allows the Transformer to process tokens one at a time in sequential order",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It removes duplicate tokens so the model sees only unique words in the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. Converting tokens to numeric vectors is the role of embeddings, not positional encoding. Transformers process tokens in parallel, not sequentially. Positional encoding does not remove duplicates — it adds position data to each embedding so the model can track word order.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8f5cfecd-7feb-4780-a3e6-cf06454fb2f2",
+    "question_key": "positional_encoding_word_order_q3_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is studying LLM pre-processing and wants to understand what problem each step solves. Match each pre-processing step in **List I** with the problem it solves in **List II**.\\n\\n| **List I** | **List II** |\\n|---|---|\\n| A. Tokenization | 1. The model cannot track where each token appears in the sequence |\\n| B. Embedding | 2. Raw text cannot be processed as numbers by the model |\\n| C. Positional Encoding | 3. The model has no manageable units to process from raw text |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "positional_encoding_purpose",
+        "positional_encoding_word_order_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → No manageable units from raw text, B → Raw text cannot be processed as numbers, C → Model cannot track token position in sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Raw text cannot be processed as numbers, B → No manageable units from raw text, C → Model cannot track token position in sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Model cannot track token position in sequence, B → No manageable units from raw text, C → Raw text cannot be processed as numbers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → No manageable units from raw text, B → Model cannot track token position in sequence, C → Raw text cannot be processed as numbers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Tokenization solves the problem of having no manageable units by splitting raw text into tokens, Embedding solves the problem of text not being numeric by converting tokens into meaning-bearing vectors, and Positional Encoding solves the problem of the model not knowing token order by adding sequence position data to each embedding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fdc83724-a8da-45df-9ba0-7b999412cd78",
+    "question_key": "encoder_decoder_distinct_roles_q4_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary responsibility of the decoder in a Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "High-Level Transformer Architecture",
+        "Encoder and Decoder Roles",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reading and processing contextual embeddings to understand input meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding positional data to each token before passing it to the encoder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using the encoder's understanding to generate the next output token sequentially",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Converting raw input text into numerical vectors called embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The decoder uses the encoder's understanding to decide what token should be generated next, producing the output sequentially. OPTION_3 correctly captures this role.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3e79cd03-2f07-475c-9db9-51b5e29f24ef",
+    "question_key": "encoder_decoder_distinct_roles_q4_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a Transformer, the encoder is responsible for reading and processing contextual embeddings, while the decoder uses that understanding to \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "High-Level Transformer Architecture",
+        "Encoder and Decoder Roles",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "generate the next output token sequentially",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "apply positional encoding to the input embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "convert input tokens into numerical vector representations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "compress the input into a fixed-length summary vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The decoder uses the encoder's understanding to decide what token should be generated next, producing output sequentially. OPTION_1 correctly completes the statement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c27b645b-b772-41e6-af14-ed1c698d6b6c",
+    "question_key": "encoder_decoder_distinct_roles_q4_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A Transformer is given the sentence \"Translate this text to French.\" The encoder processes the contextual embeddings of this sentence, while the decoder generates the French translation token by token. This division of labour means the encoder's output directly influences what the decoder produces.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Transformer Architecture",
+        "APPLY",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The encoder reads and processes contextual embeddings to understand the meaning and intent of the input, and the decoder uses that understanding to generate output tokens sequentially — so the encoder's output directly shapes what the decoder produces.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fc1900f4-22c8-45ca-8514-bb88dfe4624b",
+    "question_key": "encoder_decoder_distinct_roles_q4_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a Transformer, the decoder reads and processes the input's contextual embeddings to understand meaning and intent, then passes that understanding to the encoder to generate output tokens sequentially.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Transformer Architecture",
+        "ANALYZE",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the roles described are reversed. It is the encoder that reads and processes contextual embeddings to understand meaning and intent, and the decoder that uses the encoder's understanding to generate output tokens sequentially — not the other way around.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7b6d2a25-5f73-41ff-b293-80e7e22cb20d",
+    "question_key": "encoder_decoder_distinct_roles_q4_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The encoder's role is to process contextual embeddings and build an understanding of the input's meaning and intent.\\n\\nStatement II: If the encoder were removed from a Transformer, the decoder would have no basis from which to generate meaningful output tokens.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Transformer Architecture",
+        "ANALYZE",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I accurately describes the encoder's defined role of reading and processing contextual embeddings to understand meaning and intent. Statement II is an independently verifiable analytical inference: since the decoder uses the encoder's understanding to generate output, removing the encoder would eliminate the foundation the decoder relies on.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "755ea976-8498-46ae-a15f-9875594a549e",
+    "question_key": "encoder_decoder_distinct_roles_q4_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe the roles of the encoder and decoder in a Transformer? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "High-Level Transformer Architecture",
+        "Encoder and Decoder Roles",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The encoder helps understand the meaning and intent behind the input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The decoder uses the encoder's understanding to generate output tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The encoder selects the most probable next token from the vocabulary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The decoder reads raw input text and converts it into embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the encoder reads and processes contextual embeddings to understand meaning and intent. OPTION_2 is correct because the decoder uses the encoder's understanding to decide what token to generate next, producing output sequentially. OPTION_3 and OPTION_4 describe incorrect roles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "82f45ce7-6f40-4522-a9c5-40b3c508cf96",
+    "question_key": "encoder_decoder_distinct_roles_q4_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the encoder's role in a Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Transformer Architecture",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reads and processes contextual embeddings from the pre-processing stage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It builds an understanding of the meaning and intent behind the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates output tokens sequentially based on the input embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The encoder reads and processes contextual embeddings (OPTION_1), uses them to understand the meaning and intent of the input (OPTION_2), and — as part of the encoder-decoder flow — its understanding drives the sequential generation of output tokens (OPTION_3). All three statements accurately describe aspects of the encoder's role within the Transformer architecture.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e56eef3-40ed-4f47-8150-2cd889cee131",
+    "question_key": "encoder_decoder_distinct_roles_q4_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the decoder's role in a Transformer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "High-Level Transformer Architecture",
+        "Encoder and Decoder Roles",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reads and processes contextual embeddings to understand input meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It applies positional encoding to raw tokens before passing them forward",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts input tokens into numerical vector representations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options correctly describe the decoder's role. The decoder uses the encoder's understanding to generate the next output token sequentially. All three options describe functions of the encoder or pre-processing steps, not the decoder.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "abc7cb99-8cb3-4ffc-86a9-32d56017bc4f",
+    "question_key": "encoder_decoder_distinct_roles_q4_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Transformer component in **List I** with its correct role in **List II**.\\n\\n| **List I** | **List II** |\\n|---|---|\\n| A. Encoder | 1. Generates output tokens sequentially using the encoder's understanding |\\n| B. Decoder | 2. Reads and processes contextual embeddings to understand meaning and intent |\\n| C. Encoder-Decoder flow | 3. Enables the Transformer to both understand and generate language effectively |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Transformer Architecture",
+        "UNDERSTAND",
+        "transformer_encoder_decoder_roles",
+        "encoder_decoder_distinct_roles_q4_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Reads and processes contextual embeddings, B → Generates output tokens sequentially, C → Enables understanding and generation of language",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → Generates output tokens sequentially, B → Reads and processes contextual embeddings, C → Enables understanding and generation of language",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Reads and processes contextual embeddings, B → Enables understanding and generation of language, C → Generates output tokens sequentially",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Enables understanding and generation of language, B → Generates output tokens sequentially, C → Reads and processes contextual embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The encoder reads and processes contextual embeddings to understand meaning and intent, the decoder uses that understanding to generate output tokens sequentially, and the encoder-decoder flow together is what allows the Transformer to both understand and generate language effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e6a3628f-1ebb-443c-8f3a-95fa9d58074f",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A Transformer receives the sentence \"The cat sat.\" and must convert it into a form it can process. At which stage does the model first gain awareness of the order in which words appear in the sentence?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "During Positional Encoding, when order data is added to each embedding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "During Tokenization, when the sentence is split into individual tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "During Embedding, when each token is converted into a numeric vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "During Encoding, when the encoder reads the contextual embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because positional encoding is the step that explicitly adds order information to each embedding, giving the model its first awareness of word sequence. Tokenization splits text into units without encoding position, and embedding converts tokens to meaning-bearing vectors without capturing sequence order — making positional encoding the step where word order first becomes available to the model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ec20ebe9-0f8a-45f2-a8b7-d79e099df0a3",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After tokenization converts text into tokens, each token is mapped to a list of numbers called a \\_\\_\\_\\_\\_\\_\\_, which captures the token's meaning in numeric form.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Pre-processing Pipeline Overview",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "embedding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "positional encoding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cipher vector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "compressed string",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. An embedding is the numerical vector representation assigned to each token after tokenization; it captures the meaning of the token in numeric form and is not a random set of numbers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a2b7d584-033f-4b33-896e-67b1bf8c39d7",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Positional encoding is necessary because Transformers process the entire input simultaneously and would otherwise be unable to distinguish word order.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Pre-processing Pipeline Overview",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Transformers process all tokens in parallel, so without positional encoding they would treat sentences with the same words in different orders as identical; positional encoding adds order information to each embedding to prevent this.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4f4246e4-e16a-47b9-9c50-a5c00d361a61",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Embeddings are random numbers assigned to tokens solely to reduce memory usage during Transformer processing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Pre-processing Pipeline Overview",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Embeddings are not random numbers and are not assigned for memory reduction; they are meaningful numeric vectors that capture the semantic relationships between tokens, placing similar words in comparable positions in a multi-dimensional space.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c210df63-0434-4ad0-969d-63649dc59141",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A single word can be broken into multiple tokens during tokenization.\\nStatement II: Positional encoding is added to each token before it is converted into an embedding.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Pre-processing Steps for LLMs",
+        "Pre-processing Pipeline Overview",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — the material explicitly states that a single word can sometimes be broken into multiple tokens (e.g., \"Playing\" → \"Play\" + \"ing\"). Statement II is false — positional encoding is added after embedding, not before it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cf124905-2e8b-48e3-abab-e97a0c48227c",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid forms that a token can take during tokenization?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "UNDERSTAND",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "An entire word (e.g., \"love\" from \"I love Tennis\")",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A subword or part of a word (e.g., \"Play\" from \"Playing\")",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A single character (e.g., \"?\" from \"Playing?\")",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A numeric vector capturing the meaning of a full sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because tokenization produces units that can be entire words, parts of words (subwords), or single characters. OPTION_4 is incorrect because a numeric vector capturing sentence meaning describes an embedding, not a token — tokenization splits text into smaller units and does not produce numeric representations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bf8a5df2-bfa4-4c6d-95c5-c6bcfaca8337",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student claims: \"Embeddings are just random numbers assigned to tokens so the model has something numeric to work with.\" Which of the following responses correctly challenge this claim?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings are not random — they capture the meaning of each token in numeric form",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings place tokens in a multi-dimensional space where similar relationships point in the same direction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The vector difference between related word pairs (e.g., \"King\"–\"Queen\") mirrors that of analogous pairs (e.g., \"Man\"–\"Woman\")",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three options correctly challenge the student's claim. Embeddings are not random — they encode token meaning (OPTION_1), they position tokens in a multi-dimensional space where relational direction is meaningful (OPTION_2), and the geometric relationships between word pairs like \"King\"–\"Queen\" and \"Man\"–\"Woman\" demonstrate that embedding values reflect semantic structure (OPTION_3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ad7f1121-798c-4dc2-8e6e-90f1be15a3f5",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the role of positional encoding in the pre-processing pipeline?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Positional encoding converts each token into a numeric vector that captures its semantic meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional encoding splits the input text into smaller units before embedding takes place",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional encoding selects which tokens are most important and discards the rest",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. Positional encoding adds order information to existing embeddings so the Transformer can distinguish word sequence — none of the preceding options describe this. OPTION_1 describes embedding (not positional encoding), OPTION_2 describes tokenization, and OPTION_3 describes a filtering process that does not exist in the pre-processing pipeline.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22fff654-d34e-41eb-bd99-1fee3cc5d180",
+    "question_key": "preprocessing_pipeline_order_purpose_q5_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A Transformer processes the sentence \"Dogs run fast.\" Consider what would break if each pre-processing step were skipped. Match each pre-processing step in **List I** with the consequence of removing it in **List II**.\\n\\n| **List I** | **List II** |\\n|---|---|\\n| A. Tokenization | 1. The model cannot distinguish \"Dogs run fast\" from \"Fast run dogs\" |\\n| B. Embedding | 2. The model has no numeric representation to compute with |\\n| C. Positional Encoding | 3. The model has no discrete units to convert into numbers |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models",
+        "Pre-processing Steps",
+        "ANALYZE",
+        "preprocessing_steps_overview",
+        "preprocessing_pipeline_order_purpose_q5_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → No discrete units to convert into numbers, B → No numeric representation to compute with, C → Cannot distinguish different word orders",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → No numeric representation to compute with, B → No discrete units to convert into numbers, C → Cannot distinguish different word orders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Cannot distinguish different word orders, B → No discrete units to convert into numbers, C → No numeric representation to compute with",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → No discrete units to convert into numbers, B → Cannot distinguish different word orders, C → No numeric representation to compute with",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Without Tokenization, there are no discrete units to convert into numbers. Without Embedding, there is no numeric representation for the model to compute with. Without Positional Encoding, the model cannot distinguish sentences with the same words in different orders, such as \"Dogs run fast\" versus \"Fast run dogs.\"",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+dont provide api keys || Mistakenly kept, and removed
+-----
+as mentioned in the ppt we need to provide the s3 links for the images also ensure what ever we have mentioned in the video that should be provided in the reading material || Places s3 links are reuired in when discussing about search functionality, but after Pushpa mam review we removed that , so I think we need not to provide s3 links for places.
+-----
+have we replaced all the code images with s3 || Yes, the initial code provided is with s3 links
+-----
+ensure the initial codes are provided below the sessions || Done
+-----
+in the reading material please provide entire html js and py files at the end of reading material || Will be providing the ZIP of the final codes
+-----
+Join the Discord: https://discord.gg/CF8E9T5b6W
+Follow Murf.AI on GitHub: https://github.com/murf-ai
+
+links are not working check it || Updated

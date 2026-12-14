@@ -1,0 +1,113 @@
+Enhancing Productivity with AI
+-----
+Which of the following best defines the use of Google Antigravity?
+
+Select Answer:
+
+
+An AI-powered tutor that helps us learn topics step-by-step
+
+
+It is an agent-first IDE that allows AI agents to plan, execute, and verify complex software tasks
+
+
+Smart reusable shortcuts that let Claude perform specific tasks automatically.
+
+
+AI-powered web browser by Perplexity AI || here first option is also partially correct right? || Modified
+-----
+What are Claude Skills?
+
+Select Answer:
+
+
+An AI-powered tutor that helps users learn topics step by step
+
+
+Smart reusable instructions that allow Claude to perform specific tasks automatically without repeating prompts
+
+
+An agent-first IDE that plans, executes, and verifies software projects
+
+
+An AI-powered web browser used for research and task automation || here first option is also partially correct right? also rephrase the question to what is the use of claude skills || modified
+-----
+A user wants Claude to repeatedly debug code using the same format and rules without rewriting long prompts every time. Which feature should the user use?
+
+Select Answer:
+
+
+Claude Projects
+
+
+Claude Skills
+
+
+Gemini Guided Learning
+
+
+Comet AI Browser || remove cloude projects || Modified
+-----
+A learner wants to start using the Gemini Guided Learning feature. After opening Google Gemini, which step should the learner perform next to enable it?
+
+Select Answer:
+
+
+Start asking learning-related questions directly in the chat
+
+
+Open the Tools section in Google Gemini and choose Guided Learning
+
+
+Download and install Anti Gravity IDE.
+
+
+Enable Skill-creator option in Google Gemini || here it is not having any use
+-----
+Gemini Guided Learning requires users to download and install a Google Anti Gravity IDE before use.
+
+Select Answer:
+
+
+True
+
+
+False
+
+
+None
+
+
+None || we will not provide this type of questions either change it to true or false || Updated
+-----
+Google Antigravity uses the latest models from Perplexity to write and test all code with AI assistance.
+
+Select Answer:
+
+
+True
+
+
+False
+
+
+None
+
+
+None || same here || Updated
+-----
+Comet Browser manages meetings and emails automatically.
+
+Select Answer:
+
+
+True
+
+
+False
+
+
+None
+
+
+None || same here || Updated

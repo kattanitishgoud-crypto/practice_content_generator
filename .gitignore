@@ -1,0 +1,23 @@
+# Dependencies and tool folders
+node_modules/
+.playwright-mcp/
+.handoff/
+
+# Exports and in-progress runs (runs hold the full session material)
+output/
+data/runs/
+
+# Screenshots and temporary files
+*.png
+!public/**/*.png
+*.tmp
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep: data/memory/ and data/rules.json (everything learned from reviews)

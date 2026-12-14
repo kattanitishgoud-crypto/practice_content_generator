@@ -1,0 +1,52 @@
+Exploring Gen AI Capabilities
+-----
+In this session, we will explore the most practical and powerful Gen AI capabilities we can start using immediately. Building on our understanding of how Gen AI works as a communication helper, creative partner, tutor, and problem-solver, we'll dive deep into advanced features that can transform how we work and learn.
+
+______________
+
+add the recap also make it simple introduction refer to the existing reading materials and inspire from them also include angendes for todays session like what we are going to learn in the above introduction only (note dont explicity mention as agenda instead provide as in this session we will explore gen ai capabilities like serach,deepreasearch.....) || DONE
+-----
+What We'll Learn ( no need to add this ,mention all these in the intrdocution part only refer the existing ones) || DONE
+-----
+check the font size as heading and sub heading are of same size? || DONE
+-----
+Modern LLMs can search for real-time information, conduct comprehensive research, interact through voice, and handle different types of tasks with specialized models.
+Exploring Gen AI
+
+
+the above one is part of serach(web browsing right then y you have included in the first itself?) || DONE
+-----
+add the images only if it is necessary, illustrations should not be added 
+
+10th slide image is not necessary (will it adding any value here) || DONE
+-----
+Features: Inline citations, source verification
+
+is the keywords are known to students like citations 
+
+
+also provide one line sentence what will be the result(applicable in all cases) || DONE
+-----
+How has Apple's stock performed
+over the last week?
+
+please cover all the prompts (and self review the each and every slide) || DONE
+-----
+headings are not mentioned (like local recomendations,financial updates,trending reels) || DONE
+-----
+Perplexity
+ https://perplexity.ai/
+
+we are mentioning the students to use explicity perplexity here || DONE
+-----
+Traditional vs GenAI
+Traditional: Google searches, multiple tabs, manual verification, time-consuming research across different websites.
+GenAI: Direct answers with citations, verified sources, and comprehensive responses in seconds.
+
+
+is traditional vs gen ai present in the silde ? || REMOVED
+-----
+Search capabilities work across various industries and use cases.
+
+
+what is mean by use cases here || DONE

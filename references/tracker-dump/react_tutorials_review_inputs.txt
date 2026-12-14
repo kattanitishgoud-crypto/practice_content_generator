@@ -1,0 +1,205 @@
+introduction-to-react-js
+-----
+include top companies using react-js
+-----
+add download trendz image
+-----
+include session initial  codes setup  description below
+-----
+running js in html (here checking the output is missing) include that
+-----
+const element = document.createElement("h1");
+element.textContent = "Hello World!";
+element.classList.add("greeting");
+React.createElement("h1", { className: "greeting", children: "Hello World!" });
+
+include above one befor the 
+Props are shorthand for properties. It is an optional argument.
+-----
+ReactDOMClient.createRoot().render() returns only one element in render
+use the aboive oje instead of 
+
+The ReactDOM.render() method returns only one element in render.
+-----
+Components and props
+-----
+es6 modules are missing in tutorial
+-----
+check 45 46 slides and tutorial properly
+-----
+Lists and Keys
+-----
+here user list application is not present in the tutorial include that and explain properly
+-----
+useState()* (remove this *)
+-----
+from 48th slide include the concept in tutorial
+-----
+explain code execution flow
+-----
+Common Mistakes
+-----
+import { useState } from "react";
+
+const Counter = () => {
+  const [count, setCount] = useState(0);
+
+  return <div className="container"></div>;
+};
+
+export default Counter;
+
+
+include full code (applicable in all the codes) export and import part and check for all
+-----
+also use the same pattern in the ui for mistakes as in the 
+Updating State from the Function Body
+-----
+Conditinal rendering
+-----
+Statehook Part2
+-----
+include output gif also
+-----
+not explaned about updating state and using the value and using call back function and data flow
+check it properly update it clearly
+-----
+did not explaned about dataflow
+-----
+missed the minute details
+-----
+Effecthook part3
+-----
+explanation for use call back is not there
+-----
+not explaned common mistakes
+-----
+ON DEMAND SESSIONS
+-----
+need to uopdate entire tutorial as it contrains 
+only the codes (states,identifing the state,initialaizing the state,maintaing the state)
+-----
+DUBBING USING DEVELOPER TOOLS
+-----
+need to change the  trutorial add some explanation and include the links which provided previously
+ that aligns to the ppt explanation
+-----
+ON DEMAND SESSIONS PART 2
+-----
+need to change the tutorioal as it is explaned directly without the proper flow like how exactly the uuid is useful within the session 
+students may feel confused by only readi ng the material as itr is not explaned via code atleast proper flow should be there
+-----
+EFFECT HOOK AND RULES OF EFFECT HOOK
+-----
+code execution flow is not there
+-----
+effect hook vs event handlers are not there
+-----
+rules of effect hooks not provided in detail
+-----
+application code is not provided
+-----
+EFFECT HOOK PART2
+-----
+not explaned via application students may 
+not get the clear idea like where to use and how 
+to use by seeing the tutorial directly
+-----
+MAKING API CALLS WITH HOOKS
+-----
+include the steps clearly
+-----
+explain about what are the steps are done in the code like in writing asycnhronous function
+usage of url,response,responsedata
+explain them properly like what are the steps are done instead procviding the code directly and also 
+include the images of output
+
+Now, If you check in the console, you can observe that the API is getting called continously.
+
+
+
+and also explain the problem here like
+When updating state in React using arrays or objects, a new reference is created each time the state setter function is called
+
+So, React will trigger re-render, even if the internal content looks identical
+
+
+explain  code execution flow
+-----
+REACT UNDER THE HOOD
+-----
+not provided counter example in the first case(reconciliation
+-----
+ROUTING USING  REACT ROUTER
+-----
+not explaned the analogy also why routing is not explaned
+-----
+not explaned what is routing
+-----
+not explaned about the steps involving in the application(blog application)
+-----
+not found component is not elobarated
+-----
+S17 - Routing using React-Router | Part 2
+-----
+not explaned via application
+-----
+[new] S18 - Common Mistakes | Part 2
+-----
+not added link example
+-----
+[new] S20 - Authentication & Authorization
+-----
+not explaned in detail about aythontication and authoraization
+-----
+not explaned about token authentication
+-----
+jwt not explaned
+-----
+code flow is not explaned
+-----
+[new] S21 - Authentication & Authorization | Part 2
+-----
+route redirections are explaned properly
+-----
+navigate vs navigate component not explaned
+-----
+code flow is not explaned
+-----
+[new] S22 - Authentication & Authorization | Part 3
+-----
+not explaned via project
+-----
+S22 - Common Mistakes | Part 3
+-----
+[new] S24 - Authentication & Authorization | Part 4
+-----
+not explaned clearly along with the code directly providing the final codes
+-----
+[new] S25 - Sorting Products
+-----
+not elobarated clearly
+-----
+directly provided the code  not elobarated via flow of project
+-----
+[new] S26 - Third-Party Packages
+-----
+not explaned the process via images what it will do how to install and ALL
+-----
+not explaned how to select a package what criteria hav to see
+-----
+S27 - React Context
+-----
+not explaned the project via example
+-----
+not provided the code
+-----
+Check google translator website here .(here the link is not proper)
+-----
+initial and final codes are not working
+-----
+S28 - React Context | Part 2
+-----
+not included where we write the provider
+-----
+not explaned via code

@@ -1,0 +1,81 @@
+Issue || Reference || Status || Remarks
+-----
+Personal Finance Tracker - add application as suffix || Completed
+-----
+check formatting
+
+new line is added... from concepts... || Completed
+-----
+Design Files are not updated || ref: https://learning.ccbp.in/question/4198c051-4cde-4ee4-9368-d09a6601250b || completed
+-----
+Let's give redux, react-redux and reduxtoolkit preinstalled in package.json
+
+if there are any breaking changes in new versions, then testcases might get failed || ok
+-----
+notes App functionality
+-----
+Can give components structure similar to notes app || https://learning.ccbp.in/question/4198c051-4cde-4ee4-9368-d09a6601250b
+-----
+Image URLs
+
+make sure to update using s3 urls before pushing to PROD
+-----
+make transaction as separate component || Completed
+-----
+Can write tests covering lists as well
+- lists
+- list items
+- what happens when empty inputs are provided || check the testcases mentioned here - https://solar-sock-ac6.notion.site/Appointments-App-6740369f90f14f7791ceffa576901a8c
+
+get access to Appointments App from vijay || Completed
+-----
+Check the description - learned till now is added in new line || check in all the projects
+-----
+Design Files: In small devices, can add margin to white card
+-----
+Provide redux, react-redux, reduxjs/toolkit in initial code
+-----
+what are we adding to cart
+
+sugg: can add any product and buttons below that
+
+sugg with less changes:
+
+items in cart on top of card
+product image
+and then buttons
+
+here we are conveying add the product to cart
+-----
+Employee Registration Form
+-----
+- Did we explain required attribute to students
+-----
+using Redux
+-----
+Personal Finance Tracker
+-----
+- can add transaction below the card instead of the card growing on adding the item
+-----
+- Initially, the list of TransactionList should be empty and the Description input and Amount input should be empty
+   - Write what is visible to user 
+
+    Sugg: Initially, the description and amount inputs should be empty
+
+ref for writing instructions for app with list: https://learning.ccbp.in/question/4198c051-4cde-4ee4-9368-d09a6601250b
+-----
+check grammer
+
+When non-empty values are provided for description,Amount and the Add Transaction button is clicked, A new Transaction should be added to the list of TransactionList
+-----
+Search Destination two - Search Destination 2
+-----
+Hospital Appointment form
+
+
+- Reference image is not displayed
+-----
+Hospital Appointment form
+
+
+-description of personal finance tracker is loaded

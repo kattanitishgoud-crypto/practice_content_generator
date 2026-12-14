@@ -1,0 +1,24 @@
+Building LLM Applications using Python
+-----
+Question || Input
+-----
+Why is it easier to switch between different LLM Python libraries once you learn one? || Try to elaborate other options too. || Done
+-----
+Which method is a way to communicate with an LLM? || Change correct option to 
+
+All of the given options || Done
+-----
+What is a key advantage of using official LLM libraries instead of making raw HTTP calls? || They takes care of complex error handling
+
+This options also partially correct, change it || Done
+-----
+Why is response.text used instead of printing the response object directly? || I think it is not ideal to give statement like faster to compute.
+
+Change the option || Done
+-----
+Which attribute of the Client object allows access to LLM model? || Change option to 
+
+None of the given options || Done
+-----
+What is the purpose of the -U flag in the command !pip install -U google-genai? || It switches the kernel to GPU mode
+Change this option as it is irrelevant to the other options || Done

@@ -1,0 +1,10 @@
+Which of the following are types of LLM models? (Select all that apply)
+
+Multimodal LLM
+
+Pre-trained LLM
+
+None of the given options
+
+Fine-tuned LLM
+here multimodal llm also part right

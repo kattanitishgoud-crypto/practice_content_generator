@@ -1,0 +1,3730 @@
+[
+  {
+    "question_id": "dfea2acf-7a67-48dd-84f8-6c6af66d874d",
+    "question_key": "software_testing_definition",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of software testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure the software is free of all bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To check if the software works as expected and meets requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To speed up the development process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To deploy the software faster",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Software testing ensures the application works as expected, meets requirements, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7e77ebe3-a56f-4951-81b5-60499098df94",
+    "question_key": "stlc_phases",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During which phase of the Software Testing Life Cycle (STLC) are test cases created with steps, test data, and expected results?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Test Planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Test Case Development",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Test Execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Test Environment Setup",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In the Test Case Development phase, test cases are created with steps, test data, and expected results to guide the testing process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c720ff8d-dccc-4235-a016-aad90dd69e93",
+    "question_key": "sdlc_vs_stlc",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does the Software Testing Life Cycle (STLC) differ from the Software Development Life Cycle (SDLC)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "STLC focuses on building software, while SDLC focuses on testing it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDLC includes STLC as a focused part for testing software",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "STLC includes SDLC as a focused part for development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDLC and STLC are completely independent processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The STLC is a focused part of the SDLC that specifically deals with testing the software.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f4d130f-6d8a-40bc-af43-95b201d7f85b",
+    "question_key": "testing_methods_overview",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which testing method involves checking the software without knowing its internal code or structure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "White Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Black Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gray Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Unit Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and expected outputs without requiring knowledge of the internal code or structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ae6f5512-03d4-4b79-be7a-d84fc74266b8",
+    "question_key": "black_box_testing_focus",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Black Box Testing primarily focus on?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Internal logic and code structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Partial knowledge of the code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database structure and queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and expected outputs, without examining the internal logic or code structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a7b688f6-7944-40af-97b8-079bc2ba868f",
+    "question_key": "white_box_testing_focus",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key characteristic of White Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires no knowledge of the internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests the internal structure, logic, and code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It combines partial knowledge of code with user perspective",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is performed without any test cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "White Box Testing requires knowledge of the internal structure, logic, and code to test the application thoroughly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a78de719-64eb-41e7-959a-71df98ad9f75",
+    "question_key": "gray_box_testing_hybrid",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What makes Gray Box Testing distinct from Black Box and White Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires no knowledge of the internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It involves full access to the internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It combines partial knowledge of the internal system with external testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses solely on user interface testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gray Box Testing combines partial knowledge of the internal system with external testing, making it a hybrid approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "03b244dc-b20d-4e42-b990-65b900377ba0",
+    "question_key": "functional_vs_non_functional",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes the difference between Functional and Non-Functional Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional testing checks how the system performs, while non-functional testing checks what the system does",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional testing checks what the system does, while non-functional testing checks how well it performs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both focus on the system's features and usability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional testing focuses only on security, while non-functional testing focuses on speed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional testing evaluates what the system does (features), while non-functional testing evaluates how well it performs (speed, usability, etc.).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ac4cb5b-94d8-4db9-b37f-8e207fa055c6",
+    "question_key": "software_testing_definition_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does software testing primarily aim to achieve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure the software meets user needs and works as expected",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To guarantee the software is completely free of bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the time taken to develop the software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To make the software visually appealing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because software testing ensures the application meets requirements, works as expected, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2b6a1e8-d291-45a3-8f62-4d5bf02a8402",
+    "question_key": "software_testing_definition_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Software testing is the process of checking whether an application \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "works as expected and meets requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "is free of all bugs and errors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "is developed faster than planned",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "has a visually appealing interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because software testing ensures the application works as expected, meets requirements, and finds bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ad7ce4c0-f1d2-4134-aeb8-355e9cf8b5c9",
+    "question_key": "software_testing_definition_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Software testing helps ensure that an application meets the required needs and works as expected.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because software testing ensures the application meets requirements, works as expected, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d8e7c64-4d4d-4110-9471-1dfceb53bd45",
+    "question_key": "software_testing_definition_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The primary purpose of software testing is to speed up the development process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because the primary purpose of software testing is to ensure the application works as expected, meets requirements, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7bc7c4cf-5ef1-40fb-9763-0785f4d773a9",
+    "question_key": "software_testing_definition_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Software testing ensures that an application works as intended and meets requirements.\nStatement II: Software testing guarantees that the application is entirely free of bugs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because software testing ensures the application works as expected and meets requirements, but it cannot guarantee the software is entirely free of bugs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e13b3aa9-484f-4e7a-b86d-21396f3935a0",
+    "question_key": "software_testing_definition_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the key purposes of software testing? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure the software works as expected",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To meet the required needs of users",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To identify bugs before they reach users",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To guarantee the software is visually appealing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct because software testing ensures the application works as expected, meets requirements, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c1b7bcc1-6b12-48f3-bfbc-016c7ed124ad",
+    "question_key": "software_testing_definition_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key purposes of software testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To ensure the software meets requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To check if the software works as expected",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To identify bugs before they reach users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because software testing ensures the application works as expected, meets requirements, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "24c867ed-ccbf-4a32-9895-438482ba3f48",
+    "question_key": "software_testing_definition_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is the primary purpose of software testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Fundamentals of Software Testing",
+        "UNDERSTAND",
+        "explaining_software_testing",
+        "software_testing_definition_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To guarantee the software is entirely free of bugs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To speed up the software development process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To ensure the software is visually appealing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because the primary purpose of software testing is to ensure the application works as expected, meets requirements, and identifies bugs before they reach users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ee473df-dca7-4825-ba64-eee0e642ebb3",
+    "question_key": "software_testing_definition_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following terms with their descriptions:\nList I:\nA. Software testing\nB. Requirement analysis\nC. Test case development\nList II:\n1. Creating steps, test data, and expected results\n2. Checking whether an application works as expected\n3. Studying and analyzing what needs to be tested",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Software Testing Life Cycle (STLC)",
+        "Understand",
+        "Understand the definitions of software testing, requirement analysis, and test case development",
+        "software_testing_definition_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Software testing - 2, Requirement analysis - 3, Test case development - 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing - 1, Requirement analysis - 2, Test case development - 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing - 3, Requirement analysis - 1, Test case development - 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing - 2, Requirement analysis - 1, Test case development - 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Software testing ensures the application works as expected (2), requirement analysis identifies what needs to be tested (3), and test case development creates steps and expected results (1)",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1c15af71-e9a4-4863-814b-5b31f124dfc3",
+    "question_key": "stlc_phases_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In which phase of the Software Testing Life Cycle (STLC) are test cases prepared with specific steps and expected outcomes?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Test Planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Test Case Development",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Test Environment Setup",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Test Cycle Closure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Test Case Development is the phase where test cases are prepared with steps, test data, and expected outcomes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c6d321da-2c05-4cb8-9a41-ce0ad12fc4b4",
+    "question_key": "stlc_phases_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During the Test Case Development phase, test cases are created with steps, test data, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "expected results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "test environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "project requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "risk assessments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Test Case Development involves creating test cases with steps, test data, and expected results to guide testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5eec7c01-c8d8-4f03-8deb-14cd204b7ee5",
+    "question_key": "stlc_phases_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Test Case Development phase involves creating test cases with steps, test data, and expected results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because the Test Case Development phase focuses on creating test cases with steps, test data, and expected results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5340ca48-6e91-4b99-b80f-19fa2456b7eb",
+    "question_key": "stlc_phases_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Test cases are created during the Test Execution phase of the Software Testing Life Cycle (STLC).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because test cases are created during the Test Case Development phase, not the Test Execution phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9ad12205-1a81-4bc0-9938-7fb569530bdc",
+    "question_key": "stlc_phases_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Test Case Development involves creating test cases with steps, test data, and expected results\nStatement II: Test Planning defines the scope, approach, tools, timeline, and resources for testing",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Software Testing Life Cycle (STLC)",
+        "Understand",
+        "Understand the activities involved in different STLC phases",
+        "stlc_phases_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Test Case Development involves creating test cases, and Test Planning defines the scope, approach, and resources for testing",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c55c346-df68-429a-9f79-6c69a32a774e",
+    "question_key": "stlc_phases_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key activities in the Test Case Development phase of the STLC?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating test cases with steps",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Preparing test data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Setting up the test environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Defining expected results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Test Case Development involves creating test cases with steps, preparing test data, and defining expected results. Setting up the test environment is a separate phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3c8379f3-e626-4dd5-a795-ec7bc03a95f6",
+    "question_key": "stlc_phases_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following activities are part of the Test Case Development phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing Life Cycle",
+        "Phases of STLC",
+        "UNDERSTAND",
+        "software_testing_life_cycle",
+        "stlc_phases_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating test cases with steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Preparing test data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Defining expected results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are part of the Test Case Development phase, which involves creating test cases, preparing test data, and defining expected results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c914b59-451f-4527-b5d8-178f62e76aa3",
+    "question_key": "stlc_phases_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following activities are part of the Test Execution phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Software Testing Life Cycle (STLC)",
+        "Apply",
+        "Identify activities specific to the Test Execution phase",
+        "stlc_phases_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Running test cases and checking results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reporting defects found during testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Recording test outcomes for analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed activities are part of the Test Execution phase, which includes running test cases, reporting defects, and recording outcomes",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3cc2e114-b5cc-4a79-8771-682af4474be0",
+    "question_key": "stlc_phases_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the STLC phases in List I with their key activities in List II:\nList I:\nA. Requirement Analysis\nB. Test Planning\nC. Test Case Development\nList II:\n1. Creating test cases with steps and expected results\n2. Studying and analyzing what needs to be tested\n3. Defining scope, approach, and resources",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Software Testing Life Cycle (STLC)",
+        "Understand",
+        "Understand the key activities in each phase of the STLC",
+        "stlc_phases_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requirement Analysis - 2, Test Planning - 3, Test Case Development - 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Analysis - 1, Test Planning - 2, Test Case Development - 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Analysis - 3, Test Planning - 1, Test Case Development - 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Analysis - 1, Test Planning - 3, Test Case Development - 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Requirement Analysis involves studying what needs to be tested (2), Test Planning defines scope and resources (3), and Test Case Development creates test cases (1)",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16f76a62-7f2a-4922-86bc-cfd0f903c120",
+    "question_key": "sdlc_vs_stlc_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the relationship between the Software Development Life Cycle (SDLC) and the Software Testing Life Cycle (STLC)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "STLC is a distinct process, separate from the SDLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDLC includes STLC as a focused part for testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "STLC includes SDLC as a focused part for development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDLC and STLC are unrelated processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because the STLC is a focused part of the SDLC specifically dedicated to testing software.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e1e8af5e-8373-489a-8658-4c0d96e0d16a",
+    "question_key": "sdlc_vs_stlc_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "The Software Testing Life Cycle (STLC) is a focused part of the \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Software Development Life Cycle",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Software Maintenance Cycle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software Deployment Process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software Implementation Framework",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct answer is \"Software Development Life Cycle\" because the STLC is specifically a part of the SDLC that focuses on testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd370813-b896-4fe7-a454-ed4ac0afdd7d",
+    "question_key": "sdlc_vs_stlc_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Software Testing Life Cycle (STLC) is a structured part of the Software Development Life Cycle (SDLC).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because the STLC is a structured part of the SDLC, focusing specifically on software testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "46355938-997b-407f-b4f1-f78f35807c46",
+    "question_key": "sdlc_vs_stlc_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Software Development Life Cycle (SDLC) is a focused part of the Software Testing Life Cycle (STLC).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because the STLC is a focused part of the SDLC, not the other way around.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "324b5e81-c3ff-4c33-a43f-c6aa457a9560",
+    "question_key": "sdlc_vs_stlc_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The STLC is part of the SDLC.\nStatement II: The SDLC focuses only on software testing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because the STLC is part of the SDLC, but the SDLC covers more than just testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3d595202-47fb-490f-9f1a-b67cd48a26fb",
+    "question_key": "sdlc_vs_stlc_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about the relationship between SDLC and STLC?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The STLC is a part of the SDLC",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The SDLC includes phases beyond testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The SDLC is a part of the STLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The STLC focuses on software development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because the STLC is a focused part of the SDLC, and the SDLC includes phases beyond testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d6d1c091-4e61-40c5-954a-8fc8d17b54cf",
+    "question_key": "sdlc_vs_stlc_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about SDLC and STLC are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The STLC is a structured part of the SDLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The SDLC includes phases beyond testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The STLC focuses specifically on testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because the STLC is a structured part of the SDLC, which includes more than just testing, and the STLC focuses specifically on testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84bd2362-8cbc-4289-a9ca-4943c7aea48a",
+    "question_key": "sdlc_vs_stlc_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about SDLC and STLC is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development vs Testing",
+        "SDLC vs STLC",
+        "UNDERSTAND",
+        "difference_between_sdlc_and_stlc",
+        "sdlc_vs_stlc_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The SDLC is a part of the STLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The STLC focuses on software deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The SDLC only includes testing phases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options are correct because the SDLC is not a part of the STLC, the STLC focuses on testing, and the SDLC includes more than just testing phases.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3c3207f-9aa1-42b3-843b-ac090317fe31",
+    "question_key": "sdlc_vs_stlc_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following phases with their respective cycles:\nList I:\nA. Requirement Gathering\nB. Test Case Development\nC. Maintenance\nList II:\n1. SDLC\n2. STLC\n3. SDLC",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Software Testing Life Cycle (STLC)",
+        "Understand",
+        "Differentiate between SDLC and STLC phases",
+        "sdlc_vs_stlc_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requirement Gathering - SDLC, Test Case Development - STLC, Maintenance - SDLC",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Gathering - STLC, Test Case Development - SDLC, Maintenance - SDLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Gathering - SDLC, Test Case Development - SDLC, Maintenance - STLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Gathering - STLC, Test Case Development - SDLC, Maintenance - STLC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Requirement Gathering and Maintenance are SDLC phases, while Test Case Development is an STLC phase",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "487e4202-ae2c-4cbf-878c-4a2ede7fb910",
+    "question_key": "testing_methods_overview_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which testing method focuses only on inputs and expected outputs without requiring knowledge of the internal code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Black Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "White Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gray Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integration Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and expected outputs without requiring any knowledge of the internal code or structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "75a87584-ef9a-4a86-9fbc-3fb57c00c783",
+    "question_key": "testing_methods_overview_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The testing method that involves checking software without knowing its internal code is called \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Black Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "White Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gray Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Unit Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing involves checking software without any knowledge of its internal code or structure, focusing only on inputs and outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1f4ee7b5-50a8-417d-bf23-a8bdb9ad3120",
+    "question_key": "testing_methods_overview_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Black Box Testing involves checking software without knowing its internal code or structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because Black Box Testing focuses on inputs and expected outputs without requiring knowledge of the internal code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f789fd1-a0bd-4061-8b3f-15f9fc8e04d3",
+    "question_key": "testing_methods_overview_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "White Box Testing involves checking software without knowing its internal code or structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because White Box Testing requires full knowledge of the internal code and structure, unlike Black Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "180651f2-b4ca-479c-9fcc-b9f7e8c5a9ae",
+    "question_key": "testing_methods_overview_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Black Box Testing focuses on inputs and outputs without requiring knowledge of the internal code.\nStatement II: White Box Testing requires knowledge of the internal code and structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Black Box Testing focuses on inputs and outputs without internal code knowledge, while White Box Testing requires full code access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7b7fc547-a68d-42dc-a1f4-4199e357841b",
+    "question_key": "testing_methods_overview_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of Black Box Testing? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Testing",
+        "Testing Methods",
+        "Understand",
+        "Identify the key characteristics of Black Box Testing",
+        "testing_methods_overview_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Focuses on inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Does not require knowledge of internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tester interacts with the software like a user",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Can identify missing functions or features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and outputs, does not require internal code knowledge, involves user-like interaction, and can identify missing features",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "67bf2815-6f2c-4c16-8940-cc7d25aedc1b",
+    "question_key": "testing_methods_overview_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about Black Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It focuses on inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It does not require knowledge of internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testers interact with the software like users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options describe characteristics of Black Box Testing, including its focus on inputs, lack of code knowledge, and user-like interaction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc9ec64d-65ed-48b6-8125-955f112f124f",
+    "question_key": "testing_methods_overview_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of Black Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requires full access to the codebase",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tests internal logic and structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Focuses on loops and conditions in code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options describe Black Box Testing, as it does not involve internal code or structure and focuses only on inputs and outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9255d3f8-ca7d-4a92-9255-25625c77d612",
+    "question_key": "testing_methods_overview_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following testing methods with their characteristics:\nList I:\nA. Black Box Testing\nB. White Box Testing\nC. Gray Box Testing\nList II:\n1. Requires full knowledge of internal code\n2. Combines partial code knowledge with user-like testing\n3. Focuses only on inputs and outputs",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Types of Testing Methods",
+        "UNDERSTAND",
+        "types_of_testing_methods",
+        "testing_methods_overview_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and outputs (A-3), White Box Testing requires full code knowledge (B-1), and Gray Box Testing combines partial code knowledge with user-like testing (C-2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47fef647-0c36-4fa7-8b8c-d37e2e6769bb",
+    "question_key": "black_box_testing_focus_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary focus of Black Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Internal code and logic analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Partial visibility of the system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database queries and structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and expected outputs, without analyzing the internal code or logic.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "adc291ef-08dd-434f-9e41-eb447af8c658",
+    "question_key": "black_box_testing_focus_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Black Box Testing primarily focuses on \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "internal logic and structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "partial code visibility",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "database structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and expected outputs, ignoring the internal logic or structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a6c58486-1923-4858-b745-8ed32869f73f",
+    "question_key": "black_box_testing_focus_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Black Box Testing focuses on inputs and outputs without examining internal code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because Black Box Testing focuses on inputs and outputs, not internal code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0001d785-a5c7-46cc-8cb6-4d657c886630",
+    "question_key": "black_box_testing_focus_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Black Box Testing requires full visibility of the internal code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because Black Box Testing does not require visibility of the internal code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1a466944-9689-4f72-86c1-c6e2b263a3c4",
+    "question_key": "black_box_testing_focus_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Black Box Testing examines internal code logic.\nStatement II: Black Box Testing focuses on inputs and expected outputs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement II is correct because Black Box Testing focuses on inputs and outputs, not internal code logic.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "803fd074-0de7-43c5-8519-a2d3f1ae4c55",
+    "question_key": "black_box_testing_focus_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all that apply to Black Box Testing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It focuses on inputs and outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires no knowledge of internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It examines database structures",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests internal logic and loops",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Black Box Testing focuses on inputs and outputs and does not require knowledge of internal code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f13a8637-d891-428b-87bd-63b52dc0208f",
+    "question_key": "black_box_testing_focus_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about Black Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It focuses on inputs and expected outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It does not require internal code knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests the application like a user would",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options are correct as they describe the characteristics of Black Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc84501c-a037-4bfa-b816-e7fa26bfff1d",
+    "question_key": "black_box_testing_focus_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about Black Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires full visibility of internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It examines logic and loops directly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses on database queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options are correct because Black Box Testing does not involve internal code, logic, or database queries.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "260e732b-f0b6-49bd-bf6e-947575aec912",
+    "question_key": "black_box_testing_focus_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following aspects with their relevance to Black Box Testing:\nList I:\nA. Focus\nB. Code visibility\nC. Tester perspective\nList II:\n1. Inputs and outputs\n2. No internal code access\n3. User-like interaction",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Black Box Testing",
+        "UNDERSTAND",
+        "black_box_testing",
+        "black_box_testing_focus_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct mapping is A-1 (focus on inputs and outputs), B-2 (no internal code access), and C-3 (user-like interaction).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "322d104d-9e63-464d-b302-8ecdbef24ba6",
+    "question_key": "white_box_testing_focus_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does White Box Testing primarily focus on?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Testing the internal structure, logic, and code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Testing the system without knowing internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Combining partial code knowledge with user perspective",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing only the user interface of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "White Box Testing focuses on testing the internal structure, logic, and code of the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ea5ac70-6bc4-4c81-bf1f-fe05253fced8",
+    "question_key": "white_box_testing_focus_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "White Box Testing requires knowledge of the internal \\_\\_\\_\\_\\_\\_\\_ of the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "structure, logic, and code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "inputs and outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "user interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "external features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "White Box Testing requires knowledge of the internal structure, logic, and code to test the application thoroughly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58911c11-e256-4b9c-b9be-2bbfd7f99dc8",
+    "question_key": "white_box_testing_focus_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "White Box Testing involves testing the internal structure, logic, and code of an application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because White Box Testing focuses on testing the internal structure, logic, and code of the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "661ff63a-c5f1-4c46-8b1b-16f23ac16f10",
+    "question_key": "white_box_testing_focus_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "White Box Testing is performed without any knowledge of the internal code of the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because White Box Testing requires knowledge of the internal structure, logic, and code of the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f569c7ed-8383-4b35-8056-bd0feed0fe6a",
+    "question_key": "white_box_testing_focus_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: White Box Testing requires full access to the internal code of the application.\nStatement II: White Box Testing focuses on user interactions without viewing the internal structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because White Box Testing requires full access to the internal code, while Statement II describes Black Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "036f2287-07b7-48c9-be73-bf092cc608c6",
+    "question_key": "white_box_testing_focus_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of White Box Testing? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires knowledge of internal code and logic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses on testing loops and conditions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is performed without viewing the internal structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is typically done by developers or testers with programming knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "White Box Testing requires knowledge of internal code and logic, focuses on loops and conditions, and is usually done by developers or testers with programming expertise.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "418b58fd-f1f1-42b6-beb0-dd59173df2e5",
+    "question_key": "white_box_testing_focus_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about White Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It tests the internal structure and logic of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires programming knowledge to understand the code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is often performed by developers or test engineers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct as they describe key characteristics of White Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d8c2b67-7252-49a6-9f96-feec309bed6d",
+    "question_key": "white_box_testing_focus_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a characteristic of White Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It tests the internal structure and logic of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires programming knowledge to understand the code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses only on user inputs and outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because White Box Testing does not focus only on user inputs and outputs; that describes Black Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "36e9de02-c15d-4eee-8cb4-dffa92e74d7f",
+    "question_key": "white_box_testing_focus_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following characteristics with the correct testing method.\nList I:\nA. Requires knowledge of internal code\nB. Focuses on user interactions only\nC. Combines partial code knowledge with user perspective\nList II:\n1. Black Box Testing\n2. White Box Testing\n3. Gray Box Testing",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "White Box Testing",
+        "UNDERSTAND",
+        "white_box_testing",
+        "white_box_testing_focus_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A matches White Box Testing (2), B matches Black Box Testing (1), and C matches Gray Box Testing (3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6261877d-8da1-42b2-8c64-ad4dcc6c1c36",
+    "question_key": "gray_box_testing_hybrid_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement best describes Gray Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It tests software with no knowledge of its internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests software with full access to its internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests software with partial knowledge of its internal system",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It only focuses on testing the user interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gray Box Testing involves testing software with partial knowledge of its internal system, combining elements of both Black Box and White Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3a0ac1d4-8608-4869-bc50-fb9f0e7c7aaf",
+    "question_key": "gray_box_testing_hybrid_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gray Box Testing combines external testing with \\_\\_\\_\\_\\_\\_\\_ knowledge of the internal system.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "no",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "full",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "partial",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "complete",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gray Box Testing combines external testing with partial knowledge of the internal system, making it a hybrid approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2991bbd4-9a67-473f-8e1b-b1cd8b99a668",
+    "question_key": "gray_box_testing_hybrid_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Gray Box Testing involves partial knowledge of the internal system.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True, because Gray Box Testing combines partial knowledge of the internal system with external testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "86b41a78-237d-4aca-a65d-e5ddea2ffbec",
+    "question_key": "gray_box_testing_hybrid_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Gray Box Testing requires full access to the internal system's code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False, because Gray Box Testing involves partial, not full, knowledge of the internal system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47f323aa-06bf-4860-b6c3-2dc297215bb2",
+    "question_key": "gray_box_testing_hybrid_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Gray Box Testing combines elements of Black Box and White Box Testing.\nStatement II: Gray Box Testing requires no knowledge of the internal system.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because Gray Box Testing combines Black Box and White Box Testing, but it requires partial knowledge of the internal system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fc2897e4-dd2d-4b19-a820-4eabdf93f6f7",
+    "question_key": "gray_box_testing_hybrid_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all correct statements about Gray Box Testing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It combines external testing with partial knowledge of the internal system",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires no knowledge of the internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is a hybrid approach between Black Box and White Box Testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires full access to the internal system's code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gray Box Testing is a hybrid approach combining external testing with partial knowledge of the internal system; it does not require full or no knowledge of the internal code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62f6de6c-e6c6-41fc-ab17-e0b0d98e1680",
+    "question_key": "gray_box_testing_hybrid_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of Gray Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It combines Black Box and White Box Testing methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It involves partial knowledge of the internal system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tests both inputs and outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct as they describe the characteristics of Gray Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "01778a1c-61fd-4d6f-8b81-b5958309bf8f",
+    "question_key": "gray_box_testing_hybrid_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a characteristic of Gray Box Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires no knowledge of the internal system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It involves full access to the internal code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses only on user interface testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because Gray Box Testing involves partial knowledge of the internal system and combines Black Box and White Box Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b816e1e9-7603-4713-ba85-d9330bb646a4",
+    "question_key": "gray_box_testing_hybrid_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following characteristics with their testing methods:\n**List I**\nA. Black Box Testing\nB. White Box Testing\nC. Gray Box Testing\n**List II**\n1. Combines partial internal knowledge with external testing\n2. Requires no internal code knowledge\n3. Requires full internal code access",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Testing Methods",
+        "Gray Box Testing",
+        "UNDERSTAND",
+        "gray_box_testing",
+        "gray_box_testing_hybrid_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-2 corresponds to Black Box Testing (no internal code knowledge), B-3 to White Box Testing (full internal code access), and C-1 to Gray Box Testing (partial internal knowledge with external testing).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ce040965-ac71-4e98-a802-54b4157d86e3",
+    "question_key": "functional_vs_non_functional_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary focus of Functional Testing compared to Non-Functional Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional Testing focuses on features, while Non-Functional Testing focuses on performance",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing focuses on usability, while Non-Functional Testing focuses on security",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing focuses on speed, while Non-Functional Testing focuses on features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing focuses on reliability, while Non-Functional Testing focuses on functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing evaluates the features of the system, while Non-Functional Testing evaluates performance aspects like speed and usability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7df8580d-3a2a-4913-a33b-8f702abc94a3",
+    "question_key": "functional_vs_non_functional_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Functional Testing checks \\_\\_\\_\\_\\_\\_\\_, while Non-Functional Testing checks how well the system performs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "what the system does",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "how secure the system is",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "how fast the system is",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "the system's usability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing evaluates what the system does, such as whether features work as intended.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32c5f5cd-88d1-441b-aa99-0363a3ef555d",
+    "question_key": "functional_vs_non_functional_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Functional Testing evaluates whether features work as intended, while Non-Functional Testing evaluates system performance and usability.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing checks features, while Non-Functional Testing examines performance and usability aspects.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ea079e3e-2aa4-4abe-8afc-dd599fef872b",
+    "question_key": "functional_vs_non_functional_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Non-Functional Testing focuses on what the system does, while Functional Testing focuses on how well the system performs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing evaluates what the system does, while Non-Functional Testing evaluates how well it performs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "18b5d2f5-0b80-4c98-b177-ad91ab30c060",
+    "question_key": "functional_vs_non_functional_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Functional Testing evaluates system features.\nStatement II: Non-Functional Testing evaluates system performance and usability.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct as Functional Testing focuses on features, and Non-Functional Testing focuses on performance and usability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3f553f6a-9731-4296-a278-024eb4f2767c",
+    "question_key": "functional_vs_non_functional_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about Functional and Non-Functional Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional Testing focuses on system features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Non-Functional Testing evaluates performance and usability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing evaluates how fast the system performs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Non-Functional Testing checks whether features work as intended",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing evaluates features, while Non-Functional Testing evaluates performance and usability aspects.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5abfe783-18db-495e-96f0-13918e364c09",
+    "question_key": "functional_vs_non_functional_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe Functional and Non-Functional Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional Testing evaluates system features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Non-Functional Testing evaluates system performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing checks what the system does",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options are correct as they accurately describe Functional and Non-Functional Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3603ba5c-bb64-4127-8830-92f34a87874d",
+    "question_key": "functional_vs_non_functional_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following incorrectly describe Functional and Non-Functional Testing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional Testing evaluates system performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Non-Functional Testing checks system features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional Testing focuses on usability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the provided options are incorrect as they misrepresent Functional and Non-Functional Testing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "324176db-5efa-460e-b291-fc6540e2c053",
+    "question_key": "functional_vs_non_functional_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following types of testing with their primary focus:\nList I:\nA. Functional Testing\nB. Non-Functional Testing\nList II:\n1. Evaluates system performance\n2. Evaluates system features",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Types of Software Testing",
+        "Functional vs Non-Functional Testing",
+        "UNDERSTAND",
+        "functional_testing_non_functional_testing",
+        "functional_vs_non_functional_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Functional Testing evaluates system features, while Non-Functional Testing evaluates system performance.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

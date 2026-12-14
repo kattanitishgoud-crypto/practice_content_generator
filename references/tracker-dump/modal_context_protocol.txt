@@ -1,0 +1,419 @@
+CLASS ROMM QUIZ | PART1  (40)
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Host
+QUESTION_KEY: mcp_host_definition_003
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is an MCP Host?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_host
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The platform that acts as a bridge between the user, LLM, and MCP server
+OPTION_2: A database storage system
+OPTION_3: A programming language compiler
+OPTION_4: A web browser
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The MCP Host is the platform or environment that acts as a bridge between the user, the LLM, and the MCP server. Examples include Cursor IDE, Windsurf, Claude, n8n, and langflow.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+ensure all the options length should be same || done
+-----
+SUB_TOPIC: MCP Host
+QUESTION_KEY: mcp_host_definition_003_blank
+BASE_QUESTION_KEYS: mcp_host_definition_003
+QUESTION_TEXT: The \_\_\_\_\_\_\_\_ is the platform that acts as a bridge between the user, the LLM, and the MCP server.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_host
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: MCP Host
+OPTION_2: Database system
+OPTION_3: Programming compiler
+OPTION_4: Web browser
+
+what is meant by programming compiler did student know about this keyword || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Server
+QUESTION_KEY: mcp_server_definition_005
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is an MCP Server?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_server
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: External systems that provide tools and capabilities that agents can use
+OPTION_2: A database management system
+OPTION_3: A web hosting service
+OPTION_4: A code editor
+CORRECT_OPTION: OPTION_1
+EXPLANATION: MCP Server refers to external systems that provide tools and capabilities that agents can use, like Google Drive, Slack, and LinkedIn. It is like a wrapper around tools with documentation on how to access and use them.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+ensure length of the other options should be same || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Server
+QUESTION_KEY: mcp_server_definition_005_blank
+BASE_QUESTION_KEYS: mcp_server_definition_005
+QUESTION_TEXT: \_\_\_\_\_\_\_\_ refers to external systems that provide tools and capabilities that agents can use.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_server
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: MCP Server
+OPTION_2: Database system
+OPTION_3: Web hosting service
+OPTION_4: Code editor
+CORRECT_OPTION: OPTION_1
+EXPLANATION: MCP Server refers to external systems that provide tools and capabilities that agents can use, like Google Drive, Slack, and LinkedIn.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+here wrong options should be like host,clent,server type applicable in all || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Server
+QUESTION_KEY: mcp_server_definition_005_negative
+BASE_QUESTION_KEYS: mcp_server_definition_005
+QUESTION_TEXT: Which of the following is NOT a characteristic of MCP Server?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_server
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: None of the given options
+OPTION_2: Provides tools and capabilities for agents
+OPTION_3: Acts as a wrapper around tools
+OPTION_4: Provides documentation on tool access
+CORRECT_OPTION: OPTION_1
+EXPLANATION: MCP Server provides tools and capabilities for agents, acts as a wrapper around tools, and provides documentation on how to access and use them. It does not manage database storage.
+BLOOM_LEVEL: ANALYZING
+-END-
+
+did we mention about characteristics anywhere
+
+instead of this question you can ask for the examples of mcp server || done(if i ask fr examples then the outcome will be different from base question
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Client
+QUESTION_KEY: mcp_client_definition_008
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does an MCP Client do?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_client
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Maintains a dedicated connection to one MCP server to access tools, resources, and prompts
+OPTION_2: Stores data in databases
+OPTION_3: Compiles programming code
+OPTION_4: Hosts websites
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The MCP Client maintains a dedicated connection to one MCP server to access the tools, resources, and prompts.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+same here change the options length equally || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Comparison
+QUESTION_KEY: mcp_api_similarity_021
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the similarity between MCP and an API?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_api_comparison
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Both are used for model training
+OPTION_2: Both provide a standardized communication method between systems
+OPTION_3: Both store user preferences
+OPTION_4: Both require manual tool configuration
+CORRECT_OPTION: OPTION_2
+EXPLANATION: Both MCP and APIs provide standardized communication methods. APIs standardize how web applications interact with backend servers, databases, and services, while MCP standardizes how AI applications interact with external systems like prompts, tools, and resources.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+did anywhere we talk about similarity?  what is the outcome of this question || removed question
+-----
+CLASS ROMM QUIZ | PART2  (16)
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: Mistral AI
+QUESTION_KEY: mistral_ai_definition_014_mcq
+BASE_QUESTION_KEYS: mistral_ai_definition_014
+QUESTION_TEXT: What is Mistral AI?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mistral_ai
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: An AI startup that develops large language models
+OPTION_2: A hardware manufacturing company
+OPTION_3: A database management system
+OPTION_4: A web hosting service
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Mistral AI is an AI startup that focuses on developing large language models, providing good context lengths, and reasoning capabilities.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+__________________
+TOPIC: Model Context Protocol
+SUB_TOPIC: Mistral AI
+QUESTION_KEY: mistral_ai_definition_014
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does Mistral AI focus on?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mistral_ai
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Developing large language models
+OPTION_2: Providing good context lengths
+OPTION_3: Reasoning capabilities
+OPTION_4: Building hardware devices
+CORRECT_OPTION: OPTION_1, OPTION_2, OPTION_3
+EXPLANATION: Mistral AI is an AI startup that focuses on developing large language models, providing good context lengths, and reasoning capabilities.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+(what is the difference between these two questions? || removed one question done
+-----
+SUB_TOPIC: Mistral AI
+QUESTION_KEY: mistral_ai_definition_014_blank
+BASE_QUESTION_KEYS: mistral_ai_definition_014
+QUESTION_TEXT: \_\_\_\_\_\_\_\_ is an AI startup that focuses on developing large language models and providing good context lengths.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mistral_ai
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Mistral AI
+OPTION_2: Hardware Inc
+OPTION_3: Database Systems
+OPTION_4: Web Services
+
+what is hardware inc? also what are web services || done
+-----
+Statement I: Mistral AI focuses on developing large language models.
+Statement II: Mistral AI provides database storage systems.
+
+here we dont know wather it will provide or not because it may provide || done
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Node Identification
+QUESTION_KEY: identify_mcp_functional_029
+BASE_QUESTION_KEYS: identify_mcp_node_027
+QUESTION_TEXT: Which of the following images represents the node that connects to external MCP servers to access tools?
+
+![mcp](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/mcp.png)
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_client_node
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: ![google gemini](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/webhook.png)
+OPTION_2: ![ai agent](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/merge.png)
+OPTION_3: ![mistral](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/mistral.png)
+OPTION_4: ![mcp client](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/mcp.png)
+CORRECT_OPTION: OPTION_4
+EXPLANATION: The MCP Client node connects to external MCP servers, providing the AI Agent with access to tools, resources, and prompts through a standardized protocol.
+BLOOM_LEVEL: APPLICATION
+-END-
+
+already provided the answer in the question itself || done
+-----
+MCQ(15)
+-----
+Which of the following are examples of MCP Hosts?
+
+is it singular or plural || done
+-----
+OPTION_3: Needs custom code for each integration
+OPTION_4: Works only with specific models
+
+what is meant by custom code here || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: Problems Solved by MCP
+QUESTION_KEY: mcp_problem_solution_033
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What problem does the Model Context Protocol (MCP) solve for AI agents?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Memory optimization
+OPTION_2: Lack of standardization in tool integration
+OPTION_3: Network speed issues
+OPTION_4: API rate limit errors
+
+
+(check all other options) || checked the partial correctness and technocal correctness its  fine
+-----
+QUESTION_TEXT: In n8n, which node connects to external MCP servers?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_n8n_mcp_node
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: MCP Client Node
+OPTION_2: Simple Memory Node
+OPTION_3: HTTP Request Node
+OPTION_4: Split Out Items Node
+
+did student know about split out items node || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Client Responsibility
+QUESTION_KEY: mcp_client_responsibility_037
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: The MCP Client in n8n is responsible for:
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_client_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Hosting external servers
+OPTION_2: Connecting and accessing tools from MCP servers
+OPTION_3: Managing user sessions
+OPTION_4: Generating new APIs
+
+what is meant by hosting external servers,? || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Advantages
+QUESTION_KEY: mcp_simple_advantage_041
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is one advantage of using MCP?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_benefits
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Plug and Play integration
+OPTION_2: Slower processing
+OPTION_3: More manual work
+OPTION_4: Limited tools
+CORRECT_OPTION: OPTION_1
+EXPLANATION: One advantage of MCP is Plug and Play integration, which allows direct integration of MCP servers without additional work.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+instead can ask for advantages || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Host
+QUESTION_KEY: mcp_host_role_042
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does the MCP Host do?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_host_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Acts as a bridge between user, LLM, and MCP server
+OPTION_2: Stores files permanently
+OPTION_3: Creates websites
+OPTION_4: Sends text messages
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The MCP Host acts as a bridge between the user, the LLM, and the MCP server.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+instead options should be remaining definations of client ,server should be present || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Server
+QUESTION_KEY: mcp_server_simple_role_043
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does an MCP Server provide?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_server_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Tools and capabilities for agents
+OPTION_2: Video games
+OPTION_3: Music files
+OPTION_4: Weather reports
+CORRECT_OPTION: OPTION_1
+EXPLANATION: MCP Server provides tools and capabilities that agents can use, like Google Drive, Slack, and LinkedIn.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+here check for the remaining options because here weather reports also proper right (indirectly it can get the weather via tools?) || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Client
+QUESTION_KEY: mcp_client_simple_function_044
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does the MCP Client connect to?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_client_connection
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: MCP Server
+OPTION_2: Television
+OPTION_3: Radio
+OPTION_4: Printer
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The MCP Client maintains a dedicated connection to one MCP server to access tools, resources, and prompts.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+question is ambigous || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: MCP Comparison
+QUESTION_KEY: mcp_usb_comparison_045
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: MCP is compared to which connection standard?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mcp_analogy
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: USB-C
+OPTION_2: Bluetooth
+OPTION_3: WiFi
+OPTION_4: Ethernet
+CORRECT_OPTION: OPTION_1
+EXPLANATION: MCP is compared to a USB-C port - a standardized way for AI models to connect to various tools, just like USB-C connects devices to accessories.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+dont use anology questions in mcqs here we are not expwewcting students to remember the anology || done
+-----
+TOPIC: Model Context Protocol
+SUB_TOPIC: Mistral AI
+QUESTION_KEY: mistral_simple_047
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What type of models does Mistral AI develop?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_mistral_basics
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Large language models
+OPTION_2: Small image models
+OPTION_3: Audio editing tools
+OPTION_4: Video games
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Mistral AI is an AI startup that focuses on developing large language models with good context lengths and reasoning capabilities.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+remaining options are also possible right? || done

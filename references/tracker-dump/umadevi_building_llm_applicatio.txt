@@ -1,0 +1,136 @@
+GOOGLE_API_KEY="your_google_gemini_api_key_here"
+TAVILY_API_KEY="your_tavily_api_key_here"
+RAPIDAPI_KEY="your_rapidapi_key_here || create the env file in the porefillied code but mention that add those keys in env file || done
+-----
+In this project, let's build a SkillMap Agent using Python that utilizes LangChain to create an AI Agent powered by Google Gemini model. The agent autonomously researches skill demand in the industry using Tavily Search and fetches real job openings using the JSearch API from RapidAPI. || keep it as functinalities dont mention the tools || done
+-----
+Import the required modules: os, requests, load_dotenv, create_agent, init_chat_model, tool, and TavilySearch.
+Load all three API keys from the .env file using load_dotenv() and os.getenv(). || this is not required || done
+-----
+Define a function named search_jobs that takes skill (str) and location (str) as parameters and returns a list. || use implement and provide the prefillied code || done
+-----
+dont go indetail 
+Use the @tool decorator to register it as a LangChain tool. || dont go in depth as students already know how to make it as tool || done
+-----
+Add a docstring: "Search for jobs requiring a specific skill using JSearch API from RapidAPI." || same for this || done
+-----
+Go to the JSearch API page on RapidAPI, subscribe to the free plan, navigate to the Search endpoint.
+select Python > Requests from the code snippets panel, and copy the generated url, headers, and querystring code snippet into your function.
+Set the querystring with query as f"{skill} in {location}", page as "1", and num_pages as "1".
+Make a GET request using requests.get() with the url, headers, and params.
+Extract the "data" key from the JSON response using .get("data", []).
+Loop through the first 5 jobs and extract: job_title, employer_name, job_city, job_employment_type, and job_apply_link.
+Return the list of results. || instead of this make sure to directly put that in simplified manner || done
+-----
+Use create_agent from LangChain with the model, both tools, and the system prompt. || dont explicity mention || done
+-----
+Invoke the agent with a user query: "What's the demand for generative ai in the industry and show me related job openings in India". || use as example || done
+-----
+You must use init_chat_model from langchain.chat_models to initialize the model.
+The model string must be "google_genai:gemini-2.5-flash".
+You must use TavilySearch from langchain_tavily with max_results=5 and search_depth="advanced".
+The custom tool must be created using the @tool decorator from langchain.tools.
+The custom tool function must be named search_jobs with parameters skill: str and location: str and return type list.
+All API keys must be loaded using load_dotenv() and os.getenv().
+You must use create_agent from langchain.agents to create the agent with the model, tools list, and system prompt.
+The agent must be invoked using .invoke() with the messages list in the format: {"messages": [{"role": "user", "content": user_query}]}.
+The final response must be printed using response["messages"][-1].content. || try to reduce || done
+-----
+TravelBuddy Agent
+-----
+In this project, let's build a TravelBuddy Agent using Python that utilizes LangChain to create an AI Agent powered by Google Gemini model. The agent autonomously researches travel destinations using Tavily Search and fetches real flight options using SerpAPI Google Flights. || ensure what functinality it does no nee dto go in detail || done
+-----
+esnure above review inputs are handled in all the reamining code || done
+-----
+Initialize the google_genai:gemini-2.5-flash model using init_chat_model with the Google Gemini API key. || just redirect them to initaize the modal || done
+-----
+dont be reduandant across the practices || done
+-----
+plan trips by researching destinations and finding flight options. || mention as cheapest flights || done
+-----
+In this project, let's build a CourseFinder Agent using Python that utilizes LangChain Agents to help users discover learning resources by combining web research and YouTube course search capabilities. || should be clearly mention what is the output we will get || done
+-----
+for youtube api key provide the steps to create in detail || done
+-----
+(Enable the YouTube Data API v3 in your Google Cloud Console) || keep in important note || done
+-----
+Make the YouTube search function a LangChain tool that accepts a skill parameter and uses the YouTube Data API v3 search endpoint || provide the link here itself || done
+-----
+Memory agents
+-----
+In this project, let's build a SkillMap Agent using LangChain to help users understand skill demand in the industry and find matching job opportunities with real-time job listings with conversational memory. || highlight the conversational memory here
+-----
+Use the same config parameter for both agent invocations to maintain conversation continuity || dont use same agent instead use the follow up
+-----
+Use the same config dictionary for both agent invocations to maintain conversation continuity || same as above point
+-----
+RAG Agents
+-----
+Research Assistant Agent || change the name || done
+-----
+The attention_is_all_you_need.pdf file is already provided in your project directory || done
+-----
+Clinical Decision Support Assistant || similfiy the name || done
+-----
+WHO || full form || done
+-----
+A 58-year-old diabetic on metformin has BP 148/92. What antihypertensive does the WHO guideline recommend, and are there any newer options? || here we should not explicity mention about the who also change the query that is easy to understand || done
+-----
+Explain Gauss's Law as described in the textbook with the formula, and tell me about any recent real-world technology in 2025 that uses this principle. || 2026.0 || done
+-----
+Policy & Current Affairs Assistant || change the name || done
+-----
+Explain AI ethics with the latest real-world examples — cover what the academic framework defines as ethical AI, then show me 2 or 3 incidents from the last few months where these principles were either upheld or violated by a major company. || simplify the query || done
+-----
+Building Interview Assistant Coding Practice
+-----
+Functinalities to be achieved should be clear and sequential
+-----
+change the gif size ensure it shoul;d be properly visible
+-----
+add the prompts to be used
+-----
+change the audio to use murf
+-----
+Submission Instructions
+Publish project on deployment platform
+Submit project link in provided form || dont use this instead provide the entire code link
+-----
+LinkedIn.com || check the link it should be work
+-----
+Finetuning Coding Practice
+-----
+Restaurant Chatbot
+
+(don't use hint in the note section)
+add the example queries || done
+-----
+Translate this Brazilian restaurant menu from Portuguese to English. Keep the same structure and prices. After each item name, add the original Portuguese name in parentheses. Translate dietary labels too. || make it short || done
+-----
+You are a friendly restaurant chatbot for Casa do Sabor, a traditional Brazilian restaurant in São Paulo.
+
+Help customers with menu questions, prices, dietary options, hours, reservations, and any restaurant information.
+Always use retrieve_restaurant_info to look up answers before responding.
+Be warm and welcoming. Keep answers conv || change that are easy to understand || done
+-----
+Legal Research Assistant || change the name and dont use the term legal || done
+-----
+In this project, let's build a Legal Research Assistant using LangChain and RAG (Retrieval Augmented Generation) to help users search through legal documents and find recent legal information from the web. || it should be clear as it is not conveying the meaning || done
+-----
+Save & View Full Story
+Click "Save Story" to compile all story parts into one narrative
+AI generates a JSON response with the story title, full text, character list, and lesson
+Display the saved story in a styled card layout showing:
+Story title
+Complete story text (all parts combined)
+Character names as tags
+Lesson woven into the story
+Reset & New Story
+Click "New Story" to reset the entire session
+Stop any currently playing audio
+Clear all input fields and return to the welcome screen
+Reset the story part counter back to Part 1 || check the save option || done
+-----
+Save Story Prompt (STORYTEXTPROMPT) || check the formatting
+-----
+change the videos such that cursor should be visible

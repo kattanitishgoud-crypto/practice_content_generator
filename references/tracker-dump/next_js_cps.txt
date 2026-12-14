@@ -1,0 +1,33 @@
+ROUTING IN NEXTJS
+-----
+videos and images are not clear
+-----
+check the css properties (as some of them are not known to users (applicable in all the places )
+cursor: pointer;
+bottom: -5px;(negative pixels are not proper way)
+check for media also 
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #81C784; 
+
+  }
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+
+check these are known to students are not
+
+
+roboto is not used but mentioned
+-----
+resouces url are nopt proper as it is coming black lines in between
+-----
+in the step up instructions without mentioning the npm install how can users will able to rin the npm run dev
+-----
+when try to run the app
+getting npm run dev
+You are using Node.js 16.13.0. For Next.js, Node.js version "^18.18.0 || ^19.8.0 || >= 20.0.0" is required.

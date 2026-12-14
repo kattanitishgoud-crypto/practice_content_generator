@@ -1,0 +1,2283 @@
+[
+  {
+    "question_id": "6847cce0-9660-4bca-890f-48a4c92caaca",
+    "question_key": "ce_definition_q1",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team builds an assistant that pulls in `system instructions`, `conversation history`, and `retrieved documents` before every response, choosing what to include and when. Which term best describes this practice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Crafting perfectly worded instructions for a single input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Assembling the right information, format, and timing for the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Increasing the context window size to store more history",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designing the tools and functions an agent can call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because context engineering means filling the LLM's context window with the right information, in the right format, at the right time to accomplish a task, which is exactly what the team is doing by assembling instructions, history, and documents together.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5f8b8156-f370-4956-892e-fd6494935778",
+    "question_key": "ce_components_q2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which pair of components would give an AI system both memory of earlier conversation turns and facts pulled from uploaded documents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "ANALYZE",
+        "context_engineering_components",
+        "ce_components_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "System Instructions and Tool Descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Current State and User Prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Conversation History/Memory and Retrieved Knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tool Descriptions and Retrieved Knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Conversation History/Memory preserves what happened earlier in a conversation, while Retrieved Knowledge supplies facts pulled from external sources such as uploaded documents, matching both needs described.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b34f8458-d20d-4b01-a9d9-672e21add5ba",
+    "question_key": "ce_vs_pe_q3",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does the scope of context engineering differ from that of prompt engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "ANALYZE",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Context engineering covers everything the model sees before responding, while prompt engineering focuses only on the words, tone, and formatting of the input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Prompt engineering covers everything the model sees before responding, while context engineering focuses only on the wording of the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context engineering only concerns retrieved documents, while prompt engineering handles memory and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both focus equally on system instructions, and neither considers the user's input wording",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Prompt engineering focuses on how a question is asked, while context engineering includes prompts, system instructions, retrieved documents, memory, tools, and state as everything the model sees before responding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80ebf5b9-fb0f-432a-9d9e-e44625f421b8",
+    "question_key": "ce_use_case_q4",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "For which situation is context engineering necessary rather than prompt engineering alone?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Translating a short paragraph into another language",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Answering a single factual question with no follow-up",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Building an agent that retains memory and uses external tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarizing a single document into three bullet points",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because context engineering is needed for building AI agents that must retain memory across conversations and access external tools, while translation, one-shot factual answers, and summarization are simple tasks handled well by prompt engineering alone.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "160efe8a-9ff7-42d3-9a61-cbb9e78b198f",
+    "question_key": "ce_enhanced_sysinstr_q5",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An academic assistant's system instructions state it has access to the student's exam schedule, course materials, grades, and syllabus weightage. What is the main benefit of embedding this directly in the system instructions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "APPLY",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It removes the need for the student to type any question into the chat",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It lets the assistant give responses grounded in the student's actual academic context instead of generic advice",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the need for conversation history or memory in future turns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces the total number of components needed for context engineering",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Embedding the student's exam schedule, materials, grades, and syllabus into the system instructions lets the assistant produce an enhanced, personalized response grounded in that specific academic context rather than a generic answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4741d73d-aaad-4a4f-924c-3aa7bf7f9e57",
+    "question_key": "ce_definition_q1_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does context engineering primarily involve when building an AI application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Filling the context window with the right information, format, and timing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing precisely worded prompts for single-turn questions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding the context window to hold more tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Choosing which large language model to deploy for a task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because context engineering is the art and science of filling the LLM's context window with the right information, in the right format, at the right time, to accomplish a task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a8f18cd-d8b1-438c-893d-99e4d368f51f",
+    "question_key": "ce_definition_q1_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering fills the LLM's context window with the right information, in the right \\_\\_\\_\\_\\_\\_\\_, at the right time to accomplish a task.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "REMEMBER",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "length",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "language",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "temperature",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is \"format\" because the definition states the right information must be delivered in the right format, at the right time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd3d5a47-8088-40d7-aca5-22ab1580e795",
+    "question_key": "ce_definition_q1_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering focuses on everything the model sees before responding, not just the wording of the prompt.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true because context engineering includes prompts, system instructions, retrieved documents, memory, tools, and state, unlike prompt engineering which focuses only on wording.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "21b294c6-414e-4585-b4df-7c1085c3ce5d",
+    "question_key": "ce_definition_q1_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering is mainly about crafting the perfect wording for a single input prompt.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false because crafting perfectly worded instructions describes prompt engineering, while context engineering manages everything the model sees before responding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "77256d21-adee-4b2f-b32e-f8a55c9c449d",
+    "question_key": "ce_definition_q1_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Context engineering includes system instructions, conversation history, retrieved knowledge, tool descriptions, current state, and user prompt. Statement II: Context engineering focuses only on the wording, tone, and formatting of the input. Which statement is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because those six elements are the listed components of context engineering, while Statement II actually describes prompt engineering's narrower scope.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "756139e0-65b3-4c14-933b-fb9c4bbfa9b0",
+    "question_key": "ce_definition_q1_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are listed components of context engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "System instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Conversation history/memory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Model temperature setting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "System instructions, conversation history/memory, and retrieved knowledge are all listed components of context engineering, while model temperature is not mentioned as one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "067c0adb-04ca-476b-861b-74ee6304932f",
+    "question_key": "ce_definition_q1_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components of context engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "REMEMBER",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "System instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Conversation history/memory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because system instructions, conversation history/memory, and retrieved knowledge are all listed components of context engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0cafc251-92b8-41ea-adca-c6b587b11c23",
+    "question_key": "ce_definition_q1_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes context engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "UNDERSTAND",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing perfectly worded single prompts for one-shot answers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Increasing the context window size to store more tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Choosing a faster large language model to reduce latency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because context engineering means assembling the right information, format, and timing for the model, not wording prompts, resizing windows, or picking faster models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80831051-a788-4d3c-8544-d6cd73721980",
+    "question_key": "ce_definition_q1_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match List I (analogy component) with List II (its equivalent). List I: A. CPU, B. RAM (Limited), C. OS. List II: 1. Context Engineering, 2. LLM, 3. Context Window (Limited)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Introduction to Context Engineering",
+        "REMEMBER",
+        "identify_context_engineering_concept",
+        "ce_definition_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-2, B-3, C-1 is correct because CPU maps to LLM, RAM (Limited) maps to Context Window (Limited), and OS maps to Context Engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "03a3dc62-79c2-4cae-9586-00cbbbea8e2a",
+    "question_key": "ce_components_q2_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which component of Context Engineering describes the external tools an AI system can invoke?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tool Descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Current State",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "User Prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System Instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tool Descriptions is the component that describes the external tools available for the AI system to invoke, distinct from state, prompt, or instruction components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "56ec85ef-ca76-43ec-bc11-28e33d9f6a1f",
+    "question_key": "ce_components_q2_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The component that preserves what was said earlier in a conversation is \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "REMEMBER",
+        "context_engineering_components",
+        "ce_components_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Conversation History/Memory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved Knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tool Descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Current State",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Conversation History/Memory is the component that preserves what was said earlier in a conversation, unlike knowledge, tools, or state components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aff2bcc3-0087-46da-bd0c-eb83440198cd",
+    "question_key": "ce_components_q2_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Retrieved Knowledge is the component that supplies facts pulled from external sources such as uploaded documents.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Retrieved Knowledge is listed as the component that supplies facts pulled from external sources such as uploaded documents, making this statement true.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f872a245-8870-4602-a174-a4690c162cb6",
+    "question_key": "ce_components_q2_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Tool Descriptions is the component that preserves what happened earlier in a conversation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Conversation History/Memory, not Tool Descriptions, preserves what happened earlier in a conversation, so this statement is false.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a3cddbc-b3ed-4c7a-921b-3bc41e672589",
+    "question_key": "ce_components_q2_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Conversation History/Memory preserves earlier conversation turns. Statement II: Retrieved Knowledge supplies facts pulled from external sources such as uploaded documents. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct since Conversation History/Memory preserves earlier turns and Retrieved Knowledge supplies facts from external sources like uploaded documents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e5ab7b2-6bfa-4ac2-9c13-2bc54c4dc568",
+    "question_key": "ce_components_q2_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are listed as components of Context Engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "System Instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Conversation History/Memory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved Knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Cost Optimization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "System Instructions, Conversation History/Memory, and Retrieved Knowledge are all listed components of Context Engineering, while Cost Optimization is not one of them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0561083f-7c1a-4de3-8bc1-5ef1d965df51",
+    "question_key": "ce_components_q2_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes a component of Context Engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Conversation History/Memory preserves earlier conversation turns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved Knowledge supplies facts pulled from external sources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tool Descriptions describe the tools available to the AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements correctly describe their respective components, so All of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a291d719-7884-4a59-861a-4e6af2744f28",
+    "question_key": "ce_components_q2_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes a component of Context Engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tool Descriptions preserve earlier conversation turns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Current State supplies facts pulled from uploaded documents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "User Prompt describes the tools available to the AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Each statement misattributes a role belonging to a different component, so None of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e247c75-0fa3-46bc-b544-4683f8362dfc",
+    "question_key": "ce_components_q2_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the components in List I with their functions in List II. List I: A. Conversation History/Memory, B. Retrieved Knowledge, C. Tool Descriptions. List II: 1. Preserves earlier conversation turns, 2. Supplies facts pulled from external sources, 3. Describes the tools available to the AI",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Components of Context Engineering",
+        "UNDERSTAND",
+        "context_engineering_components",
+        "ce_components_q2_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Conversation History/Memory preserves earlier turns, Retrieved Knowledge supplies facts from external sources, and Tool Descriptions describes available tools, matching A-1, B-2, C-3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "df96047e-3b28-408a-9c5b-fb503368822f",
+    "question_key": "ce_vs_pe_q3_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly contrasts the focus of prompt engineering with that of context engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "ANALYZE",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prompt engineering covers input wording, context engineering covers everything the model sees",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context engineering covers input wording, prompt engineering covers everything the model sees",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both prompt and context engineering focus only on retrieved documents and memory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context engineering only manages tools, prompt engineering only manages system instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because prompt engineering focuses on how a question is worded, while context engineering covers everything the model sees before responding, including system instructions, retrieved documents, memory, tools, and state.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "127fdeb5-4f36-402c-8d48-e9d53415bd61",
+    "question_key": "ce_vs_pe_q3_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering covers \\_\\_\\_\\_\\_\\_\\_ the model sees before responding, while prompt engineering covers only the input wording.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "everything",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "only the retrieved documents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "only the system instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "only the conversation history",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is everything, since context engineering includes prompts, system instructions, retrieved documents, memory, tools, and state as everything the model sees before responding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "749a59a4-dcb3-444f-aab2-c4a427cbbbb3",
+    "question_key": "ce_vs_pe_q3_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering includes prompts, system instructions, retrieved documents, memory, tools, and state.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "REMEMBER",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because context engineering's scope explicitly includes prompts, system instructions, retrieved documents, memory, tools, and state.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "88f68302-346c-43e9-82ef-7cf3f1be7fe9",
+    "question_key": "ce_vs_pe_q3_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Prompt engineering covers everything the model sees before responding, including memory and tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because prompt engineering only covers the words, tone, and formatting of the input, while context engineering covers everything the model sees, including memory and tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31dcebfd-ade8-41c0-9042-d98e1c3ab0f1",
+    "question_key": "ce_vs_pe_q3_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Prompt engineering focuses on the words, tone, and formatting of the input. Statement II: Context engineering covers everything the model sees before responding, including memory and tools. Which statement(s) are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "ANALYZE",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct because prompt engineering's scope is limited to input wording, while context engineering's scope covers everything the model sees, including memory and tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "801276dc-d1c2-4c53-8d35-a2ceba69e9af",
+    "question_key": "ce_vs_pe_q3_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following fall within the scope of context engineering as everything the model sees before responding?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "System instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieved documents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only the wording of the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Memory and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "System instructions, retrieved documents, and memory and tools are all correct because context engineering's scope includes prompts, system instructions, retrieved documents, memory, tools, and state, unlike prompt engineering which covers only input wording.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d055208-d4ca-4d24-a8fe-2910fb9e5d43",
+    "question_key": "ce_vs_pe_q3_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes something included in context engineering's scope?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Context engineering's scope includes system instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context engineering's scope includes retrieved documents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context engineering's scope includes memory and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because context engineering's scope covers everything the model sees before responding, including system instructions, retrieved documents, memory, and tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d6fe3ab8-ed6d-4dab-a820-0fae1657f5cc",
+    "question_key": "ce_vs_pe_q3_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes something included in prompt engineering's scope?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prompt engineering's scope includes retrieved documents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Prompt engineering's scope includes memory across conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Prompt engineering's scope includes access to external tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because prompt engineering's scope covers only the words, tone, and formatting of the input, not retrieved documents, memory, or tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd204233-7e1a-4481-9c45-248008bf1c23",
+    "question_key": "ce_vs_pe_q3_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each engineering approach in List I with its correct scope described in List II. List I: A. Prompt Engineering, B. Context Engineering. List II: 1. Focuses only on the words, tone, and formatting of the input, 2. Covers everything the model sees before responding, including system instructions, retrieved documents, memory, tools, and state.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "context_vs_prompt_scope",
+        "ce_vs_pe_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2 is correct because prompt engineering focuses only on input wording, tone, and formatting, while context engineering covers everything the model sees, including instructions, documents, memory, tools, and state.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4f22e2cc-4749-46af-bee1-4787aa39ff55",
+    "question_key": "ce_use_case_q4_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which application scenario requires context engineering rather than prompt engineering alone?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A production application with external tools and multi-step workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A one-shot question-answering chatbot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A quick factual query bot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A simple text summarization task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because production applications with multi-step workflows and external tool access need context engineering, while the other scenarios are simple tasks suited to prompt engineering alone.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "019a4eb2-f319-46e8-a011-9330b6817564",
+    "question_key": "ce_use_case_q4_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering is required for complex, multi-step \\_\\_\\_\\_\\_\\_\\_, while prompt engineering suffices for simple one-shot tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "REMEMBER",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "translations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "summaries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "factual queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "\"Workflows\" is correct because complex, multi-step workflows are listed as a situation requiring context engineering, unlike translations, summaries, or factual queries which suit prompt engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9385a8a6-a9b1-4a8a-a233-644054ee5b1d",
+    "question_key": "ce_use_case_q4_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context engineering is needed for AI agents that must retain memory across conversations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because tasks requiring memory across conversations are explicitly listed as a situation where context engineering is needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3a5c8c0a-7376-4b87-b3d3-c70feb220019",
+    "question_key": "ce_use_case_q4_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Prompt engineering alone is sufficient for building production applications that access external tools and databases.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because production applications and systems needing external tools or databases require context engineering, not prompt engineering alone.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9da4aae5-b987-4c57-9792-af0022b31d34",
+    "question_key": "ce_use_case_q4_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Context engineering is necessary for systems that need to access external tools or databases. Statement II: Prompt engineering is sufficient for one-shot Q&A tasks. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct because external tool or database access requires context engineering, and one-shot Q&A tasks are handled well by prompt engineering alone.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3656c8df-8b1d-45af-ac66-4b3c952d7f9e",
+    "question_key": "ce_use_case_q4_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select the scenarios that require context engineering rather than prompt engineering alone.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Building AI agents or applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tasks requiring memory across conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Simple chatbot conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Text summarization or translation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because building AI agents and tasks needing memory across conversations require context engineering, while simple chatbots and summarization/translation are handled by prompt engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dc364656-202b-498a-bbc6-bcbace862c75",
+    "question_key": "ce_use_case_q4_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are situations where context engineering is necessary rather than prompt engineering alone?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Building AI agents or applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tasks requiring memory across conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Systems that need external tools or databases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options is correct because building agents, tasks needing memory, and systems needing external tools or databases are all listed situations requiring context engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6050f644-f277-45b0-a3fa-1797269ffe83",
+    "question_key": "ce_use_case_q4_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following requires context engineering rather than prompt engineering alone?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Simple chatbot conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot Q&A tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Text summarization or translation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because simple chatbot conversations, one-shot Q&A, and summarization or translation are all listed as suited to prompt engineering, not context engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b5dbc724-8266-4ebd-9d5b-76592703bb8f",
+    "question_key": "ce_use_case_q4_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each scenario in List I with the approach in List II that suits it. List I: A. Building an AI agent with memory and external tool access, B. Translating a short paragraph into another language, C. Complex, multi-step production workflow, D. One-shot factual question answering. List II: 1. Context Engineering, 2. Prompt Engineering",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Context vs Prompt Engineering",
+        "UNDERSTAND",
+        "distinguish_context_prompt_use_cases",
+        "ce_use_case_q4_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1, C-2, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2, C-1, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-1, D-2 is correct because agents with memory and tool access and multi-step production workflows need context engineering, while translation and one-shot factual answers suit prompt engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8ec27479-6846-47de-9256-efd2d172ae59",
+    "question_key": "ce_enhanced_sysinstr_q5_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which enhanced system instruction component lets the assistant tailor exam-prep advice using syllabus weightage?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "APPLY",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Syllabus with weightage embedded in the system instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The wording style used in the student's question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generic study tips unrelated to the syllabus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The chat interface's font settings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The system instructions embed the syllabus with weightage, so the assistant can prioritize exam prep advice using that specific detail rather than generic tips",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "346ea1d9-3029-458b-b57f-685b78b7a7a2",
+    "question_key": "ce_enhanced_sysinstr_q5_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Embedding a student's exam schedule, grades, and syllabus weightage directly in the system instructions lets the assistant give \\_\\_\\_\\_\\_\\_\\_ responses instead of generic ones.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "UNDERSTAND",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "grounded and personalized",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "randomly generated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "purely theoretical",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "identical for every student",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Embedding the student's academic details lets the assistant produce grounded and personalized responses instead of generic advice",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e164b24-4822-4c69-b053-9207aab1eeac",
+    "question_key": "ce_enhanced_sysinstr_q5_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Enhanced system instructions can include a student's exam schedule, course materials, grades, and syllabus weightage.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "REMEMBER",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The example system instructions explicitly state access to the student's exam schedule, course materials, grades, and syllabus weightage, making this statement true",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc2ac08d-0396-4a5c-8993-354c0ecc7f92",
+    "question_key": "ce_enhanced_sysinstr_q5_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Embedding academic details in system instructions removes the need for retrieved knowledge or memory components in context engineering.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "UNDERSTAND",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "System instructions are only one component of context engineering alongside retrieved knowledge and memory, so embedding details in them does not remove the need for those other components, making this statement false",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "71549ecd-a569-4db0-8be3-1a9a199763a3",
+    "question_key": "ce_enhanced_sysinstr_q5_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Embedding a student's academic details in system instructions lets the assistant give grounded, personalized responses instead of generic advice. Statement II: The example system instructions require uploading only the syllabus and nothing else.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "UNDERSTAND",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct because embedding academic details grounds the assistant's response, while Statement II is false since uploads also include the timetable, course materials, and grades, not just the syllabus",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3572db17-1125-46b1-bee7-0312ce1fe66d",
+    "question_key": "ce_enhanced_sysinstr_q5_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are explicitly listed as information the assistant has access to in the enhanced system instructions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "UNDERSTAND",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Current semester subjects and exam schedule",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Current course materials",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Grades and assignment feedback",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Available AI agent tool descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The system instructions state access to current semester subjects and exam schedule, current course materials, and grades and assignment feedback, but not tool descriptions",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "68a3f62b-93ce-4f4f-a2a7-32211d5c0521",
+    "question_key": "ce_enhanced_sysinstr_q5_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the main benefit of embedding a student's exam schedule, course materials, grades, and syllabus weightage directly in the system instructions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "APPLY",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It removes the need for the student to type any question into the chat",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the need for conversation history or memory in future turns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces the total number of components needed for context engineering",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The actual benefit is that the assistant gives responses grounded in the student's real academic context, which none of the listed options describes",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "571a8928-1736-4e1b-ae61-6a5cf5d9d6f8",
+    "question_key": "ce_enhanced_sysinstr_q5_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the uploaded item in List I with its corresponding category stated in the enhanced system instructions in List II. List I: A. Semester timetable and exam schedule, B. Previous assignment grades and feedback, C. Syllabus and weightage details. List II: 1. Student's current semester subjects and exam schedule, 2. Grades and assignment feedback, 3. Syllabus with weightage",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Enhanced System Instructions",
+        "UNDERSTAND",
+        "applying_enhanced_system_instructions",
+        "ce_enhanced_sysinstr_q5_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The timetable and exam schedule map to subjects and exam schedule, previous grades and feedback map to grades and assignment feedback, and syllabus details map to syllabus with weightage, so A-1, B-2, C-3 is correct",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

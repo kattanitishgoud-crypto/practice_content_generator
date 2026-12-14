@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "899658b4-5ee5-4bb8-be5b-4a5199e7187e",
+    "question_key": "mas_framework_comparison_01",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which framework is built for AI agents that communicate directly with each other, as opposed to working within a defined team structure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "UNDERSTAND",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AutoGen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Swarm",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AutoGen is described as enabling AI agents that talk to each other, while CrewAI focuses on team-based collaboration, OpenAI Swarm uses graph-based multi-step workflows, and LangChain is used for building LLM-powered applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ee7d039-a61c-4598-8a4e-34118aac81ad",
+    "question_key": "mas_crewai_core_components_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A system defines individual AI specialists with their own roles, assigns them specific jobs with an expected output, and organizes the whole team under a coordination process. Which three `CrewAI` components correspond to these three elements, in order?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents, Tasks, Crew",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools, Roles, Process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Roles, Goals, Backstories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sequential, Hierarchical, Parallel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Agents are the AI specialists carrying out roles, Tasks are the specific jobs with expected outputs assigned to them, and Crew is the overall team organized under a defined process, so Agents, Tasks, Crew correctly matches the three elements described.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8b41174b-2dd4-454b-bed9-de32b12b2896",
+    "question_key": "mas_crewai_agent_attributes_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A content writer agent is equipped with a web search capability and a document creation capability. Which agent attribute do these capabilities represent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "APPLY",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Goal",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Role",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tools are the capabilities an agent can use, such as web search and document creation, and are distinct from its role, goal, and backstory.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16568544-7683-442b-8cd3-32ff9b83941a",
+    "question_key": "mas_crewai_task_structure_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A task tells an agent to use a research report to craft a blog post but never states what form the final result should take. Which element of the task definition is missing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "APPLY",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Expected output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Task description",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools required",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A properly structured task needs a clear description, an assigned agent, and an expected output, so leaving out the form of the final result means the expected output is missing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "35073d58-1eca-4929-885d-7178757375db",
+    "question_key": "mas_crew_process_types_01",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a crew where one agent oversees and manages the work carried out by the other agents, which process type is in use?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "ANALYZE",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sequential",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Parallel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A hierarchical process has one agent managing others, unlike a sequential process where agents work one after another or a parallel process where agents work simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f6f60486-67a2-44e6-9243-8d3899d8dd1d",
+    "question_key": "mas_framework_comparison_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team wants agents to pass through a sequence of steps organized as a graph, with each step handled by a different agent. Which framework best fits this need?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks for Multi-Agent Systems",
+        "APPLY",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AutoGen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Swarm",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI Swarm fits this need since it supports graph-based multi-step agent workflows, while CrewAI focuses on team collaboration, AutoGen on agent-to-agent conversation, and LangChain on building general LLM-powered applications",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8926527-564d-416a-807f-f0eb7264f34f",
+    "question_key": "mas_framework_comparison_01_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ is the framework described for building LLM-powered applications",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "REMEMBER",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AutoGen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Swarm",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain is the framework described for building LLM-powered applications, distinct from CrewAI, AutoGen, and OpenAI Swarm which focus on team collaboration, agent communication, and workflow graphs respectively",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a1d1c72-0d60-4712-b594-e7d575baf14a",
+    "question_key": "mas_framework_comparison_01_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "CrewAI is described as enabling team-based AI agents working together",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "REMEMBER",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true because CrewAI is described as team-based AI agents working together, unlike AutoGen, OpenAI Swarm, or LangChain",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "518ff564-3940-474e-88d3-a944e4e726ca",
+    "question_key": "mas_framework_comparison_01_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AutoGen is described as the framework offering graph-based multi-step agent workflows",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "REMEMBER",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false because graph-based multi-step agent workflows describe OpenAI Swarm, while AutoGen is described as AI agents that talk to each other",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "27f7df5e-ab73-4403-9c85-c046ccf155c7",
+    "question_key": "mas_framework_comparison_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A team building a system where two agents exchange messages back and forth to refine an answer would choose AutoGen. Statement II: A team building a general LLM-powered application without needing multiple specialized agents would choose OpenAI Swarm. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks for Multi-Agent Systems",
+        "APPLY",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because AutoGen fits back-and-forth agent conversation, while a general LLM-powered application without multiple specialized agents fits LangChain, not OpenAI Swarm",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "50a97e99-ed5e-46a7-9edf-b1a600dab2e0",
+    "question_key": "mas_framework_comparison_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following frameworks are explicitly described as agents working together or communicating directly with each other?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks for Multi-Agent Systems",
+        "ANALYZE",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AutoGen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Swarm",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "CrewAI and AutoGen are correct because CrewAI is described as team-based agents working together and AutoGen as agents that talk to each other, both explicitly indicating direct interaction, while OpenAI Swarm is described only as graph-based multi-step workflows and LangChain as building LLM-powered applications, neither mentioning direct agent interaction",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a8f445a4-b10a-4b3d-965f-088557015f51",
+    "question_key": "mas_framework_comparison_01_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about multi-agent frameworks is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "UNDERSTAND",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CrewAI is described as team-based AI agents working together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AutoGen is described as AI agents that talk to each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Swarm is described as graph-based multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct since CrewAI, AutoGen, and OpenAI Swarm are each accurately described by their respective statements",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "10968e48-ab56-4115-923f-721c358f2a4a",
+    "question_key": "mas_framework_comparison_01_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly matches a framework with its description?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks",
+        "UNDERSTAND",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AutoGen is described as team-based AI agents working together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain is described as AI agents that talk to each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI is described as graph-based multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because team-based agents describes CrewAI, agents talking to each other describes AutoGen, and graph-based multi-step workflows describes OpenAI Swarm, not the pairings listed",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4183bbdd-b822-4907-850d-00bb975479eb",
+    "question_key": "mas_framework_comparison_01_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the framework in List I with its description in List II. List I: A. CrewAI, B. AutoGen, C. OpenAI Swarm, D. LangChain. List II: 1. Team-based AI agents working together, 2. AI agents that talk to each other, 3. Graph-based multi-step agent workflows, 4. Building LLM-powered applications",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Frameworks for Multi-Agent Systems",
+        "UNDERSTAND",
+        "comparing_multiagent_frameworks",
+        "mas_framework_comparison_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CrewAI - Team-based AI agents working together, AutoGen - AI agents that talk to each other, OpenAI Swarm - Graph-based multi-step agent workflows, LangChain - Building LLM-powered applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI - AI agents that talk to each other, AutoGen - Team-based AI agents working together, OpenAI Swarm - Building LLM-powered applications, LangChain - Graph-based multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI - Graph-based multi-step agent workflows, AutoGen - Building LLM-powered applications, OpenAI Swarm - Team-based AI agents working together, LangChain - AI agents that talk to each other",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI - Building LLM-powered applications, AutoGen - Graph-based multi-step agent workflows, OpenAI Swarm - AI agents that talk to each other, LangChain - Team-based AI agents working together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct pairing is CrewAI with team-based agents working together,",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c6fb78f7-8dc7-45ac-8596-e1a017fb851c",
+    "question_key": "mas_crewai_core_components_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which CrewAI component is defined by a role, a goal, a backstory, and tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Crew",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "An Agent in CrewAI is defined by a role, a goal, a backstory, and tools, making Agent the correct answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c021b912-7c44-4bd0-a50e-8b8fde8d935f",
+    "question_key": "mas_crewai_core_components_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, the \\_\\_\\_\\_\\_\\_\\_ is the complete team of agents working together under a defined process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "REMEMBER",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Crew",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Crew is the complete team of agents working together under a defined process such as sequential, hierarchical, or parallel.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22c0ee18-915c-4f34-ad53-366e1bc88eb9",
+    "question_key": "mas_crewai_core_components_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, a Task includes a clear description, the agent assigned to it, and an expected output format.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "REMEMBER",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True, since a Task is described as having a clear description, an assigned agent, and an expected output format.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "599096a0-ccb6-4f5c-810b-6ca88ee53bd3",
+    "question_key": "mas_crewai_core_components_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, an Agent's definition includes an expected output format for its work.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "REMEMBER",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False, an Agent is defined by a role, goal, backstory, and tools, while the expected output format belongs to a Task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b33082cd-7f1e-4474-b37a-4d3b171d6c7d",
+    "question_key": "mas_crewai_core_components_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Agents in CrewAI have a role, a goal, a backstory, and tools. Statement II: Tasks in CrewAI decide whether the crew works sequentially, hierarchically, or in parallel. Which statement(s) are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is true because Agents are defined by role, goal, backstory, and tools, while deciding sequential, hierarchical, or parallel working is the Crew's process, not a Task's job.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22dc3140-fc19-4fd6-915d-673858e8c7ab",
+    "question_key": "mas_crewai_core_components_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are core components of CrewAI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Crew",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Agents, Tasks, and Crew are the three core components of CrewAI, while Tools are merely a capability assigned to an Agent rather than a core component itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be4a6751-4166-4646-9f5e-e3658d3d8012",
+    "question_key": "mas_crewai_core_components_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about CrewAI's core components is true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents are AI specialists with a role, goal, backstory, and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tasks specify a description, an assigned agent, and an expected output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Crew organizes agents under a sequential, hierarchical, or parallel process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are true, since Agents, Tasks, and Crew are each accurately described, making All of the given options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e81f081e-8a1a-4957-bc13-cc84defb8f6c",
+    "question_key": "mas_crewai_core_components_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about CrewAI's core components is true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tasks define an agent's personality and expertise",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Crew assigns tools to each individual agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents specify the expected output format for a task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are false, since backstory (part of an Agent) defines personality and expertise, tools are part of an Agent's own definition, and expected output format is set within a Task, making None of the given options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a5426a34-282a-41b5-be55-e7b9af874e79",
+    "question_key": "mas_crewai_core_components_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each CrewAI component in List I with its description in List II. List I: A. Agent, B. Task, C. Crew. List II: 1. An AI specialist with a role, a goal, a backstory, and tools, 2. A specific job with a description, an assigned agent, and an expected output, 3. The complete team organized under a defined process",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Using CrewAI",
+        "UNDERSTAND",
+        "map_crewai_components_to_roles",
+        "mas_crewai_core_components_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Agent matches the specialist with a role, goal, backstory, and tools, Task matches the specific job with a description, assigned agent, and expected output, and Crew matches the complete team under a defined process, so A-1, B-2, C-3 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ef776b96-1488-4c13-9837-791ac5160dbf",
+    "question_key": "mas_crewai_agent_attributes_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, which agent attribute describes an agent's expertise and personality?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Goal",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Role",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Backstory describes an agent's expertise and personality, distinguishing it from role, goal, and tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3fdb6c5d-275c-4307-880b-21755e881841",
+    "question_key": "mas_crewai_agent_attributes_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A CrewAI agent's \\_\\_\\_\\_\\_\\_\\_ defines what it aims to achieve.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "REMEMBER",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Role",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Goal",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The goal is the attribute that defines what an agent aims to achieve, separate from its role, backstory, and tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1f4d8df9-b58b-4c0c-ad3c-72113e751bb0",
+    "question_key": "mas_crewai_agent_attributes_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, an agent's tools represent the capabilities it can use to complete tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tools are explicitly defined as the capabilities an agent can use to complete its tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31ad3347-1989-4ab5-84ad-52180c1f4d0f",
+    "question_key": "mas_crewai_agent_attributes_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In CrewAI, an agent's backstory attribute represents the capabilities it can use to complete tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The capabilities an agent can use are called tools, not backstory, which instead describes its expertise and personality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fa734d8-09b9-4ca8-ab4c-fbe90c8b6118",
+    "question_key": "mas_crewai_agent_attributes_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A CrewAI agent's role defines what it does. Statement II: A CrewAI agent's tools define its expertise and personality.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct because role defines what an agent does, while Statement II is incorrect since expertise and personality are described by backstory, not tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ca93560f-3d08-4025-90fc-5b3357de1bb1",
+    "question_key": "mas_crewai_agent_attributes_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are attributes of a CrewAI agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Role",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sequential process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Role, backstory, and tools are all defined agent attributes, while sequential process describes how a crew coordinates agents rather than an agent attribute.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c78aa905-6620-43ff-be9e-efd8015de291",
+    "question_key": "mas_crewai_agent_attributes_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are attributes of a CrewAI agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Role",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Goal",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Role, goal, and backstory are all attributes of a CrewAI agent, so all of the given options are correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5080e1c8-2aba-48b7-b3f2-d9af4f53fb9c",
+    "question_key": "mas_crewai_agent_attributes_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a CrewAI agent attribute?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Memory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Budget",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deadline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A CrewAI agent's attributes are role, goal, backstory, and tools, so memory, budget, and deadline are not agent attributes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb1c2072-4e60-44af-9038-b81518a81b94",
+    "question_key": "mas_crewai_agent_attributes_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each CrewAI agent attribute in List I with its description in List II.\nList I\nA. Role\nB. Goal\nC. Backstory\nD. Tools\nList II\n1. What the agent aims to achieve\n2. What the agent does\n3. Capabilities the agent can use\n4. The agent's expertise and personality",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Agents",
+        "UNDERSTAND",
+        "defining_crewai_agent_attributes",
+        "mas_crewai_agent_attributes_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-4, C-1, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Role is what the agent does, goal is what it aims to achieve, backstory is its expertise and personality, and tools are the capabilities it can use.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bfa345c5-f96c-4c36-bc2b-3af69a8ca2cd",
+    "question_key": "mas_crewai_task_structure_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A task specifies the assigned agent and the expected output format but not what needs to be done. Which element is missing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "APPLY",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Task description",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Expected output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools required",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Task description is missing here because it is the clear statement of what needs to be done, and without it the agent has no instruction to act on",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2648f9f6-bb21-468f-8ea7-7b20f606b5ce",
+    "question_key": "mas_crewai_task_structure_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Every task definition should include a clear description, an assigned agent, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "REMEMBER",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Expected output format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory of the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "List of available tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Process type for the crew",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Expected output format completes the trio of required task elements alongside description and assigned agent",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b094025-f095-4078-b505-624b3393ffdc",
+    "question_key": "mas_crewai_task_structure_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A task definition should state which agent should handle it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "REMEMBER",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because a task definition should specify which agent is assigned to handle it",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d436da53-d34c-40f7-910d-c13c3a5aa83a",
+    "question_key": "mas_crewai_task_structure_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A task definition must include the backstory of the assigned agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "REMEMBER",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because backstory belongs to the agent definition, while a task only needs a description, an assigned agent, and expected output",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d796386-8635-4ee0-bb36-8c635945d47c",
+    "question_key": "mas_crewai_task_structure_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A task definition should include a clear description of what needs to be done. Statement II: A task definition should include the backstory of the assigned agent. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "UNDERSTAND",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because a task needs a clear description of what needs to be done, while backstory is a property of the agent, not the task",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "03da9601-a1ef-4a17-bedf-b44b08393f1f",
+    "question_key": "mas_crewai_task_structure_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are elements that a task definition should have?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "UNDERSTAND",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clear description of what needs to be done",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Which agent should handle it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expected output format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backstory of the assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A task definition should have a clear description, an assigned agent, and an expected output format, while backstory belongs to the agent definition",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b0e015a-c266-4435-a4d5-52ef5a68ca73",
+    "question_key": "mas_crewai_task_structure_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are elements that a task definition should have?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "UNDERSTAND",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A clear description of what needs to be done",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent who should handle it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The expected output format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options is correct because a task definition should have a clear description, an assigned agent, and an expected output format",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e09b1e96-02ba-4837-8637-c86c43f864b8",
+    "question_key": "mas_crewai_task_structure_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a required element of a task definition?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "UNDERSTAND",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The backstory of the assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The role of the assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tools available to the assigned agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because backstory, role, and tools are all properties of the agent, not required elements of a task definition",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "43731e6e-dea5-4837-8466-473bbabcaed4",
+    "question_key": "mas_crewai_task_structure_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the task element in List I with its description in List II.\nList I\nA. Task description\nB. Assigned agent\nC. Expected output\nList II\n1. What needs to be done\n2. Which agent should handle the task\n3. The format of the final result",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Tasks",
+        "UNDERSTAND",
+        "structuring_crewai_tasks",
+        "mas_crewai_task_structure_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because the task description states what needs to be done, the assigned agent identifies who handles it, and the expected output defines the final result format",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9eb616d5-385d-4de2-b5ec-8b3f97b0b261",
+    "question_key": "mas_crew_process_types_01_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In which crew process type do agents work one after another?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sequential",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Parallel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Sequential is correct because in this process agents work one after another, unlike hierarchical (one agent manages others) or parallel (agents work simultaneously)",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4422c4d3-63fb-4b3e-b051-339f02abafae",
+    "question_key": "mas_crew_process_types_01_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a \\_\\_\\_\\_\\_\\_\\_ process, agents work simultaneously.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "REMEMBER",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Parallel",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sequential",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Parallel is correct because in this process agents work simultaneously rather than one after another or under a manager",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e3860073-3d4d-49f5-ac10-dd5c861b1f56",
+    "question_key": "mas_crew_process_types_01_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a hierarchical process, one agent manages the work of the other agents.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "REMEMBER",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because a hierarchical process is defined as one agent managing the others",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "57c31421-d004-4c2b-aec7-480527ec51a7",
+    "question_key": "mas_crew_process_types_01_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a sequential process, agents work simultaneously rather than one after another.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because a sequential process has agents working one after another, not simultaneously",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49eb90b2-c671-42e8-b117-d2a7d37fbbf6",
+    "question_key": "mas_crew_process_types_01_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In a sequential process, agents work one after another. Statement II: In a parallel process, one agent manages the others. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because sequential agents work one after another, while parallel agents work simultaneously rather than one agent managing others",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "08957801-9027-4f0c-bdbd-2dc7844749e3",
+    "question_key": "mas_crew_process_types_01_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe a crew process type?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sequential process has agents working one after another",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical process has one agent managing the others",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Parallel process has agents working simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous process has agents working independently without coordination",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Sequential, Hierarchical, and Parallel correctly describe their respective processes, while Autonomous is not a defined crew process type",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "473fa659-d0e7-46e8-aee2-9b0eb310c1b1",
+    "question_key": "mas_crew_process_types_01_all",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about crew process types is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sequential process has agents working one after another",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical process has one agent managing the others",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Parallel process has agents working simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options is correct because sequential, hierarchical, and parallel processes are each described accurately",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5be7929a-6288-4106-a0a0-b221c27ab294",
+    "question_key": "mas_crew_process_types_01_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about crew process types is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "ANALYZE",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sequential process has one agent managing the others",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hierarchical process has agents working simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Parallel process has agents working one after another",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because each statement swaps the actual behavior of that process type with another one",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "335757a6-d4bc-4615-9b6f-e4b6f3fe4965",
+    "question_key": "mas_crew_process_types_01_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the crew process type in List I with its behavior in List II.\\n\\nList I\\nA. Sequential\\nB. Hierarchical\\nC. Parallel\\n\\nList II\\n1. Agents work one after another\\n2. One agent manages the other agents\\n3. Agents work simultaneously",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building Multi Agent Systems",
+        "Crew",
+        "UNDERSTAND",
+        "understanding_crew_process_types",
+        "mas_crew_process_types_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because sequential agents work one after another, hierarchical has one agent managing others, and parallel agents work simultaneously",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

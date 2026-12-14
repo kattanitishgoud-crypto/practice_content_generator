@@ -1,0 +1,362 @@
+Project Name || Project Review || md files review || md files || Checked(project) || Uploaded in beta
+-----
+General Inputs || header is similar to all the projects 
+check for the alignment as all the projects are looking similar way
+check all the functionalities 
+repetative alignment(example car-maintainence and polling system and same for remaing)
+concepts are unique but concentrate on ui
+list down the external libraries used in the ui
+
+Note: take the ui inspiration from real websites such that common style will not be there 
+review the code properly because the backend apis are more and the
+functionalities are confusing because not getting which api is requested || change all the titles according to the project (dont simply keep as 
+event management platform instead we can provide relavent name)
+-----
+Blog Application || make the project video again as it is looking blur 
+check the formating for frontend and backend in technologies used || checked (all inpusts are resloved which discussed during creation) || done || done || done
+-----
+car-maintainance || check the flask log when we not able to 
+add the images url(as it is going infinite loop)
+it is breaking the program || when clicking complete button then status need to be changed from inprogress to complete add this functinality also
+
+add pagination functinality,delete  also in functinality to be achieved section 
+
+here what are the service types available (not mentioned any where in the md file also mentione same as datamodel format) 
+(add the above functinality in the md file) || done || done
+-----
+event master || unexpected behaviour for events when seraching the results for the keyword which is not present
+
+(like text is not visible for categories)
+
+
+when i try to edit other cards it s showing the the same image details which i have added recently || mention about cancel button present in add and edit (functinality)
+mention about the categories present || done || done
+-----
+leraning-path-creator || looks like it is incompleting 
+
+also ensure that the adding of any component is following the same pattern (design)
+try to change the alignment for the projects 
+
+increase the height of progress bar
+improve the dashboread ui
+
+concept was good but change the ui || done || done
+-----
+polling system || here the ui pattern is exactly same for polling system and car maintainance 
+(repitative ui is there)(scope for improving the ui) || done || done
+-----
+project portfolio || try to change the name of title dev space keep related to portfiolio || done || done
+-----
+lost and found hub || try to remove the year from the footer we generally dont put the year
+
+applicable for all other projects 
+
+when images are uploded it is not showing any text like uploded or not .
+change that
+
+also how email is implemented?
+
+(review2)here the images are persisted after the submitting the form and it is present in both the forms || format the markdown 
+
+Items are categorised into:
+Electronics
+Accessories
+Documents
+Pets
+Other
+User can use predefined Locations such as:
+Building A
+Building B
+Cafeteria
+Library
+Parking Lot
+
+format it properly make the heading bold - (cant be done)
+include emaiol fucntinality || function sendEmail() {
+    window.location.href = `mailto:${currentContactEmail}`;
+} || done
+-----
+REVIEWS DONE FOR THE ABOVE
+-----
+paintpro || for colors when  adding new color here the delete functinality is not present
+color of the text is not properly visible as it is combing with the 
+background color use the contrast color scheme
+what is the logic here (focusing on the calculation )out come is not proper here focusing on the logic is there 
+here the main outcome is to get hands on with the flask application but teh project is focusing on creating 
+logic for timelines paint requirements and cost breakdown || REMOVED || done
+-----
+med tracker || what is the main outcome of this project 
+make it look like real web application  as the other projects ui also similar way make them
+ different(change the colors alignment refer the existing applications present
+add search by date feature (done) || done
+-----
+party planner || here the project structure is similar to the previous one alignments are similar try to make them unique
+add guest functinality is not working 
+add expenses is not working 
+timelines also not working 
+change the entire ui 
+also provide whaty is the outcome of this project (party planner functinalities)
+change the entrire project(discuss with me while starting this project) || done
+-----
+primeview (2nd review)
+-----
+social-media || seraching functinality is not working 
+edit functinality is not working 
+here what are the functinality ur implemented that is making confusion instead prepare the md and mention
+clearly what are the functinalities are present
+there are lot of api are present in the backend but please check 
+each api corresponsigly because the api are not working when requested
+(providing 404)
+-----
+delivery copy || in the md file it should be clear like how to calculate cost for shipmate - done
+why the empty line is occuring below the tarck order  (if there is no data try to hide the line below the 
+track order and 
+and manage order)
+also check the code properly as it is having unnecessary data like 
+PINCODE_DATA = {
+    "110001": {
+        "city": "New Delhi",
+        "state": "Delhi",
+        "country": "India"
+    },
+    "400001": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India"
+    },
+    # Add more pincode data as needed
+}
+here the orders address and pincode are changing frequently also 
+how it is possible to calculate the cost
+def calculate_distance(from_pincode, to_pincode):
+    # In a real application, this would use actual distance calculation
+    # For demo, using a simple random distance based on pincode difference
+    return abs(int(from_pincode) - int(to_pincode)) % 1000
+
+def calculate_shipping_cost(from_pincode, to_pincode, weight, package_type):
+    distance = calculate_distance(from_pincode, to_pincode)
+    rate = rates[package_type]
+    
+    base_cost = rate['base']
+    distance_cost = distance * rate['per_km']
+    weight_cost = float(weight) * rate['per_kg']
+
+
+how user is going to do is there any standard calculations are following?like a formula
+
+
+(remove unnecessary codes (apis)in the backend)
+ done || here you didn't mentioned that tracking id should be generated after booking 
+confirmation prompt(what it is )
+here how user knows how to calculate the cost based on the booking details 
+(add proper contants such that user should get the idea of calculation)
+Highlight the current stage of the shipment in the timeline
+(here only one state is there that is constant mention that)
+
+pincodes, weight, and package type
+base charges, weight charges, and distance charges
+(user dont have idea about how we are calculationg that mention it properly)
+
+
+POST /api/book
+Create a new order
+Generates a unique tracking ID and assigns an estimated delivery date
+
+(here delivery data functinality is not present)
+
+
+GET /api/orders
+Retrieves all orders with pagination and search functionality
+(here the above functinality is not present why you included in md file)
+
+
+GET /api/stats
+Get statistics about total orders, delivered orders, and orders in transit
+(same here)
+
+
+GET /api/pincode/<pincode>
+Fetch city, state, and country details based on a pincode
+
+(same here )
+
+
+check the md files properly dont keep that same as gpt generated 
+instead check the functianlities apis properly and include
+ only those which are currently implemented in the project
+
+
+(change the entire md file properly)
+-----
+whatsapp || change styling for edit delete and cancel messages - DIDNT UNDERSTAND
+also ensure that what is static data in the file should be separated properly
+add add the send button instead of just enetering the enter button - DONE || check the alignment for user data format python code 
+GET /api/users/<user_id>
+Fetch specific user details   - to get details like user profile pic,name etc to render the chat UI
+
+GET /api/messages/<chat_id>
+Get all messages for a specific chat  - to get the messages of that particular person
+
+(discuss with me for the above two apis)
+-----
+gmail || make the ui better  - DONE
+add few more features as it is looking very basic - DONE
+make the ui resembles to the original gmail application - DONE || here in the inbox edit functionality should not be there 
+Display email subject, preview content, timestamp, and read status.
+(read status functinality is not there y you included in this)
+Open compose modal when clicking "New Email".(what exactly you are conveying here)
+you didn't implemented the archieved the y ur including in the  email format
+ "starred": False,           # Starred status (True/False)
+    "archived": False,          # Archived status (True/False)
+    "folder": "inbox"  
+
+
+Delete an email permanently from the system
+
+change above to from the application                   UPDATED WHOLE MD FILE
+-----
+google drive || in the trash add perminent delete functionality
+search functinality is not working check it 
+provide feedback when the files are uploaded - DONE || Rename files with prompt input(change the sentence)
+Options vary based on current view (restore in Trash, rename/move in others)(make it clear)
+Dynamic star/unstar labeling(make it clear)
+Close modal and refresh file list upon success(not clear)
+
+(Breadcrumb Navigation
+Show current navigation path (e.g., My Drive > Folder)
+Allow navigation back to parent folders by clicking on Breadcrumb)what it is exactly 
+
+inlude what are the files are supported for uploading - UPDATED MD FILE
+-----
+meeting calender || implement a functinalitiy to see all the events and when ever 
+clicking on that event should navigate to that particular year of event
+
+check the alignment for delete button 
+along with next and prev implement a selction when ever 
+selecting on that partcular year should go to thatcalender
+also add functionality of serachimng the events  - DONE || Highlight current day with special styling(special styling not required)
+- DONE
+-----
+queue-overflow || In the answers section check the alignment for edit delete 
+and profile part as it is not having proper margin and padding
+
+for updating and downvoting for answers check the functinality as it is not starting from one 
+check the functinalities of upvoting and down voting - REMOVING IT || Instead of questions data format  change in to question & Answer format
+please self review this md file as it is missing the flow from start to end like 
+
+liking clicking on the questions will go to the another section which consists of question and answers 
+and back button to navigate to questions again
+-----
+airbnb || change the images as it is showing the freekpik keyword  - done
+change the ui for footer because when my bookings are open then footer is appering at the top - done
+change the ui for save and delete button for editing option - done
+seraching feature is not working (if not implemented please implement) - Its implemented check correctly
+check the backend logic for categories based filtering as it is not working - Its working, kindly check properly
+check the bookings ui as it is not aligned properly - done
+-----
+ebay || check the ui for seach icopn as it is appearing properly - done
+check the ui for apply and clear filters as it is not having proper margin 
+(discuss with me) - done || Allow users to Edit existing listings (if no bids placed)
+Allow users to Delete listings (if no bids placed)
+Users should be able to Accept highest bid to end auction early
+(change as we discussed)
+-----
+pinterest || check the starting ui include shodow as it is not looking proper 
+replace the images accordig to their names - done
+
+when i try to add the images to the created board its  not working - its working || Display pins in a responsive masonry layout
+Display board thumbnails with latest pin image(not getting exactly what it means)
+Create new boards(what exactly it means)
+Add Optional cover image for Boards(is this functinality exists in the project)
+-----
+servicexpress || check the footer logo alignment as it is not proper 
+please check the aloignment and strylings for select provider as it is
+ not alignmed properly styling is not appering 
+where is the functinality for selecting the provider?
+booknow functinality is not working properly
+
+- Done || directly paseted the claude generated md file(did you self reviewed)?
+Features to be Implemented
+ User authentication and profiles
+ Real-time provider tracking
+ In-app messaging system
+ Payment integration
+ Review and rating system
+ Service provider app
+ Admin dashboard
+ Email notifications
+ Service customization options
+ Loyalty program
+Contributing
+Fork the repository
+Create your feature branch (git checkout -b feature/AmazingFeature)
+Commit your changes (git commit -m 'Add some AmazingFeature')
+Push to the branch (git push origin feature/AmazingFeature)
+Open a Pull Request
+
+
+
+Display services in a grid layout with filtering options(what filters are there)?
+Include service categories and quick filters(where it is implemented)
+
+
+Show upcoming appointments
+Display booking history
+Manage favorite providers
+Handle payment methods
+View service history
+(where you have implemented all the above points)
+
+Frontend:
+
+HTML5
+CSS3 (Custom properties, Flexbox, Grid)
+Vanilla JavaScript
+Font Awesome Icons
+Backend:
+Python
+Flask Framework
+SQLite Database
+
+(did we use sqlite data base here)?   UPDATED TOTAL MD FILE
+-----
+Beta Review || Project || General Inputs
+-----
+make sure to update the linkedin url with this also for the form use the below format
+
+### Submission Instructions
+
+- Publish your project as a code snippet in learning portal or any other deployment platform
+- Submit your project in the this <a href="https://forms.ccbp.in/course_projects" target="_blank"> Form </a>
+- Don't upload any assets below
+
+### Highlight Your Technical Excellence!
+
+<MultiLineNote> <div style="display: flex; flex-wrap: wrap; gap: 40px; padding: 30px; background: linear-gradient(to right, #f0f2f5, #ffffff); border-radius: 12px; max-width: 1200px; margin: 20px auto;"> <div style="flex: 1 1 300px;"> <h2 style="font-family: Arial, sans-serif; color: #0a66c2; margin: 0 0 15px 0; font-size: clamp(1.5rem, 4vw, 2.5rem);">Share on LinkedIn</h2> <p style="color: #666; line-height: 1.5;">Let your work speak for itself. Showcase your achievements and connect with professionals who share your passion.</p> <a href="https://www.linkedin.com" style="display: inline-block; margin-top: 15px; padding: 10px 20px; background-color: #0a66c2; color: white; text-decoration: none; border-radius: 5px; font-family: Arial, sans-serif;" target="_blank"> LinkedIn.com </a> </div> <div style="flex: 0 1 300px;"> <img src="https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/final-course-projects-linkedin-image.jpg" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" alt="Programmer working on laptop"> </div> </div> </MultiLineNote>
+-----
+change the titles instead provide proper name :
+ex:NXT Events for event management platform
+look for the remaining
+
+checkAutoLog Pro
+In this assignment, let's build an Car Maintenance Logger similar to Motortab  by applying the concepts we have learned so far.
+
+ the description according to the title 
+(applicable for all)
+-----
+Elections Hub || Enhanced API Endpoints
+
+(change this)
+-----
+In this assignment, let's build a Party Planner Application which helps
+ users to track their guest-list, budget and timelines, by applying the concepts we have learned so far.
+
+real world application name missed
+-----
+https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/content/dynamic-webapps/final-projects/final-projects/dynamic-final-course-projects-prime-view.gif
+
+is it possible to convert to mp4 rather than gif
+-----
+buzz chat || Users Data Format
+`python "users": [ { "id": 1, "name": "John Doe", "status": "online", "img": "/api/placeholder/49/49" } ]
+check the format

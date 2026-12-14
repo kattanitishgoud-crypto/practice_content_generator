@@ -1,0 +1,140 @@
+Building RAG Agents using langchain
+-----
+Reading Material
+-----
+Testing the DocuChat
+When we test our DocuChat with the question:
+
+Compare the attention mechanism from the paper with recent improvements like Flash Attention, and tell me which approach would be better for my college project || here instead of just prompt add the entire code || done
+-----
+RESULT! Our RAG system cannot answer questions that need multiple sources! || add the actual reasult || added result pic
+-----
+def retrieve_context(query: str, k: int = 2):
+    retrieved_docs = vector_store.similarity_search(query, k=k)
+    ...
+    return docs_content, retrieved_docs || provide entire codes dont add ...
+
+applicable in all the cases || done
+-----
+Multiple Choice Questions
+-----
+check the fomattings and identations of the code properly applicable for all
+-----
+QUESTION_TEXT: How would you define a RAG Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingragagentconcept
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A framework enhancing RAG with intelligent agents for dynamic task handling
+OPTION_2: A database system that stores and retrieves document embeddings efficiently
+OPTION_3: A preprocessing tool that splits large documents into smaller chunks
+OPTION_4: A prompt template that structures queries for language model processing || here all the remaining options are also correct 
+
+check the partial correctness || OPTION_1: A framework that enhances RAG with intelligent agents for dynamic reasoning
+OPTION_2: A system that stores all information in memory without external retrieval
+OPTION_3: A model that generates text without accessing external documents
+OPTION_4: A scheduling tool that automates when workflows run
+CORRECT_OPTION: OPTION_1
+EXPLANATION: A RAG Agent is a framework that enhances RAG with intelligent agents for dynamic reasoning and tool use. It does NOT store all information in memory (uses retrieval for scalability), is NOT just text generation without retrieval (that defeats the purpose of RAG), and is NOT a scheduling tool (that's for workflow automation). RAG Agents intelligently combine retrieval with reasoning using the THINK-DECIDE-ACT-REASON workflow.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+QUESTION_TEXT: What sequence of steps does an Agentic RAG workflow follow?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingagent_workflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: THINKS (analyzes needs), DECIDES (selects tool), ACTS (executes tool), REASONS (generates answer)
+OPTION_2: LOADS (reads document), SPLITS (creates chunks), EMBEDS (converts vectors), STORES (saves database)
+OPTION_3: READS (receives question), RETRIEVES (finds context), GENERATES (creates answer), DISPLAYS (shows result)
+OPTION_4: INITIALIZES (loads model), CONFIGURES (sets parameters), TRAINS (updates weights), DEPLOYS (launches application) || here also all the options are correct please check and update accordingly || TOPIC: RAG Agents
+SUB_TOPIC: Agentic Workflow
+QUESTION_KEY: agent_workflow_statement_002
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Consider the following statements about the Agentic RAG workflow:
+
+Statement I: The Agentic RAG workflow follows a THINK-DECIDE-ACT-REASON pattern.
+Statement II: The Agentic RAG workflow always uses the same tool regardless of the query.
+
+Which statement(s) is/are correct?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_agent_workflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Only Statement I is correct
+OPTION_2: Only Statement II is correct
+OPTION_3: Both Statement I and II are correct
+OPTION_4: Neither Statement I nor II is correct
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Only Statement I is correct. The Agentic RAG workflow does follow the THINK-DECIDE-ACT-REASON pattern for intelligent query processing. Statement II is incorrect because the agent does NOT always use the same tool—it dynamically selects tools during the DECIDES step based on query needs. This dynamic tool selection is what makes it an intelligent agent rather than a fixed pipeline.
+BLOOM_LEVEL: ANALYZING
+-END-
+-----
+QUESTION_TEXT: What are the three essential components of a tool definition?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingtool_components
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Tool decorator, type annotations, and docstring
+OPTION_2: Function name, variable name, and return statement
+OPTION_3: Import statement, class definition, and method call
+OPTION_4: Vector store, embeddings, and language model || here also partially corrct answers are there instead make it as all of the given options || TOPIC: RAG Agents
+SUB_TOPIC: Tool Creation
+QUESTION_KEY: tool_components_all_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What components are required to create a tool for a RAG Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_tool_components
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: @tool decorator to register the function
+OPTION_2: Type annotations to define input schema
+OPTION_3: Docstring to describe tool purpose
+OPTION_4: All of the given options
+CORRECT_OPTION: OPTION_4
+EXPLANATION: All of the given options are required to create a tool for a RAG Agent. You need the @tool decorator to register the function as a LangChain tool, type annotations to define the input schema and output type, and a docstring to describe the tool's purpose so the LLM knows when to use it. All three components work together to create a complete, usable tool that the agent can understand and execute.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+QUESTION_TEXT: What will this code create? || rephrase the text instead of this use the below code type || What is the outcome of executing the following code?
+-----
+What needs to be corrected in this code? || rephrase the text with clear elobaration
+
+consider the below code what .... || Consider the following code. What needs to be corrected to ensure proper execution?
+-----
+QUESTION_TEXT: Consider the following statements about tool execution in RAG Agents:
+
+Statement I: The agent can call multiple tools before generating a final answer.
+Statement II: Tool results are immediately displayed to the user without agent processing. || unable to understand the second statement clearly || TOPIC: RAG Agents
+SUB_TOPIC: Tool Execution
+QUESTION_KEY: tool_execution_statement_035
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Consider the following statements about tool execution in RAG Agents:
+
+Statement I: The agent can call multiple tools before generating a final answer.
+Statement II: The agent cannot use the same tool more than once in a single query.
+
+Which statement is correct?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_result_processing
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Only Statement I is correct
+OPTION_2: Only Statement II is correct
+OPTION_3: Both Statement I and II are correct
+OPTION_4: Neither Statement I nor II is correct
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Only Statement I is correct. The agent can call multiple tools before generating a final answer, building up information iteratively. Statement II is incorrect—the agent CAN use the same tool more than once in a single query if needed. For example, it might call retrieve_from_pdf multiple times to get different information from the same document or different documents.
+BLOOM_LEVEL: ANALYZING
+-END-
+-----
+QUESTIONTEXT: Why does this agent need both retrievefrompdf and websearch_tool? || how i know?
+instead change the question to 
+
+what is the use of retreve and webserach tool in the below code(kind of) || What is the use of retrieve_from_pdf and web_search_tool in the code below?

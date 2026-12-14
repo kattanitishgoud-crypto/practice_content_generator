@@ -1,0 +1,488 @@
+# MCQ Evaluation Checkpoints
+# Loaded at runtime by nodes/evaluate.py — modify without redeploying code.
+#
+# Scoring scale: 1 (critical failure) → 5 (fully meets criterion)
+# Pass threshold: 0.90  (= 135/150 with 30 equal-weight checkpoints)
+# Human gate fires when: normalised_score < pass_threshold AND iteration >= max_iterations
+
+scoring:
+  max_per_checkpoint: 5
+  pass_threshold: 0.90
+  total_checkpoints: 30
+
+# Scope tells evaluate.py which checkpoints apply per-question vs. per-set
+scope:
+  per_question:
+    - "1.1"
+    - "1.2"
+    - "1.3"
+    - "1.5"
+    - "1.6"
+    - "1.7"
+    - "1.8"
+    - "1.9"
+    - "1.10"
+    - "2.1"
+    - "2.2"
+    - "2.3"
+    - "2.4"
+    - "2.5"
+    - "2.6"
+    - "2.7"
+    - "2.8"
+    - "3.1"
+    - "3.2"
+    - "3.3"
+    - "5.1"
+    - "5.2"
+    - "5.3"
+    - "5.4"
+    - "5.5"
+  per_set:
+    - "1.4"
+    - "4.1"
+    - "4.2"
+    - "4.3"
+    - "4.4"
+
+checkpoints:
+
+  # ── Category 1: Question Text Quality ────────────────────────────────────
+
+  - id: "1.1"
+    category: "Question Text Quality"
+    name: "Clarity and Understandability"
+    weight: 1.0
+    description: |
+      Question must be immediately understandable without re-reading.
+      No ambiguous phrasing, no overly technical wording students are not exposed to.
+      5 = direct, clear, no context needed.
+      4 = slightly verbose but meaning is clear.
+      3 = one confusing phrase or term.
+      2 = multiple confusing elements or question can be interpreted multiple ways.
+      1 = fundamentally unclear or unanswerable as written.
+    bad_example: "Which capability best defines the primary application of Generative AI in productivity workflows? — Synthesizing novel content across modalities using learned probabilistic distributions"
+    good_example: "What does Generative AI do? — Creates new content like writing and pictures"
+
+  - id: "1.2"
+    category: "Question Text Quality"
+    name: "No Platform or Tool Reference Unless Necessary"
+    weight: 1.0
+    description: |
+      Avoid naming tools like Colab, n8n, or platform-specific terms unless the question
+      is specifically about that tool. Question should stand independently.
+      5 = no unnecessary platform reference.
+      4 = platform mentioned but does not affect intent.
+      3 = platform mention makes context too narrow.
+      2 = platform reference confuses the question.
+      1 = entire question depends on unexplained platform context.
+    bad_example: "The %%writefile app.py command in a Colab notebook is used to save the content of a cell into a file named _____."
+    good_example: "What does the %%writefile app.py command do?"
+
+  - id: "1.3"
+    category: "Question Text Quality"
+    name: "No Analogy as Question Basis"
+    weight: 1.0
+    description: |
+      Questions must not be built around analogies. Ask about actual definitions, features, or functions.
+      5 = question grounded in factual or technical content only.
+      4 = analogy used as context but not as the question itself.
+      3 = analogy forms part of the question in a confusing way.
+      2 = analogy is the question — students must relate to it to answer.
+      1 = question is entirely analogy-based with no factual grounding.
+    bad_example: "RSS is like a _______ delivery system."
+    good_example: "What is the primary purpose of an RSS feed?"
+
+  - id: "1.4"
+    category: "Question Text Quality"
+    name: "No Redundancy Across Questions"
+    weight: 1.0
+    description: |
+      The same concept must not be tested by two questions that are only rephrased versions of each other.
+      5 = question tests a distinct aspect not covered elsewhere in the set.
+      4 = slight overlap but different enough to coexist.
+      3 = noticeable overlap — both test the same knowledge point.
+      2 = one question is clearly a rephrased version of another in the set.
+      1 = exact duplicate or near-identical question exists in the set.
+    bad_example: "Two questions in the same set: 'What is tool calling in LLMs?' and 'In LLMs, what is a tool call?' — both test the same definition."
+    good_example: "One question on definition of tool calling + one question on when tool calling is triggered."
+
+  - id: "1.5"
+    category: "Question Text Quality"
+    name: "No Memory-Based Syntax or Command Recall"
+    weight: 1.0
+    description: |
+      Questions must not require students to memorize exact import statements, pip install commands, or code syntax.
+      Code questions must test understanding of what code does, not whether students recall it verbatim.
+      5 = tests understanding, not memorization of syntax.
+      4 = syntax shown in question; student interprets it.
+      3 = some reliance on recall but still partially interpretive.
+      2 = primarily tests whether student remembers exact syntax.
+      1 = can only be answered by memorizing a specific command or import.
+    bad_example: "What is the correct command to install CrewAI tools? — pip install 'crewai[tools]'"
+    good_example: "What does the given installation command provide access to? [code shown: !pip install 'crewai[tools]']"
+
+  - id: "1.6"
+    category: "Question Text Quality"
+    name: "Fill-in-the-Blank Completeness"
+    weight: 1.0
+    description: |
+      Fill-in-blank questions must have the blank in the correct position replacing the key term.
+      The sentence must be complete and meaningful with the blank removed.
+      5 = blank in ideal position; sentence reads naturally.
+      4 = blank position acceptable; slightly awkward but clear.
+      3 = blank position makes sentence confusing or ambiguous.
+      2 = multiple terms could fill the blank meaningfully.
+      1 = sentence is incomplete or nonsensical with the blank.
+    bad_example: "The AI News Summarizer is designed to deliver a _______ email with the most relevant AI news. (blank replaces subject, not the tested term)"
+    good_example: "_______ includes recent messages, results from tool calls, and current task context. (blank = Short-term memory)"
+
+  - id: "1.7"
+    category: "Question Text Quality"
+    name: "No Unknown Jargon"
+    weight: 1.0
+    description: |
+      All terminology used must be terms introduced in the session.
+      Words like 'designated', 'inference speed', 'binary', 'multilingual' must not appear unless previously defined.
+      5 = all terms from session vocabulary.
+      4 = one term slightly advanced but inferrable from context.
+      3 = one or two terms likely unknown to students.
+      2 = multiple unfamiliar terms.
+      1 = question filled with undefined jargon.
+    bad_example: "What is the main limitation of running LLM application code only in a coding environment? Option: 'It cannot connect to external APIs'"
+    good_example: "The primary limitation of running LLM application code exclusively in a coding environment is restricted _______ for others. — accessibility"
+
+  - id: "1.8"
+    category: "Question Text Quality"
+    name: "Question Adds Instructional Value"
+    weight: 1.0
+    description: |
+      Question must test something meaningful — a concept, application, or distinction.
+      Questions testing trivial facts (e.g., after how many hours does a free Space sleep) should be excluded.
+      5 = tests a key learning concept from the session.
+      4 = tests a secondary but relevant concept.
+      3 = tests a minor detail that is somewhat relevant.
+      2 = tests a trivial or isolated fact with little instructional value.
+      1 = adds no value — could be removed without any learning loss.
+    bad_example: "After how many hours of inactivity does a free Hugging Face Space enter sleep mode? — 48 hours"
+    good_example: "What is Hugging Face Spaces primarily used for? — A free hosting service specifically for AI applications"
+
+  - id: "1.9"
+    category: "Question Text Quality"
+    name: "Statement-Type Questions — Statements Must Be Independent"
+    weight: 1.0
+    description: |
+      In 'Consider the following statements' questions, each statement must be independently verifiable.
+      5 = each statement stands fully on its own.
+      4 = statements thematically connected but independently testable.
+      3 = one statement references or repeats part of another.
+      2 = statements are so connected they test the same thing.
+      1 = statements not independent — they function as one compound statement.
+    bad_example: "Statement I: RSS feeds deliver updates to users. Statement II: Instead of visiting many websites, updates come directly to the user. (Both say the same thing.)"
+    good_example: "Statement I: HTTP Request node fetches from external APIs. Statement II: RSS Read node is limited to published feed sources."
+
+  - id: "1.10"
+    category: "Question Text Quality"
+    name: "Code Snippet Questions — Full Code Provided"
+    weight: 1.0
+    description: |
+      If a question references or analyzes code, the complete relevant code must be shown.
+      Partial code with '...' or missing function definitions must not be used.
+      5 = complete code shown; nothing hidden or abbreviated.
+      4 = minor non-critical part omitted but does not affect answering.
+      3 = relevant section missing — student must guess at context.
+      2 = code heavily truncated.
+      1 = no code shown but question requires it; or '...' used throughout.
+    bad_example: "def speech_to_text(audio_path): ... @app.route('/submit-answer') def submit_answer(): ... app.run(debug=True)"
+    good_example: "All three functions written in full with no '...' anywhere."
+
+  # ── Category 2: Options Quality ──────────────────────────────────────────
+
+  - id: "2.1"
+    category: "Options Quality"
+    name: "Uniform Option Length"
+    weight: 1.0
+    description: |
+      All four options must be roughly equal in length. The correct answer must not be
+      noticeably longer or more detailed than wrong options.
+      5 = all options same length (±5 words).
+      4 = slight variation but no option stands out by length.
+      3 = one option noticeably longer or shorter.
+      2 = correct answer significantly longer — students can identify by length.
+      1 = correct answer is 2× or more longer than all other options.
+    bad_example: "Option A: 'A framework enhancing RAG with intelligent agents for dynamic task handling' (10 words) vs Option B: 'A database system' (3 words)"
+    good_example: "All options are 8-12 words and parallel in structure."
+
+  - id: "2.2"
+    category: "Options Quality"
+    name: "No Partial Correctness in Wrong Options"
+    weight: 1.0
+    description: |
+      Wrong options must be clearly and unambiguously incorrect.
+      5 = all wrong options definitively incorrect.
+      4 = one wrong option loosely related but still clearly wrong in context.
+      3 = one wrong option partially correct and could confuse students.
+      2 = multiple wrong options partially correct.
+      1 = a wrong option is actually correct — question has two valid answers.
+    bad_example: "Wrong option 'Retrieval-Augmented Generation (RAG)' for a tool calling question — RAG also provides info beyond training data."
+    good_example: "Wrong options: 'Increasing number of model parameters', 'Replacing training data', 'Requesting additional user input'"
+
+  - id: "2.3"
+    category: "Options Quality"
+    name: "No Lazy Use of None of the Given Options"
+    weight: 1.0
+    description: |
+      'None of the given options' must only be used when the three other options are demonstrably incorrect.
+      5 = not used; or used with full justification.
+      4 = used correctly; all three other options clearly wrong.
+      3 = justification weak — one of the other options is close to correct.
+      2 = used lazily — a real correct option was available.
+      1 = used when a valid correct option exists among the other three.
+    bad_example: "Correct answer is 'None of the given options' when one of the three other options is actually correct."
+    good_example: "'None of the given options' used only when all three other options are demonstrably wrong."
+
+  - id: "2.4"
+    category: "Options Quality"
+    name: "All of the Given Options — Used Only When All Are Correct"
+    weight: 1.0
+    description: |
+      'All of the given options' must only appear when every individual option is independently and unambiguously correct.
+      5 = all individual options are correct and 'All' is the right answer.
+      4 = all correct; minor phrasing issue in one option but still valid.
+      3 = one option is debatable — 'All' answer is risky.
+      2 = one option is incorrect — 'All' is wrong.
+      1 = multiple options are incorrect — 'All' is completely wrong as correct answer.
+    bad_example: "Options are disadvantages of traditional methods but 'All of the given options' is marked correct for AI advantages."
+    good_example: "'What are key features of F5-TTS? — Zero-shot voice cloning / Multi-language / Unlimited generation / All of the given options'"
+
+  - id: "2.5"
+    category: "Options Quality"
+    name: "Wrong Options Must Be Meaningfully Plausible"
+    weight: 1.0
+    description: |
+      Wrong options must be plausible distractors a student who has not fully learned the concept might choose.
+      5 = all wrong options are plausible distractors relevant to the topic.
+      4 = one wrong option slightly weak but still relevant.
+      3 = one wrong option implausible or unrelated.
+      2 = two or more wrong options nonsensical or unrelated.
+      1 = all wrong options obviously wrong — any student can eliminate without knowledge.
+    bad_example: "Wrong options for 'open-source audio generation models': 'React, Angular, and Vue.js' (frontend frameworks)."
+    good_example: "Wrong options for audio models: 'GPT-4, Claude, Gemini' — plausible because students might conflate LLMs with audio models."
+
+  - id: "2.6"
+    category: "Options Quality"
+    name: "No Student-Unknown Terminology in Options"
+    weight: 1.0
+    description: |
+      Options must not use technical terms or tool names students have not been exposed to.
+      5 = all options use only session-introduced vocabulary.
+      4 = one option has slightly advanced term but still interpretable.
+      3 = one option contains an unknown term that could mislead.
+      2 = multiple options contain unfamiliar terms.
+      1 = options filled with undefined terminology.
+    bad_example: "Option: 'Mandatory collaboration with other users for content generation' — 'mandatory collaboration' not introduced in session."
+    good_example: "Option: 'Daily usage limits' — plain language, directly maps to session concept."
+
+  - id: "2.7"
+    category: "Options Quality"
+    name: "Option Format Consistency"
+    weight: 1.0
+    description: |
+      All options must follow the same grammatical format. If one starts with a verb, all should.
+      5 = all four options grammatically parallel and consistent.
+      4 = minor variation — one option slightly longer in structure.
+      3 = two options follow a different grammatical form.
+      2 = most options inconsistent in format.
+      1 = no consistency — options look like they come from different questions.
+    bad_example: "Option 1: 'It is completely free to use' / Option 2: '24/7 customer support' / Option 3: 'Complex setup' / Option 4: 'It is a closed source model'"
+    good_example: "All options start with 'It is...' or all are noun phrases — consistent throughout."
+
+  - id: "2.8"
+    category: "Options Quality"
+    name: "Multi-Select Questions — All Correct Options Are Genuinely Correct"
+    weight: 1.0
+    description: |
+      In multi-select questions, every option marked as correct must be independently verifiable.
+      5 = every marked-correct option definitively correct from session.
+      4 = one correct option slightly loosely phrased but still valid.
+      3 = one correct option debatable.
+      2 = one 'correct' option actually incorrect or partially incorrect.
+      1 = multiple 'correct' options are wrong or ambiguous.
+    bad_example: "Multi-select question on characteristics uses 'features' in options — type mismatch."
+    good_example: "All marked-correct options use consistent phrasing matching the question stem."
+
+  # ── Category 3: Correct Answer Validity ─────────────────────────────────
+
+  - id: "3.1"
+    category: "Correct Answer Validity"
+    name: "Correct Answer Is Definitively Correct"
+    weight: 1.0
+    description: |
+      The marked correct answer must be unambiguously correct — not 'most correct' or 'best of these options'.
+      5 = factually accurate and unambiguous.
+      4 = accurate but slightly loosely phrased.
+      3 = partially correct or imprecisely stated.
+      2 = debatable — another option could also be correct.
+      1 = factually wrong or another option is more correct.
+    bad_example: "Inconsistency between two questions about the same concept makes the correct answer uncertain."
+    good_example: "Correct answer uses exact phrasing from session material and is unambiguous."
+
+  - id: "3.2"
+    category: "Correct Answer Validity"
+    name: "Correct Answer Length Does Not Give It Away"
+    weight: 1.0
+    description: |
+      The correct answer must not be identifiable by length or level of detail alone.
+      5 = correct answer same length as wrong options.
+      4 = slightly longer but not enough to be a giveaway.
+      3 = noticeably more detailed than wrong options.
+      2 = clearly the most complete and detailed option.
+      1 = correct answer is a comprehensive statement while wrong options are one word each.
+    bad_example: "Correct: 'A protocol that standardizes how AI applications interact with external systems for accessing prompts, tools, and resources' (18 words) vs Wrong options: 'Internal architecture', 'Training data format', 'Output format' (2-3 words)."
+    good_example: "All options are 8-12 words. Correct and wrong options have similar length and detail."
+
+  - id: "3.3"
+    category: "Correct Answer Validity"
+    name: "Correct Answer Is Session-Consistent"
+    weight: 1.0
+    description: |
+      The correct answer must be derivable from what was taught in the session — not from general knowledge.
+      5 = directly maps to session content.
+      4 = implied by session content but not stated explicitly.
+      3 = requires some inference beyond session content.
+      2 = relies heavily on external knowledge not covered in session.
+      1 = contradicts or has no basis in session material.
+    bad_example: "Correct answer references 'model weights' — a term never introduced in the session."
+    good_example: "Correct answer uses only session vocabulary: 'Updates the model's parameters using a specialized dataset'"
+
+  # ── Category 4: Question Type and Format ─────────────────────────────────
+
+  - id: "4.1"
+    category: "Question Type and Format"
+    name: "Question Type Variety in a Set"
+    weight: 1.0
+    description: |
+      A set of MCQs must not consist entirely of one format.
+      Mix of: direct questions, fill-in-blank, true/false, statement-based, multi-select, code analysis.
+      5 = set has at least 3 different question formats.
+      4 = set has 2 different formats with reasonable distribution.
+      3 = set is mostly one format with 1-2 exceptions.
+      2 = set is entirely one format.
+      1 = all MCQ with no variation whatsoever.
+    bad_example: "A 20-question set with 18 MCQ, 1 fill-in-blank, 1 true/false — no code analysis, no multi-select."
+    good_example: "Mix of 8 MCQ, 4 true/false with variants, 3 fill-in-blank, 2 multi-select, 2 code analysis, 1 match."
+
+  - id: "4.2"
+    category: "Question Type and Format"
+    name: "True/False Questions Have Variants"
+    weight: 1.0
+    description: |
+      Every true/false statement must have a corresponding false variant in the question bank.
+      5 = both true and false variants exist for every true/false question.
+      4 = most have both variants.
+      3 = some missing one variant.
+      2 = most have only one variant.
+      1 = no variants exist for any true/false question.
+    bad_example: "True statement 'F5-TTS is completely free to use' — only the true variant exists."
+    good_example: "True: 'F5-TTS is completely free and open-source' / False: 'F5-TTS requires a paid subscription.'"
+
+  - id: "4.3"
+    category: "Question Type and Format"
+
+    weight: 1.0
+    description: |
+      Questions about what code does must display the actual code.
+      5 = full relevant code shown within the question.
+      4 = code shown but one minor irrelevant part omitted.
+      3 = code partially shown — key part missing.
+      2 = code referenced but not shown.
+      1 = no code shown — question refers to code student must recall from memory.
+    bad_example: "'What does the delete=False parameter accomplish in the given code?' — No code shown."
+    good_example: "Same question with code block: temp_path = tempfile.NamedTemporaryFile(delete=False, suffix='.webm').name"
+
+  - id: "4.4"
+    category: "Question Type and Format"
+    name: "Match-the-Following — Mapping Is Unambiguous"
+    weight: 1.0
+    description: |
+      In match-the-following questions, each item on the left must have one and only one correct match.
+      5 = every mapping unique and unambiguous.
+      4 = one mapping slightly ambiguous but defensible.
+      3 = two items could share the same match.
+      2 = multiple items share a match.
+      1 = the matching exercise has no clear unique solution.
+    bad_example: "'name — Function name the LLM will call' and 'description — What the function does' — both could describe 'name' in different contexts."
+    good_example: "Each left item has one and only one correct right match with no overlap in meaning between right-side options."
+
+  # ── Category 5: Pedagogy and Learning Value ──────────────────────────────
+
+  - id: "5.1"
+    category: "Pedagogy and Learning Value"
+    name: "Bloom's Taxonomy Level Is Appropriate"
+    weight: 1.0
+    description: |
+      Questions should test across Bloom's levels — not just recall.
+      Application, analysis, and evaluation level questions must be present in a complete set.
+      5 = question tests application, analysis, or evaluation.
+      4 = question tests understanding (not just pure recall).
+      3 = question tests recall but with nuance.
+      2 = question tests pure recall of a definition or fact.
+      1 = question tests only memorization of a trivial detail.
+    bad_example: "'What is LLM Evaluation? — The process of assessing the performance and capabilities of LLM applications' (pure recall)."
+    good_example: "'A team fine-tunes an LLM on internal documents. Six months later the documents are updated. What is the main problem they will face?' (application)"
+
+  - id: "5.2"
+    category: "Pedagogy and Learning Value"
+    name: "No Opinion-Based or Subjective Questions"
+    weight: 1.0
+    description: |
+      All questions must have a factually correct answer.
+      5 = single, factually verifiable correct answer.
+      4 = correct answer is clear but one option could be argued in edge cases.
+      3 = question depends on interpretation or context.
+      2 = multiple defensible answers exist.
+      1 = entirely subjective — no factually correct answer exists.
+    bad_example: "'What happened when AI was given complete control in the Replit incident?' — different sources report different interpretations."
+    good_example: "'What is a key disadvantage of full fine-tuning compared to PEFT?' — factually verifiable from documented model behavior."
+
+  - id: "5.3"
+    category: "Pedagogy and Learning Value"
+    name: "Options Do Not Give Away Answer Through Elimination"
+    weight: 1.0
+    description: |
+      Wrong options must require knowledge to eliminate.
+      5 = all wrong options require genuine knowledge to eliminate.
+      4 = one wrong option slightly easy to eliminate.
+      3 = two wrong options easily eliminated by any student.
+      2 = three wrong options obviously wrong — answer given by elimination.
+      1 = no genuine distraction exists.
+    bad_example: "Wrong options for Hugging Face Spaces: 'Training ML models on GPUs', 'Collaborative code editing', 'Storage solution for large datasets' — all trivially eliminable."
+    good_example: "Wrong options are all plausible AI-related services that could exist on such a platform."
+
+  - id: "5.4"
+    category: "Pedagogy and Learning Value"
+    name: "Real-World Scenarios Are Grounded in Taught Content"
+    weight: 1.0
+    description: |
+      Scenario-based questions must use relatable scenarios drawing only on concepts covered in the session.
+      5 = scenario is relatable, uses session concepts, has a clear single answer.
+      4 = scenario slightly abstract but concepts are clear.
+      3 = scenario relatable but answer requires assumptions beyond session.
+      2 = scenario irrelevant to students or uses unexplained context.
+      1 = scenario entirely disconnected from student experience.
+    bad_example: "'Rahul wants to find the latest news using ChatGPT. ChatGPT immediately fetches latest news and links. Which AI concept is applied?' — Deep Research is also partially correct."
+    good_example: "Scenario precisely describes exactly one concept with no ambiguity about which concept applies."
+
+  - id: "5.5"
+    category: "Pedagogy and Learning Value"
+    name: "Keyword Highlighting"
+    weight: 1.0
+    description: |
+      Important terms or code references in the question text must be highlighted (bold or code-formatted).
+      5 = key terms and code references consistently highlighted.
+      4 = most key terms highlighted with one omission.
+      3 = some highlighting but inconsistent.
+      2 = important terms buried in plain text with no formatting.
+      1 = no highlighting at all.
+    bad_example: "'What does the delete parameter accomplish in the given code?' — parameter name not formatted."
+    good_example: "'What does the `delete=False` parameter accomplish in the given code?' — backtick-formatted."

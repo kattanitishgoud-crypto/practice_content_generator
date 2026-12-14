@@ -1,0 +1,110 @@
+Issue || description || status
+-----
+AI1_v1
+
+Astrology - not sure if we can apply AI here. As some apps might be using AI in astrology as well
+
+can we add any other option || REMOVED
+-----
+AI1_v3
+
+option2 can also be correct || corrected
+-----
+AI1_v3
+
+Transportation, Retail
+
+not explained in session right? || corrected
+-----
+AI2
+Change default question option for clarity
+
+Programming machines to exhibit intelligence. --> Programming of machines to exhibit intelligence. || corrected
+-----
+AI2_v3
+
+add only one blank
+
+as another blank is just a supporting point and diverting the outcome of the question || corrected || OPTION_1: Artificial 
+
+Updated to 
+
+OPTION_1: Artificial Intelligence
+-----
+AI3
+
+Programming machines to exhibit intelligence. --> Programming of machines to exhibit intelligence.
+
+Update the same in variants as well || correctesd
+-----
+AI2_v2
+check the phrasing of the options
+
+Machines randomly generating outputs. --> Machines generating outputs randomly
+
+check the phrasing in other questions if applicable || corrected
+-----
+AI3_v4
+
+check the question phrasing
+
+_____ is a key aspect of artifical intelligence || checked || actual: A key aspect of Artificial Intelligence is programming, which enables machines to ____.
+
+updated to -  A key aspect of Artificial Intelligence is programming, which enables machines to .
+-----
+AI4_v1
+
+i think default question and this are same
+
+if needed, we can add one wrong answer and keep it as multi-correct i think || TOPIC: Artificial Intelligence
+SUB_TOPIC: Definition of AI
+QUESTION_KEY: UNDERSTANDING-AI-03_v4
+BASE_QUESTION_KEYS: UNDERSTANDING-AI-03
+QUESTION_TEXT: The Aarogya Setu app is not an example of an expert system in AI.
+CONTENT_TYPE: TEXT
+LEARNING_OUTCOME: Identify expert systems in AI applications.
+QUESTION_TYPE: TRUE_OR_FALSE
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: True
+OPTION_2: False
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The statement is false. The Aarogya Setu app is indeed an example of an expert system in AI. It uses predefined rules and knowledge to assess health risks and provide recommendations, which is a key characteristic of expert systems.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+sugg
+-----
+AI4_v3
+change the question and options  to statements where only 1 statement will be correct || CORRECTED
+-----
+AI4_v4
+
+add blank to Expert systems.. keeping blank for the example may 
+
+Googl maps... are the examples of _____________ || CORRECTED || Updated options to Pascal case
+
+OPTION_1_ID: b51c55bc-0af3-4791-a720-491ea9aac407
+OPTION_1: Expert Systems
+
+OPTION_2_ID: e5a5f112-2edb-4d99-bdcc-05ddba169736
+OPTION_2:  Neural Networks
+
+OPTION_3_ID: d7ee2f99-52af-490d-a760-ece436e51819
+OPTION_3: Machine Learning
+-----
+AI5_v1
+
+giving answer in the options
+
+OPTION_4: An AI-powered music app creating playlists based on your listening history.
+
+remove Ai-Powered || CORECTED
+-----
+AI5_v5
+
+outcome of the question is different with the default question || CORRECTED
+-----
+AI6_v1
+
+question is same as default question.. can make any option as incorrect || CORRECTED

@@ -1,0 +1,1400 @@
+[
+  {
+    "question_id": "2d66f646-bde9-4505-999f-d96b80a1f38b",
+    "question_key": "llm_knowledge_cutoff_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why can an LLM not provide accurate answers about events that happened recently?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "UNDERSTAND",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs compress their training data, discarding low-frequency events",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM knowledge is static and does not include information from after the training cutoff date",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs require a paid subscription tier to access information beyond a certain date",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs filter out unverified information before storing it during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are trained on fixed datasets, so their knowledge has a cutoff date and they have no access to information or events that occurred after training was completed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "389e99a1-20f6-4cbb-a229-9c51e26f4e8e",
+    "question_key": "tool_calling_definition_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does tool management in `n8n` differ from function calling implemented directly in Python?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Function Calling vs No-Code Platforms",
+        "UNDERSTAND",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "In `n8n`, the developer writes Python code to coordinate tools, whereas function calling uses a visual interface for tool management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "In `n8n`, the LLM itself manages tool connections, whereas function calling delegates tool coordination to an external platform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "In `n8n`, the platform manages tool connections and coordinates between the LLM and tools, whereas function calling integrates tools directly in Python",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "In `n8n`, function calling is natively unsupported, whereas Python requires manual formatting of every tool input and output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because in `n8n` the platform itself manages tool connections, formats tool inputs/outputs, and coordinates between the LLM and tools, whereas function calling involves integrating tools with LLMs directly in Python code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e397e7d-de2d-4a18-b48b-dc3ced92fd26",
+    "question_key": "platform_support_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how Groq enables function calling?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "UNDERSTAND",
+        "platform_support_function_calling",
+        "platform_support_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Groq executes the tool functions server-side and returns the final answer directly to the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq accepts a list of tools and returns structured JSON arguments from supported models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Groq translates natural language queries into REST API calls without requiring a tool definition",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq embeds tool outputs into the model weights at inference time to produce responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Groq enables function calling by accepting a list of functions (tools) and returning structured JSON arguments from supported models such as llama-3.3-70b-versatile.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6c357029-a862-4674-bd88-f1496e28bd70",
+    "question_key": "llm_knowledge_cutoff_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following scenarios is an LLM unable to handle accurately due to its knowledge cutoff?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "UNDERSTAND",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Explaining a programming concept documented before training ended",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providing today's live stock prices for a publicly traded company",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarising a historical event that occurred decades ago",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Answering a math question using logic rather than factual recall",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because LLM knowledge is static and frozen at the training cutoff date, making real-time data such as live stock prices inaccessible without external tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da73e248-abde-4888-a585-2c98882b24a4",
+    "question_key": "llm_knowledge_cutoff_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer asks an LLM for today's stock price without connecting it to any external tool. The LLM responds with a price from several months ago. Which characteristic of LLMs best explains this behaviour?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "UNDERSTAND",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLM knowledge is fixed at training time and does not update after deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs deliberately withhold financial data for regulatory compliance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The LLM requires a paid subscription tier to access live market feeds",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs compress financial data to reduce response latency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LLM knowledge is static — it is frozen at the point when training data was collected. After deployment, the model has no mechanism to fetch or update information, so it can only report values that existed in its training data, not current real-world values.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "403f6a8b-f97e-42e4-b36a-844ace5a6ecc",
+    "question_key": "llm_knowledge_cutoff_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user asks an LLM about today's weather without any external tool connected. The LLM is unable to give an accurate answer. This outcome is expected because LLMs have a knowledge cutoff and no built-in mechanism to fetch live data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "APPLY",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because LLMs are trained on fixed datasets and their knowledge stops at the training cutoff date. Without an external tool to fetch live data, the model has no way to retrieve current weather conditions, making the described outcome entirely expected.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d1334b63-2017-4c09-81b4-07c7a2fb9e0c",
+    "question_key": "llm_knowledge_cutoff_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Connecting an LLM to an external weather API is unnecessary because the model can infer current conditions from patterns in its training data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "APPLY",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because LLM knowledge is static and frozen at the training cutoff date. Inferring current real-world conditions from historical training patterns is not possible — the model needs an external tool such as a weather API to access live data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "86a9c395-04fe-420e-96e8-15abca3e6a55",
+    "question_key": "llm_knowledge_cutoff_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: An LLM's inability to report current stock prices is a direct consequence of its knowledge being fixed at training time.\\nStatement II: Tool calling addresses LLM knowledge limitations by enabling the model to interact with external resources that provide live data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "ANALYZE",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are accurate and independently verifiable. Statement I correctly identifies that static training-time knowledge prevents LLMs from reporting live stock prices. Statement II correctly identifies that tool calling solves this by connecting the LLM to external resources — a distinct claim about the solution rather than the problem.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "238e88f1-feec-4ee9-9979-3e1925f94e85",
+    "question_key": "llm_knowledge_cutoff_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are examples of real-time information that an LLM cannot provide accurately without external tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "UNDERSTAND",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Current weather conditions for a city",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Today's live stock prices for a company",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The definition of a programming term from a textbook",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Real-time sports scores from an ongoing match",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because current weather, live stock prices, and real-time sports scores are all dynamic data that change after an LLM's training cutoff and require external tools to access. OPTION_3 is incorrect because a static textbook definition does not change and falls within the LLM's training knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db8d7a74-6c12-4090-b1de-09d571ce4795",
+    "question_key": "llm_knowledge_cutoff_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is deciding whether to use tool calling in their application. Which of the following are independent reasons why an LLM alone cannot serve use cases that require up-to-date information?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "ANALYZE",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLM training data has a fixed cutoff, so post-training events are unknown to the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs have no built-in network access to query live external systems during inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM responses are generated from learned parameters, not from real-time data retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option identifies a distinct, independently valid reason: the training cutoff excludes recent events (OPTION_1), the model has no native network access to live systems (OPTION_2), and responses are generated from static learned parameters rather than real-time retrieval (OPTION_3). Together they form a complete picture of why tool calling is necessary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "433e2286-cf12-4b97-8192-9d698e140ab7",
+    "question_key": "llm_knowledge_cutoff_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a limitation that makes tool calling necessary when building applications with LLMs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "EVALUATE",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs can only process text inputs, so they cannot handle numeric data from APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs generate responses too slowly to be useful in production applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs require a separate fine-tuning step before they can answer any question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because none of the preceding options accurately describe why tool calling is necessary. The actual limitation is that LLM knowledge is static with a training cutoff date, preventing access to real-time information — not text-only processing, response speed, or fine-tuning requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f999812c-7a39-4e07-a3c3-596ca8670957",
+    "question_key": "llm_knowledge_cutoff_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An LLM without external tools cannot provide accurate answers for any of the real-time data categories listed below. Match each category in Column A with the correct description of why tool calling is required for it in Column B.\\n\\n**Column A**\\nA. Current weather conditions\\nB. Live stock prices\\nC. Real-time sports scores\\n\\n**Column B**\\n1. Match outcomes change moment to moment during play and cannot be predicted from historical data\\n2. Atmospheric conditions fluctuate continuously and are not captured in static training data\\n3. Market values shift with every trade and require a live feed to reflect the present state",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "LLM Knowledge Limitations",
+        "ANALYZE",
+        "llm_knowledge_cutoff_limitation",
+        "llm_knowledge_cutoff_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 2, B matches 3, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 2, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 1, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Current weather conditions require a tool because atmospheric data fluctuates continuously and is absent from static training data (A–2). Live stock prices require a tool because market values change with every trade and need a live feed (B–3). Real-time sports scores require a tool because match outcomes evolve moment to moment during play and cannot be derived from historical patterns (C–1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af57201c-301e-4593-a45a-9d82aa0bebbf",
+    "question_key": "tool_calling_definition_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which responsibility does the n8n platform handle that a developer must handle manually when implementing function calling in Python?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Function Calling vs No-Code Platforms",
+        "UNDERSTAND",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Formatting tool inputs and outputs between the LLM and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing the Python functions that call external APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generating the API keys required for external services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting which LLM model to use for a given task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because n8n formats tool inputs and outputs as part of its platform-managed coordination, whereas in Python function calling the developer must handle this formatting directly in code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f715625-5373-4429-93ea-8498272569fe",
+    "question_key": "tool_calling_definition_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When a developer moves from building LLM-tool integrations in n8n to implementing them in Python, the responsibility for managing tool connections and formatting tool inputs/outputs shifts from the \\_\\_\\_\\_\\_\\_\\_ to the developer.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "UNDERSTAND",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "platform itself",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLM model weights",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "external API provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cloud infrastructure layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because in n8n the platform itself manages tool connections and formats tool inputs/outputs on behalf of the developer. When switching to Python, those responsibilities move to the developer, who must handle them explicitly in code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8904325e-cb39-4ac1-b0f9-50bd804f8294",
+    "question_key": "tool_calling_definition_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team that previously used n8n to connect an LLM to tools will need to write explicit code to manage tool connections and format inputs/outputs when they migrate the same integration to Python.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "APPLY",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because in n8n the platform handles tool connections and input/output formatting automatically. In Python, those tasks are no longer abstracted away — the developer must implement them explicitly in code, making the migration a meaningful increase in responsibility.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c44b749-dffa-4888-8fc6-47064fcfe7eb",
+    "question_key": "tool_calling_definition_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Implementing function calling in Python offers the same level of abstraction as n8n, because both approaches hide tool connection management from the developer.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "APPLY",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because n8n abstracts tool connection management at the platform level, whereas Python function calling requires the developer to handle those responsibilities directly in code. The two approaches do not offer equivalent levels of abstraction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "04b7f7c3-57d1-4a31-a774-2e20bd0128d0",
+    "question_key": "tool_calling_definition_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In n8n, tool connections are managed by the platform, so the developer does not need to write code for that purpose.\\nStatement II: Groq enables function calling by accepting a list of tools and returning structured JSON arguments, which the developer's Python code must then process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "ANALYZE",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are accurate and independently verifiable. Statement I correctly describes n8n's platform-managed tool connections. Statement II correctly describes Groq's distinct mechanism — returning structured JSON arguments that the developer must handle in Python code — which is a separate, verifiable claim about a different system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8b011fe-f0f2-4227-8521-0f2f830b9c42",
+    "question_key": "tool_calling_definition_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe differences between integrating tools with an LLM in n8n versus doing so in Python?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "ANALYZE",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "n8n manages tool connections automatically; Python requires the developer to handle them in code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "n8n formats tool inputs and outputs at the platform level; Python leaves that to the developer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "n8n coordinates between the LLM and tools without developer code; Python does not provide that coordination automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "n8n requires the developer to define JSON schemas for every tool; Python does not",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because they each describe a distinct responsibility — connection management, input/output formatting, and LLM-tool coordination — that n8n handles at the platform level but Python delegates to the developer. OPTION_4 is incorrect; the material states n8n manages tool connections, not that it requires developers to define JSON schemas.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "25be3822-1ed1-4015-8470-6002c920506b",
+    "question_key": "tool_calling_definition_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are complete, independent statements that correctly describe what a developer gains by implementing function calling in Python compared to using n8n?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "ANALYZE",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The developer controls exactly how tool connections are established and managed in code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The developer decides how tool inputs are formatted before being sent to the tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The developer determines how tool outputs are processed before being returned to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option is a complete, independently verifiable statement: in Python the developer controls tool connection management (OPTION_1), input formatting (OPTION_2), and output processing (OPTION_3) — responsibilities that n8n handles automatically at the platform level. All three represent distinct aspects of developer control gained when moving to Python.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c0429cd-fcdb-44f4-87a5-c1d0cc995ec3",
+    "question_key": "tool_calling_definition_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a responsibility that belongs to the developer when implementing function calling in Python, but is handled automatically by n8n?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "EVALUATE",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Choosing which LLM provider to use for the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing the system prompt that instructs the LLM on its persona",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deciding how many messages to include in the conversation history",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because none of the listed items describe responsibilities that n8n handles automatically. The responsibilities n8n abstracts away are tool connection management, tool input/output formatting, and LLM-tool coordination — not provider selection, prompt writing, or conversation history management.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e5d4d50-eed7-47cc-825e-b733fdc31159",
+    "question_key": "tool_calling_definition_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each tool integration responsibility in Column A with the description of what it involves in Column B.\\n\\n**Column A**\\nA. Managing tool connections\\nB. Formatting tool inputs and outputs\\nC. Coordinating between LLM and tools\\n\\n**Column B**\\n1. Deciding when the LLM's chosen tool runs and how its result is fed back into the conversation\\n2. Establishing and maintaining the link between the application and each available tool\\n3. Converting values between the shape the LLM emits and the shape the tool expects",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Tool/Function Calling Concept",
+        "UNDERSTAND",
+        "compare_tool_management_approaches",
+        "tool_calling_definition_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 2, B matches 3, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 2, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 1, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Managing tool connections (A) is about establishing and maintaining the link between the application and each tool (2). Formatting tool inputs and outputs (B) is about converting values between the shape the LLM emits and the shape the tool expects (3). Coordinating between LLM and tools (C) is about deciding when the chosen tool runs and how its result is fed back into the conversation (1). In n8n the platform performs all three; in Python the developer implements each one in code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd135506-534b-44e6-9fa1-bc9a99f0e436",
+    "question_key": "platform_support_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to use Groq for function calling in Python. What does Groq return to the developer's code after the LLM decides a tool should be used?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "UNDERSTAND",
+        "platform_support_function_calling",
+        "platform_support_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Structured JSON arguments that the developer's code uses to call the tool",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The final natural-language answer after executing the tool automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A binary flag indicating whether a tool call is required or not",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A pre-formatted HTTP request ready to send directly to the external API",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Groq enables function calling by returning structured JSON arguments from supported models. It is then the developer's responsibility to use those arguments to actually invoke the tool — Groq does not execute the function or return a final answer on its own.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c8754a45-783a-4f37-bff8-ddce4f735633",
+    "question_key": "platform_support_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Groq enables function calling by accepting a list of tools and returning structured \\_\\_\\_\\_\\_\\_\\_ from supported models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "UNDERSTAND",
+        "platform_support_function_calling",
+        "platform_support_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "JSON arguments",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "plain text responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "REST API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "embedded model weights",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — Groq enables function calling by accepting a list of functions (tools) and returning structured JSON arguments from supported models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fcb4b1e4-c50f-425d-a5cd-7f2913026076",
+    "question_key": "platform_support_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When using Groq for function calling, the developer must pass a list of available tools to the API, and Groq's model responds with structured JSON arguments rather than executing the tool itself.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "APPLY",
+        "platform_support_function_calling",
+        "platform_support_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because Groq enables function calling by accepting a list of tools from the developer and returning structured JSON arguments from supported models. The model signals which tool to call and with what arguments — it does not execute the tool itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "169a287e-dcd5-4da7-9952-737426d6131e",
+    "question_key": "platform_support_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Only proprietary closed-source model providers such as OpenAI and Anthropic support function calling; open-weight model platforms do not.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "UNDERSTAND",
+        "platform_support_function_calling",
+        "platform_support_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because Groq, which serves open-weight Llama models, also supports function calling. Function calling is not exclusive to closed-source providers — platforms serving open-weight models can and do support it as well.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c3c9bb5-af5e-43e9-a349-7fcef0a6ace3",
+    "question_key": "platform_support_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Groq enables function calling by accepting a list of tools and returning structured JSON arguments, leaving the actual tool execution to the developer's code.\\nStatement II: Because Groq returns structured JSON arguments rather than a final answer, the developer must write code to invoke the tool and feed its result back to the model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "ANALYZE",
+        "platform_support_function_calling",
+        "platform_support_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are accurate and independently verifiable. Statement I describes Groq's mechanism — accepting tools and returning structured JSON. Statement II describes the developer's resulting obligation — using those JSON arguments to invoke the tool and return results to the model. The second statement is a distinct claim about developer workflow, not merely a restatement of the first.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e4aac71-fa21-4bc2-b51d-361831f079bc",
+    "question_key": "platform_support_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about platforms that support function calling are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "ANALYZE",
+        "platform_support_function_calling",
+        "platform_support_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Function calling support is available across multiple providers, not limited to a single platform",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Groq supports function calling by returning structured JSON arguments from supported models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Platforms that support function calling allow LLMs to interact with external resources",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Function calling requires the LLM platform to execute the tool function on the developer's behalf",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Multiple providers including OpenAI, Anthropic, Gemini, Cohere, Groq, and Mistral AI support function calling (OPTION_1). Groq specifically returns structured JSON arguments (OPTION_2). Function calling enables LLMs to interact with external resources (OPTION_3). OPTION_4 is incorrect — platforms like Groq return JSON arguments but do not execute the tool themselves; that remains the developer's responsibility.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb81f9ac-31f9-44ed-8f5c-0bc53d4cf9b7",
+    "question_key": "platform_support_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are complete, independent, and correct statements about how Groq supports function calling?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "ANALYZE",
+        "platform_support_function_calling",
+        "platform_support_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Groq accepts a list of tool definitions as part of the API request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq's supported models return structured JSON arguments indicating which tool to call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq does not execute the tool itself — the developer's code must invoke it using the returned arguments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option is a complete, independently verifiable statement about Groq's function calling mechanism: it accepts tool definitions (OPTION_1), returns structured JSON arguments (OPTION_2), and leaves actual tool execution to the developer (OPTION_3). All three describe distinct aspects of the same workflow.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "584a17b8-a4e4-4123-8aaa-0e4d76d7b3bd",
+    "question_key": "platform_support_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes what happens after a Groq-supported model determines that a tool should be used during function calling?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "EVALUATE",
+        "platform_support_function_calling",
+        "platform_support_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Groq automatically calls the tool function and appends its output to the model's response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq pauses the conversation and prompts the user to manually run the tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Groq switches to a different model that specialises in executing external API calls",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because none of the descriptions are accurate. When a Groq-supported model determines a tool should be used, it returns structured JSON arguments to the developer's code — it does not execute the tool automatically, pause for user input, or switch models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b231694-9c98-443b-84b5-33b6acac19eb",
+    "question_key": "platform_support_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each statement about function calling in Column A with the platform characteristic it correctly describes in Column B.\\n\\n**Column A**\\nA. Returns structured JSON arguments to the developer's code when a tool is needed\\nB. Provides access to Llama models that support function calling\\nC. Is a no-code platform that manages tool connections automatically\\n\\n**Column B**\\n1. Groq only\\n2. n8n only\\n3. Both Groq and n8n",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Platform Support for Function Calling",
+        "ANALYZE",
+        "platform_support_function_calling",
+        "platform_support_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A matches 1, B matches 1, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 2, B matches 1, C matches 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 1, B matches 3, C matches 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A matches 3, B matches 2, C matches 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Returning structured JSON arguments is specific to Groq's function calling mechanism (A–1). Providing access to Llama models is also specific to Groq (B–1). Being a no-code platform that manages tool connections automatically describes n8n, not Groq (C–2).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

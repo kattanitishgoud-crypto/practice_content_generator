@@ -1,0 +1,126 @@
+[
+  {
+    "question_key": "deploy_003_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Hugging Face reads requirements.txt during the build process and automatically installs every listed package — here \"gradio\" and \"google-genai\" — before executing app.py. This ensures all dependencies are present in the server environment when the app starts.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given requirements.txt content accomplish in the context of deploying a Gradio app to Hugging Face Spaces?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Deploying Gradio Apps to Hugging Face Spaces",
+      "Creating Deployment Files",
+      "UNDERSTAND",
+      "creating_requirements_txt",
+      "deploy_003_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7b26c021-7555-4dd1-a99b-93f89dbfd218",
+        "wrong_answers": [
+          "It saves the Gradio interface definition and Gemini client setup into one deployable script",
+          "It registers the app's dependencies with the Colab runtime during notebook execution",
+          "It pins exact package versions to guarantee a reproducible build on Hugging Face"
+        ],
+        "output": [
+          "It tells Hugging Face which Python packages to install before running app.py"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "TEXT",
+        "code_data": "gradio\ngoogle-genai",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "deploy_004_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When a secret named GEMINI_API_KEY is configured in Hugging Face Spaces settings, it is exposed to the running app as an environment variable. `os.getenv(\"GEMINI_API_KEY\")` looks up that variable by its exact name and returns its string value, so `api_key` will hold the key string rather than None.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Assuming `GEMINI_API_KEY` has been set as a Hugging Face secret, the given code will store a non-None string value in `api_key`. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Deploying Gradio Apps to Hugging Face Spaces",
+      "Modifying Code for Deployment",
+      "UNDERSTAND",
+      "configuring_huggingface_secrets",
+      "deploy_004_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "782c3d46-c259-4231-aef4-889c4349a8e0",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\napi_key = os.getenv(\"GEMINI_API_KEY\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "deploy_004_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`os.getenv(\"GEMINI_API_KEY\")` reads the environment variable set as a secret in Hugging Face Spaces settings, returning the key's value at runtime without embedding it in source code. That value is passed directly to `genai.Client`, initialising the Gemini client securely.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish in the context of deploying the Study Assistant app to Hugging Face Spaces?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Deploying Gradio Apps to Hugging Face Spaces",
+      "Modifying Code for Deployment",
+      "UNDERSTAND",
+      "configuring_huggingface_secrets",
+      "deploy_004_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "1d0cc135-8500-439b-a362-43c53c56d9ae",
+        "wrong_answers": [
+          "It downloads the API key from the Gemini website and caches it locally for reuse",
+          "It prompts the user to enter their API key interactively each time the app starts",
+          "It imports os so the app can write files to the Hugging Face server's filesystem"
+        ],
+        "output": [
+          "It reads the API key from a Hugging Face secret and uses it to initialise the Gemini client"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google import genai\nclient = genai.Client(api_key=os.getenv(\"GEMINI_API_KEY\"))",
+        "default_code": true
+      }
+    ]
+  }
+]

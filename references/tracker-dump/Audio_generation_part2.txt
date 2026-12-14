@@ -1,0 +1,539 @@
+Audio Generation Part 2 cq 19
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Online Platform Challenges
+QUESTION_ID: 6ed79c96-11df-4ab4-9b0e-6b4aed8939ef
+QUESTION_KEY: ONLINE_PLATFORM_CHALLENGES_Q2
+BASE_QUESTION_KEYS: online_platform_challenges
+QUESTION_TEXT: What challenge do users face when utilizing platforms like ElevenLabs and Murf AI for audio generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: online_platform_challenges
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Complex installation procedures and technical setup requirements
+OPTION_2: Daily usage limits that restrict the amount of content creation
+OPTION_3: Requirement for professional recording equipment and studios
+OPTION_4: Mandatory collaboration with other users for content generation
+CORRECT_OPTION: OPTION_2
+EXPLANATION: Daily limits are specifically mentioned as one of the challenges when using third-party audio generation platforms, along with costs, limited customization, lack of control, and privacy concerns.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+
+did we explain any where about content creation?
+
+and what are the meaning remaining options ?
+ Mandatory collaboration with other users for content generation
+what it means || Done
+-----
+OPTION_1: Daily usage limits that restrict the amount of content creation.
+OPTION_2: Requirement for professional recording equipment and studios.
+OPTION_3: Complex installation procedures and technical setup requirements.
+OPTION_4: Mandatory collaboration with other users for content generation.
+
+check each option did we give options like this? what is collabaration with other content generation and what are procedures || Done
+-----
+Statement I: Platforms like ElevenLabs and Murf AI have daily usage limits that restrict content creation.
+Statement II: ElevenLabs and Murf platforms require complex installation procedures and technical setup requirements.
+
+what is content creation did we use any where befoire providing nay options ensure that students knows about this term || Done
+-----
+QUESTION_TEXT: Besides F5-TTS, which other open source models are available for local audio generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: popular_models
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: OpenVoice V2, MeloTTS, and Whisper
+OPTION_2: Stable Diffusion, DALL-E, and Midjourney
+OPTION_3: GPT-4, Claude, and Gemini
+OPTION_4: React, Angular, and Vue.js
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The reading material mentions OpenVoice V2, MeloTTS, and Whisper as additional open source audio generation models available for local deployment, alongside F5-TTS and many other options.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+_______________
+
+instead we can ask like what are open source modals we have kind of question  did we any where ask like this 
+
+also in the explanation did we provide as explicity like reading material in the explanation || Done
+-----
+The reading material mentions OpenVoice V2, MeloTTS, and Whisper as additional open source audio generation models available for local deployment, alongside F5-TTS and many other options.
+BLOOM_LEVEL: REMEMBER
+
+what it is || For CQs there is no need of explanation right?
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Open Source Models
+QUESTION_ID: 538d8bcf-1fa7-407a-99a8-a3139b9192ec
+QUESTION_KEY: POPULAR_MODELS_Q2_V2
+BASE_QUESTION_KEYS: popular_models
+QUESTION_TEXT: ________ are open-source text-to-speech models that can be run locally?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: popular_models
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: F5-TTS, OpenVoice V2, MeloTTS, and Whisper.
+OPTION_2: Stable Diffusion, DALL-E, and Midjourney.
+OPTION_3: GPT-4, Claude, and Gemini.
+OPTION_4: React, Angular, and Vue.js.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The reading material mentions OpenVoice V2, MeloTTS, and Whisper as additional open source audio generation models available for local deployment, alongside F5-TTS and many other options.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+__________________
+
+instead you can yuse only one model in each option did students know about react ,vue.js or angular why making it complex || Done
+-----
+What makes F5-TTS accessible to all users without any budget restrictions?
+
+what is this question (did anywhere we talk about budget restrictions ? || Done
+-----
+F5-TTS is completely free to use and does not require licensing fees, making it accessible to users without budget constraints.
+
+did anywhere we talk about licensing fee? || Done
+-----
+F5-TTS requires expensive licensing fees and subscription payments, making it inaccessible to users with limited budgets.
+
+what it is ? || Done
+-----
+OPTION_1: It is completely free to use and does not require licensing fees.
+OPTION_2: It offers 24/7 customer support and technical assistance.
+OPTION_3: It requires minimal hardware specifications and basic computer skills.
+OPTION_4: It comes with comprehensive documentation and video tutorials.
+
+did anywhere we talk about documentation technical assuremvce and customer support also budget restrictions? || Done
+-----
+Which feature of F5-TTS allows users to clone voices without extensive training data?
+
+did we talk about any training data here? || Done
+-----
+F5-TTS has zero-shot voice cloning capability that allows users to clone voices without extensive training data.
+
+whta is trainibg data ? || Done
+-----
+F5-TTS requires extensive training data and multiple voice recordings to perform voice cloning effectively.
+
+same here || Done
+-----
+Audio Generation Part 2 cq 19 REview 2
+-----
+QUESTION_TEXT: What makes F5-TTS accessible to all users?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: why_f5_tts
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It requires complex hardware setup
+OPTION_2: It is completely free to use
+OPTION_3: None of the given options
+OPTION_4: It offers 24/7 customer support
+
+did we talk about anywhere related to customer support || Done || Modified to 
+
+It is a closed source model
+-----
+QUESTION_TEXT: F5-TTS is accessible to all users because ________
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: why_f5_tts
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is completely free to use.
+OPTION_2: It offers 24/7 customer support.
+OPTION_3: It requires complex setup.
+OPTION_4: None of the given options.
+
+same here || Done || Modified to 
+
+It is a closed source model
+-----
+F5-TTS has multi-language capability that allows users to clone voices.
+
+this is also true right || Done || F5-TTS has multi-language capability that allows users to clone voices without uploading audio files.
+-----
+instead you can add the default question as features of f5tts
+-----
+F5-TTS requires multiple voice recordings for voice cloning.
+
+it is also true right
+
+check for the technical correctnesss of each each wrong options also || Done || Modified
+-----
+Audio Generation Part 2 cq 2 15
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Voice Sample Importance
+QUESTION_ID: af03b641-b07a-45e6-ac8c-b940a9fd6522
+QUESTION_KEY: VOICE_SAMPLE_PURPOSE_Q2
+BASE_QUESTION_KEYS: why_voice_sample
+QUESTION_TEXT: What specific voice characteristics does F5-TTS capture from the uploaded audio sample?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: why_voice_sample
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Volume levels, background noise, and audio quality settings
+OPTION_2: Tone, pitch, and accent characteristics of the speaker
+OPTION_3: None of the given options
+OPTION_4: Language preferences, vocabulary style, and grammar patterns
+CORRECT_OPTION: OPTION_2
+EXPLANATION: F5-TTS specifically captures tone, pitch, and accent characteristics from the uploaded voice sample. These are the essential voice features that the model learns to replicate when generating new speech content.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+is it fixed because we might not know what exactly the modal use here (these are not fixed )
+
+instead you can question as what is the use of upload voice sample in basic tts tab(check the grammar mistakes ) || Done
+-----
+F5-TTS only captures background music and sound effects from the uploaded audio sample.
+
+did we mentioned anywhere about this || Done
+-----
+QUESTION_TEXT: F5-TTS captures ________ characteristics from the uploaded audio sample.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: why_voice_sample
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Tone.
+OPTION_2: Accent
+OPTION_3: Background noise
+OPTION_4: Pitch
+CORRECT_OPTION: OPTION_1, OPTION_2, OPTION_4
+
+bacground noise also correct because we didnpt provided the clarity right || Done
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Voice Sample Importance
+QUESTION_ID: 362f4731-b066-4fb2-aa39-f15bf43bc3b4
+QUESTION_KEY: VOICE_SAMPLE_PURPOSE_Q2_V3
+BASE_QUESTION_KEYS: why_voice_sample
+QUESTION_TEXT: Consider the following statements:
+Statement I: F5-TTS captures tone, pitch, and accent characteristics from the uploaded audio sample.
+Statement II: F5-TTS only captures music and background noise from the uploaded audio sample.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: why_voice_sample
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Only Statement I is true
+OPTION_2: Only Statement II is true
+OPTION_3: Both Statement I and Statement II are true
+OPTION_4: Neither Statement I nor Statement II is true
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Only Statement I is true. F5-TTS specifically captures tone, pitch, and accent characteristics from the uploaded voice sample, which are the essential voice features that the model learns to replicate when generating new speech content. Statement II is false because speaking speed, pause patterns, and breathing techniques are not the primary characteristics that F5-TTS captures from the voice sample.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+same here || Done
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Voice Chat Benefits
+QUESTION_ID: 1bd2964c-b4f4-46fd-b885-934e6191d262
+QUESTION_KEY: VOICE_CHAT_BENEFIT_Q2
+BASE_QUESTION_KEYS: benefit_of_voice_chat
+QUESTION_TEXT: What input methods are supported by the Voice-Chat feature for user interaction?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: benefit_of_voice_chat
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Typing text messages
+OPTION_2: Recording through microphone
+OPTION_3: File uploads
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1, OPTION_2
+EXPLANATION: Voice-Chat supports two input methods for user interaction: recording messages through the microphone or typing text messages. Users can communicate with the AI using either voice or text, and the AI responds using the reference voice.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+kindly remove the question related to voice chat insted ask as what is the use of multe speech in f5tts(check grammar) || Done || Modified with 
+
+Text to generate field
+-----
+Audio Generation Part 2 MCQ(15)
+-----
+To generate musical compositions from a text prompt.
+
+what is meant by musical compositions || Done || Modified to 
+
+Musical sound only
+-----
+It requires no hardware to run.
+TOPIC: AI Audio Generation
+SUB_TOPIC: F5-TTS Advantages
+QUESTION_ID: e05d02e3-2228-415d-bfb3-60872b4ca760
+QUESTION_KEY: f5_tts_why_mcq_001
+BASE_QUESTION_KEYS: identifying_f5_tts_advantages
+QUESTION_TEXT: What is a major advantage of using F5-TTS for audio generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_f5_tts_advantages
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is a closed-source model with premium support.
+OPTION_2: It is completely free to use and open-source.
+OPTION_3: It requires no hardware to run.
+OPTION_4: None of the given options.
+CORRECT_OPTION: OPTION_2
+
+what is meant by no hardware to run here || Done || Modified to 
+
+No GPU
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Enhancing Podcasts with Emotions
+QUESTION_ID: ad219c38-8256-41fa-92f0-8f6fc7765297
+QUESTION_KEY: f5_tts_multi_speech_mcq_001
+BASE_QUESTION_KEYS: understanding_emotional_synthesis
+QUESTION_TEXT: To generate audio with different emotional tones using F5-TTS, which feature should be used?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_emotional_synthesis
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Basic TTS
+OPTION_2: Voice-Chat
+OPTION_3: Multi Speech
+OPTION_4: Audio-to-Audio
+CORRECT_OPTION: OPTION_3
+EXPLANATION: The 'Multi Speech' feature is specifically designed for enhancing podcasts by adding different emotions, requiring multiple voice samples and emotion tags in the script.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+(you can also utilaize this in classroioom quiz and create varient for it right || Done || Already used in the Quiz
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Voice-Chat Feature
+QUESTION_ID: 835b767c-f537-4cce-95e3-7ff069797a01
+QUESTION_KEY: f5_tts_voice_chat_mcq_001
+BASE_QUESTION_KEYS: understanding_voice_chat_feature
+QUESTION_TEXT: What does the 'Voice-Chat' feature in F5-TTS allow you to do?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_voice_chat_feature
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It generate a podcast script automatically.
+OPTION_2: It provides real-time conversation with an AI using your cloned voice.
+OPTION_3: None of the given options
+OPTION_4: It is to edit the generated audio file.
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The Voice-Chat feature enables a user to have a conversation with an AI, where the AI responds using the user's provided reference voice.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+is the correct option is technically correct? iam not sure about it || Done || Modified like what we mentioned in the PPT
+
+
+It enables user to have a conversation with an AI using your cloned voice
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Local Model Benefits
+QUESTION_ID: b0eb1420-b78a-4b8d-9276-632a16e4fa84
+QUESTION_KEY: LOCAL_BENEFITS_Q1
+BASE_QUESTION_KEYS: benefits_of_run_models_locally
+QUESTION_TEXT: What is the primary benefit of running AI audio generation models locally instead of using third-party providers?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: benefits_of_run_models_locally
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Unlimited usage
+OPTION_2: Complete control
+OPTION_3: Enhanced privacy
+OPTION_4: All the given options
+CORRECT_OPTION: OPTION_4
+EXPLANATION: Running models locally addresses all the challenges of third-party providers by providing complete control over the system, unlimited voice generation capabilities, keeping creations private and secure, and eliminating recurring costs and daily limits.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+you can use this in default question || Done || Comes under why F5-TTS
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: F5-TTS Features
+QUESTION_ID: e3d2ecee-ecc7-4073-861e-7433353638af
+QUESTION_KEY: F5_TTS_FEATURES_Q1
+BASE_QUESTION_KEYS: features_of_f5_tts
+QUESTION_TEXT: What are the key features that F5-TTS offers to users?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: features_of_f5_tts
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Zero-shot voice cloning
+OPTION_2: Multi-language support
+OPTION_3: Unlimited generation
+OPTION_4: All the given options
+CORRECT_OPTION: OPTION_4
+EXPLANATION: F5-TTS provides five key features: zero-shot voice cloning capability, multi-language and emotional control support, unlimited voice generation, ability to keep creations private and secure, and helps users understand the real technology behind it.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+use can use this in classroom quiz as well || Done || Updated
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Voice Chat Benefits
+QUESTION_ID: 25d813d4-ddfa-42e0-aa09-459f43b72a11
+QUESTION_KEY: VOICE_CHAT_BENEFIT_Q1
+BASE_QUESTION_KEYS: benefit_of_voice_chat
+QUESTION_TEXT: What unique benefit does the Voice-Chat feature provide in F5-TTS?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: benefit_of_voice_chat
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Automatic speech recognition and real-time language translation
+OPTION_2: The ability to have a conversation with an AI using your reference voice for responses
+OPTION_3: Recording multiple speakers simultaneously for group conversations
+OPTION_4: Converting voice messages into written text with emotion analysis
+CORRECT_OPTION: OPTION_2
+EXPLANATION: Voice-Chat allows users to have a conversation with an AI where the AI responds using the user's reference voice. Users can upload an audio clip and text, load the chat model, then record messages or type them, and the AI will respond using the reference voice provided.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+check the tech nical correctness of it || Done || Modified to reference text tab
+-----
+Audio Generation Part 2 cq 1 (20) review 2
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Online Platform Challenges
+QUESTION_ID: 6ed79c96-11df-4ab4-9b0e-6b4aed8939ef
+QUESTION_KEY: ONLINE_PLATFORM_CHALLENGES_Q2
+BASE_QUESTION_KEYS: online_platform_challenges
+QUESTION_TEXT: What challenge do users face when utilizing platforms like ElevenLabs and Murf AI for audio generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: online_platform_challenges
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Complex installation procedures
+OPTION_2: Daily usage limits
+OPTION_3: Full control over models
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_2
+EXPLANATION: Daily limits are specifically mentioned as one of the challenges when using third-party audio generation platforms, along with costs, limited customization, lack of control, and privacy concerns.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+
+
+here full control over modal(its not technically correct right) || Done || Option changed to Lack of control - Multi correct
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Online Platform Challenges
+QUESTION_ID: 39459fd0-361a-4bbd-9413-c568263f370c
+QUESTION_KEY: ONLINE_PLATFORM_CHALLENGES_Q2_V2
+BASE_QUESTION_KEYS: online_platform_challenges
+QUESTION_TEXT: A common limitation experienced when using platforms like ElevenLabs and Murf AI for audio generation is ________
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: online_platform_challenges
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Daily usage limits.
+OPTION_2: Full control over models.
+OPTION_3: Complex installation procedures.
+OPTION_4: None of the given options.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Daily limits are specifically mentioned as one of the challenges when using third-party audio generation platforms like ElevenLabs and Murf AI, along with costs, limited customization, lack of control, and privacy concerns.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+what is full control over modal becasue when we a keyword that should have proper meaning right || Done || Option changed to Lack of control - Multi correct
+-----
+F5-TTS, OpenVoice V2, MeloTTS, and Whisper are open source models available for local audio generation.
+
+why to use local instead directly use as audio generation (applicable in all the default and varient questions) and in all questions || Done || Removed word Local
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: F5-TTS Features
+QUESTION_ID: eb07e137-9fc3-4506-a3c2-4ad16f654ce0
+QUESTION_KEY: F5_TTS_FEATURES_Q2_V2
+BASE_QUESTION_KEYS: features_of_f5_tts
+QUESTION_TEXT: ________ is the feature of F5-TTS that allows users to clone voices.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: features_of_f5_tts
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Zero-shot voice cloning capability.
+OPTION_2: Multi-language and emotional control support.
+OPTION_3: Privacy and security protection.
+OPTION_4: Unlimited voice generation feature.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Zero-shot voice cloning is the specific feature that enables F5-TTS to clone any voice using just a short audio sample, without requiring extensive training data or multiple voice recordings.
+BLOOM_LEVEL: UNDERSTAND
+-END-
+
+________________________
+
+OPTION_1: Zero-shot voice cloning capability.
+OPTION_2: Multi-language and emotional control support.
+OPTION_3: Privacy and security protection.
+OPTION_4: Unlimited voice generation feature.
+
+instead change option like 
+
+OPTION_1: Zero-shot voice cloning capability.
+OPTION_2: Multi-language 
+OPTION_3: emotional Audio control support
+OPTION_4: Unlimited voice generation feature. || Done || Updated
+-----
+Audio Generation Part 2 MCQ(15)(review 2)
+-----
+It analyzing the sentiment and applying appropriate filters to the text
+
+what is the emaning of filters and what is the meaning entire sentence? || Done || Modified with emotion tags
+-----
+It uses emotion tags in the script to switch between different voice styles
+
+check all the varients of this because  the actual name is speech type using emotinal tags or script it is not present
+
+its is speech type || Done || Updated with emotion tags rather than emotional tags
+-----
+The Multi Speech feature enables emotional variation in generated audio by using emotion tags in the script to switch between different voice styles.
+
+same here || Done || Updated with emotion tags rather than emotional tags
+-----
+The Multi Speech feature only generates audio in a single, consistent emotional tone regardless of script tags.
+what is script tags did we used any where || Done || Updated with emotion tags rather than emotional tags
+-----
+________ feature enables emotional variation in generated audio by using emotion tags in the script to switch between different voice styles.
+
+emotinal tags(what it is) || Done || Updated with emotion tags rather than emotional tags
+-----
+The Multi Speech feature uses emotion tags in the script to switch between different voice styles.
+
+what are these || Done || Updated with emotion tags rather than emotional tags
+-----
+Audio Generation Part 2 MCQ(15)-Review 2
+-----
+QUESTION_TEXT: What is a major advantage of using F5-TTS for audio generation?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: identifying_f5_tts_advantages
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is a closed-source model with premium support.
+OPTION_2: It is completely free to use and open-source.
+OPTION_3: It requires no GPU to run and generate.
+
+in the option4 mention clearly
+
+OPTION_3: It requires no GPU to run and generate audio || Done || Updated
+-----
+What makes F5-TTS a preferred choice for text-to-speech applications?
+
+what is the meaning of it exactly because iam confused about the question || Done || Update as true or false
+
+F5-TTS is an open-source model that can clone voices using short audio samples and is completely free to use
+-----
+Translating speech into multiple languages and creating multilingual content
+
+what is multilingual means ? did all students know about the content || Done || Chnaged to None

@@ -1,0 +1,2798 @@
+[
+  {
+    "question_id": "3cb8e376-8797-4979-b7c3-b572e7bcce48",
+    "question_key": "esp_q1_structured_prompting_definition",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What distinguishes structured prompting from writing instructions in plain paragraphs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It restricts the AI to producing only numerical outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses formal formats like JSON or TOON to guide the AI toward clear, organized, and consistent responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It embeds example outputs directly inside the model's training data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It limits the AI to answering questions within a predefined word count",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Structured prompting writes prompts in formal formats such as JSON or TOON so the model is told exactly what is wanted, producing clear, organized, and consistent responses instead of guessing intent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6f25f8cf-cbcb-4ab9-b4b1-1c35a832a750",
+    "question_key": "esp_q2_unstructured_prompt_problems",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why do plain-paragraph instructions increase the risk of incorrect or unpredictable AI output?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI treats plain text as code and attempts to execute it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Plain paragraphs force the model to use a higher token budget than structured formats",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI may miss important details, skip steps, or format the output inconsistently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Plain-paragraph prompts bypass the model's context window entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "When instructions are given in plain paragraphs, the AI may miss important details, skip steps in a multi-step task, or format the output inconsistently, leading to incorrect, messy, or unpredictable results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "074cef95-14e2-407f-97ef-e0b4e90a5af0",
+    "question_key": "esp_q4_when_to_use_structured",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which scenario is a recognized use case for structured prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Generating casual conversational replies where tone consistency is unnecessary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sending AI output directly to a backend API or database",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing the model's overall parameter count during inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Bypassing token limits by splitting long documents into smaller chunks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Structured prompting is recommended when sending AI output to a backend API or database, as well as for data extraction, accurate responses, and multi-step agent workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9cf99e5a-2b64-40ff-8036-81454d7b50ed",
+    "question_key": "esp_q5_benefits_structured_prompting",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which combination correctly captures the core benefits of structured prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Increases creative ambiguity, expands token usage, and speeds up model training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Makes AI answers organized and predictable, minimizes errors and misinterpretations, and saves time in parsing and debugging output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reduces the number of parameters the model needs, lowers GPU memory usage, and simplifies fine-tuning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Enforces strict word limits, prevents hallucinations entirely, and removes the need for prompt iteration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The benefits of structured prompting are that it makes AI answers organized and predictable, minimizes errors and misinterpretations, and saves time in parsing and debugging the output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b7987ec1-8fe1-44da-972f-1900a40d75d6",
+    "question_key": "esp_q6_toon_format_understanding",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What three design choices make TOON more token-efficient than an equivalent JSON prompt?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "UNDERSTAND",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compressed key names, binary encoding of values, and removal of whitespace",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Schema declared once, minimal punctuation using CSV-style rows, and explicit array length notation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Inline comments, optional field omission, and automatic type inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Base64-encoded strings, single-character field aliases, and nested object flattening",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "TOON achieves token efficiency by declaring the schema once, using minimal punctuation with CSV-style rows, and indicating the explicit array length (e.g., fields[5]) rather than repeating keys and heavy punctuation as JSON does.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a4edb665-475f-483a-a8d3-f9749415f1c7",
+    "question_key": "esp_q8_meta_prompting_definition",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does meta-prompting involve, and why is it useful?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embedding system-level instructions inside JSON fields to override the model's default behavior",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using the language model itself to generate or improve prompts before applying them to the final task, reducing trial-and-error and yielding better answers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Splitting a long prompt into multiple shorter prompts and merging the model's responses afterward",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Storing previously successful prompts in a database and retrieving them automatically for similar tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Meta-prompting uses the language model itself to generate or improve prompts before the final task is run, which gets better and more creative answers while saving time by reducing trial-and-error with prompts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e36e1d8c-8f2f-48b3-88b9-5543134f3e47",
+    "question_key": "esp_q1_structured_prompting_definition_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What problem does structured prompting directly solve when compared to plain paragraph instructions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI producing incorrect, messy, or unpredictable results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI exceeding the maximum allowed token limit per request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI refusing to process requests without user authentication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI generating responses only in a single fixed language",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Structured prompting addresses the problem of incorrect, messy, or unpredictable results that arise when plain paragraph instructions cause the AI to miss details, skip steps, or format output inconsistently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cae47eb5-d909-4521-a488-65e0c697b779",
+    "question_key": "esp_q1_structured_prompting_definition_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Structured prompting tells the model exactly what you want by using formal formats like JSON or TOON, rather than leaving the model to \\_\\_\\_\\_\\_\\_\\_ your intent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "guess",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "summarize",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "translate",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cache",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The core purpose of structured prompting is to eliminate ambiguity — instead of leaving the model to guess intent from vague instructions, formal formats like JSON or TOON specify exactly what is required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "73274eed-6ab9-44e1-8e61-4470043fb5ba",
+    "question_key": "esp_q1_structured_prompting_definition_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer receives inconsistent AI outputs when using plain-paragraph prompts. Switching to JSON-structured prompts would most likely resolve this problem.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Inconsistent output is a known consequence of unstructured prompts. JSON-structured prompts explicitly define the task and desired output structure, which directly addresses inconsistency and produces crisper, more relevant responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "38fc1b88-e0e0-46e3-995c-05ecc21fa92f",
+    "question_key": "esp_q1_structured_prompting_definition_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team wants to automate data extraction and pipe results into a backend database. Using plain-paragraph prompts would be equally effective as structured prompting for this workflow.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Plain-paragraph prompts lead to inconsistent, unpredictable output — a serious problem when results must feed into automated systems. Structured prompting is specifically recommended for data extraction and backend API or database integration precisely because it produces organized, predictable output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "33784e84-c7dc-4aa5-abff-cafb4a1f3553",
+    "question_key": "esp_q1_structured_prompting_definition_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Structured prompting minimizes errors and misinterpretations by making AI answers organized and predictable.\\n\\nStatement II: Plain paragraph instructions guarantee that the AI will never skip steps in a multi-step task.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — structured prompting makes AI answers organized and predictable, thereby minimizing errors and misinterpretations. Statement II is false because plain paragraph instructions can cause the AI to skip steps in a multi-step task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78c6918e-29bf-4eb3-9ee7-3617391aa091",
+    "question_key": "esp_q1_structured_prompting_definition_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is choosing between plain-paragraph prompts and structured prompts for a production system. Which of the following outcomes can structured prompting help achieve? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Consistent output format across multiple AI responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reduced effort when debugging unexpected AI outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Fewer tokens consumed per request compared to plain text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Lower likelihood of the AI missing key details in the task",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. Structured prompting makes AI answers organized and predictable (consistent format), minimizes errors and misinterpretations (fewer missed details), and saves time in parsing and debugging output. OPTION_3 is incorrect — token reduction is a benefit of TOON over JSON, not a general benefit of structured prompting over plain text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dec40e8c-59d6-4233-817e-1ec8bd101050",
+    "question_key": "esp_q1_structured_prompting_definition_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An engineer is building an AI pipeline that must extract customer order details, store them in a database, and coordinate multiple dependent processing steps. Which of the following structured prompting use cases apply to this scenario?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Data extraction for automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sending AI output to a backend API or database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Working with multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The described pipeline involves extracting order details (data extraction for automation), storing results in a database (backend API or database integration), and coordinating dependent steps (multi-step agent workflows) — all three are recognized use cases for structured prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0473975c-2bb0-4e98-941d-287670d754f6",
+    "question_key": "esp_q1_structured_prompting_definition_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes what structured prompting does?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "ANALYZE",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It lets the AI freely interpret vague instructions for creative flexibility",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It improves responses by embedding examples into the model's training data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It increases output variety by randomizing the response format each time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. Structured prompting does the opposite of OPTION_1 — it eliminates guesswork by specifying exactly what is wanted. OPTION_2 confuses prompting with model training. OPTION_3 contradicts structured prompting's goal of consistent, predictable output. None of the options accurately describe structured prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a5508052-84a4-409a-b928-701821d1e84b",
+    "question_key": "esp_q1_structured_prompting_definition_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each prompting format or approach on the left with the characteristic that best describes it on the right.\\n\\n| Format / Approach | Characteristic |\\n|---|---|\\n| A. JSON prompt | 1. May cause the AI to miss details or skip steps |\\n| B. TOON prompt | 2. Uses key-value pairs with braces and quotes to define task and output |\\n| C. Plain-paragraph prompt | 3. Achieves the same structure as JSON but with fewer tokens and minimal punctuation |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "understanding_structured_prompting",
+        "esp_q1_structured_prompting_definition_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→3, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→2, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. JSON uses key-value pairs with braces and quotes to define task and output structure (A→2). TOON achieves equivalent structure with fewer tokens and minimal punctuation (B→3). Plain-paragraph prompts may cause the AI to miss details or skip steps (C→1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8325031-f724-498b-b8d1-39d9b099a2b3",
+    "question_key": "esp_q2_unstructured_prompt_problems_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the outcome of using unstructured plain-paragraph prompts with an AI model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI produces incorrect, messy, or unpredictable results",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI automatically converts the paragraph into JSON format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI refuses to process any prompt written in plain text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI generates responses using a reduced context window",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Unstructured plain-paragraph prompts cause the AI to miss details, skip steps, or format output inconsistently, leading to incorrect, messy, or unpredictable results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac7655ae-a847-4091-95b4-3920fb9689a2",
+    "question_key": "esp_q2_unstructured_prompt_problems_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When instructions are given in plain paragraphs, the AI may miss important details, skip steps, or format the output \\_\\_\\_\\_\\_\\_\\_, leading to incorrect or unpredictable results.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "inconsistently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "in JSON notation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "using fewer tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "in a structured schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that plain-paragraph prompts cause the AI to format the output inconsistently, which is one of the key problems of unstructured prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "386769cd-b951-4e4c-9a74-44d34fe6df94",
+    "question_key": "esp_q2_unstructured_prompt_problems_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Plain-paragraph prompts can cause an AI to skip steps in a multi-step task, resulting in messy or unpredictable output.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The material states that when instructions are given in plain paragraphs, the AI may skip steps in a multi-step task, leading to messy or unpredictable results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a5cb4fb-4f00-46c6-afc6-ea5e7af93d9e",
+    "question_key": "esp_q2_unstructured_prompt_problems_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Plain-paragraph prompts guarantee that the AI will always format its output consistently and completely.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Plain-paragraph prompts do the opposite — they cause the AI to format output inconsistently and may lead to missed details or skipped steps, not consistent and complete responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e84b05bb-9606-48fa-9a06-09fc3b4b2e55",
+    "question_key": "esp_q2_unstructured_prompt_problems_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** When a plain-paragraph prompt describes a multi-step task, the AI may complete only some steps and omit others.\\n\\n**Statement II:** Plain-paragraph prompts can lead to output that varies in structure and format across different runs of the same prompt.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I describes the problem of skipping steps in a multi-step task — a distinct issue caused by unstructured prompts. Statement II describes inconsistent output formatting — a separate, independently verifiable problem. Both are explicitly identified consequences of plain-paragraph prompts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "808dd35a-c671-4733-aeb2-e5063d43f1a2",
+    "question_key": "esp_q2_unstructured_prompt_problems_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are specific problems that can occur when using plain-paragraph prompts with an AI model? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI may miss important details in the instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI may skip steps in a multi-step task",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI may format the output inconsistently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI may automatically switch to TOON format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The material explicitly lists all three as problems with plain-paragraph prompts: missing important details, skipping steps in multi-step tasks, and formatting output inconsistently. OPTION_4 is not a stated consequence.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6b65900e-a341-425d-a0d4-e1c59a25911c",
+    "question_key": "esp_q2_unstructured_prompt_problems_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer notices their AI assistant sometimes ignores parts of a request, produces differently formatted responses each time, and overlooks specific requirements buried in a long paragraph. Which of the following best explains why these problems occur?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI model has insufficient training data for the topic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The prompts are too short to convey the full task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The instructions are given in plain-paragraph format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. The described symptoms — missing details, skipping steps, and inconsistent formatting — are all recognized consequences of providing instructions in plain-paragraph format. OPTION_1 and OPTION_2 are not supported by the material and do not explain these specific patterns.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ac45f11-ad98-4e84-8823-4957b80620c2",
+    "question_key": "esp_q2_unstructured_prompt_problems_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a problem that plain-paragraph prompts can cause when used with an AI model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "ANALYZE",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI produces responses that are always too short to be useful",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI refuses to process any prompt longer than one sentence",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The AI generates responses that are always factually incorrect",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The actual problems caused by plain-paragraph prompts are missing important details, skipping steps in multi-step tasks, and inconsistent output formatting. None of OPTION_1, OPTION_2, or OPTION_3 describe these problems — they are plausible-sounding but incorrect characterizations that a student familiar with the material would recognize as wrong.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f4485dce-6478-4c76-9372-0417f3032b73",
+    "question_key": "esp_q2_unstructured_prompt_problems_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A plain-paragraph prompt causes three distinct problems. Match each problem on the left with the scenario on the right that best illustrates it.\\n\\n| Problem | Scenario |\\n|---|---|\\n| A. Missing important details | 1. The AI returns a numbered list for one request and a paragraph for an identical follow-up request |\\n| B. Skipping steps | 2. The AI ignores a specific constraint mentioned mid-paragraph in the instructions |\\n| C. Inconsistent formatting | 3. The AI completes the first and last parts of a five-step task but omits the middle steps |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "problem_with_unstructured_prompts",
+        "esp_q2_unstructured_prompt_problems_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Missing important details is illustrated by the AI ignoring a specific constraint in the instructions (A→2). Skipping steps is illustrated by the AI omitting middle steps of a five-step task (B→3). Inconsistent formatting is illustrated by the AI returning different structures for identical requests (C→1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ca8a8447-c7b0-411e-8e09-1de2f1047162",
+    "question_key": "esp_q4_when_to_use_structured_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "For which of the following tasks is structured prompting explicitly recommended?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automating data extraction from unstructured text inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating informal social media captions with no fixed format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing the number of parameters loaded during model inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Splitting large documents to avoid exceeding context windows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Data extraction for automation is one of the explicitly listed use cases for structured prompting. The other options describe tasks unrelated to structured prompting as defined in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7e3cfb19-29ae-41ac-b48d-fc2d7f4d6990",
+    "question_key": "esp_q4_when_to_use_structured_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Structured prompting is recommended when working with multi-step agent workflows, data extraction, and when sending AI output to a \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "backend API or database",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "token compression layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "parameter fine-tuning pipeline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "document chunking service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is \"backend API or database.\" The material explicitly lists sending AI output to a backend API or database as a recognized use case for structured prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6bb827c5-732e-494d-82e7-7fba25002f2e",
+    "question_key": "esp_q4_when_to_use_structured_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is building a chatbot that must extract customer details from free-text messages and insert them into a CRM database. Structured prompting would be an appropriate choice for this use case.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. This scenario combines two recognized use cases for structured prompting: data extraction for automation (pulling customer details from free text) and sending AI output to a backend database (inserting into a CRM). Structured prompting is explicitly recommended for both.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0726bdae-43e3-42f9-b52b-d51f5447dbb2",
+    "question_key": "esp_q4_when_to_use_structured_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Structured prompting is best suited for casual conversational replies where output consistency is not required.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Structured prompting is recommended for data extraction, accurate responses, backend API integration, and multi-step agent workflows — not for casual conversations where consistency is unnecessary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cfe46da9-a0b2-477e-a100-c0b0109cbafa",
+    "question_key": "esp_q4_when_to_use_structured_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** Structured prompting is recommended when AI output must be consumed by a backend API or stored in a database.\\n\\n**Statement II:** Structured prompting is recommended when coordinating multiple AI agents that depend on each other's outputs in sequence.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I correctly identifies backend API or database integration as a recognized use case for structured prompting. Statement II independently identifies multi-step agent workflows — a separately listed use case — making both statements independently verifiable and correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15e482fd-3016-4903-b4bb-6fe10e534100",
+    "question_key": "esp_q4_when_to_use_structured_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are recognized use cases for structured prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Data extraction for automation purposes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Working with multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing the model's parameter count at runtime",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sending AI output to a backend API or database",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Data extraction for automation, multi-step agent workflows, and sending AI output to a backend API or database are all explicitly listed use cases for structured prompting. Reducing a model's parameter count is unrelated to prompting techniques.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "035c66fb-b08a-4d89-9da6-62c8b2cf620e",
+    "question_key": "esp_q4_when_to_use_structured_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A solutions architect is evaluating whether to use structured prompting for a new AI system. The system must pull specific fields from customer emails, pass results to a REST API, and run a sequence of dependent AI tasks. Which use cases for structured prompting are relevant here?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Data extraction for automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sending AI output to a backend API or database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Working with multi-step agent workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The described system maps directly to all three recognized use cases: pulling fields from emails is data extraction for automation, passing results to a REST API is backend API integration, and running dependent AI tasks is a multi-step agent workflow.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "306642c8-29b9-4397-8603-f7641ae4421e",
+    "question_key": "esp_q4_when_to_use_structured_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a recognized use case for structured prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "ANALYZE",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Generating open-ended creative stories where format is unimportant",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Producing casual conversational replies with no consistency requirement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarizing content where output structure does not need to be predictable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The recognized use cases for structured prompting are data extraction for automation, obtaining accurate and clear responses, backend API or database integration, and multi-step agent workflows. All three options describe scenarios where output consistency is irrelevant — the opposite of what structured prompting is designed for.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e3d5b93d-50c4-40db-b40b-840bdc19fe31",
+    "question_key": "esp_q4_when_to_use_structured_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each scenario on the left with the structured prompting use case on the right that it best represents.\\n\\n| Scenario | Use Case |\\n|---|---|\\n| A. An AI reads customer messages and pulls out name, phone, and product fields | 1. Multi-step agent workflows |\\n| B. AI-generated results are formatted as JSON and sent directly to a REST endpoint | 2. Data extraction for automation |\\n| C. One AI agent's output becomes the input for the next agent in a pipeline | 3. Sending AI output to a backend API or database |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "when_to_use_structured",
+        "esp_q4_when_to_use_structured_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Pulling specific fields from customer messages is data extraction for automation (A→2). Sending formatted AI output to a REST endpoint is backend API integration (B→3). One agent's output feeding the next is a multi-step agent workflow (C→1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c7f3c65c-561d-4617-a06f-5856690c55cb",
+    "question_key": "esp_q5_benefits_structured_prompting_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer switches from plain-paragraph prompts to structured prompts and finds that post-processing AI output now takes significantly less effort. Which benefit of structured prompting best explains this improvement?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Structured prompting saves time in parsing and debugging the output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Structured prompting reduces the number of tokens used per prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Structured prompting trains the model on domain-specific patterns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Structured prompting eliminates the need for backend validation logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. When output is consistently structured, developers spend less time parsing and debugging it — this is an explicitly listed benefit of structured prompting. OPTION_2 describes a TOON-specific advantage, not a general benefit of structured prompting. OPTION_3 and OPTION_4 are not supported by the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "08dc74c4-6c5a-44cf-9010-102fb4063408",
+    "question_key": "esp_q5_benefits_structured_prompting_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Because structured prompting produces organized and predictable AI answers, it directly \\_\\_\\_\\_\\_\\_\\_ the time a developer spends parsing and debugging the output.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "reduces",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "increases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "doubles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "randomizes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The question asks students to reason about the causal relationship: organized and predictable output reduces the effort needed for parsing and debugging. This connects two listed benefits rather than recalling a single phrase verbatim.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a8b1beb6-4152-4819-a4b8-b77a36ddb874",
+    "question_key": "esp_q5_benefits_structured_prompting_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team that frequently spends time fixing inconsistent AI output formats and debugging unexpected responses would benefit from adopting structured prompting.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The described pain points — inconsistent output formats and time spent debugging — are directly addressed by structured prompting's benefits: making AI answers organized and predictable, minimizing errors and misinterpretations, and saving time in parsing and debugging output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "841de44c-1382-438c-a420-ec6cc20c0f13",
+    "question_key": "esp_q5_benefits_structured_prompting_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A benefit of structured prompting is that it increases creative ambiguity in AI responses.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "UNDERSTAND",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Structured prompting does the opposite — it makes AI answers organized and predictable, and minimizes errors and misinterpretations, not increase ambiguity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db67a2f6-56a8-4e5a-8ee8-951806b83770",
+    "question_key": "esp_q5_benefits_structured_prompting_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** Structured prompting makes AI answers organized and predictable, reducing the chance of unexpected output formats.\\n\\n**Statement II:** Structured prompting is beneficial even when AI output does not need to be consumed by any downstream system or process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "ANALYZE",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I accurately reflects a listed benefit — structured prompting produces organized and predictable output. Statement II is not supported: the material frames structured prompting's benefits in terms of parsing, debugging, and downstream use; it does not claim structured prompting adds value when output consistency is irrelevant.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "25a1467c-cbb3-4d41-80ac-3d12ddb53923",
+    "question_key": "esp_q5_benefits_structured_prompting_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A product manager asks why the engineering team prefers structured prompts over plain-paragraph prompts in their AI pipeline. Which of the following are valid reasons the team could give? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI responses are more consistent and easier to process automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Errors and misinterpretations in AI output are less frequent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The AI model requires less GPU memory when structured prompts are used",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Less time is spent debugging unexpected or malformed AI responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. These map to the three listed benefits: organized and predictable answers (OPTION_1), minimized errors and misinterpretations (OPTION_2), and saved time in parsing and debugging (OPTION_4). OPTION_3 is incorrect — GPU memory usage is unrelated to prompting style.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8828fb4-8ecf-4fcb-a9c5-108cc32d4b10",
+    "question_key": "esp_q5_benefits_structured_prompting_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An AI engineer is justifying the adoption of structured prompting to stakeholders. Which of the following outcomes can they cite as direct benefits?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI answers become organized and predictable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Errors and misinterpretations are minimized",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Time spent parsing and debugging output is reduced",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three options are direct benefits of structured prompting that an engineer could legitimately cite: organized and predictable answers, minimized errors and misinterpretations, and reduced time in parsing and debugging output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "833fb276-62ed-476d-aded-145435a561e0",
+    "question_key": "esp_q5_benefits_structured_prompting_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a benefit of structured prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "ANALYZE",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Guarantees the AI will never produce an incorrect factual answer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Allows the AI to learn new skills without retraining",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically selects the best model for each task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. The listed benefits of structured prompting are organized and predictable answers, minimized errors and misinterpretations, and saved time in parsing and debugging. OPTION_1 overstates what prompting can achieve, OPTION_2 confuses prompting with fine-tuning, and OPTION_3 describes a routing system — none are listed benefits.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ce6fcb6b-4217-4917-bb80-77a26eaaa23e",
+    "question_key": "esp_q5_benefits_structured_prompting_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each benefit of structured prompting on the left with the practical outcome on the right that it produces for a development team.\\n\\n| Benefit | Practical Outcome |\\n|---|---|\\n| A. Organized and predictable answers | 1. The team spends less time fixing broken output parsers |\\n| B. Minimizes errors and misinterpretations | 2. The AI reliably returns the same output structure across requests |\\n| C. Saves time in parsing and debugging | 3. The AI is less likely to misunderstand what the prompt is asking for |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Structured Prompting",
+        "APPLY",
+        "benefits_of_structured_prompting",
+        "esp_q5_benefits_structured_prompting_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Organized and predictable answers means the AI returns consistent output structures (A→2). Minimizing errors and misinterpretations means the AI is less likely to misunderstand the prompt (B→3). Saving time in parsing and debugging means the team spends less time fixing output parsers (C→1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd136959-afdf-41b7-a756-6b1911f4feac",
+    "question_key": "esp_q6_toon_format_understanding_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A prompt engineer wants to reduce API costs by lowering token consumption without losing the structure and clarity of JSON prompts. Which format should they use?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "APPLY",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "TOON (Token-Oriented Object Notation)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Plain-paragraph prompts with bullet points",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "XML with nested tags for each field",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "YAML with indented key-value blocks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. TOON is specifically designed as a lightweight alternative to JSON that maintains structured prompting benefits while using minimal punctuation to reduce token count and cost. The other options either lack structure (OPTION_2) or are not discussed as token-efficient alternatives in the material (OPTION_3, OPTION_4).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e5aa8c5-3268-4b02-b1a3-994f7cb0d96f",
+    "question_key": "esp_q6_toon_format_understanding_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "JSON prompts repeat key names for every record, whereas TOON reduces token usage by listing all field names \\_\\_\\_\\_\\_\\_\\_ and using CSV-style rows instead of repeated key-value pairs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "UNDERSTAND",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "once",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "alphabetically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "as nested objects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "after each value",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The question requires students to understand why TOON is more efficient than JSON: JSON repeats keys for every entry, while TOON declares the schema once and uses CSV-style rows, avoiding that repetition and reducing token count.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c16d0b3c-e737-44a2-af00-4a6d32f20f0b",
+    "question_key": "esp_q6_toon_format_understanding_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer converts a JSON prompt to TOON format. Even though both prompts instruct the AI to perform the same task, the TOON version will consume fewer tokens and therefore cost less to run.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "APPLY",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. TOON uses minimal punctuation and declares the schema once rather than repeating keys, reducing token count from approximately 105–110 tokens (JSON) to approximately 70–75 tokens (TOON) for an equivalent prompt — directly lowering API costs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "612b6f9a-2159-47a0-8b72-9503f7e39807",
+    "question_key": "esp_q6_toon_format_understanding_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "TOON achieves token efficiency by compressing the AI model's weights, which allows it to process the same prompt using fewer internal computations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "ANALYZE",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. TOON's token efficiency comes from its prompt structure — minimal punctuation, schema declared once, and CSV-style rows — not from anything related to model weights or internal computations. TOON reduces the number of tokens in the input prompt itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0180e276-1bfc-44c6-af76-756845cea993",
+    "question_key": "esp_q6_toon_format_understanding_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A key problem with JSON prompts is their verbosity due to heavy punctuation and repeated keys, which increases token cost. Statement II: TOON uses explicit array length notation (e.g., fields[5]) to indicate the number of fields in the schema.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "UNDERSTAND",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. JSON's verbosity with punctuation and repeated keys is the stated problem TOON solves, and TOON explicitly uses array length notation such as fields[5] to declare the number of fields.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d27f8c7f-f05f-4648-9169-42bb106b94a4",
+    "question_key": "esp_q6_toon_format_understanding_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are stated benefits of using TOON over JSON for structured prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "UNDERSTAND",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reduced token count and lower cost",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Schema field names are declared only once",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic type inference for field values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Minimal punctuation using CSV-style rows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. TOON reduces token count and cost, declares the schema once to avoid key repetition, and uses minimal punctuation with CSV-style rows. Automatic type inference is not a stated feature of TOON.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebe84a29-d930-448e-a4fe-6d37f66a0101",
+    "question_key": "esp_q6_toon_format_understanding_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is explaining to a colleague why TOON produces fewer tokens than an equivalent JSON prompt. Which of the following design choices in TOON contribute to this token reduction?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "APPLY",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Schema is declared once rather than repeating keys for each record",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Punctuation such as braces, quotes, and commas is minimized",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Array length is stated explicitly so the parser knows the field count upfront",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three design choices contribute to TOON's token efficiency: declaring the schema once avoids key repetition, minimizing punctuation removes heavy JSON symbols, and explicit array length notation (e.g., fields[5]) provides structural clarity without additional tokens.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9890684-287d-43fd-8777-4be6022c098b",
+    "question_key": "esp_q6_toon_format_understanding_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a stated reason why TOON is more token-efficient than JSON?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "UNDERSTAND",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "TOON uses base64 encoding to compress field values",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "TOON replaces field names with single-character aliases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "TOON flattens nested objects into a single level automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct. TOON's token efficiency comes from declaring the schema once, using minimal punctuation with CSV-style rows, and explicit array length notation — not from encoding, aliasing, or flattening.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ad5bfeef-255d-40d8-a7c0-7cecd7817a9e",
+    "question_key": "esp_q6_toon_format_understanding_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each TOON design feature on the left with the explanation of how it reduces token usage on the right.\\n\\n| TOON Feature | How It Reduces Tokens |\\n|---|---|\\n| A. Schema declared once | 1. Replaces brackets, quotes, colons, and commas with CSV-style rows |\\n| B. Minimal punctuation | 2. Provides field count in the notation (e.g., fields[5]) without extra descriptive text |\\n| C. Explicit array length | 3. Field names are written once rather than repeated alongside every value |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "TOON Format",
+        "ANALYZE",
+        "understanding_toon_format",
+        "esp_q6_toon_format_understanding_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→2, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Declaring the schema once means field names are written once rather than repeated with every value (A→3). Minimal punctuation replaces heavy JSON symbols with CSV-style rows (B→1). Explicit array length provides the field count compactly in the notation itself (C→2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c252ce9-2a8b-418f-a876-67bb97844306",
+    "question_key": "esp_q8_meta_prompting_definition_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the core mechanism of meta-prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Asking the LLM to first generate an improved prompt, then using that prompt for the final task",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Formatting prompts as JSON objects to enforce a structured output schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Breaking a complex task into parallel sub-prompts and combining their outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieving a cached prompt from a previous session to reuse for a similar task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Meta-prompting's core mechanism is using the language model itself to generate or improve a prompt before running the final task, as shown in Option 1. This reduces trial-and-error and produces better, more creative answers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "86b03952-3874-4cf4-8b67-cde1377ccb2b",
+    "question_key": "esp_q8_meta_prompting_definition_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Meta-prompting involves using the language model itself to \\_\\_\\_\\_\\_\\_\\_ before applying them to the final task.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "generate or improve prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "extract structured data fields",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "merge and compress multiple outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cache and retrieve prior responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is \"generate or improve prompts.\" Meta-prompting uses the LLM to create or refine a prompt first, which then yields better results when applied to the actual task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d0af826-9a48-4c39-a9ea-017bba285cc3",
+    "question_key": "esp_q8_meta_prompting_definition_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A prompt engineer is struggling to write an effective prompt for a complex multi-step task after several failed attempts. Using meta-prompting — asking the LLM to generate the prompt first — would be an appropriate strategy in this situation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "APPLY",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Meta-prompting is specifically recommended for complex or multi-step problems and reduces trial-and-error when crafting prompts. The described scenario — repeated failed attempts on a complex task — is precisely the situation where meta-prompting adds the most value.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be6d06b5-508a-42e4-a622-88fa5eae0005",
+    "question_key": "esp_q8_meta_prompting_definition_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Meta-prompting requires storing previously successful prompts in a database so the model can retrieve them automatically.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Meta-prompting involves using the language model itself to generate or improve prompts before the final task — it has nothing to do with storing or retrieving prompts from a database.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "337f7bfb-dfaf-42a2-89d8-955b6c17e92c",
+    "question_key": "esp_q8_meta_prompting_definition_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** Meta-prompting involves using the LLM to generate or improve a prompt before that prompt is used for the actual task.\\n\\n**Statement II:** Meta-prompting is most valuable when the final task is simple and the prompt requires no refinement.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "ANALYZE",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I accurately describes the mechanism of meta-prompting. Statement II is false — meta-prompting is recommended specifically for complex or multi-step problems where trial-and-error would otherwise be needed, not for simple tasks requiring no refinement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d51b28a-09ac-4d37-890e-b353725e6f88",
+    "question_key": "esp_q8_meta_prompting_definition_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are stated benefits of meta-prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gets better, clearer, and more creative answers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Saves time by reducing trial-and-error with prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reduces token count by removing punctuation from prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Helps with complex or multi-step problems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. The stated benefits of meta-prompting are: getting better, clearer, and more creative answers; saving time by reducing trial-and-error; and helping with complex or multi-step problems. Reducing token count via punctuation removal is a benefit of TOON format, not meta-prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a5975700-5a48-4502-b972-5e5944519a68",
+    "question_key": "esp_q8_meta_prompting_definition_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describe meta-prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses the LLM itself to generate or improve a prompt before the final task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces trial-and-error when crafting prompts for complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It produces better and more creative answers compared to basic prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. Meta-prompting uses the LLM to generate or improve prompts, reduces trial-and-error, and yields better and more creative answers — all explicitly stated as its definition and benefits.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "95cfea4c-6438-46e5-8aff-c2d4b489f2f2",
+    "question_key": "esp_q8_meta_prompting_definition_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes meta-prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "UNDERSTAND",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embedding task instructions inside JSON fields to enforce structured model output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Splitting one long prompt into parallel shorter prompts and merging responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically retrieving cached prompts from a database for repeated tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options correctly describes meta-prompting. Options 1, 2, and 3 describe unrelated techniques. Meta-prompting is specifically defined as using the language model itself to generate or improve prompts before the final task is executed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b3e1bfb-5a8f-46bb-9c3c-9df1505f32e8",
+    "question_key": "esp_q8_meta_prompting_definition_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each aspect of meta-prompting on the left with the statement on the right that best describes it.\\n\\n| Aspect | Description |\\n|---|---|\\n| A. How meta-prompting works | 1. Tasks involving multiple dependent steps that are difficult to prompt for directly |\\n| B. A key benefit of meta-prompting | 2. The LLM is asked to generate or refine a prompt before the final task is executed |\\n| C. When meta-prompting is most useful | 3. Reduces the number of prompt iterations needed to achieve a good result |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Effective Prompting Techniques",
+        "Meta Prompting",
+        "APPLY",
+        "understanding_meta_prompting",
+        "esp_q8_meta_prompting_definition_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. How meta-prompting works is that the LLM generates or refines a prompt before the final task (A→2). A key benefit is reducing prompt iterations needed to get a good result (B→3). It is most useful for complex multi-step tasks that are difficult to prompt for directly (C→1).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

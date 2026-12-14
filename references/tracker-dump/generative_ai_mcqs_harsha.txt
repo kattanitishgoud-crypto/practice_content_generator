@@ -1,0 +1,157 @@
+Gen ai In actions || Status
+-----
+QUESTION_TEXT: How can Gen AI help you prepare for interviews? List 4 ways.
+(instead of interviews make it as exams)
+-----
+QUESTION_TEXT: List 5 times Gen AI helped you understand tough topics.
+question is confusing also sentence formation is not proper
+-----
+QUESTION_TEXT: How can Gen AI help plan a fun movie night? List 3 ways.
+
+(students may not answer this also the usecase is not proper here)
+-----
+QUESTION_TEXT: You want to stop eating junk food. What 3 things would you ask Gen AI?
+(question is incomplete)
+-----
+What 3 ways would you ask Gen AI to help you set daily goals?
+confusing(like what you are expecting from the students here)
+-----
+QUESTION_TEXT: You have an assignment due next week. What 5 ways would you give Gen AI to help you plan, research, and outline it better?
+
+
+(would you give in gen ai) iam not getting it
+-----
+You want to surprise your best friend on their birthday. What 3 ways would you ask Gen AI to help you plan the surprise?
+
+formation of question is not proper
+-----
+QUESTION_TEXT: You are feeling stressed before exams and want to stay focused. What 3 ways would you give Gen AI to help you stay calm, motivated, and productive?
+
+(same with this as above)
+-----
+also questions are not diverse check all the secnarios
+-----
+Gen ai In actions Review 2
+-----
+QUESTION_TEXT: Imagine you're wearing a black shirt. How would you ask Gen AI to suggest a blazer that matches with your shirt?
+
+(here your asing to write the prompt instead of what type of questions students will ask)
+-----
+QUESTION_TEXT: You need to plan a surprise for your friend’s birthday. How would you ask Gen AI to suggest you some surprise ideas?
+
+(its not like how they will ask it should be like what kind of questions)
+-----
+try to make students to think about usecases
+-----
+Gen ai In actions Review 3
+-----
+check the sentence formation and grammatical correctness
+-----
+You need to plan a surprise for your friend’s birthday. What kind of thoughts or details would you share with Gen AI to suggest you the best surprise ideas?
+
+instead of thoughts make it as what type of questions you would ask || DONE
+-----
+You’re not feeling well and you want to take a leave from college. What details would you give Gen AI to help you write a clear and polite email to your HOD? || DONE
+-----
+You’re going on a road trip and you want some music for the ride. How would you use Gen AI to get the songs that match your mood?
+
+music for ride ? change the sentence formation || DONE
+-----
+Your mom is worried about her hair fall and asks for your help. What different questions could you ask Gen AI to suggest some medicines to stop her hair fall?
+
+instead of sugget some mediciens leave that to students itself like 
+
+What different questions could you ask Gen AI to stop her hair fall? || DONE
+-----
+You are new to a city and you need to ask a stranger for directions. What kind of questions could you ask Gen AI to help you?
+complete the question || DONE
+-----
+Working with files
+-----
+ensure all the learning out come should be unique || DONE
+-----
+QUESTION_TEXT: Imagine you have an Excel sheet showing your personal expenses. Describe the questions you would ask Gen AI to understand and manage your spending better?
+
+(ensure the usecases here should be unique as it is already present in the session) || DONE
+-----
+QUESTION_TEXT: Imagine You have an image and a separate text document for explaining it. How would you ask Gen AI to merge those two into a single explanation?
+
+here the usecase not undertanding || DONE
+-----
+What are the different questions you would ask Gen AI to give you the main points from a short video file?
+
+(here what we are expecting from the students. || DONE
+-----
+Working with files-review-input 2
+-----
+You listened to a Hindi song and you have its lyrics in a text document. How can Gen AI help you translate and understand them better?
+(not getting it properly what we are expecting students to write
+-----
+You have downloaded your 12th exam results and that is in JSON file and you want to convert it into a file type of your comfort. How can Gen AI help you, and which file type would you choose?
+as students may  not know the json format (chenge in other way) || DONE
+-----
+Imagine you’ve chosen two shirts for your birthday and snapped photos of them. How can Gen AI help you decide which one to wear, and what outcome would you expect?
+make it easy to understand || DONE
+-----
+Gen AI Capabilities
+-----
+Imagine You want to know the latest trending news in your city. Describe How can Gen AI’s web search capability help you to get the best result?
+
+dont include the specific webserch let the student decide and tell us || DONE
+-----
+QUESTION_TEXT: Imagine You’re stuck while filling out an online google form. Describe How would you use Gen AI to help you by using it's Screen Sharing feature.
+
+
+same here || DONE
+-----
+Mention 2–3 of the most common model categories in Generative AI and explain how each one is generally used.
+
+dont specify like 2 to 3 make iot generic || DONE
+-----
+You're planning a trip to Manali, and you have asked Gen AI for the best time to visit it. Describe which capability of Gen AI will help you in this scenario.
+
+use separate scenario also include that (why that capability is useful) || DONE
+-----
+QUESTION_TEXT: Imagine you found a difficult math problem that you can’t solve. Which AI model category do you think would be most helpful?
+(use case is repeating) || DONE
+-----
+Imagine you want to study a topic but reading long articles is tiring. How can Gen AI’s voice interaction feature help you learn better and faster?
+
+(according to the usecase is the feature is applied properly?) || DONE
+-----
+You’re creating a PowerPoint presentation for your project but you don't know how to add bullet points in it. How can Gen AI screen sharing capability help you?
+here also same we should expected students to evaluate this || DONE
+-----
+Business applications
+-----
+Explain a few Generative AI features used by Swiggy to improve the food ordering experience for users.
+change this question to
+Explain some of the Generative AI features used by Swiggy to enhance the food ordering experience for users || DONE
+-----
+You booked movie tickets on BookMyShow but couldn’t attend due to a health issue. How can the Gen AI chat assistant help you in this situation?
+
+is this feature implemented? || DONE
+-----
+Describe how does the Movie Info Chatbot in BookMyShow help the company engage their audience more effectively?
+is the above feature exists || DONE
+-----
+How does creating movie quizzes using Generative AI help BookMyShow engage its audience and attract more users?
+
+is the above feature exists
+-----
+Explain a situation where you used Generative AI in an app and how it helped or benefited you.
+
+change to the below one 
+
+Explain a situation where you used Generative AI in an app and how it helped or benefited you.
+-----
+Gen AI Capabilities
+-----
+QUESTION_TEXT: Imagine You’re stuck while filling out an online google form. Describe How would you use Gen AI to help you by using it's Screen Sharing feature.
+
+
+same here(review input is not resloved)
+-----
+Imagine you are an introvert; you usually don't speak to people. Describe which capability of Gen AI will help you in this scenario and why it is useful.
+
+change the situation its not relavent and they can use any capability its not specific right

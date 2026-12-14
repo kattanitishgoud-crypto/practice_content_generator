@@ -1,0 +1,29 @@
+Which code are we referring to
+
+check the guidelines of mcqs || get guidelines by collaborating with team and fullstack team
+-----
+options are misleading
+-----
+Last session you put a user interface || Do not use "you" in TR docs or any where in learning content until unless its required - like asking question to student
+
+Instead use, we, us, etc
+-----
+Sentences needs simplification || appears --> will be displayed
+-----
+This session is about the gap between “press Submit” and “an answer appears”. Everything that happens in that g..ap is invisible right now, and all of it is under your control. || is this required
+-----
+and the difference between them is the heart of this unit: || unnecessary text
+-----
+note: Different models has dofferent ways of defining schema
+-----
+Writing code step by step
+-----
+why should we setup client again
+-----
+Steps should not be technical
+-----
+LLM API Mechanics
+-----
+- Sentences needs to be written in understandable way - check in entire TR DOC
+-----
+- Just dumped the code - write the TR DOC similar to how we explain in PPT

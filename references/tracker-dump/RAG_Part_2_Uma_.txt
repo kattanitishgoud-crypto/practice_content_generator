@@ -1,0 +1,11 @@
+Why is the user query converted into an embedding before searching? || Did we mentioned about converting into mathematical values || yes mentioned || Discussed || query -> question
+-----
+Which import is used to create HuggingFace embeddings? || Rephrase the question text to represent the code given || Identify the correct import statement for HuggingFace embeddings.
+-----
+What packages are needed for HuggingFace embeddings? || Rephrase the question text to represent the code given || Which packages must be installed to use HuggingFaceEmbeddings in this code?
+-----
+What model name is used to initialize HuggingFace embeddings? || Rephrase the question like 
+
+Which model is used in the given code to ..... || Which model name is specified when creating the HuggingFace embeddings instance?
+-----
+Identify the correct import statement to use ChromaDB in LangChain || Rephrase the question text to represent the code given || "Which import statement should be used to initialize a ChromaDB vector store in LangChain?

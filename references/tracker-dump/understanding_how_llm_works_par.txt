@@ -1,0 +1,125 @@
+Question || Review
+-----
+How does the feed-forward network handle the word bat in different contexts?
+
+None of the given options
+
+It transforms "bat" into context-dependent features like cricket or mammal
+
+It splits "bat" into multiple sub-tokens based on context
+
+It always maps "bat" to the same fixed representation || What does 'it' refers to in the options, I think we need to be specific here. || 0.0
+-----
+How does the decoder generate output text?
+
+Tokens are generated sequentially, one at a time based on probabilities
+
+The decoder copies tokens directly from the input
+
+All tokens are generated simultaneously in parallel
+
+Random tokens are selected from the vocabulary || I think the option "All tokens are generated simultaneously in parallel" will be confusing as in our earlier sessions we mentioned transformers produces output in parallel || 1.0
+-----
+When predicting the next word after love in I love..., what can the decoder see?
+
+Only the encoder's attention values, not input tokens
+
+All tokens in the sentence including future words
+
+The entire vocabulary of possible next words
+
+Only "I love" without any future tokens || I think we should rephrase the question || 1.0
+-----
+What does the linear layer do with the decoder's final embedding?
+
+Adds it back to the original input embedding
+
+Normalizes it to have mean zero and standard deviation one
+
+Converts it directly into the next token
+
+Maps it to the vocabulary producing scores called logits || Need to rephrase question and correct option || 1.0
+-----
+What is the main use of having a large context window in an LLM?
+
+It removes the need for tokenization
+
+It reduces the computational cost of running the model
+
+It allows more accurate processing of single sentences
+
+It enables models to process and summarize very long documents, such as entire novels, without losing important context || Kindly check the correct option and ensure it as per PPT || 1.0
+-----
+What does Self-Attention allow each token to do in a sentence?
+
+None of the given options
+
+Normalize its embedding values
+
+Generate the next token in sequence
+
+Compare its relationships with all other tokens || Rephrase the question || 1.0
+-----
+How many attention heads do modern LLMs typically have per encoder layer?
+
+4 to 8 heads
+
+12 to 16 heads
+
+256 to 512 heads
+
+32 to 128 heads || I think it is not Ideal to give this question, as the trends change there is scope of models with more attention heads. In that case 256-512 might be the correct option right. Better replace this question with other || 1.0
+-----
+What makes Transformers superior to RNNs and LSTMs for language processing?
+
+RNNs cannot handle text data effectively
+
+Transformers process one token at a time sequentially
+
+The attention mechanism allows better context capture
+
+Transformers have fewer parameters than RNNs || I think we can rephrase the question || 1.0
+-----
+What are the two main components of Transformer architecture?
+
+Input and Output Layers
+
+Encoders and Decoders
+
+Attention and Normalization
+
+Tokenizers and Embedders || We can replace this question I think || 1.0 || Changed to sub-layers of encoder
+-----
+What is the primary responsibility of encoders in Transformer architecture?
+
+Reading and processing embeddings to understand input
+
+Generating output tokens sequentially
+
+Masking future tokens during prediction
+
+Converting logits into probabilities || Already covered this in the first part mcq's || 1.0
+-----
+What does multimodality in future LLMs refer to?
+
+Seamless integration of text, images, and audio processing
+
+Running multiple models simultaneously on different servers
+
+Training models on data from multiple languages only
+
+None of the given options || Rephrase the question and I think we can remove the word "in future LLMs" || 1.0
+-----
+Question || Review
+-----
+How does `Self-Attention` help each word interact within a sentence? || The question seems grammatically incorrect , ow about this : "How does the self-attention mechanism allow words within a sentence to interact with one another?"
+-----
+Why is the original input added back during the `Add` operation in transformers? || In this question "Why is the original input added back during the Add operation in transformers?" added back to what?? I think we can specify it.
+-----
+What does the normalization step achieve in the `Add & Norm` layer? || The correct option is in-complete i think ,  normalization makes the standard deviation to 1 as well right
+-----
+How does the feed-forward network handle the word `bat` in different contexts? || how about, if we give the sentence "She saw the bat".  for more  clarity
+-----
+Which attention mechanism in the decoder looks at the encoder's output? || Question seems confusing
+-----
+What is the main use of having a large context window in an LLM? || As the context size increases we can achieve this as well "It allows more accurate processing of single sentences" this option seems partially correct. Try to modify it

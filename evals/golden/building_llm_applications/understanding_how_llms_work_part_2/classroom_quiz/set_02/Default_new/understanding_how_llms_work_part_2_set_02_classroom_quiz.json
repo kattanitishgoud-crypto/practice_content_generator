@@ -1,0 +1,1866 @@
+[
+  {
+    "question_id": "9ad84169-71e0-43d9-b806-a5778e7022b1",
+    "question_key": "masked_attention_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why does the decoder's self-attention layer use masking during training?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Masked Multi-Head Attention",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To prevent the decoder from attending to encoder output before processing all input tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To restrict the decoder to attending only to previously generated tokens, blocking access to future target tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the number of attention heads so that training is computationally efficient",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To normalize attention scores so that no single token dominates the contextual embedding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Masking prevents the decoder from \"looking ahead\" at future tokens in the target sequence, ensuring it can only attend to tokens that have already been generated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "66640586-4cc9-4ff8-860f-21ee9782f72a",
+    "question_key": "cross_attention_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the decoder's Cross-Attention mechanism use as its source of information when generating each token?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The raw input token embeddings before positional encoding is applied",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The decoder's own previously generated output embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The contextual embeddings produced by the encoder's output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The normalized activations from the decoder's Feed-Forward Network",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Cross-Attention allows the decoder to focus on relevant parts of the encoder's output — the contextual embeddings — asking what is most important from the input for each token it generates.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5d1ca762-2ae2-42f7-b904-49680c270c0d",
+    "question_key": "llm_flow_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "At which step in the LLM generation flow are the decoder's output embeddings converted into actual words?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "During Input Processing, when positional encodings are added to token embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "During Encoder Context Capture, when Multi-Head Attention builds contextual representations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "During Decoder Output Generation, when Cross-Attention interacts with encoder output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "During the final conversion step, when Linear and Softmax layers predict the most probable next token",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Linear and Softmax layers form the final step, converting the decoder's output embeddings into actual words by predicting the most probable next token until the response is complete.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "25861910-2abf-4d50-811b-e18cf89578ba",
+    "question_key": "future_trends_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which pairing correctly matches a future LLM trend with its description?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "Emerging Capabilities and Concerns",
+        "UNDERSTAND",
+        "future_trends_in_llms",
+        "future_trends_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Larger Contexts — developing better safeguards against biases and hallucinations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Enhanced Reasoning — seamless integration of text, images, audio, and video",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Multimodality — expansion to multi-million token windows for processing entire books and datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ethics — ongoing focus on developing better safeguards against biases, hallucinations, and other ethical concerns",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Ethics as a future trend is specifically described as the ongoing focus on developing better safeguards against biases, hallucinations, and other ethical concerns — the other options each swap descriptions between trends.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78e1ef75-4754-48ef-9be9-1b867d3171bb",
+    "question_key": "masked_attention_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does masking in the decoder's self-attention layer specifically block during training?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Masked Multi-Head Attention",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Access to future tokens in the target sequence not yet generated",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Access to the encoder's contextual embeddings during generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Attention to any token that appears more than once in the input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Attention to positional encodings added during input processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Masking blocks the decoder from attending to future tokens in the target sequence that have not yet been generated, ensuring it only processes previously generated tokens during training.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b49aa574-fe7f-4c9c-80a7-affec6172bf6",
+    "question_key": "masked_attention_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During training, the decoder's masked self-attention layer ensures it can only attend to tokens that have \\_\\_\\_\\_\\_\\_\\_, preventing it from looking ahead at future target tokens.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Already been generated",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Been processed by the encoder's cross-attention layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Passed through the encoder's feed-forward network",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Received positional encodings from the encoder output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Masking restricts the decoder's self-attention to only previously generated tokens, blocking any access to future tokens in the target sequence during training.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0902d94f-5d9e-4620-a0f2-e76c0899e6a1",
+    "question_key": "masked_attention_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder's masked self-attention prevents it from attending to future tokens in the target sequence during training.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Masked Multi-Head Attention",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is True. Masking in the decoder's self-attention layer specifically prevents the decoder from \"looking ahead\" at future tokens, restricting attention to only previously generated tokens during training.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0bd3cf1-36e2-497d-a8ac-f4b31de343a2",
+    "question_key": "masked_attention_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder's masked self-attention allows it to attend to all tokens in the target sequence, including future tokens, during training.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Masked Multi-Head Attention",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is False. Masking explicitly prevents the decoder from attending to future tokens in the target sequence; it can only attend to tokens that have already been generated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a492280-83e1-4f1f-bac0-723c1387d0da",
+    "question_key": "masked_attention_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The decoder's masked self-attention is a distinct sub-layer that does not appear in the encoder architecture.\\n\\nStatement II: Masking in the decoder's self-attention prevents the model from looking ahead at future target tokens during training.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Statement I is accurate because masking is a feature unique to the decoder's self-attention — the encoder uses unmasked Multi-Head Attention. Statement II is accurate because masking specifically prevents the decoder from attending to future tokens in the target sequence during training. These are independent claims: one addresses structural placement, the other addresses functional purpose.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "632ed399-b48f-4b16-a0d8-b201d0088e85",
+    "question_key": "masked_attention_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe the decoder's masked self-attention layer? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It prevents the decoder from attending to future tokens in the target sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is a sub-layer that appears in the decoder but not in the encoder",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It allows the decoder to attend to all encoder output tokens simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It enables the decoder to process the entire target sequence without restriction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because masking blocks the decoder's self-attention from accessing future target tokens during training. OPTION_2 is correct because masked self-attention is a decoder-specific sub-layer — the encoder uses unmasked Multi-Head Attention. These are independently verifiable claims about function and structure respectively. OPTION_3 and OPTION_4 describe behaviors that masking explicitly prevents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76a50660-8e43-439b-bf0b-3264973c51d0",
+    "question_key": "masked_attention_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describe the decoder's masked self-attention mechanism?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It blocks the decoder from looking ahead at future target tokens during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is a sub-layer unique to the decoder, absent from the encoder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is the first sub-layer processed within each decoder layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three options are independently correct. OPTION_1 is correct because masking prevents look-ahead at future target tokens. OPTION_2 is correct because the encoder uses unmasked Multi-Head Attention, making masked self-attention decoder-specific. OPTION_3 is correct because the decoder lists Masked Multi-Head Attention as its first sub-layer. Each option addresses a distinct aspect — purpose, structural placement, and layer order — making all three independently verifiable.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0254911-e7c2-4ad2-8b8c-a0bf172d1c63",
+    "question_key": "masked_attention_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the purpose of masking in the decoder's self-attention layer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Masked Multi-Head Attention",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It allows the decoder to attend to all future target tokens simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces the number of attention heads to improve computational efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It normalizes attention scores to prevent any single token from dominating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct. Masking does not allow attention to future tokens, does not reduce attention heads, and does not normalize scores. Its actual purpose is to prevent the decoder from looking ahead at future target tokens during training.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f55b2808-a0e7-473e-8185-2f823cf5d666",
+    "question_key": "masked_attention_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each decoder sub-layer in Column A with its correct description in Column B.\\n\\n**Column A**\\nA. Masked Multi-Head Attention\\nB. Multi-Head Attention (Cross-Attention)\\nC. Feed-Forward Network\\n\\n**Column B**\\nP. Transforms and enriches features; functions similarly to its encoder counterpart\\nQ. Focuses on relevant parts of the encoder's output for each generated token\\nR. Restricts the decoder to attending only to previously generated tokens",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "masked_attention_prevents_lookahead",
+        "masked_attention_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-R, B-Q, C-P",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-Q, B-R, C-P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-R, B-P, C-Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-P, B-Q, C-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Masked Multi-Head Attention (A) maps to R because it restricts attention to previously generated tokens. Cross-Attention (B) maps to Q because it focuses on relevant parts of the encoder's output for each generated token. The Feed-Forward Network (C) maps to P because it transforms and enriches features similarly to its encoder counterpart.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b684de8-239f-4e4a-924e-683de8a2b936",
+    "question_key": "cross_attention_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What question does the decoder's Cross-Attention mechanism effectively ask when generating each token?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "What is the most probable next token in the target vocabulary?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "What is most important from the input right now?",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Which previously generated token should be masked from attention?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "What normalization should be applied to the encoder's activations?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Cross-Attention asks \"What's most important from the input right now?\" — it queries the encoder's output to determine which parts of the input are most relevant for generating the current token.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "365dfa35-03d1-42b3-a41e-e9365cebb9e3",
+    "question_key": "cross_attention_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder's Cross-Attention mechanism focuses on relevant parts of the \\_\\_\\_\\_\\_\\_\\_ when generating each output token.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Encoder's contextual output embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Raw input tokens before positional encoding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Decoder's own masked self-attention output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Softmax probability distribution layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Cross-Attention allows the decoder to focus on relevant parts of the encoder's output — the contextual embeddings — drawing fresh information from the encoder for each token it generates.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22c8c750-1f67-41ec-8f21-0817b3afe02f",
+    "question_key": "cross_attention_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder's Cross-Attention mechanism queries the encoder's output to determine which parts of the input are most relevant for each token it generates.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Cross-Attention allows the decoder to focus on relevant parts of the encoder's output, asking \"What's most important from the input right now?\" and getting fresh answers from the encoder for each token generated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e7296e2-03a0-455e-858d-c33d11241f3b",
+    "question_key": "cross_attention_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder's Cross-Attention mechanism draws its source information from the decoder's own previously generated output embeddings rather than from the encoder.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Cross-Attention does not use the decoder's own previously generated embeddings as its source; it focuses on the encoder's output (contextual embeddings) to determine what is most important from the input for each token generated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "25718cb2-3454-4cfa-9c2b-259f440d23e8",
+    "question_key": "cross_attention_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The decoder's Cross-Attention mechanism uses the encoder's output (contextual embeddings) as its source of information.\\n\\nStatement II: Cross-Attention provides the same fixed encoder output once and reuses it for every token the decoder generates, without querying it afresh.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — Cross-Attention focuses on the encoder's output (contextual embeddings). Statement II is false — Cross-Attention gets fresh answers from the encoder for each token it generates, not a single fixed reuse.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c537202-9611-4dca-82d6-4d9983e99e39",
+    "question_key": "cross_attention_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about the decoder's Cross-Attention mechanism are correct? (Select all that apply.)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses the encoder's output (contextual embeddings) as its information source",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It queries the encoder afresh for each token the decoder generates",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It attends only to the decoder's own previously generated tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the need for any self-attention layer within the decoder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. Cross-Attention focuses on the encoder's output (contextual embeddings) and gets fresh answers from the encoder for each token generated. OPTION_3 describes Masked Self-Attention, not Cross-Attention. OPTION_4 is false — both sub-layers coexist in the decoder.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "283e41ec-fd7e-4b05-9793-1eb135bf0f6c",
+    "question_key": "cross_attention_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describe the decoder's Cross-Attention mechanism?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It focuses on relevant parts of the encoder's output (contextual embeddings)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It asks what is most important from the input for each token generated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It gets fresh answers from the encoder for every token the decoder produces",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Cross-Attention focuses on the encoder's contextual embeddings, asks \"What's most important from the input right now?\", and queries the encoder afresh for each token the decoder generates — all three statements are accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "628231ca-4ed1-4d63-af22-6f11109829d5",
+    "question_key": "cross_attention_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the source of information used by the decoder's Cross-Attention mechanism?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Multi-Head Attention (Cross-Attention)",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It attends to raw token embeddings before positional encoding is applied",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It draws from the decoder's Masked Self-Attention output as its primary source",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses the final Softmax probability distribution produced by the output layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. Cross-Attention uses the encoder's output (contextual embeddings) as its source — not raw embeddings before positional encoding, not the decoder's self-attention output, and not the Softmax distribution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "258ece52-a9be-450b-b545-dba6391186e9",
+    "question_key": "cross_attention_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each decoder sub-layer in Column A with its primary information source or defining characteristic in Column B.\\n\\n**Column A**\\nA. Masked Multi-Head Attention\\nB. Cross-Attention\\nC. Feed-Forward Network\\n\\n**Column B**\\nP. Transforms and enriches features independently of attention mechanisms\\nQ. Attends only to previously generated tokens in the target sequence\\nR. Focuses on the encoder's output to inform each generated token",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Transformer Architecture",
+        "Decoder",
+        "UNDERSTAND",
+        "cross_attention_encoder_output",
+        "cross_attention_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-Q, B-R, C-P",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-R, B-Q, C-P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-Q, B-P, C-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-P, B-R, C-Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Masked Multi-Head Attention (A) maps to Q because it attends only to previously generated tokens. Cross-Attention (B) maps to R because it focuses on the encoder's output to inform each generated token. The Feed-Forward Network (C) maps to P because it transforms and enriches features independently of attention mechanisms.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "61c8ceaa-8972-4e14-a15f-fd163edc3a9a",
+    "question_key": "llm_flow_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which two layers work together in the final step of the LLM generation flow to predict the most probable next token?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Masked Multi-Head Attention and Cross-Attention layers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Linear and Softmax layers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add & Norm and Feed-Forward Network layers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional Encoding and Embedding layers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Linear and Softmax layers form the final conversion step, transforming the decoder's output embeddings into actual words by predicting the most probable next token until the response is complete.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84155ad6-da65-4832-b438-e449955c8829",
+    "question_key": "llm_flow_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the LLM generation flow, the \\_\\_\\_\\_\\_\\_\\_ layers convert the decoder's output embeddings into actual words by predicting the most probable next token.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Linear and Softmax",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add & Norm and Feed-Forward Network",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Masked Multi-Head Attention and Cross-Attention",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Positional Encoding and Token Embedding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Linear and Softmax layers form the final conversion step, transforming the decoder's output embeddings into a probability distribution over the vocabulary and selecting the most probable next token.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e69048b7-bae3-4b4c-b003-f12a49ce77c9",
+    "question_key": "llm_flow_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The decoder generates output tokens sequentially, one token at a time, until the response is complete.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The decoder generates the output sequence one token at a time, with the Linear and Softmax layers predicting the most probable next token repeatedly until the response is complete.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b43816cb-6b93-48b4-92a9-4c2926c034d3",
+    "question_key": "llm_flow_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the LLM generation flow, positional encodings are added to token embeddings during the Decoder Output Generation step.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Positional encodings are added during the Input Processing step, not during Decoder Output Generation. The decoder step involves Masked Multi-Head Attention, Cross-Attention, Add & Norm, and FFNs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b68ccf49-7436-4a8f-ac41-2b6afcc47380",
+    "question_key": "llm_flow_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: During the Encoder Context Capture step, Multi-Head Attention, Add & Norm, and FFNs build a rich contextual understanding of the input.\\n\\nStatement II: During the Decoder Output Generation step, Cross-Attention allows the decoder to interact with the encoder's output.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. The encoder uses Multi-Head Attention, Add & Norm, and FFNs to build contextual understanding, and the decoder uses Cross-Attention to interact with the encoder's output during generation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ea4b2eeb-391c-4797-91a3-84271c87f9c3",
+    "question_key": "llm_flow_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe distinct steps in the LLM generation flow? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Input Processing tokenizes text, creates embeddings, and adds positional encodings",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Encoder Context Capture uses Multi-Head Attention and FFNs to build contextual understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Decoder Output Generation uses Cross-Attention to interact with the encoder's output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Final Conversion uses Linear and Softmax layers to predict the most probable next token",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All four options are correct. Each describes a distinct, named step in the LLM generation flow: Input Processing prepares the input numerically; Encoder Context Capture builds contextual understanding; Decoder Output Generation produces output embeddings using Cross-Attention among other sub-layers; and Final Conversion translates those embeddings into words via Linear and Softmax layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fe6fa35b-51e9-45bf-8868-fd3c858c1913",
+    "question_key": "llm_flow_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a component or action that occurs within the Decoder Output Generation step of the LLM generation flow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Masked Multi-Head Attention performs self-attention on previously generated tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cross-Attention allows the decoder to interact with the encoder's output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add & Norm and FFN layers transform and normalize information to produce richer features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three options are independently correct descriptions of components within the Decoder Output Generation step. OPTION_1 is correct because Masked Multi-Head Attention restricts self-attention to previously generated tokens. OPTION_2 is correct because Cross-Attention connects the decoder to the encoder's output. OPTION_3 is correct because Add & Norm and FFN layers transform and normalize information to produce richer features and prevent context loss — as explicitly stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "20b47d95-37bc-45fd-a880-987db8bdb467",
+    "question_key": "llm_flow_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the final conversion step in the LLM generation flow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Masked Multi-Head Attention layer predicts the most probable next token",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The encoder's FFN layer converts output embeddings directly into words",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cross-Attention selects the final output word from the encoder's representations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct. The final conversion step is performed by the Linear and Softmax layers, not by Masked Multi-Head Attention, the encoder's FFN, or Cross-Attention.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c512fdde-a1fa-4d3f-8e75-766ff8e87681",
+    "question_key": "llm_flow_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each step in the LLM generation flow in Column A with its primary action in Column B.\\n\\n**Column A**\\nA. Input Processing\\nB. Encoder Context Capture\\nC. Decoder Output Generation\\nD. Final Conversion\\n\\n**Column B**\\nP. Linear and Softmax layers predict the most probable next token\\nQ. Text is tokenized, embedded, and positional encodings are added\\nR. Cross-Attention interacts with encoder output to generate embeddings sequentially\\nS. Multi-Head Attention, Add & Norm, and FFNs build rich contextual understanding",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "How LLMs Work",
+        "LLM Generation Flow",
+        "UNDERSTAND",
+        "llm_generation_flow_steps",
+        "llm_flow_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-Q, B-S, C-R, D-P",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-P, B-R, C-S, D-Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-S, B-Q, C-P, D-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-Q, B-R, C-S, D-P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Input Processing (A) maps to Q because it tokenizes, embeds, and adds positional encodings. Encoder Context Capture (B) maps to S because it uses Multi-Head Attention, Add & Norm, and FFNs to build contextual understanding. Decoder Output Generation (C) maps to R because it uses Cross-Attention to interact with encoder output and generate embeddings sequentially. Final Conversion (D) maps to P because Linear and Softmax layers predict the most probable next token.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58ff0890-7749-47f2-ab97-31679f28512e",
+    "question_key": "future_trends_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the \"Enhanced Reasoning\" trend in LLMs specifically focus on?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "Emerging Capabilities and Concerns",
+        "UNDERSTAND",
+        "future_trends_in_llms",
+        "future_trends_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prioritizing step-by-step thinking and more robust logical capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding context windows to process entire books and vast datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integrating text, images, audio, and video seamlessly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Developing safeguards against biases, hallucinations, and ethical concerns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Enhanced Reasoning is described as the development of models that prioritize step-by-step thinking and more robust logical capabilities — the other options describe Larger Contexts, Multimodality, and Ethics respectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "93d44c04-6887-4423-a622-3d1098b0bbe1",
+    "question_key": "future_trends_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The future LLM trend of \\_\\_\\_\\_\\_\\_\\_ involves seamless integration of data types such as text, images, audio, and video.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "Emerging Capabilities and Concerns",
+        "UNDERSTAND",
+        "future_trends_in_llms",
+        "future_trends_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Multimodality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Enhanced Reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Larger Contexts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ethics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Multimodality is defined as the seamless integration of various data types like text, images, audio, and video — the other options refer to distinct trends with different descriptions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "992ece3a-7dea-4746-8830-b67786dcf04b",
+    "question_key": "future_trends_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A researcher wants to use an LLM to process an entire book as a single input. The Larger Contexts trend — the continued expansion toward multi-million token windows — is the future LLM trend that directly addresses this capability.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "APPLY",
+        "future_trends_in_llms",
+        "future_trends_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true. The Larger Contexts trend directly addresses this need — it describes the continued expansion to multi-million token windows specifically enabling the processing of entire books, videos, and vast datasets as single inputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f53a1181-47f1-4864-9919-42c5ab9d771e",
+    "question_key": "future_trends_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An LLM that generates step-by-step mathematical proofs with improved logical consistency would best exemplify the Multimodality trend in LLM development.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "APPLY",
+        "future_trends_in_llms",
+        "future_trends_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Step-by-step mathematical proofs with improved logical consistency exemplify the Enhanced Reasoning trend, which focuses on models that prioritize step-by-step thinking and more robust logical capabilities. Multimodality refers to the seamless integration of different data types such as text, images, audio, and video.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "88bec2dd-b21c-48f6-8034-e749666f4fc3",
+    "question_key": "future_trends_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Enhanced Reasoning focuses on developing models that prioritize step-by-step thinking and more robust logical capabilities. Statement II: Multimodality focuses on expanding context windows to multi-million token sizes for processing entire books and datasets.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "Emerging Capabilities and Concerns",
+        "UNDERSTAND",
+        "future_trends_in_llms",
+        "future_trends_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — Enhanced Reasoning is indeed about step-by-step thinking and logical capabilities. Statement II is false because expanding context windows describes the Larger Contexts trend, not Multimodality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e4ae089-0025-4f04-939c-1656d85eeefd",
+    "question_key": "future_trends_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A development team is planning features for a next-generation LLM. Which of the following feature goals align with identified future LLM trends? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "APPLY",
+        "future_trends_in_llms",
+        "future_trends_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Adding safeguards to reduce model hallucinations and address bias concerns",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Enabling the model to process and respond to both images and audio inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding the model's context window to handle multi-million token inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing the model's parameter count to improve inference speed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 aligns with the Ethics trend, which focuses on developing better safeguards against biases and hallucinations. OPTION_2 aligns with the Multimodality trend, which involves seamless integration of text, images, audio, and video. OPTION_3 aligns with the Larger Contexts trend, which describes expansion to multi-million token windows. OPTION_4 does not correspond to any identified future trend in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ced8792-63eb-41f6-aac0-3f48c977071c",
+    "question_key": "future_trends_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A product manager lists capabilities that a next-generation LLM should demonstrate. Which of the following capability goals each correspond to a distinct identified future LLM trend?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "APPLY",
+        "future_trends_in_llms",
+        "future_trends_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Processing entire books in a single input by expanding context windows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integrating text, images, and audio into unified model responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Improving step-by-step logical reasoning for complex problem-solving",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three options are independently correct. OPTION_1 corresponds to the Larger Contexts trend — expansion to multi-million token windows for processing entire books and datasets. OPTION_2 corresponds to the Multimodality trend — seamless integration of text, images, audio, and video. OPTION_3 corresponds to the Enhanced Reasoning trend — development of models prioritizing step-by-step thinking and robust logical capabilities. Each option addresses a distinct trend with a distinct capability goal.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ab991e14-bc11-4b12-b36c-b4f4388cd9e6",
+    "question_key": "future_trends_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is evaluating LLM use cases and claims each scenario below represents the Enhanced Reasoning trend. Which scenario actually exemplifies Enhanced Reasoning?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "ANALYZE",
+        "future_trends_in_llms",
+        "future_trends_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "An LLM that accepts image and audio inputs alongside text prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An LLM with a context window expanded to process entire research databases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An LLM with improved safeguards that reduce bias in generated outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options exemplifies Enhanced Reasoning. OPTION_1 describes Multimodality — integrating text, images, and audio. OPTION_2 describes Larger Contexts — expanding context windows to handle vast datasets. OPTION_3 describes Ethics — developing safeguards against biases. Enhanced Reasoning refers to models that prioritize step-by-step thinking and more robust logical capabilities, which none of the options describe.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "239a9c68-f92b-4138-83df-ea71facf2745",
+    "question_key": "future_trends_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is mapping LLM development goals to future trends. Match each scenario in Column A with the future LLM trend it best exemplifies in Column B.\\n\\n**Column A**\\nA. An LLM processes an entire research library as a single input\\nB. An LLM generates structured, step-by-step proofs for complex logic problems\\nC. An LLM flags and reduces harmful stereotypes in its generated outputs\\n\\n**Column B**\\nP. Ethics — ongoing focus on safeguards against biases and hallucinations\\nQ. Larger Contexts — expansion to multi-million token windows\\nR. Enhanced Reasoning — prioritizing step-by-step thinking and logical capabilities",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Future Trends in LLMs",
+        "LLM Advancements",
+        "APPLY",
+        "future_trends_in_llms",
+        "future_trends_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-Q, B-R, C-P",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-P, B-Q, C-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-R, B-P, C-Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-Q, B-P, C-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Scenario A maps to Q because processing an entire research library as a single input exemplifies the Larger Contexts trend — expansion to multi-million token windows. Scenario B maps to R because generating step-by-step logical proofs exemplifies Enhanced Reasoning — prioritizing step-by-step thinking and logical capabilities. Scenario C maps to P because flagging and reducing harmful stereotypes exemplifies the Ethics trend — developing safeguards against biases and hallucinations.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+Issue || description || status
+-----
+GEN-AI-1
+
+let's use whatever the sentences used in the session || Updated
+-----
+GEN-AI-1
+
+check the options || I have updated
+-----
+Which of the following is/are possible with Generative AI?
+
+can make question text  a bit clear || Updated
+-----
+Shall we add questions on generation tools as well
+
+Which of the following Gen AI tool is used for text Generation
+ - Runway ML
+ - MidJourmey
+ - Murf
+ - Rytr
+
+Which of the following Gen AI tool is used for Video Generation
+ - Runway ML
+ - MidJourmey
+ - Murf
+ - Rytr
+
+Which of the following Gen AI tool is used for Audio/Speech Generation
+ - Runway ML
+ - MidJourmey
+ - Murf
+ - Rytr
+
+Which of the following Gen AI tool is used for Audio/Speech Generation
+ - Runway ML
+ - MidJourmey
+ - Murf
+ - Rytr
+
+
+Which of the following Gen AI tool is used for Code Generation
+ -....
+-----
+GEN-AI2-2
+-----
+Try to add one more option
+-----
+Add question on Hugging Face in Gen AI chunk 2

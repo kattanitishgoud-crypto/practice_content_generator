@@ -1,0 +1,53 @@
+check the font sizes as the sub headings must be less than headings ,follow the standard fonts for heading subheading and points consistency should be maintained why there is section devitions here refer the existing materials
+
+go through each and every step do handson for it 
+tone should be like we are explaning via reading material not a conversation or speaker notes 
+
+ex:
+Problem: When you try to enable GPU, the option is greyed out or shows "Not available."
+
+Solutions
+
+Solution: Verify Phone Number
+Most Common Cause: Phone verification incomplete
+
+again what is the need to phone verification incomplete (you alredy mentioned that in solution)
+-----
+The Problem: Most Personal Computers Lack These Specifications
+The truth: Most personal computers, especially laptops, lack these specifications—particularly the specialized GPU requirements.
+
+conveying the same meaning for both || Done
+-----
+IT Resources Explained
+
+(what it is ) we dont write headings directly || Done
+-----
+also in kaggle dont exiplicity make it as iamge generation type keep it generic because we are refering to all modals || Done
+-----
+Kaggle provides access to NVIDIA Tesla P100 or T4 GPUs with 16GB of VRAM—more than enough to run Stable Diffusion smoothly.
+is it explicity mention nvidia telsa p100(because students dont know about these terminologies) || Done
+-----
+links are not working here || Done
+-----
+Click on "Register" or "Sign Up" button (usually in top-right corner)
+
+dont make them guess provide proper ibnstruction by doing handson because when they follow each step they should able to setup clearly || Done
+-----
+Interests: Select AI/ML topics you're interested in (optional)
+
+(why we are telling them explicity to choose it || Done
+-----
+Why Phone Verification is Required:
+
+Prevents spam and abuse of free GPU resources
+Ensures each person gets fair access to compute time
+Required to unlock GPU functionality
+
+
+is it necessary for them to explain,alsso is it technically correct are we going in depth of phone verication || Done
+-----
+Example: For India +91, enter: 9876543210
+why we are providing the direct number here ? || Done || It is random number from 9 to 0
+-----
+Immediate Action: Unfortunately, no way to get more hours before reset
+are we use this terminology in ready material || Done

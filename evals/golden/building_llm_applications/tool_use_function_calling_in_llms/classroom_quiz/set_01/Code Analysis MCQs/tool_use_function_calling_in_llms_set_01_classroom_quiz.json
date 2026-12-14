@@ -1,0 +1,294 @@
+[
+  {
+    "question_key": "weather_api_function_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When the API returns status code 200, the function uses `json.dumps` to return a JSON string with only three fields: location, temperature (in metric units), and weather description.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the `get_weather` function return when the OpenWeatherMap API responds with a status code of 200?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c63ae9a0-7f3a-463a-9361-0433a5c8eeb3",
+        "wrong_answers": [
+          "A raw JSON string containing the full API response payload including all available weather fields",
+          "A Python dictionary containing the location, humidity, and wind speed retrieved from the API",
+          "A JSON string containing the API key, endpoint URL, and HTTP status code of the response"
+        ],
+        "output": [
+          "A JSON string containing the location, temperature in metric units, and weather description"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\nimport requests\nfrom google.colab import userdata\ndef get_weather(location):\n  api_key = userdata.get('WEATHER_API_KEY')\n  url = f\"http://api.openweathermap.org/data/2.5/weather?q={location}&units=metric&appid={api_key}\"\n  response = requests.get(url)\n  data = response.json()\n  if data.get(\"cod\") == 200:\n    return json.dumps({\n      \"location\": location,\n      \"temperature\": data[\"main\"][\"temp\"],\n      \"description\": data[\"weather\"][0][\"description\"]\n    })\n  else:\n    return json.dumps({\"Oops! Something went wrong.\"})",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When `cod` equals 200, `json.dumps` serialises only three fields — `location`, `temperature`, and `description`. The `humidity` field exists in the raw API data but is never included in the returned dictionary, so it does not appear in the output.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print when the API response contains `\"cod\": 200` with temperature `28.5` and description `\"clear sky\"` for the city `\"Hyderabad\"`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e5095a2b-415e-41d3-8ecf-9ee0fca387aa",
+        "wrong_answers": [
+          "{\"location\": \"Hyderabad\", \"temperature\": 28.5, \"description\": \"clear sky\", \"humidity\": 60}",
+          "{\"Oops! Something went wrong.\"}",
+          "{\"location\": \"Hyderabad\", \"temperature\": 28.5, \"humidity\": 60}"
+        ],
+        "output": [
+          "{\"location\": \"Hyderabad\", \"temperature\": 28.5, \"description\": \"clear sky\"}"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\ndef get_weather_result():\n    location = \"Hyderabad\"\n    data = {\n        \"cod\": 200,\n        \"main\": {\"temp\": 28.5, \"humidity\": 60},\n        \"weather\": [{\"description\": \"clear sky\"}]\n    }\n    if data.get(\"cod\") == 200:\n        result = json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })\n    else:\n        result = json.dumps({\"Oops! Something went wrong.\"})\n    return result\nprint(get_weather_result())",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When `cod` is 200, the function builds a dictionary with exactly three keys — `location`, `temperature`, and `description`. Although `humidity` is present in the raw `data`, it is never added to the returned dictionary, so the printed JSON string does not contain a `humidity` field.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints a JSON string that includes the `humidity` field when the API returns a status code of 200. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b08929b2-4453-4c7f-8aa8-5c077a550246",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\ndef get_weather_result():\n    location = \"Mumbai\"\n    data = {\n        \"cod\": 200,\n        \"main\": {\"temp\": 32.0, \"humidity\": 75},\n        \"weather\": [{\"description\": \"haze\"}]\n    }\n    if data.get(\"cod\") == 200:\n        return json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })\n    else:\n        return json.dumps({\"Oops! Something went wrong.\"})\nprint(get_weather_result())",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When the API does not return status code 200, the response data will not contain `data[\"main\"][\"temp\"]` or `data[\"weather\"][0][\"description\"]`, causing a `KeyError`. The `else` branch should return a JSON string with an error message such as `{\"Oops! Something went wrong.\"}` instead of attempting to read weather fields from an error response.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given `get_weather` function contains one error in how it handles an unsuccessful API response. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "dc5f74d5-edfa-4676-b45d-4604546d0ada",
+        "wrong_answers": [
+          "The function uses `units=metric` in the URL, but the correct parameter value should be `units=imperial` to retrieve temperature data.",
+          "The function calls `response.json()` before checking the HTTP status code, which will raise an exception for non-200 responses.",
+          "The function passes `location` directly into the URL without encoding it, which prevents the API from recognising the city name."
+        ],
+        "output": [
+          "The `else` branch returns the same success payload instead of an error message, so failures silently return weather fields that do not exist in the error response."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\nimport requests\ndef get_weather(location):\n    api_key = \"DUMMY_KEY\"\n    url = f\"http://api.openweathermap.org/data/2.5/weather?q={location}&units=metric&appid={api_key}\"\n    response = requests.get(url)\n    data = response.json()\n    if data.get(\"cod\") == 200:\n        return json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })\n    else:\n        return json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function currently returns a plain Python dictionary in the success branch, but it should return a JSON string. The minimal fix is to wrap the dictionary with `json.dumps(...)`, exactly as the `else` branch already does for the error case, making the return type consistent and correct.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given `get_weather` function has an error in what it returns when the API call succeeds. Which is the minimal fix that corrects the return value for a status-200 response?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "11794562-85e2-4bcd-95f2-11542f70e44c",
+        "wrong_answers": [
+          "Replace `return { ... }` in the `if` block with `return str({ \"location\": location, \"temperature\": data[\"main\"][\"temp\"], \"description\": data[\"weather\"][0][\"description\"] })`",
+          "Add `import json` at the top of the function body and keep the existing `return { ... }` statement unchanged.",
+          "Replace `data.get(\"cod\") == 200` with `response.status_code == 200` and keep the existing `return { ... }` statement unchanged."
+        ],
+        "output": [
+          "Replace `return { ... }` in the `if` block with `return json.dumps({ \"location\": location, \"temperature\": data[\"main\"][\"temp\"], \"description\": data[\"weather\"][0][\"description\"] })`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\nimport requests\ndef get_weather(location):\n    api_key = \"DUMMY_KEY\"\n    url = f\"http://api.openweathermap.org/data/2.5/weather?q={location}&units=metric&appid={api_key}\"\n    response = requests.get(url)\n    data = response.json()\n    if data.get(\"cod\") == 200:\n        return {\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        }\n    else:\n        return json.dumps({\"Oops! Something went wrong.\"})",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function calls the OpenWeatherMap REST endpoint using the `requests` library. If the response carries status code 200, it serialises only three selected fields — `location`, `temperature`, and `description` — into a JSON string using `json.dumps`. For any other status code it returns a JSON-encoded error message, never the raw full payload.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet as a whole accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "64fb277f-e8be-4d8e-8e92-967df64d0680",
+        "wrong_answers": [
+          "Defines a function that queries the OpenWeatherMap API and returns the complete raw JSON payload from the API response, including all available weather fields, for any status code.",
+          "Defines a function that sends a weather query to the Groq LLM API and formats the model's response as a JSON string containing location and temperature data.",
+          "Defines a function that constructs a weather API URL and prints the location and temperature to the console, returning nothing to the caller."
+        ],
+        "output": [
+          "Defines a function that queries the OpenWeatherMap API for a given location and returns a JSON string with the location, temperature in metric units, and weather description on success, or an error JSON string on failure."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\nimport requests\ndef get_weather(location):\n    api_key = \"DUMMY_KEY\"\n    url = f\"http://api.openweathermap.org/data/2.5/weather?q={location}&units=metric&appid={api_key}\"\n    response = requests.get(url)\n    data = response.json()\n    if data.get(\"cod\") == 200:\n        return json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })\n    else:\n        return json.dumps({\"Oops! Something went wrong.\"})",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "weather_api_function_q1_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The OpenWeatherMap API includes a `\"cod\"` field in its JSON response to indicate the result status. A value of `200` signals a successful lookup. The conditional uses `data.get(\"cod\") == 200` to branch: on success it safely reads `data[\"main\"][\"temp\"]` and `data[\"weather\"][0][\"description\"]` and returns them as a JSON string; on any other status it returns a JSON-encoded error message instead.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the role of the conditional `if data.get(\"cod\") == 200` in the given code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Tool Use & Function Calling in LLMs",
+      "Step 1 — Create the Weather Function",
+      "UNDERSTAND",
+      "creating_weather_api_function",
+      "weather_api_function_q1_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e71b2fb1-a4e6-443f-84d1-433678c4617c",
+        "wrong_answers": [
+          "It checks whether the HTTP connection to the API server was established, and retries the request up to 200 times if the connection failed.",
+          "It verifies that the `api_key` variable contains exactly 200 characters before allowing the API request to proceed.",
+          "It compares the numeric temperature value returned by the API against 200 degrees to decide which unit system to use in the response."
+        ],
+        "output": [
+          "It checks whether the OpenWeatherMap API returned a successful response, and only then extracts and returns the location, temperature, and description fields; otherwise it returns a JSON error string."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import json\nimport requests\ndef get_weather(location):\n    api_key = \"DUMMY_KEY\"\n    url = f\"http://api.openweathermap.org/data/2.5/weather?q={location}&units=metric&appid={api_key}\"\n    response = requests.get(url)\n    data = response.json()\n    if data.get(\"cod\") == 200:\n        return json.dumps({\n            \"location\": location,\n            \"temperature\": data[\"main\"][\"temp\"],\n            \"description\": data[\"weather\"][0][\"description\"]\n        })\n    else:\n        return json.dumps({\"Oops! Something went wrong.\"})",
+        "default_code": true
+      }
+    ]
+  }
+]

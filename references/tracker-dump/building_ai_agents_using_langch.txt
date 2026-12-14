@@ -1,0 +1,26 @@
+Which search tool is specifically designed for AI agents?
+
+Text splitter
+
+None of the given options
+
+JSearch API
+
+Tavily Search
+
+ambigous about the code || done
+-----
+In the code below, which method is used to safely extract data from API responses without raising errors?
+
+PYTHON
+12
+jobs = data.get("data", [])job_title = job.get("job_title")
+.extract() method
+
+.retrieve() method
+
+.get() method
+
+.fetch() method
+
+here the code itself having only one method || done removed

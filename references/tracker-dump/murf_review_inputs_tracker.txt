@@ -1,0 +1,9 @@
+please ensure to replace the links with s3 || Done
+-----
+make sure to change the function names properly acocrding to the functinality || Updated
+-----
+ensure the entire application fit in to the page properly(no margins should be there) || Removed the margins
+-----
+change the title of the application || Travel Guide (As per discussed in call)
+-----
+no-scroll properties in index.html as well || Removed the no-scroll section

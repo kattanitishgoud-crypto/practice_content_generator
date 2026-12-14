@@ -1,0 +1,331 @@
+[
+ {
+  "id": "S01",
+  "file": "Data Ingestion (Colab).html",
+  "title": "- Opening frame. Welcome learners as they join; the session starts on the next slide. (Fra",
+  "words": 22,
+  "code": false
+ },
+ {
+  "id": "S02",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Data Ingestion",
+  "words": 45,
+  "code": false
+ },
+ {
+  "id": "S03",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Recap",
+  "words": 145,
+  "code": false
+ },
+ {
+  "id": "S04",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Agenda",
+  "words": 98,
+  "code": false
+ },
+ {
+  "id": "S05",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Session Goal",
+  "words": 295,
+  "code": false
+ },
+ {
+  "id": "S06",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Introduction",
+  "words": 259,
+  "code": false
+ },
+ {
+  "id": "S07",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Introduction",
+  "words": 105,
+  "code": false
+ },
+ {
+  "id": "S08",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Introduction",
+  "words": 216,
+  "code": false
+ },
+ {
+  "id": "S09",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Data Ingestion Pipeline",
+  "words": 48,
+  "code": false
+ },
+ {
+  "id": "S10",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 1 · Data Sources",
+  "words": 317,
+  "code": false
+ },
+ {
+  "id": "S11",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 1 · Data Sources and Project Setup",
+  "words": 214,
+  "code": false
+ },
+ {
+  "id": "S12",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 2 · Load",
+  "words": 395,
+  "code": false
+ },
+ {
+  "id": "S13",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 2 · Load",
+  "words": 221,
+  "code": true
+ },
+ {
+  "id": "S14",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Data Ingestion Pipeline",
+  "words": 43,
+  "code": false
+ },
+ {
+  "id": "S15",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 141,
+  "code": false
+ },
+ {
+  "id": "S16",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 252,
+  "code": false
+ },
+ {
+  "id": "S17",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 198,
+  "code": false
+ },
+ {
+  "id": "S18",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 270,
+  "code": true
+ },
+ {
+  "id": "S19",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 184,
+  "code": false
+ },
+ {
+  "id": "S20",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 187,
+  "code": false
+ },
+ {
+  "id": "S21",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 256,
+  "code": false
+ },
+ {
+  "id": "S22",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 312,
+  "code": true
+ },
+ {
+  "id": "S23",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 348,
+  "code": false
+ },
+ {
+  "id": "S24",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 392,
+  "code": true
+ },
+ {
+  "id": "S25",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 705,
+  "code": true
+ },
+ {
+  "id": "S26",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 295,
+  "code": false
+ },
+ {
+  "id": "S27",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 265,
+  "code": false
+ },
+ {
+  "id": "S28",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 290,
+  "code": false
+ },
+ {
+  "id": "S29",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 322,
+  "code": false
+ },
+ {
+  "id": "S30",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 315,
+  "code": true
+ },
+ {
+  "id": "S31",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 173,
+  "code": false
+ },
+ {
+  "id": "S32",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 3 · Parse",
+  "words": 242,
+  "code": false
+ },
+ {
+  "id": "S33",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Data Ingestion Pipeline",
+  "words": 41,
+  "code": false
+ },
+ {
+  "id": "S34",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 4 · Clean",
+  "words": 395,
+  "code": false
+ },
+ {
+  "id": "S35",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 4 · Clean",
+  "words": 405,
+  "code": false
+ },
+ {
+  "id": "S36",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Data Ingestion Pipeline",
+  "words": 40,
+  "code": false
+ },
+ {
+  "id": "S37",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 5 · Extract Metadata",
+  "words": 187,
+  "code": false
+ },
+ {
+  "id": "S38",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 5 · Extract Metadata",
+  "words": 212,
+  "code": false
+ },
+ {
+  "id": "S39",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 5 · Extract Metadata",
+  "words": 411,
+  "code": true
+ },
+ {
+  "id": "S40",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Step 5 · Extract Metadata",
+  "words": 441,
+  "code": true
+ },
+ {
+  "id": "S41",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Join All the Steps",
+  "words": 433,
+  "code": false
+ },
+ {
+  "id": "S42",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Join All the Steps",
+  "words": 261,
+  "code": true
+ },
+ {
+  "id": "S43",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Join All the Steps",
+  "words": 213,
+  "code": false
+ },
+ {
+  "id": "S44",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Recap Games",
+  "words": 163,
+  "code": false
+ },
+ {
+  "id": "S45",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Summary",
+  "words": 215,
+  "code": true
+ },
+ {
+  "id": "S46",
+  "file": "Data Ingestion (Colab).html",
+  "title": "Feedback",
+  "words": 37,
+  "code": false
+ },
+ {
+  "id": "S47",
+  "file": "Data Ingestion (Colab).html",
+  "title": "- Thank learners for their time and close the session. (Closing frame, not part of the TR ",
+  "words": 17,
+  "code": false
+ }
+]

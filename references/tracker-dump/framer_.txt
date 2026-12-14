@@ -1,0 +1,31 @@
+Introduction to framer
+-----
+here we have two headings like Introduction to Framer and
+ No-code web developement with framer 
+remove No-code web developement with framer
+-----
+remove the section tags
+-----
+update framer.com url and how to signup for a framer account url same as urls updated in responsive
+-----
+same for refarance image and all the urls present in the sheet
+-----
+Building responsive websites using framer
+-----
+Building responsive websites using Framer
+include this only
+-----
+Framer Motion Tutorial for Beginners
+Framer Tutorial: Breakpoints and Responsive Design Tips
+
+refarances are not working
+-----
+Desktop: https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/Portfolio_Desktop.jpg
+
+Tablet:https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/Portfolio_Tablet.jpg
+
+Mobile:https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/Portfolio_Mobile.jpg
+-----
+make the urls to be view on new tab
+-----
+same with all urls and refarance present in the tutorial

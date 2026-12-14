@@ -1,0 +1,7 @@
+project links
+-----
+https://www.geeksforgeeks.org/python-projects-beginner-to-advanced/
+-----
+https://www.codedex.io/projects/50-terminal-project-ideas-using-python
+-----
+https://inventwithpython.com/bigbookpython/

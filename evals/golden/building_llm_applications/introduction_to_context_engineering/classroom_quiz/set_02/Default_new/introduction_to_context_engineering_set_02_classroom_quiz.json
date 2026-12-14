@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "1aa386be-a974-4a4e-a750-c1de68d6d1e1",
+    "question_key": "ctx_eng_diag_failure_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An agent given many tools along with vague, unclear descriptions of when each applies begins calling the wrong tool for a task. Which context failure does this describe?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "APPLY",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Context Distraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Confusion",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context Clash",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Poisoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Context Confusion occurs when an AI receives too many tools or unclear instructions about what to do, causing it to select or use tools incorrectly, unlike distraction (too much information), clash (contradictory sources), or poisoning (incorrect saved data).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "17213c18-2211-41c1-904f-4173245961d0",
+    "question_key": "ctx_eng_write_select_02",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which pairing correctly matches each technique with the action it performs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing saves information outside the context window; selecting retrieves only what is needed",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing retrieves relevant documents via semantic search; selecting deletes outdated conversation content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing distributes work across specialized agents; selecting summarizes older conversation content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing prioritizes recent information over comprehensive results; selecting sets priority order among conflicting sources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`Writing context` means saving information outside the context window for later use, such as with a scratchpad, while `selecting context` means retrieving exactly the right information when needed through methods like RAG or tool-based selection, so OPTION_1 correctly pairs both techniques with their actions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6b0d42be-3865-4249-96b7-278cd6202a48",
+    "question_key": "ctx_eng_compress_isolate_03",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly distinguishes compressing context from isolating context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "ANALYZE",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compressing splits work across specialized agents; isolating summarizes older content while keeping recent messages intact",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing summarizes older content while keeping recent messages intact; isolating splits work across specialized agents with focused context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing retrieves only relevant documents through semantic search; isolating saves notes to external storage for later use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing saves information outside the context window; isolating sets a priority order among conflicting sources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Compressing context reduces size by periodically summarizing older content while keeping recent messages intact, whereas isolating context distributes work across specialized agents that each work with only their own focused context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "936c15d1-ad5d-4277-bbdf-69879c5077db",
+    "question_key": "ctx_eng_quality_quantity_04",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why can a focused 300-token context outperform an unfocused context of over 100,000 tokens?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Additional tokens always improve accuracy while raising processing costs proportionally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context rot causes performance to drop unpredictably as input context grows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Every model shares one identical safe token limit beyond which performance degrades",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Removing extra tokens from context always eliminates the risk of context poisoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`Context rot` describes how, as input context grows, LLM performance drops in unpredictable ways, which is why a smaller focused context can outperform a much larger unfocused one, making OPTION_2 correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9777b813-e286-42ad-815e-4581250dab93",
+    "question_key": "ctx_eng_importance_05",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is context engineering considered the primary responsibility for engineers building AI agents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It guarantees that longer context windows always produce more accurate responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It removes the need for retrieval methods such as semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How information is written, selected, compressed, and isolated determines an agent's overall performance",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need to write clear, specific descriptions for agent tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because how information is written, selected, compressed, and isolated directly determines whether an agent stays focused, accurate, and within cost limits, which is why context engineering is treated as the top priority for engineers building AI agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5f168551-9ff9-46a8-9878-54e9adcfaccd",
+    "question_key": "ctx_eng_diag_failure_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A support agent saves one incorrect refund policy to memory, and this wrong detail keeps shaping every later decision it makes. Which context failure does this describe?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "APPLY",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Context Poisoning",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context Distraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Confusion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Clash",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Context Poisoning happens when the AI saves incorrect information and keeps using it in future responses, causing one bad piece of data to affect all future decisions, unlike distraction, confusion, or clash.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7bbaaaa2-3eb5-43a9-9011-bd64f50d741c",
+    "question_key": "ctx_eng_diag_failure_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The failure where an AI gets confused after receiving too many tools or unclear instructions about what to do is called \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "REMEMBER",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Context Distraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Confusion",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context Clash",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Poisoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Context Confusion is defined as the AI getting confused when it receives too many tools or unclear instructions about what to do.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f8251d8-293a-4b88-88b4-d8bb6bdeed6d",
+    "question_key": "ctx_eng_diag_failure_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context Confusion occurs when an AI receives too many tools or unclear instructions about what to do.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because Context Confusion is explicitly defined as the AI getting confused from too many tools or unclear instructions about what to do.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a077ddd8-94ba-42dd-8d7b-6a221d81702d",
+    "question_key": "ctx_eng_diag_failure_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Context Confusion happens when contradictory information from different sources creates inconsistent behavior.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because contradictory information from different sources creating inconsistent behavior describes Context Clash, not Context Confusion, which is caused by too many tools or unclear instructions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4f4659c4-b1ed-44a9-bf02-1d2840735868",
+    "question_key": "ctx_eng_diag_failure_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An AI agent is given 20 tools with vague, overlapping descriptions and no examples showing when to use each, causing it to repeatedly call the wrong tool for simple tasks. Statement I: This scenario describes Context Confusion. Statement II: Writing clear, specific tool descriptions with usage examples would help resolve this issue. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering for AI Agents",
+        "Common Context Failures and Fixes",
+        "APPLY",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct — vague, overlapping tool descriptions with no usage examples cause Context Confusion, and writing clear tool descriptions with examples is the recommended fix for this exact failure",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c3f2817-2877-47ac-a4dc-aff79d30945c",
+    "question_key": "ctx_eng_diag_failure_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are fixes for Context Confusion?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Write clear, specific tool descriptions instead of vague ones",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Show examples of when to use each tool",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Set clear rules for which tool handles what",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Delete outdated or completed information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Writing clear tool descriptions, showing usage examples, and setting clear rules for which tool handles what are all fixes for Context Confusion, while deleting outdated information is a fix for Context Distraction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a7acdb13-7fdc-48ad-93ba-e0fe41ca4a4b",
+    "question_key": "ctx_eng_diag_failure_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are recommended fixes for Context Confusion?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Write clear, specific tool descriptions rather than vague ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Show examples of when to use each tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Use structured formats so the model knows what to expect",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because writing clear tool descriptions, showing usage examples, and using structured formats are all listed fixes for Context Confusion.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d6c55bfa-87dc-43dc-aea5-73d94887edda",
+    "question_key": "ctx_eng_diag_failure_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these correctly describes Context Confusion?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The AI saves incorrect information and keeps using it in future responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Too much information makes the model lose focus on what matters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Contradictory information from different sources creates inconsistent behavior",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because those statements describe Context Poisoning, Context Distraction, and Context Clash respectively, not Context Confusion, which involves too many tools or unclear instructions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3f6d54bd-bea8-4ad8-b6af-c12497bad600",
+    "question_key": "ctx_eng_diag_failure_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each context failure in List I with its description in List II. List I: A. Context Poisoning, B. Context Distraction, C. Context Confusion, D. Context Clash. List II: 1. The AI saves incorrect information and keeps using it in future responses, 2. Too much information makes the model lose focus on what matters, 3. The AI gets confused when it receives too many tools or unclear instructions about what to do, 4. Contradictory information from different sources creates inconsistent behavior.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Common Context Failures and Fixes",
+        "Context Confusion",
+        "UNDERSTAND",
+        "diagnosing_common_context_failures",
+        "ctx_eng_diag_failure_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3, D-4 is correct because Context Poisoning is incorrect saved information reused, Context Distraction is loss of focus from too much information, Context Confusion is caused by too many tools or unclear instructions, and Context Clash is contradictory information causing inconsistent behavior.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47e2e923-eb2f-4b83-ad5e-a6c587fb0503",
+    "question_key": "ctx_eng_write_select_02_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which technique uses a scratchpad to save notes and intermediate results outside the context window?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Isolating context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Writing context is the technique of saving information outside the context window for later use, such as through a scratchpad for notes and intermediate results",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8439e095-15c5-453d-9416-e1d4d070c7be",
+    "question_key": "ctx_eng_write_select_02_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The technique that retrieves exactly the right information when needed, using methods like RAG, is called \\_\\_\\_\\_\\_\\_\\_ context.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "writing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "selecting",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "compressing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "isolating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Selecting context means retrieving exactly the right information when needed, using methods such as retrieval augmented generation",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "93f104ac-6c2c-4c51-8633-c7f4ae1a921a",
+    "question_key": "ctx_eng_write_select_02_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Selecting context involves retrieving exactly the right information when it is needed rather than giving the model everything.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "REMEMBER",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because selecting context is defined as retrieving exactly the right information when needed, pulling information dynamically instead of giving the model everything",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0e68d89-8d78-4e97-8b6c-bca4f7d306df",
+    "question_key": "ctx_eng_write_select_02_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Writing context retrieves relevant documents using semantic search based on the current task.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "REMEMBER",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because retrieving relevant documents through semantic search is part of selecting context, while writing context saves information outside the context window for later use",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e045395c-b999-4f49-aba4-1d022de4d768",
+    "question_key": "ctx_eng_write_select_02_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Writing context saves information outside the context window for later use. Statement II: Selecting context retrieves exactly the right information when needed. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct since writing context is defined as saving information outside the context window for later use, and selecting context is defined as retrieving exactly the right information when needed",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9e861ae9-7cf6-4246-8c11-64039d200a96",
+    "question_key": "ctx_eng_write_select_02_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statements correctly describe writing context or selecting context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing context can be implemented through file writes or database inserts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context uses RAG to return only relevant sections of documents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing context distributes work across specialized agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context periodically summarizes older conversation content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because writing context can be implemented through file writes or database inserts, and selecting context uses RAG to return only relevant document sections, while distributing work across agents describes isolating context and summarizing older content describes compressing context",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "46b10f88-6326-474d-94a7-37dbed9eabe4",
+    "question_key": "ctx_eng_write_select_02_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about writing context and selecting context are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing context saves information outside the context window for later use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context retrieves exactly the right information when needed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing context can be implemented through file writes or database inserts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options are correct since writing context saves information outside the context window for later use, can be implemented through file writes or database inserts, while selecting context retrieves exactly the right information when needed",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5f9276ba-6bbf-463c-ab3c-97735a3fe967",
+    "question_key": "ctx_eng_write_select_02_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about writing context and selecting context is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing context retrieves relevant documents through semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context saves information outside the context window for later use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing context distributes work across specialized agents with focused context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options are correct since retrieving documents through semantic search describes selecting context, saving information outside the context window describes writing context, and distributing work across agents describes isolating context",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9ebea11b-ac19-43aa-b7bd-cd04bf585ac6",
+    "question_key": "ctx_eng_write_select_02_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each technique in List I with the action it performs in List II. List I: A. Writing context, B. Selecting context, C. Compressing context, D. Isolating context. List II: 1. Saves information outside the context window for later use, 2. Retrieves exactly the right information when needed, 3. Reduces context size while preserving important information, 4. Splits work across specialized agents with focused context.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Core Context Engineering Techniques",
+        "UNDERSTAND",
+        "distinguish_writing_selecting_context",
+        "ctx_eng_write_select_02_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-2, C-1, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because writing context saves information outside the context window for later use, selecting context retrieves exactly the right information when needed, compressing context reduces context size while preserving important information, and isolating context splits work across specialized agents with focused context",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "82f2941f-7ca7-4a5b-af42-150bfa0f2872",
+    "question_key": "ctx_eng_compress_isolate_03_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which technique addresses models repeating old actions and forgetting early instructions as context grows?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "ANALYZE",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compressing context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Isolating context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Compressing context solves the problem of models repeating old actions and forgetting early instructions by periodically summarizing older content while keeping recent messages intact.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fe51b9da-2437-42ee-a6fd-548c711001ca",
+    "question_key": "ctx_eng_compress_isolate_03_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Compressing context reduces size by periodically \\_\\_\\_\\_\\_\\_\\_ older content while keeping recent messages intact.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "REMEMBER",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "summarizing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "isolating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "selecting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "writing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Compressing context works by summarizing older content periodically while keeping recent messages intact.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "35b799a9-cf4a-4d81-9632-83c9e6a79154",
+    "question_key": "ctx_eng_compress_isolate_03_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Isolating context distributes work across specialized agents each with focused context.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "UNDERSTAND",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True — isolating context splits work across specialized agents with focused context, distributing tasks instead of handling everything in one context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2791ca33-dd11-41e7-9b92-042617527866",
+    "question_key": "ctx_eng_compress_isolate_03_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Compressing context splits work across specialized agents with focused context.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "UNDERSTAND",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False — splitting work across specialized agents with focused context describes isolating context, while compressing context summarizes older content and keeps recent messages intact.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "56a6196c-d1a5-445f-b15f-b528f6ef61ed",
+    "question_key": "ctx_eng_compress_isolate_03_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Compressing context uses summarization, filtering, and abstraction to reduce context size. Statement II: Isolating context uses multi-agent decomposition and focused context per agent to distribute work.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "UNDERSTAND",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct — compressing context uses summarization, filtering, and abstraction, while isolating context uses multi-agent decomposition and focused context per agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c7f4d80e-5382-4368-a7b7-daa7a1a46dc9",
+    "question_key": "ctx_eng_compress_isolate_03_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are methods listed for isolating context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "REMEMBER",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Multi-Agent Decomposition",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Focused Context Per Agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context Passing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Multi-Agent Decomposition, Focused Context Per Agent, and Context Passing are the methods listed for isolating context; Summarization instead belongs to compressing context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7884a088-c8fe-4c8c-89ce-457c9c25c7bb",
+    "question_key": "ctx_eng_compress_isolate_03_all",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes compressing or isolating context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "UNDERSTAND",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compressing context periodically summarizes older content while keeping recent messages intact",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Isolating context splits work across specialized agents with focused context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing context is reliable on longer tasks but hard to get right",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct — compressing context summarizes older content while keeping recent messages intact and is reliable on longer tasks though hard to get right, while isolating context splits work across specialized agents with focused context.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f6b1aaab-833b-40ad-bc17-b3ebe4cad8c6",
+    "question_key": "ctx_eng_compress_isolate_03_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes compressing or isolating context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "ANALYZE",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Compressing context splits work across specialized agents with focused context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Isolating context summarizes older content while keeping recent messages intact",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing context retrieves relevant documents using semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the statements are correct — splitting work across agents describes isolating context, summarizing older content describes compressing context, and semantic search retrieval describes selecting context, so each option swaps in the wrong technique's description.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aaff834c-c107-4aa2-bbd9-413407ff0444",
+    "question_key": "ctx_eng_compress_isolate_03_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each context engineering technique in List I with its method in List II.\nList I\nA. Compressing Context\nB. Isolating Context\nC. Writing Context\nList II\n1. Multi-Agent Decomposition\n2. Summarization, Filtering, and Abstraction\n3. Saving notes to a scratchpad outside the context window",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Core Context Engineering Techniques",
+        "Compressing and Isolating Context",
+        "UNDERSTAND",
+        "applying_compressing_and_isolating_context",
+        "ctx_eng_compress_isolate_03_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Compressing context uses summarization, filtering, and abstraction (A-2); isolating context uses multi-agent decomposition (B-1); writing context saves notes to a scratchpad outside the context window (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "28ada7b7-e1a9-48ab-a80c-8a33d189f352",
+    "question_key": "ctx_eng_quality_quantity_04_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the term \"context rot\" describe in the quality over quantity principle?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLM performance dropping unpredictably as input context grows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLM performance improving steadily as input context grows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM context window shrinking automatically over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM tools losing memory access after every session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Context rot refers to LLM performance dropping in unpredictable ways as input context grows, making OPTION_1 correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4a3aa14c-6c6b-4fc6-b889-0636bc034fb6",
+    "question_key": "ctx_eng_quality_quantity_04_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "As input context grows, LLM performance drops in \\_\\_\\_\\_\\_\\_\\_ ways.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "REMEMBER",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "unpredictable",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "predictable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "linear",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "consistent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is \"unpredictable\", since context rot causes performance to drop in unpredictable ways as context grows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8683652e-ab3c-4f89-afda-007609eab66d",
+    "question_key": "ctx_eng_quality_quantity_04_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A focused 300-token context can outperform an unfocused context of over 100,000 tokens.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is True, since a focused 300-token context can outperform an unfocused 100,000+ token context due to context rot.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4032a87f-cb66-4b4e-be5c-f274090fdfb7",
+    "question_key": "ctx_eng_quality_quantity_04_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Longer context always leads to higher cost and consistently better quality.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is False, since longer context leads to higher cost AND often lower quality, not consistently better quality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ee4fb4a3-e439-4e7a-82fb-d0fbc86ba599",
+    "question_key": "ctx_eng_quality_quantity_04_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Longer context often increases cost and reduces quality. Statement II: A single safe token limit applies to every model and task. Which statement(s) are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is true — longer context often raises cost and lowers quality, while performance drop depends on model and task, so no single safe token limit applies to every model, making Statement II false.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f5bfb50-41e4-40bb-8644-a6d0ed64c704",
+    "question_key": "ctx_eng_quality_quantity_04_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statements accurately describe the quality over quantity principle?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Longer context often raises cost and lowers quality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context rot causes unpredictable performance drops as context grows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Performance drop depends on the specific model and task",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A focused 300-token context can never outperform a larger context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are all true — longer context often costs more and performs worse, context rot causes unpredictable drops, and this drop depends on model and task; OPTION_4 is false since a focused small context can outperform a much larger one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da29958e-adbf-4144-862c-f392b06e7660",
+    "question_key": "ctx_eng_quality_quantity_04_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are true about the quality over quantity principle?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Longer context often raises cost and lowers quality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Performance degradation depends on the specific model and task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A focused 300-token context can outperform a much larger unfocused context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are true — longer context often costs more and performs worse, the degradation depends on model and task, and a focused small context can outperform a much larger one, so OPTION_4 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac52735a-9990-4df2-a4a3-cb7a8f0f2a65",
+    "question_key": "ctx_eng_quality_quantity_04_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about the quality over quantity principle is true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "More context always improves LLM performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A single universal safe token limit applies to all models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding tokens always lowers processing cost",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are false — more context does not always improve performance, there is no single safe token limit for every model, and longer context raises rather than lowers cost, so OPTION_4 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58dfe9c3-72dd-4a4f-a1ef-f9e5dd2b7456",
+    "question_key": "ctx_eng_quality_quantity_04_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match List I with List II.\\n\\nList I\\nA. Context rot\\nB. Focused small context\\nC. Unfocused large context\\n\\nList II\\n1. Can outperform a much larger context despite fewer tokens\\n2. Causes unpredictable performance drops as input grows\\n3. Often raises cost and lowers quality",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Quality Over Quantity Principle",
+        "UNDERSTAND",
+        "explain_context_rot_effect",
+        "ctx_eng_quality_quantity_04_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-2, B-1, C-3 is correct — context rot causes unpredictable performance drops, a focused small context can outperform a larger one, and an unfocused large context often raises cost and lowers quality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "771c588a-38cd-4480-91bc-e80bb0c12869",
+    "question_key": "ctx_eng_importance_05_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the quality over quantity principle reveal about context length and performance?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A focused, smaller context can outperform a large unfocused context",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Increasing context length always improves response accuracy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context length has no relationship with response cost",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding more tools always reduces model confusion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because a focused 300-token context can outperform an unfocused 100,000+ token context, showing that quality of context matters more than sheer quantity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91f72719-a1f1-410c-9462-204c39b2c04e",
+    "question_key": "ctx_eng_importance_05_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A focused 300-token context can \\_\\_\\_\\_\\_\\_\\_ a 100,000+ token unfocused context.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "REMEMBER",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "outperform",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "always cost less than",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "be identical to",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "never match",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "outperform is correct because a small, focused context can deliver better results than a much larger, unfocused one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ddf07b4-90a2-40be-ac46-e5fcd2ce4dab",
+    "question_key": "ctx_eng_importance_05_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "As input context grows, LLM performance can drop in unpredictable ways",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because context rot describes exactly this unpredictable performance drop as input context size increases.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c547b8a-293d-4097-8cbe-69cc1dab8c86",
+    "question_key": "ctx_eng_importance_05_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Longer context windows always guarantee higher quality responses",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because longer context often increases cost and can actually lower response quality rather than guaranteeing improvement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8e65b9b-5a2a-40aa-b2d7-12101286d561",
+    "question_key": "ctx_eng_importance_05_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Context engineering involves writing, selecting, compressing, and isolating context. Statement II: Longer context windows always produce more accurate responses. Which statement is true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because writing, selecting, compressing, and isolating are the core context engineering techniques, while longer context does not always improve accuracy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e470ae14-263c-4680-bba4-9b89608556d1",
+    "question_key": "ctx_eng_importance_05_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are core techniques used to manage an agent's context?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "REMEMBER",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing context to external storage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting relevant context dynamically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compressing context by summarizing older content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Expanding context by always keeping full history",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Writing, selecting, and compressing context are correct because these are core techniques for managing an agent's context, unlike expanding context by keeping full history.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "96c89dee-ef82-4195-b3d6-9341eebfc181",
+    "question_key": "ctx_eng_importance_05_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement explains why quality of context outweighs quantity?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A focused context can outperform a much larger unfocused context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Longer context often raises cost while lowering quality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The performance drop from context rot has no single safe token limit",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options is correct because each statement independently reflects why more context does not mean better performance, together justifying the quality over quantity principle.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8614121c-1d8d-48b9-addf-e2d54204dfcc",
+    "question_key": "ctx_eng_importance_05_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes an effect of context engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "UNDERSTAND",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It guarantees that tool descriptions become unnecessary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures more context always lowers cost and raises quality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It removes the need for retrieval methods such as semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because tool descriptions, cost-quality tradeoffs, and retrieval methods like semantic search remain necessary regardless of context engineering.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c74c12d-d2c4-4632-b63a-1daa33a2de56",
+    "question_key": "ctx_eng_importance_05_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each context engineering technique in List I with its description in List II. List I: A. Writing Context, B. Selecting Context, C. Compressing Context, D. Isolating Context. List II: 1. Saving information outside the context window, 2. Retrieving exactly the right information when needed, 3. Reducing context size while preserving important information, 4. Splitting work across specialized agents",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Context Engineering",
+        "Importance of Context Engineering",
+        "REMEMBER",
+        "justify_context_engineering_priority",
+        "ctx_eng_importance_05_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3, D-4 is correct because Writing saves info outside the context window, Selecting retrieves the right information, Compressing reduces size while preserving meaning, and Isolating splits work across agents.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

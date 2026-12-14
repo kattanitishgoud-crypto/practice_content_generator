@@ -1,0 +1,39 @@
+Type || Status
+-----
+Input Element and Math Functions || Initial Code and Final Code || Color of the game description is different || done
+-----
+inline-block for the image is not taught || done
+-----
+text-lg md:text-2xl font-[30px]
+
+adding both properties for input is not a practice || done
+-----
+max-w-md
+ - can remove || done
+-----
+<meta charset="UTF-8" />
+
+this we haven't taught to students
+
+remove from initial and final codes || done
+-----
+font-[60px]
+-----
+repo || input-element-and-math-methods -> math-functions
+-----
+Arrays & More DOM Manipulations || Tutorial || Explain below methods in tutorial
+
+splice()
+findIndex()
+includes()
+
+Get the content from - Session 13 - Todos Application | Part 5 || done
+-----
+Initial Code || <div id="myContainer" class="p-2"></div>
+    <meta charset="UTF-8" />
+
+not needed || done
+-----
+initial code || add roboto font family in initial code instead of caveat
+
+caveat: ["Caveat", "cursive"],

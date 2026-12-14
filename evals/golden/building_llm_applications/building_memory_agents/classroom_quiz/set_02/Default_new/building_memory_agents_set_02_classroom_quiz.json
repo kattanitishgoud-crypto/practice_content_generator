@@ -1,0 +1,1449 @@
+[
+  {
+    "question_id": "a6da847e-a439-4636-a8cf-c64950c3e7ee",
+    "question_key": "checkpointer_role_q1",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is a `checkpointer` needed for an agent to correctly resolve a follow-up question like \"tell me about job 2\" after listing several jobs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically saves the conversation state after every message exchanged",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It compresses earlier messages into a short summary before each new turn",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It assigns a fresh `thread_id` to every incoming user query received",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It filters out tool call messages so only user turns are stored",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because a checkpointer automatically saves the conversation state after each message, and each checkpoint holds the complete history up to that point, which lets the agent resolve references to earlier items such as \"job 2\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db7910db-4c01-4d06-85ad-7e4dd4390cc3",
+    "question_key": "thread_id_config_q3",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What happens when an agent is invoked twice using two different `thread_id` values in the `config` dictionary?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Thread Identification",
+        "UNDERSTAND",
+        "differentiate_conversation_threads",
+        "thread_id_config_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Both invocations share the same history because `InMemorySaver` merges all threads together",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each `thread_id` represents a separate conversation inaccessible from the other thread",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The second `thread_id` overwrites and permanently deletes the first checkpoint saved",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent combines messages from both `thread_id` values into one single checkpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because the thread_id tells the checkpointer which conversation thread to use, so a different thread_id starts a separate conversation and the agent cannot access messages saved under another thread_id",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c55f10ec-6a1e-4225-95f1-48e78870612b",
+    "question_key": "context_overflow_q4",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What problem arises for an agent as the number of messages saved in a conversation keeps growing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The conversation can exceed the context window and distract the model with old messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The checkpointer automatically stops saving new messages once a set limit is reached",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `thread_id` is regenerated so the agent always starts a brand new conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent permanently loses access to its tools until the session gets restarted",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because as a conversation grows it can exceed the LLM's context window and cause the model to get distracted by old messages, leading to slower responses and higher costs",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d05c7248-920a-44d9-a020-c0a0993a65ee",
+    "question_key": "overflow_strategies_q5",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A conversation has grown very long, and the team wants to preserve the gist of the earliest exchanges without keeping their exact original wording. Which strategy fits this goal?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "APPLY",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages, since it removes the first few messages while retaining the last N",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages, since it condenses earlier messages and replaces them with a summary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages, since it removes messages from the LangGraph state permanently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Custom Strategies, since they rely purely on filtering messages by type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Summarizing messages condenses earlier messages and replaces them with a summary, which preserves their key content without keeping the exact original wording, unlike trimming or deleting which discard the older messages entirely.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a61937c-38d4-4bca-a981-1f1ef935bf68",
+    "question_key": "checkpointer_role_q1_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does each checkpoint created by a checkpointer contain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The complete conversation history up to that point",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only the single most recent user message received",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A compressed summary covering only earlier messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The thread_id value along with the system prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because a checkpointer saves the full conversation history up to that point in each checkpoint, allowing earlier references to be resolved",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "edf78ff8-73ce-4cbe-ba7d-5d63695da857",
+    "question_key": "checkpointer_role_q1_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A checkpointer automatically saves the \\_\\_\\_\\_\\_\\_\\_ after each message exchanged.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "REMEMBER",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "conversation state",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "system prompt text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "tool definitions used",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "model temperature setting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Conversation state is correct because a checkpointer is a mechanism that automatically saves the conversation state after each message",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2654c6b6-4dfe-4da6-8f76-f2eaea0ea727",
+    "question_key": "checkpointer_role_q1_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A checkpointer automatically saves the conversation state after each message exchanged.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "REMEMBER",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because a checkpointer is defined as a mechanism that automatically saves the conversation state after each message",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebd1b70a-65b3-488b-833e-880528b2df33",
+    "question_key": "checkpointer_role_q1_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "InMemorySaver permanently stores conversation checkpoints on disk for production use.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "REMEMBER",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because InMemorySaver saves conversations temporarily in RAM and is meant for development only, not production",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "787652ce-cfcd-4e52-b6a6-fd1ee30a7fbf",
+    "question_key": "checkpointer_role_q1_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A checkpointer automatically saves conversation state after each message exchanged. Statement II: A checkpointer requires the developer to manually save each message to retain conversation history.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because the checkpointer performs saving automatically, without requiring any manual action from the developer",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "703f0804-21a7-4e0e-bead-c504bb57c5cd",
+    "question_key": "checkpointer_role_q1_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe a checkpointer's function? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically saves conversation state after every message",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Each checkpoint holds the complete conversation history up to that point",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It compresses old messages into a summary before saving",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It deletes the previous checkpoint before creating a new one",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1 and 2 are correct because a checkpointer saves conversation state after each message and each checkpoint stores the complete history up to that point",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e7159594-4bcb-4a12-8059-aacbb63059ce",
+    "question_key": "checkpointer_role_q1_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how a checkpointer supports conversation continuity?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically saves conversation state after each message exchanged",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each checkpoint contains the complete conversation history up to that point",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using the same thread_id lets the agent access previous messages in that conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because a checkpointer saves state after each message, each checkpoint stores the full history, and matching thread_id lets the agent reuse that saved history",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7d4cccd8-d123-4643-830b-19ac6d0f9a36",
+    "question_key": "checkpointer_role_q1_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how a checkpointer works?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires the developer to manually resend the full conversation each time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It stores conversation data only within the system prompt text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It assigns a new thread_id automatically after every user message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because a checkpointer saves state automatically without manual resending, stores data separately from the system prompt, and does not assign new thread_ids on its own",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8ebf350-8b05-456d-8a09-f7a20249f7fa",
+    "question_key": "checkpointer_role_q1_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each item in List I with its correct function in List II. List I: A. Checkpointer B. thread_id C. InMemorySaver List II: 1. Automatically saves conversation state after each message 2. Identifies which conversation thread to continue 3. Saves conversation temporarily in RAM",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Checkpointer and Short-term Memory",
+        "UNDERSTAND",
+        "explain_checkpointer_role",
+        "checkpointer_role_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because a checkpointer saves state after each message, thread_id identifies which conversation to continue, and InMemorySaver saves conversations temporarily in RAM",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3c3b68c0-a41a-40d3-821a-dc0eea28f402",
+    "question_key": "context_overflow_q4_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which consequence occurs when a conversation's message history becomes too large for the LLM's context window?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model gets distracted by old messages and responses slow down",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The checkpointer automatically switches from RAM to a database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The thread_id changes so a brand new conversation begins",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent stops calling its tools until history is trimmed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because an overgrown conversation exceeds the LLM's context window, distracting the model and causing slower, costlier responses",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "45771940-4184-459e-b256-65b6a9ae4941",
+    "question_key": "context_overflow_q4_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "As a conversation grows too large, it can exceed the LLM's \\_\\_\\_\\_\\_\\_\\_, causing distraction and slower responses.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "REMEMBER",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "context window",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "thread_id",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "checkpointer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "system prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct fill-in is context window because a growing conversation can exceed the LLM's context window and distract it with old messages",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a92311c5-93bf-488b-ac5c-a47f1b05a9d9",
+    "question_key": "context_overflow_q4_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A growing conversation history can lead to slower responses and higher costs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "REMEMBER",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true because as conversations grow they can exceed the context window, distract the model, and cause slower, costlier responses",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a1709766-dd49-42a5-8a88-517afca2a12b",
+    "question_key": "context_overflow_q4_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A growing conversation history has no impact on response speed or cost.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "REMEMBER",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because a growing conversation history exceeds the context window and does slow responses while raising costs",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94fdaecf-dc05-4890-8d8d-d89690523df6",
+    "question_key": "context_overflow_q4_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A growing conversation history can exceed the LLM's context window. Statement II: A growing conversation history can distract the model with old messages. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct because a growing conversation can exceed the context window and distract the model with old messages",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f141a485-fe7d-4d3c-a2be-9fc238ce1cd3",
+    "question_key": "context_overflow_q4_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which problems arise as a conversation's saved messages keep growing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Exceeding the LLM's context window",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model getting distracted by old messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Slower responses and higher costs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The checkpointer permanently stopping message saving",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2 and 3 are correct because a growing conversation can exceed the context window, distract the model, and cause slower, costlier responses",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "68ab7699-ce47-461e-93ee-a29ba14557bf",
+    "question_key": "context_overflow_q4_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are problems caused by a growing conversation history?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Exceeding the LLM's context window",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model getting distracted by old messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Slower responses and higher costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because a growing conversation can exceed the context window, distract the model, and cause slower, costlier responses",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4542a5a2-240c-415a-91c2-d4ce901db29a",
+    "question_key": "context_overflow_q4_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these correctly describes a problem caused by a growing conversation history?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "UNDERSTAND",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The checkpointer stops saving messages automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The thread_id changes to start a new conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent permanently loses access to its tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because growing history actually causes context window overflow, model distraction, and slower costlier responses, not these listed effects",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "11e2e7ac-7d87-4a6d-bc85-7981d497596c",
+    "question_key": "context_overflow_q4_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the context overflow strategy in List I with its description in List II. List I: A. Trim Messages, B. Delete Messages, C. Summarize Messages. List II: 1. Remove first few messages and retain last N messages, 2. Delete messages from state permanently, 3. Replace earlier messages with a summary.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangGraph Agents",
+        "Context Overflow Strategies",
+        "REMEMBER",
+        "identify_context_overflow_problem",
+        "context_overflow_q4_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because Trim Messages retains last N messages, Delete Messages removes them permanently, and Summarize Messages replaces earlier ones with a summary",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "01c3ff26-b97c-4007-987f-f3842e51e2e8",
+    "question_key": "overflow_strategies_q5_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team wants to permanently discard old messages from the agent's saved state, not just hide them from context. Which strategy achieves this?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "APPLY",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages, since it keeps only the last N messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages, since it removes messages permanently from state",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages, since it condenses messages into a summary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Custom Strategies, since they filter messages based on type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Delete Messages permanently removes messages from the LangGraph state, unlike Trim Messages which just excludes older messages from context or Summarize Messages which replaces them with a condensed version.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2d7d120-2c1e-4544-a6a0-17078cbb6970",
+    "question_key": "overflow_strategies_q5_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Removing the first few messages while retaining only the last N messages is called \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Custom Strategies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Trim Messages removes the first few messages and retains only the last N messages to keep the context window within limits.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78084fb6-9420-4182-a714-3e2e5dfc191b",
+    "question_key": "overflow_strategies_q5_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Delete Messages removes messages from the LangGraph state permanently.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true — Delete Messages removes messages from the LangGraph state permanently, unlike trimming or summarizing which retain some form of the content.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0632f19a-2f98-46cd-a36e-42726237d7b1",
+    "question_key": "overflow_strategies_q5_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Summarize Messages retains the exact original wording of earlier messages.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false — Summarize Messages replaces earlier messages with a condensed summary, so the exact original wording is not retained.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a6b5a59-7ef2-466b-93dd-d1a8d58da62e",
+    "question_key": "overflow_strategies_q5_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Trim Messages removes the first few messages while retaining the last N messages. Statement II: Summarize Messages condenses earlier messages and replaces them with a summary. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct — Trim Messages retains the last N messages by removing the earliest ones, and Summarize Messages condenses earlier messages into a summary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31420ecd-2148-48ad-956d-90a9716ebb84",
+    "question_key": "overflow_strategies_q5_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are strategies for handling context overflow in short-term memory?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Persistent Checkpointers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Trim Messages, Delete Messages, and Summarize Messages are all strategies for handling context overflow, whereas Persistent Checkpointers refers to saving conversation state, not managing overflow.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5d9b66ce-6637-46a6-abb5-7bd6379f35c3",
+    "question_key": "overflow_strategies_q5_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a context overflow strategy?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages removes the first few messages and retains the last N",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages removes messages from the LangGraph state permanently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages condenses earlier messages into a summary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct — Trim Messages retains only the last N messages, Delete Messages permanently removes messages from state, and Summarize Messages condenses earlier messages into a summary, making All of the given options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4944be14-5c2e-404a-8030-6b16601a41bd",
+    "question_key": "overflow_strategies_q5_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a context overflow strategy?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Trim Messages permanently deletes messages from the LangGraph state",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Delete Messages condenses earlier messages into a summary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarize Messages retains the last N messages by removing the earliest ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the statements is correct — Trim Messages only excludes older messages from context rather than deleting them from state, Delete Messages removes messages rather than summarizing them, and Summarize Messages condenses messages rather than retaining the last N, so None of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d7fd2ef-bbe6-40eb-9dc3-88c9808072fa",
+    "question_key": "overflow_strategies_q5_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "List I shows overflow strategies and List II shows their descriptions. Match each strategy with its description.\nList I\nA. Trim Messages\nB. Delete Messages\nC. Summarize Messages\nList II\n1. Removes messages from the LangGraph state permanently\n2. Removes the first few messages while retaining the last N\n3. Condenses earlier messages and replaces them with a summary",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Short-term Memory for Agents",
+        "Overflow Strategies",
+        "UNDERSTAND",
+        "applying_overflow_strategies",
+        "overflow_strategies_q5_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Trim Messages matches removing the first few messages while retaining the last N (A-2), Delete Messages matches permanently removing messages from state (B-1), and Summarize Messages matches condensing earlier messages into a summary (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

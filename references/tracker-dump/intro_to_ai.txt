@@ -1,0 +1,55 @@
+Issue || description || status
+-----
+AI1_v3
+
+add the question text in markdown  (in table format) || changed
+-----
+can we add 1 more varirant for AI1
+
+FIB type || ADDED
+-----
+AI3_v1
+
+same as default question || REMOVED
+-----
+AI4_v2
+
+try to remove one blank. Assess the concept
+
+____ allows data to be stored digitally
+-----
+can we also add a question on true or false type that results in false 
+
+#for all the default questions || YES INCLUDED
+-----
+Artificial Intelligence (AI) is a type of ________ that processes ________ and identifies ________, allowing machines to perform tasks typically requiring human intelligence.
+
+can add one more variant covering
+
+_____ is a type of software....
+-----
+(Select all that apply)
+
+can remmove this 
+
+check at all places || OK
+-----
+UNDERSTANDING-AI-03_v1
+
+same as default question
+
+- remove || REMOVED
+-----
+UNDERSTANDING-AI-03_v2
+
+remove - True or False:  from question text || REMOVED
+-----
+UNDERSTANDING-AI-03_v3
+
+Update statements - The arogya setu app is an example of Expert System || UPDATED
+-----
+UNDERSTANDING-AI-04_v2
+
+update blanks
+
+In AI, machines can learn without explicit programming by  _______ || UPDATED

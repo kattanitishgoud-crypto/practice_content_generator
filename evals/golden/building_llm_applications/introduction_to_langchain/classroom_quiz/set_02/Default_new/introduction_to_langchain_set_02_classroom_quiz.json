@@ -1,0 +1,468 @@
+[
+  {
+    "question_id": "1dcb5d43-fddc-4edc-8f8c-08475089ef4a",
+    "question_key": "lcm_006",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which two input forms does LangChain's `model.invoke()` method accept when sending a request to a model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Models",
+        "Making Requests with invoke()",
+        "UNDERSTAND",
+        "identify_invoke_input_forms",
+        "lcm_006"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A plain string or a list of message objects",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A dictionary of parameters or a JSON-formatted string",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A single `SystemMessage` object or a single `HumanMessage` object",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A model name string or a pre-configured model object",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`model.invoke()` accepts either a plain string (e.g., `\"What are AI Agents?\"`) or a list of message objects (e.g., `[system_msg, human_msg]`), making these its two valid input forms.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e566c7b7-162b-45d8-8b38-510cec892efa",
+    "question_key": "lcm_008",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain defines four message types. Which option lists all four correctly?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage`, `HumanMessage`, `AIMessage`, `ConfigMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage`, `UserMessage`, `AIMessage`, `ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`PromptMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain defines exactly four message types: `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage`. The other options each substitute one of these with a name not listed in the material (`ConfigMessage`, `UserMessage`, `PromptMessage`).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ca9e6f70-3400-4b68-8637-52799a42739a",
+    "question_key": "lcm_008_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which message type in LangChain is used to define the behavior or role of the model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`SystemMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`HumanMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`AIMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`SystemMessage` is used to define the behavior or role of the model. `HumanMessage` represents the user's input, while `AIMessage` and `ToolMessage` are separate message types serving different roles in a conversation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80ea242f-5a3a-4805-9fdb-408ea60dfe0a",
+    "question_key": "lcm_008_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LangChain, the \\_\\_\\_\\_\\_\\_\\_ message type represents the user's input or question that will be processed by the chat model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`HumanMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`AIMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`HumanMessage` represents the user's input or question processed by the chat model. `SystemMessage` defines the model's behavior, `AIMessage` represents the model's output, and `ToolMessage` is a separate type for tool-related communication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aebc2593-0a16-41f3-88c6-b842adf6cada",
+    "question_key": "lcm_008_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "`ToolMessage` is one of the four message types defined in LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. LangChain defines exactly four message types: `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage`. `ToolMessage` is explicitly listed among them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f6ee03ae-494c-4b71-99fe-e8605fd04d7a",
+    "question_key": "lcm_008_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "`UserMessage` is one of the four message types defined in LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. LangChain does not define a `UserMessage` type. The four message types are `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage`. The user's input is represented by `HumanMessage`, not `UserMessage`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "396a760a-6d0b-4a26-9e3e-7be9e6f622b4",
+    "question_key": "lcm_008_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: `SystemMessage` is used to define the behavior or role of the model in LangChain.\\n\\nStatement II: `HumanMessage` and `SystemMessage` are the only two message types defined in LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. `SystemMessage` is indeed used to define the behavior or role of the model. Statement II is false because LangChain defines four message types — `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage` — not just two.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb18e4b6-2205-477c-99ed-51913a248a1d",
+    "question_key": "lcm_008_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid LangChain message types? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`SystemMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`ToolMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`ConfigMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`HumanMessage`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`SystemMessage`, `ToolMessage`, and `HumanMessage` are all valid LangChain message types. The four defined types are `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage`. `ConfigMessage` is not a LangChain message type.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "95592b2d-3d7b-418d-b9d2-8b6276ebc764",
+    "question_key": "lcm_008_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about LangChain message types?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`SystemMessage` is used to define the behavior or role of the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`HumanMessage` represents the user's input or question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain defines exactly four message types in total",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct. `SystemMessage` defines the model's behavior or role, `HumanMessage` represents the user's input, and LangChain defines exactly four message types: `SystemMessage`, `HumanMessage`, `AIMessage`, and `ToolMessage`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c466c44e-6add-4a2a-a57f-11a059156eff",
+    "question_key": "lcm_008_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LangChain message type in **Column A** with its correct description in **Column B**.\\n\\n**Column A**\\n1. `SystemMessage`\\n2. `HumanMessage`\\n3. `AIMessage`\\n\\n**Column B**\\nP. Represents the user's input or question\\nQ. Defines the behavior or role of the model\\nR. Represents the model's response or output",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Models and Messages",
+        "Messages",
+        "UNDERSTAND",
+        "identify_langchain_message_types",
+        "lcm_008_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "1-Q, 2-P, 3-R",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "1-R, 2-P, 3-Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1-Q, 2-R, 3-P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1-P, 2-Q, 3-R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`SystemMessage` (1) defines the behavior or role of the model (Q), `HumanMessage` (2) represents the user's input or question (P), and `AIMessage` (3) represents the model's response or output (R). These roles are described in the reading material's Message Types section.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

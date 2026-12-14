@@ -1,0 +1,113 @@
+{
+ "session_slug": "data_ingestion",
+ "round": 2,
+ "approved": [
+  "di_pipeline_steps_001",
+  "di_pipeline_steps_001_tf_true",
+  "di_pipeline_steps_001_tf_false",
+  "di_pipeline_steps_001_sb_two",
+  "di_pipeline_steps_001_fill",
+  "di_pipeline_steps_001_match",
+  "di_pipeline_steps_001_order",
+  "di_load_step_001",
+  "di_load_step_001_tf_false",
+  "di_load_step_001_fill",
+  "di_load_step_001_sb_two",
+  "di_load_step_001_code",
+  "di_load_step_001_code_fix",
+  "di_parsing_001_v2",
+  "di_parsing_001_scenario",
+  "di_parsing_001_tf_false",
+  "di_parsing_001_fill",
+  "di_parsing_001_sb_two",
+  "di_parser_types_001",
+  "di_parser_types_001_scenario",
+  "di_parser_types_001_match",
+  "di_parser_types_001_tf_true",
+  "di_parser_types_001_tf_false",
+  "di_parser_types_001_fill",
+  "di_parser_types_001_sb_two",
+  "di_ocr_001_scenario",
+  "di_ocr_001_tf_false",
+  "di_docling_001",
+  "di_docling_001_match",
+  "di_docling_001_tf_true",
+  "di_docling_001_sb_two",
+  "di_why_docling_001",
+  "di_why_docling_001_all",
+  "di_why_docling_001_tf_true",
+  "di_why_docling_001_sb_two",
+  "di_clean_001",
+  "di_clean_001_tf_true",
+  "di_clean_001_tf_false",
+  "di_clean_001_sb_two",
+  "di_metadata_001_scenario",
+  "di_metadata_001_match",
+  "di_metadata_001_tf_true",
+  "di_metadata_001_tf_false",
+  "di_metadata_001_sb_two",
+  "di_ingest_001",
+  "di_ingest_001_code",
+  "di_ingest_001_tf_true",
+  "di_ingest_001_tf_false",
+  "di_ingest_001_sb_two"
+ ],
+ "regenerate": [
+  {
+   "key": "di_load_step_001_tf_true",
+   "remark": "Is this correct \"that document parsing then reads\"? \nIts either missplaced or vague"
+  },
+  {
+   "key": "di_parsing_001",
+   "remark": "Is this technically correct:\n\"Turning a file into text that keeps its headings and tables\" maybe replace with something like:\n\"Extracting text and structured content from a document while preserving its original structure.\""
+  },
+  {
+   "key": "di_parsing_001_tf_true",
+   "remark": "replace the question with:\n\"In a RAG data ingestion pipeline, parsing extracts content from a file while preserving its headings and table structure.\""
+  },
+  {
+   "key": "di_ocr_001",
+   "remark": "change the option \"Reading the letters of text from a picture of a page\" to \"Extracting text from images or scanned documents.\""
+  },
+  {
+   "key": "di_ocr_001_tf_true",
+   "remark": "replace the qesution with:\n\"In a RAG data ingestion pipeline, scanned forms, photos, and screenshots need OCR because their text is stored as images rather than readable text.\""
+  },
+  {
+   "key": "di_ocr_001_fill",
+   "remark": "change the question to:\n\"In a RAG data ingestion pipeline, _______ extracts text from a picture of a page, such as a scanned form.\""
+  },
+  {
+   "key": "di_ocr_001_sb_two",
+   "remark": "change statement 1 to : \"A photo of a notice contains text as an image, so OCR is needed to extract its words as readable text.\""
+  },
+  {
+   "key": "di_docling_001_tf_false",
+   "remark": "replace the question with:\n\"In the Docling parser, OCR is responsible for identifying the rows and columns of a table.\""
+  },
+  {
+   "key": "di_docling_001_fill",
+   "remark": "replace the question with:\n\"_______ is a document parser that uses a layout model, a table structure model, and an OCR engine to understand documents.\""
+  },
+  {
+   "key": "di_why_docling_001_scenario",
+   "remark": "at \"a new policy PDF is added\" add if : \"if a new policy PDF is added\".\nAnd add \"only\" to the option B, like \"B. Only once, when the document is added to the pipeline\""
+  },
+  {
+   "key": "di_why_docling_001_tf_false",
+   "remark": "Replace the word \"program\" with \"engine\""
+  },
+  {
+   "key": "di_clean_001_scenario",
+   "remark": "Replace the question with:\nA scanned form contains the date O5/1O/2O26 because OCR has mistaken the letter O for the number 0. What should the document cleaning step do?\n1. A. Correct the OCR errors and convert it to 05/10/2026.\n2. B. Convert the date into a vector embedding.\n3. C. Split the date into separate document chunks.\n4. D. Remove the entire date because it contains OCR errors."
+  },
+  {
+   "key": "di_clean_001_code",
+   "remark": "replace the question with:\nWhat does the following document cleaning code print?\ndef clean_text(text):    text = text.replace(\"O\", \"0\")    return textprint(clean_text(\"Version 3.O, date 25/02/2026\"))\n\n\n\n1. A. Version 3.0, date 25/02/2026\n2. B. Version 3.O, date 25/02/2026\n3. C. Version 3.0, date 25/O2/2026\n4. D. Version 3, date 25/02/2026\nCorrect answer: A"
+  },
+  {
+   "key": "di_metadata_001",
+   "remark": "replace \"Recording details\" with \"Collecting information\""
+  }
+ ]
+}

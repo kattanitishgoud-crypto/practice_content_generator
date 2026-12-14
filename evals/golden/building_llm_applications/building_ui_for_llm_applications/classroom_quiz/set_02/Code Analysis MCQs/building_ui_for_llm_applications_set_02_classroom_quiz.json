@@ -1,0 +1,1170 @@
+[
+  {
+    "question_key": "gradio_interface_class_003_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`gr.Interface` requires the Python function to be passed using the keyword argument `fn`. Using `function` instead is an unrecognised keyword argument, so Gradio never receives the callable it should invoke when the user interacts with the UI.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code attempts to create a Gradio interface for the `study_assistant` function but contains one error. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "understanding_interface_class",
+      "gradio_interface_class_003_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "1c3eb846-db03-4d9c-a5f8-1ea99673b175",
+        "wrong_answers": [
+          "`gr.Radio` is not a valid input component and must be replaced with `gr.Dropdown`",
+          "The `outputs` component must be wrapped in a list even when there is only one output",
+          "The `description` parameter is not recognised by `gr.Interface` and raises a TypeError"
+        ],
+        "output": [
+          "The keyword `function` is used instead of `fn`, so Gradio does not receive the callable to run"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answer for: {question} using {persona} persona\"\ndemo = gr.Interface(\n    function=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_interface_class_003_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`gr.Interface` recognises `fn` as the keyword argument for the callable to invoke on user interaction. Replacing `function=study_assistant` with `fn=study_assistant` is the only change needed — it passes the actual function object under the correct parameter name, fixing the error without altering anything else.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has one error in how the Python function is passed to `gr.Interface`. Which option is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "APPLY",
+      "understanding_interface_class",
+      "gradio_interface_class_003_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b2ce718e-6609-40ef-8cd5-2ded159fc406",
+        "wrong_answers": [
+          "Replace `function=study_assistant` with `fn=\"study_assistant\"` to pass the name as a string",
+          "Remove the function argument entirely and let Gradio detect it from the `inputs` list",
+          "Replace `function=study_assistant` with `fn=gr.Interface` to reference the Gradio class"
+        ],
+        "output": [
+          "Replace `function=study_assistant` with `fn=study_assistant` to use the correct keyword"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answer for: {question} using {persona} persona\"\ndemo = gr.Interface(\n    function=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\"\n)\ndemo.launch()",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_interface_class_003_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code constructs a `gr.Interface` that connects `study_assistant` to a `gr.Textbox` and `gr.Radio` for input and a `gr.Textbox` for output, setting a title and description. Calling `demo.launch(debug=True)` then starts the Gradio web server, making the UI accessible and printing debug information to the console.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "understanding_interface_class",
+      "gradio_interface_class_003_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "974dff89-5d23-4ed4-a3d8-75f0c6ef1e44",
+        "wrong_answers": [
+          "Installs Gradio, registers `study_assistant` as a background HTTP service, and returns a public URL",
+          "Trains `study_assistant` on the provided components and stores the optimised model in `demo`",
+          "Validates component types, prints a configuration summary, and exits without starting a server"
+        ],
+        "output": [
+          "Builds a Gradio UI wiring `study_assistant` to text and radio inputs and a text output, then starts the web server with debug mode on"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answer for: {question} using {persona} persona\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_interface_class_003_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`personalities.keys()` returns the keys of the dictionary — \"Friendly\" and \"Academic\". Wrapping it in `list()` converts that view into a plain list. This list is passed to `choices` in `gr.Radio`, making those personality names the selectable options displayed in the UI.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what does the expression `list(personalities.keys())` passed to `gr.Radio` accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "understanding_interface_class",
+      "gradio_interface_class_003_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "2a55a8f7-301e-48c9-a418-312b611cf82d",
+        "wrong_answers": [
+          "It converts the dictionary values into a list so that the full system prompt text is displayed as radio button labels",
+          "It sorts the dictionary keys alphabetically and passes them as the default selected value for the radio button component",
+          "It counts the number of keys in the dictionary and passes that integer to set the number of visible radio button rows"
+        ],
+        "output": [
+          "It converts the dictionary keys into a list so that the personality names — Friendly and Academic — are used as the selectable choices in the radio button component"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\npersonalities = {\n    \"Friendly\": \"You are a friendly Study Assistant.\",\n    \"Academic\": \"You are a strictly academic university Professor.\"\n}\ndemo = gr.Interface(\n    fn=lambda q, p: f\"{p}: {q}\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=list(personalities.keys()), value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `fn` parameter is assigned `study_assistant`, which is the Python function Gradio will execute when the user interacts with the UI. The other values (`gr.Textbox`, `gr.Radio`, `gr.Interface`) are Gradio components or the interface class itself, not the function passed to `fn`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code creates a Gradio interface. Which value is passed to the `fn` parameter?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "856b0aa2-f1b3-4b60-b8a3-f075c541b235",
+        "wrong_answers": [
+          "gr.Textbox",
+          "gr.Interface",
+          "gr.Radio"
+        ],
+        "output": [
+          "study_assistant"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `fn` parameter is set to `study_assistant`, not `gr.Textbox`. `fn` specifies the Python function Gradio runs when the user interacts with the UI. `gr.Textbox` is an input component defined inside the `inputs` list, not the callable passed to `fn`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, the `fn` parameter of `gr.Interface()` is set to `gr.Textbox`, meaning Gradio will call `gr.Textbox` when the user interacts with the UI. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "dd66a747-c19a-41c1-9311-dda1a8c5d207",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `fn` parameter must receive the actual function object so Gradio can invoke it when the user submits inputs. Passing the string `\"study_assistant\"` gives Gradio a string, not a callable, so it cannot execute the function and the interface will not work correctly.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to the `fn` parameter of `gr.Interface()`. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "faf36037-671f-48bd-81fb-d528654b1bc3",
+        "wrong_answers": [
+          "`fn` must be set to `gr.Interface` rather than a user-defined function object",
+          "The `fn` parameter is absent; only the string name is present, which Gradio ignores entirely",
+          "`fn` should be assigned `gr.Textbox` because that component processes the input text"
+        ],
+        "output": [
+          "`fn` receives the string `\"study_assistant\"` instead of the function object, so Gradio cannot call it"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=\"study_assistant\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Removing the quotes — writing `fn=study_assistant` instead of `fn=\"study_assistant\"` — passes the actual function object rather than a string. This is the only change needed; Gradio can then invoke `study_assistant` when the user submits inputs.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in how the `fn` parameter is set. Which option is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "APPLY",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7d311a13-e1d3-4581-aca9-39ca42671835",
+        "wrong_answers": [
+          "Change `fn=\"study_assistant\"` to `fn=gr.Interface` to reference the Gradio class instead",
+          "Remove the `fn` parameter so Gradio auto-detects the function from the inputs list",
+          "Change `fn=\"study_assistant\"` to `fn=gr.Textbox(study_assistant)` to wrap it in a component"
+        ],
+        "output": [
+          "Change `fn=\"study_assistant\"` to `fn=study_assistant` to pass the function object directly"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=\"study_assistant\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code constructs a `gr.Interface` by passing `study_assistant` as `fn`, two input components (`gr.Textbox` and `gr.Radio`), and one output `gr.Textbox`. This wires the function to the UI so Gradio calls `study_assistant` with the user's inputs and displays the returned string in the output box. No server is started because `.launch()` is not called.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "fe4f0d09-239d-497d-9405-58938f2f5e07",
+        "wrong_answers": [
+          "Installs Gradio and registers `study_assistant` as a background HTTP service on a remote server",
+          "Trains `study_assistant` using the input components as a dataset and stores the result in `demo`",
+          "Calls `gr.Textbox` as the main processing function and renders the result in a Radio component"
+        ],
+        "output": [
+          "Builds a `gr.Interface` that calls `study_assistant` on submission and shows its return value in a Textbox output"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_fn_param_004_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `fn` parameter tells `gr.Interface` which Python function to execute each time the user interacts with the UI. Here, `study_assistant` is passed as that callable; Gradio feeds it the values from the input components and routes its return value to the output component.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what role does the line `fn=study_assistant` play inside the `gr.Interface()` call?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_fn_parameter",
+      "gradio_fn_param_004_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "0d0b853f-6e2b-42d7-ba96-04f0656ed006",
+        "wrong_answers": [
+          "It sets the filename that Gradio uses to save the interface configuration to disk.",
+          "It defines the formatting rules Gradio applies to the text displayed in the output Textbox.",
+          "It specifies the function Gradio calls only once during interface initialisation to pre-populate the output field."
+        ],
+        "output": [
+          "It registers `study_assistant` as the callable Gradio will invoke with the user's inputs and whose return value will be shown in the output component."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer from your AI study assistant.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Gradio maps the `inputs` list to function arguments positionally. The first component (`gr.Textbox`) supplies the first argument (`question`) and the second component (`gr.Radio`) supplies the second argument (`persona`). So typing \"What is ML?\" and selecting \"Academic\" passes `question=\"What is ML?\"` and `persona=\"Academic\"` to `study_assistant`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, the `inputs` list contains a `gr.Textbox` and a `gr.Radio`. If a user types \"What is ML?\" in the Textbox and selects \"Academic\" from the Radio, which values are passed to `study_assistant` and in which order?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "APPLY",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "5f5a01e1-76ec-43b3-ad8c-8121cfc2f15a",
+        "wrong_answers": [
+          "`question=\"Academic\"` and `persona=\"What is ML?\"`, because Radio values are passed first",
+          "Both values are merged into a single string and passed as `question` only",
+          "`question=\"Friendly\"` (the default) and `persona=\"What is ML?\"` regardless of selection"
+        ],
+        "output": [
+          "`question=\"What is ML?\"` and `persona=\"Academic\"`, matching the list order"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `inputs` parameter is a list containing two components — a `gr.Textbox` for the question and a `gr.Radio` for the personality — so there are two user-facing input components, not one.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code creates a Gradio interface whose `inputs` parameter accepts exactly one user-facing component. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c25b0563-6452-49db-b2d8-a40717d999bd",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and choose a personality.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`study_assistant` takes two arguments — `question` and `persona` — so `inputs` must contain two components. Providing only a single `gr.Textbox` covers `question` but leaves `persona` without a corresponding input component, causing a mismatch between the number of inputs and the function's signature.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to how the `inputs` parameter is specified in `gr.Interface()`. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ec56327d-0adb-4b78-bbc3-360d9e6fcf58",
+        "wrong_answers": [
+          "The `outputs` component must also be a list whenever `inputs` is not a list",
+          "`fn` must receive a string name of the function rather than the function object itself",
+          "`gr.Textbox` is only valid as an output component and cannot appear in `inputs`"
+        ],
+        "output": [
+          "Only one `gr.Textbox` is provided, leaving the `persona` argument with no corresponding input component"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and choose a personality.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`study_assistant` expects `question` as its first argument and `persona` as its second. The current `inputs` list only contains `gr.Radio` for `persona`, leaving `question` without a component. Inserting `gr.Textbox` as the first element provides a component for `question` in the correct positional order, matching the function's signature.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in the `inputs` parameter of `gr.Interface()`. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "APPLY",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "4a0bfa9a-810c-4044-98e1-ea3f2ec39891",
+        "wrong_answers": [
+          "Replace the `inputs` list with `inputs=gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\")` only",
+          "Remove `gr.Radio` from the list and pass `inputs=[]` to skip personality selection",
+          "Swap `gr.Radio` for `gr.Dropdown` and keep the list with only one component"
+        ],
+        "output": [
+          "Add `gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\")` as the first element of the `inputs` list, before the existing `gr.Radio`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\npersonalities = {\"Friendly\": \"Friendly prompt\", \"Academic\": \"Academic prompt\"}\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Radio(choices=list(personalities.keys()), value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and choose a personality.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code constructs a `gr.Interface` with two input components — `gr.Textbox` for `question` and `gr.Radio` for `persona` — that are passed positionally to `study_assistant` when the user submits. The function's return value is displayed in the output `gr.Textbox`. No server is started because `.launch()` is not called.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "1414326d-d700-458e-8766-37f32bf323c7",
+        "wrong_answers": [
+          "Trains a model using the question and personality data collected through the UI components",
+          "Creates an interface that displays a fixed response without accepting any user input",
+          "Launches a server that stores questions in a database and retrieves answers from it"
+        ],
+        "output": [
+          "Builds a `gr.Interface` that maps a Textbox and a Radio to `study_assistant`'s two arguments and shows the result in a Textbox output"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\npersonalities = {\"Friendly\": \"Friendly prompt\", \"Academic\": \"Academic prompt\"}\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=list(personalities.keys()), value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and choose a personality.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_inputs_param_005_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`personalities.keys()` returns a view of the dictionary's keys — `\"Friendly\"` and `\"Academic\"`. Wrapping it with `list()` converts that view into `[\"Friendly\", \"Academic\"]`, which is passed to `choices` so the `gr.Radio` component renders those two strings as selectable options in the UI.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what does `list(personalities.keys())` passed to `choices` inside `gr.Radio` accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_inputs_parameter",
+      "gradio_inputs_param_005_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "0c324637-f8f7-4fae-87c4-dee1ef90c81b",
+        "wrong_answers": [
+          "Converts the personality prompt strings into a list so they are displayed as selectable options",
+          "Counts the number of entries and passes that integer to limit how many radio buttons are rendered",
+          "Retrieves the default selected value and assigns it to the `value` parameter automatically"
+        ],
+        "output": [
+          "Converts the dictionary's keys into `[\"Friendly\", \"Academic\"]` so the Radio renders those as selectable options"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\npersonalities = {\"Friendly\": \"Friendly prompt\", \"Academic\": \"Academic prompt\"}\ndef study_assistant(question, persona):\n    return f\"{persona}: {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=list(personalities.keys()), value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and choose a personality.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `lines` parameter of `gr.Textbox` controls only the visible height of the text box rendered in the UI — it does not modify, truncate, or split the string returned by the function. Changing `lines=10` to `lines=2` makes the output box shorter on screen, but the full return value is still displayed (with scrolling if needed).",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, the `outputs` parameter receives `gr.Textbox(lines=10, label=\"Response\")`. If `lines=10` were changed to `lines=2`, how would this affect the function's return value displayed in the UI?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "4a6d4b44-467f-4a51-aefa-9f15893f66de",
+        "wrong_answers": [
+          "The return value is truncated to two lines before being displayed in the output box",
+          "The function raises an error because `lines=2` is below the minimum allowed value for an output Textbox",
+          "The return value is split into two separate output components, one per line"
+        ],
+        "output": [
+          "The return value is unchanged; only the visible height of the output box in the UI decreases"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"[{persona}] {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `outputs` parameter defines how the function's return value is displayed in the UI. Passing `gr.Textbox(lines=10, label=\"Response\")` to `outputs` means the function's return value will be rendered inside a text box component in the Gradio interface.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code assigns a `gr.Textbox` component to the `outputs` parameter of `gr.Interface()`, which means the function's return value will be displayed inside a text box in the UI. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3187c543-e3cb-4459-980d-3d68c8fa2d6d",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndemo = gr.Interface(\n    fn=lambda question, persona: \"Sample response\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `outputs` parameter must receive a Gradio output component — such as `gr.Textbox` — that defines how the function's return value is rendered in the UI. Assigning the raw string `\"Sample response\"` is incorrect because a string is not a Gradio component and provides no display format for the output.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains an error related to the `outputs` parameter of `gr.Interface()`. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "5eca91d0-c33e-426c-b675-596e0578457f",
+        "wrong_answers": [
+          "`outputs` must always be a list, even when there is only one output component to display",
+          "`outputs` is missing the `label` argument, which is required for all Gradio output components",
+          "`outputs` cannot accept `gr.Textbox` and must use `gr.JSON` to display text from a function"
+        ],
+        "output": [
+          "`outputs` is assigned a plain string instead of a Gradio component, so no display format is defined for the return value"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndemo = gr.Interface(\n    fn=lambda question, persona: \"Sample response\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=\"Sample response\",\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `outputs` parameter must be a Gradio output component that defines how the function's return value is displayed. Replacing `\"Response\"` with `gr.Textbox(lines=10, label=\"Response\")` provides a valid component — matching the pattern shown in the reading material — and is the only change required to fix the error.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in the `outputs` parameter of `gr.Interface()`. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "APPLY",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ff95d329-f589-4d0e-b4fb-1c635f48ca70",
+        "wrong_answers": [
+          "Replace `outputs=\"Response\"` with `outputs=gr.Radio(choices=[\"Response\"], label=\"Response\")` to show output as a radio button",
+          "Remove the `outputs` parameter entirely so Gradio infers the output type from the return value",
+          "Replace `outputs=\"Response\"` with `outputs=[\"Response\"]` to wrap the string in a list"
+        ],
+        "output": [
+          "Replace `outputs=\"Response\"` with `outputs=gr.Textbox(lines=10, label=\"Response\")` to use a proper Gradio output component"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndemo = gr.Interface(\n    fn=lambda question, persona: \"Sample response\",\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=\"Response\",\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code defines a `study_assistant` function and wraps it in a `gr.Interface()`, passing `gr.Textbox(lines=10, label=\"Response\")` to the `outputs` parameter. This tells Gradio to display the function's return value inside a Textbox component in the web UI. `demo.launch(debug=True)` starts the web server so the interface is accessible.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "UNDERSTAND",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "299c085c-bb16-4012-9037-16457e5d9daa",
+        "wrong_answers": [
+          "It defines a `study_assistant` function and prints its return value directly to the console without creating any UI.",
+          "It creates a Gradio interface that saves the function's return value to a file instead of displaying it on screen.",
+          "It builds a UI where the `outputs` parameter controls the maximum number of characters the function is allowed to return."
+        ],
+        "output": [
+          "It creates a Gradio web interface for `study_assistant` where the function's return value is displayed inside a Textbox output component in the UI."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"You asked ({persona}): {question}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=[\"Friendly\", \"Academic\"], value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_outputs_param_006_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The component assigned to `outputs` determines how the function's return value is rendered. `gr.Textbox` is designed to display arbitrary text strings, making it the appropriate choice for showing `study_assistant`'s return value. `gr.Radio` is an input selection component built for presenting a fixed set of choices to the user, not for rendering free-form text output.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, `outputs=gr.Textbox(lines=10, label=\"Response\")` is passed to `gr.Interface`. What is the specific role of this component, and what would happen if it were replaced with `outputs=gr.Radio(choices=[\"Friendly\", \"Academic\"], label=\"Response\")`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Creating the Gradio Interface",
+      "ANALYZE",
+      "interface_outputs_parameter",
+      "gradio_outputs_param_006_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "527530d7-4d1f-43f5-9c01-ad38eccf9538",
+        "wrong_answers": [
+          "`gr.Textbox` and `gr.Radio` are interchangeable for outputs; both display any string returned by the function identically",
+          "`gr.Textbox` limits output to 10 characters per line; `gr.Radio` would remove that limit and display the full string",
+          "`gr.Textbox` stores the return value in a database; `gr.Radio` would display it as a dropdown instead"
+        ],
+        "output": [
+          "`gr.Textbox` renders the return string as free text; replacing it with `gr.Radio` would be inappropriate because `gr.Radio` is designed for selecting from fixed choices, not displaying arbitrary text"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\npersonalities = {\n    \"Friendly\": \"You are a friendly Study Assistant.\",\n    \"Academic\": \"You are a professional university Professor.\"\n}\ndef study_assistant(question, persona):\n    system_prompt = personalities[persona]\n    return f\"[{persona}] Prompt used: {system_prompt[:30]}...\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[\n        gr.Textbox(lines=4, placeholder=\"Ask a question...\", label=\"Question\"),\n        gr.Radio(choices=list(personalities.keys()), value=\"Friendly\", label=\"Personality\")\n    ],\n    outputs=gr.Textbox(lines=10, label=\"Response\"),\n    title=\"Study Assistant\",\n    description=\"Ask a question and get an answer.\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`debug=True` enables additional debugging information in the console during development, as described in the reading material. Changing it to `debug=False` suppresses that extra output but does not affect whether the web server starts or whether the UI is accessible to users.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, `demo.launch(debug=True)` is called. If `debug=True` were changed to `debug=False`, what would be the effect on the running application?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "ANALYZE",
+      "launching_gradio_app",
+      "gradio_launch_009_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "1b4f7b37-a252-48a0-b550-146af657b389",
+        "wrong_answers": [
+          "The web server does not start; `debug=False` prevents `.launch()` from running",
+          "The interface is launched in read-only mode, preventing users from submitting inputs",
+          "The output component is hidden from the UI until `debug=True` is restored"
+        ],
+        "output": [
+          "The web server still starts and the UI remains accessible, but debug information is no longer printed to the console"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[gr.Textbox(label=\"Question\"), gr.Radio(choices=[\"Friendly\", \"Academic\"], label=\"Personality\")],\n    outputs=gr.Textbox(label=\"Response\"),\n    title=\"Study Assistant\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`demo.launch(debug=True)` starts the Gradio web server, making the application run and accessible. The `debug=True` argument additionally prints debugging information to the console during development, but the core effect of `.launch()` is starting the server.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code starts the Gradio web server and makes the application accessible to users. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "UNDERSTAND",
+      "launching_gradio_app",
+      "gradio_launch_009_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "35500ac6-80b4-477c-afcd-8ed7e8398101",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef greet(name):\n    return \"Hello, \" + name + \"!\"\ndemo = gr.Interface(fn=greet, inputs=gr.Textbox(), outputs=gr.Textbox())\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`.launch()` must be called on the specific `Interface` instance — here `demo.launch(debug=True)`. Writing `gr.launch(debug=True)` attempts to call a `launch` attribute on the `gradio` module itself, which does not exist, so the Gradio web server is never started for the defined interface.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to launching the Gradio application. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "ANALYZE",
+      "launching_gradio_app",
+      "gradio_launch_009_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "785c331e-3e2f-4521-8c3a-bd2752a896ba",
+        "wrong_answers": [
+          "`debug=True` is not a valid argument for `.launch()` and raises a TypeError",
+          "`gr.Interface` requires a `title` parameter before `.launch()` can be called successfully",
+          "The `greet` function must be passed again to `.launch()` for the server to start correctly"
+        ],
+        "output": [
+          "`.launch()` is called on the `gr` module instead of on the `demo` instance, so the server never starts"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef greet(name):\n    return \"Hello, \" + name + \"!\"\ndemo = gr.Interface(fn=greet, inputs=gr.Textbox(), outputs=gr.Textbox())\ngr.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The error is that `.launch()` is called on the `gr` module rather than on the `demo` instance. The minimal fix is to change `gr.launch(debug=True)` to `demo.launch(debug=True)`, which correctly starts the Gradio web server for the defined interface. Changing `debug=True` to `debug=False` is an unrelated alteration and is not required to fix the launch error.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error that prevents the Gradio application from launching. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "UNDERSTAND",
+      "launching_gradio_app",
+      "gradio_launch_009_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "d31ce9a8-0d55-4683-8813-d8d80a48b83f",
+        "wrong_answers": [
+          "Replace `gr.launch(debug=True)` with `demo.launch(debug=False)`",
+          "Replace `gr.launch(debug=True)` with `gr.Interface.launch(debug=True)`",
+          "Add `demo = gr.launch(debug=True)` on a new line after the existing `gr.launch(debug=True)` call"
+        ],
+        "output": [
+          "Replace `gr.launch(debug=True)` with `demo.launch(debug=True)`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef greet(name):\n    return \"Hello, \" + name + \"!\"\ndemo = gr.Interface(fn=greet, inputs=gr.Textbox(), outputs=gr.Textbox())\ngr.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code first constructs a `gr.Interface` that wires `study_assistant` to a Textbox and Radio input and a Textbox output. Calling `demo.launch(debug=True)` then starts the Gradio web server, making the application accessible to users and printing additional debugging information to the console during development.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "UNDERSTAND",
+      "launching_gradio_app",
+      "gradio_launch_009_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b459f329-4c09-4375-ac4b-b7c1f3bda47b",
+        "wrong_answers": [
+          "Builds a Gradio interface and saves it as a static HTML file without starting a server",
+          "Registers `study_assistant` with an external cloud service and returns a public URL",
+          "Validates the interface configuration and prints a summary report without starting a server"
+        ],
+        "output": [
+          "Builds a Gradio interface for `study_assistant` and starts the web server with debug output enabled"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef study_assistant(question, persona):\n    return f\"Answering '{question}' as {persona}\"\ndemo = gr.Interface(\n    fn=study_assistant,\n    inputs=[gr.Textbox(label=\"Question\"), gr.Radio(choices=[\"Friendly\", \"Academic\"], label=\"Personality\")],\n    outputs=gr.Textbox(label=\"Response\"),\n    title=\"Study Assistant\"\n)\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "gradio_launch_009_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "According to the reading material, passing `debug=True` to `.launch()` provides additional debugging information in the console. The server still starts normally; `debug=True` simply makes extra diagnostic output available, which is useful during development.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the specific role of passing `debug=True` to `demo.launch()`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Building UI for Study Assistant with Gradio",
+      "Launching the App",
+      "UNDERSTAND",
+      "launching_gradio_app",
+      "gradio_launch_009_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ca74dfe1-d9a0-4692-ae4a-af44912bc4a1",
+        "wrong_answers": [
+          "It prevents the Gradio server from starting until all inputs have been validated successfully",
+          "It restricts access to the application so only the local machine can connect to the server",
+          "It enables Gradio to automatically reload the interface whenever the source file changes"
+        ],
+        "output": [
+          "It causes additional debugging information to be printed to the console, which is useful during development"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import gradio as gr\ndef greet(name):\n    return \"Hello, \" + name + \"!\"\ndemo = gr.Interface(fn=greet, inputs=gr.Textbox(), outputs=gr.Textbox())\ndemo.launch(debug=True)",
+        "default_code": true
+      }
+    ]
+  }
+]

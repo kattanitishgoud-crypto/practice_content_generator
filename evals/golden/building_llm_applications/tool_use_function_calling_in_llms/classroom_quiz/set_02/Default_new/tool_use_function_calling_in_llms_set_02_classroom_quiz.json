@@ -1,0 +1,1400 @@
+[
+  {
+    "question_id": "f2473dcb-eec2-4e7e-8de6-31ba8f055865",
+    "question_key": "tool_def_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why does an LLM not use a tool for every response it generates?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "What is a Tool?",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The LLM lacks the schema definitions needed to identify available tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The LLM evaluates each user message and calls a tool only when it determines one is needed to complete the task",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools are invoked only when the tool_choice parameter is set to a specific function name",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The LLM defers all tool decisions to the developer's application code before generating any reply",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A tool is functionality explicitly given to the model, and the model decides during response generation whether it needs information from a tool — simple questions are answered directly without unnecessary external calls.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e16cfd0-27d6-4470-85a9-1e4549bfc639",
+    "question_key": "tool_struct_002",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which field in a tool definition tells the LLM what a function does, as opposed to what it is called?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "name",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "required",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "description",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "properties",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In the tool definition structure, the name field holds the function name the LLM will call, while the description field conveys what the function does.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f07cfc0e-a258-4a33-bd3a-8d54f4ada436",
+    "question_key": "send_tool_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does setting tool_choice to \"auto\" control in a Chat Completion request?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Sending the Tool Definition to the Model",
+        "UNDERSTAND",
+        "sending_tool_to_model",
+        "send_tool_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It forces the model to call every tool in the tools list for each user message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It lets the model automatically decide whether a tool call is needed, rather than requiring a specific tool to be invoked",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It disables tool calling so the model always returns a plain text response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It instructs the model to select the tool whose name matches the user's query most closely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The tool_choice parameter determines whether the model decides automatically (\"auto\") when to call a tool, or whether a specific tool call is forced.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d1cc248-4d09-4ac6-b358-3f1f0155eff1",
+    "question_key": "tool_def_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What format does an LLM use to understand a tool's name, description, and required parameters?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "What is a Tool?",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A JSON schema structure containing function metadata and parameter specifications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A plain text paragraph describing the function's purpose and inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A Python class definition with typed method signatures and docstrings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A YAML configuration file listing function names and their return types",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — to describe a function in a format an LLM understands, a JSON schema structure is used, which contains function metadata and parameter specifications including name, description, properties, and required fields.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f5c42eaa-cfc6-4ddb-a15b-3da7a9939946",
+    "question_key": "tool_def_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When the LLM decides a tool is needed, it returns a structured response called a \\_\\_\\_\\_\\_\\_\\_, which specifies the function name and parameters to use.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "What is a Tool?",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tool call",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "chat completion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "parameter schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "system message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — when the LLM decides to use a tool, it returns a structured response called a tool call, which always includes the function name to call and the parameters to use.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a9d37ba-760d-4755-a816-899e1d32f178",
+    "question_key": "tool_def_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The LLM decides which tool to use and with what inputs, but the actual execution of the tool is performed outside the LLM by the developer's code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "What is a Tool?",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct — the LLM does not execute the tool; it only decides which tool to use and with what inputs. The developer's code catches the tool call and runs the actual function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ab1e6fc-2dbd-4e3e-b4e6-180aa0486dc3",
+    "question_key": "tool_def_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The LLM automatically executes the tool function and returns the final result directly to the user without any involvement from the developer's code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "What is a Tool?",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct — the LLM does not execute tools itself. It returns a tool call specifying which function to run and with what parameters; the developer's code must execute the function and send the result back to the LLM.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0ccb532-30c1-4fd6-9b11-50895008ed56",
+    "question_key": "tool_def_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** The `required` field in a tool definition specifies which parameters are mandatory for the function call.\n**Statement II:** The `description` field in a tool definition specifies the function name the LLM will call.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — Statement I is true because the `required` field identifies which parameters are mandatory. Statement II is false because the `description` field explains what the function does, while the `name` field holds the function name the LLM will call.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d756b90-c7a0-4c7b-8322-71bf595c18ad",
+    "question_key": "tool_def_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is writing a JSON schema to describe a function to an LLM. Which of the following fields must be included in the tool definition structure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`name` — the function name the LLM will call",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`required` — which parameters are mandatory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`return_type` — the data type the function returns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`properties` — details about each parameter",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct — the tool definition schema includes `name` (function name the LLM will call), `required` (which parameters are mandatory), and `properties` (details about each parameter). `return_type` is not a field in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ce792df-276a-42ec-a8f7-0f1e6caa2101",
+    "question_key": "tool_def_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to extend an LLM's capabilities beyond its training data by giving it access to real-world actions. Which of the following statements about tools is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tools allow the LLM to perform actions like fetching live data or sending emails that its training data cannot provide",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools are only useful when the LLM lacks sufficient training data to answer any question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools replace the LLM's need for a tool definition schema when calling external APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — tools give the LLM capabilities beyond its training data by enabling actions such as fetching live weather, sending emails, or scheduling events. OPTION_2 is incorrect because tools are used for tasks requiring real-time or external data, not simply when training data is insufficient for any question. OPTION_3 is incorrect because a tool definition schema is always required to describe the function to the LLM.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0606d8be-4774-467a-b35e-a2d8bebd8c82",
+    "question_key": "tool_def_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer sets `tool_choice` to `\"auto\"` in a Chat Completion API call. Which of the following correctly describes the effect of this setting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Sending Tool Definitions to the LLM",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model is forced to call a specific tool regardless of the user message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model selects which language model version to use for the request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model uses the full conversation history to generate a response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct — `tool_choice` set to `\"auto\"` means the model automatically decides whether a tool call is needed based on the user message. OPTION_1 describes forcing a specific tool call, not `\"auto\"` behavior. OPTION_2 describes the `model` parameter. OPTION_3 describes the role of the `messages` parameter.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e7d4ef3-304b-4f10-840d-b69d992504c2",
+    "question_key": "tool_def_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each tool definition field in **List I** with its correct purpose in **List II**.\n**List I**\nA. `name`\nB. `description`\nC. `required`\nD. `properties`\n**List II**\n1. Details about each individual parameter\n2. Which parameters are mandatory\n3. What the function does\n4. Function name the LLM will call",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "understanding_tool_definition",
+        "tool_def_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 4, B → 3, C → 2, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 4, C → 1, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 1, C → 3, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 4, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — `name` maps to \"Function name the LLM will call\" (4), `description` maps to \"What the function does\" (3), `required` maps to \"Which parameters are mandatory\" (2), and `properties` maps to \"Details about each individual parameter\" (1), as defined in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da1535a6-bfde-4f08-bfcd-9d58344ccf9a",
+    "question_key": "tool_struct_002_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which field in a tool definition specifies which parameters the LLM must always provide when calling a function?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "description",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "properties",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "required",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "name",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `required` field lists which parameters are mandatory — it tells the LLM which inputs must always be provided when calling the function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aadb1054-54b6-4053-8550-b3c8ea7ad023",
+    "question_key": "tool_struct_002_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a tool definition JSON schema, the \\_\\_\\_\\_\\_\\_\\_ field provides details about each individual parameter of the function.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "description",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "properties",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "required",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "name",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `properties` field provides details about each parameter, such as its type and description, as defined in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e29dc6f3-8256-4f4b-9369-9154ec09c52f",
+    "question_key": "tool_struct_002_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `name` field in a tool definition holds the function name that the LLM will call.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True — the `name` field in a tool definition holds the function name the LLM will call, as specified in the tool definition structure table.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b6686a0b-d22c-40eb-8369-4e34b96d66a5",
+    "question_key": "tool_struct_002_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `parameters` field in a tool definition provides details about each individual parameter, such as its type and description.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False — it is the `properties` field that provides details about each parameter. The `parameters` field specifies what inputs the function needs overall.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f92c4a9-0228-43dc-8d8e-53ec9ebe06d8",
+    "question_key": "tool_struct_002_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** The `description` field in a tool definition tells the LLM what the function does.\\n\\n**Statement II:** The `required` field in a tool definition specifies the function name the LLM will call.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use and Function Calling in LLMs",
+        "Tool Definition Structure",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — `description` conveys what the function does. Statement II is false because `required` lists mandatory parameters, not the function name; `name` holds the function name.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1c738deb-f8a0-464f-8768-218b85422fd9",
+    "question_key": "tool_struct_002_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is constructing a JSON schema to describe a function to an LLM. Which of the following are fields defined within the tool definition structure itself?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`name` — the function name the LLM will call",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`description` — what the function does",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`required` — which parameters are mandatory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`model` — the language model version to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct — `name`, `description`, and `required` are all explicitly defined fields within the tool definition schema. `model` is a parameter of the Chat Completion API call, not a field inside the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74c2c7dd-3295-44ad-97bc-e6350a33849d",
+    "question_key": "tool_struct_002_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about the tool definition structure used to describe a function to an LLM are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The `name` field holds the function identifier the LLM will call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `description` field explains what the function does",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `required` field lists which parameters must always be provided",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct — all three statements are individually accurate. The `name` field holds the function identifier the LLM will call, the `description` field explains what the function does, and the `required` field lists which parameters must always be provided, as defined in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9ff4944b-d429-4ca8-a7cc-dd003fc0005d",
+    "question_key": "tool_struct_002_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer reviews the fields in the tool definition schema. Which of the following is a field defined within the tool definition structure for describing a function to an LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "ANALYZE",
+        "tool_definition_structure",
+        "tool_struct_002_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`tool_choice` — determines when the model calls a tool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`model` — specifies which language model version to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`messages` — the list of conversation history messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct — `tool_choice`, `model`, and `messages` are all Chat Completion API call parameters, not fields within the tool definition schema. The tool definition schema fields are `name`, `description`, `parameters`, `properties`, and `required`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d3842999-c33a-446a-a9a8-72fdef3c1e58",
+    "question_key": "tool_struct_002_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each tool definition field in **List I** with its correct purpose in **List II**.\n**List I**\nA. `name`\nB. `description`\nC. `properties`\nD. `required`\n**List II**\n1. Lists which parameters must always be provided\n2. Provides details about each individual parameter\n3. States what the function does\n4. Holds the function name the LLM will call",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "UNDERSTAND",
+        "tool_definition_structure",
+        "tool_struct_002_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 4, B → 3, C → 2, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 4, C → 1, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 2, C → 3, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 4, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — `name` maps to \"Holds the function name the LLM will call\" (4), `description` maps to \"States what the function does\" (3), `properties` maps to \"Provides details about each individual parameter\" (2), and `required` maps to \"Lists which parameters must always be provided\" (1), as defined in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be347ec0-f5f4-4dc1-96ba-193270415617",
+    "question_key": "tool_params_003_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a tool definition JSON schema, what is the purpose of the `description` field?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It specifies which parameters must be provided when calling the function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tells the LLM what the function does so it can decide when to use it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It lists the data type and structure of each parameter's value",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It defines the name the LLM will use to invoke the function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `description` field tells the LLM what the function does — for example, \"Get current weather for a city\" — enabling the model to decide whether that tool is appropriate for a given user request.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b94e7849-1cb2-42bc-82b6-43e650c6e896",
+    "question_key": "tool_params_003_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a tool definition schema, the `\\_\\_\\_\\_\\_\\_\\_` field specifies which parameters are mandatory when the LLM forms a tool call.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "required",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "properties",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "description",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "parameters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `required` field specifies which parameters are mandatory. In the `get_weather` example, `\"required\": [\"location\"]` ensures the LLM always includes the `location` parameter when forming a tool call.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f09e3e7a-3191-4521-a103-619bbbcfa43a",
+    "question_key": "tool_params_003_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `name` field in a tool definition specifies the function name the LLM will call when invoking the tool.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True. The `name` field holds the function name the LLM will call — for example, `\"name\": \"get_weather\"` — as defined in the tool definition structure table.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7b660f59-84d6-4d36-88fc-6ad0f61cf822",
+    "question_key": "tool_params_003_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `properties` field in a tool definition specifies which parameters are mandatory when calling the function.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False. The `properties` field provides details about each parameter (such as type and description), not which parameters are mandatory. It is the `required` field that specifies which parameters must be included.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "45b0df1c-da51-4186-9040-63fac94decdc",
+    "question_key": "tool_params_003_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** The `parameters` field in a tool definition specifies what inputs the function needs.\\n\\n**Statement II:** The `properties` field in a tool definition provides details about each individual parameter.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. According to the tool definition structure, `parameters` specifies what inputs the function needs, and `properties` provides details about each parameter — such as its type and description.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f14f0d13-ae29-4fd4-b73b-c96fe22382ea",
+    "question_key": "tool_params_003_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following fields are part of the tool definition structure used to describe a function to an LLM? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining a Tool for the LLM",
+        "UNDERSTAND",
+        "understand_tool_definition_fields",
+        "tool_params_003_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "name",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "required",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "tool_choice",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "properties",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`name`, `required`, and `properties` are all defined fields in the tool definition structure — `name` identifies the function, `required` lists mandatory parameters, and `properties` details each parameter. `tool_choice` is an API call parameter, not a field within the tool definition schema.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9f49b85-93ad-47d7-a365-b71ddeda74a8",
+    "question_key": "tool_params_003_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is explaining the tool definition schema to a colleague. Which of the following statements correctly describe how the schema fields work together to communicate a function to the LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "ANALYZE",
+        "understand_tool_definition_fields",
+        "tool_params_003_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The `name` field identifies the function; `description` tells the LLM when to use it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The `required` field forces the LLM to always call the function regardless of the user query",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `properties` field replaces the need for a `description` field in the schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — the `name` field identifies the function the LLM will call, and the `description` field tells the LLM what the function does, helping it decide when to invoke it. OPTION_2 is incorrect because `required` lists mandatory parameters, not a trigger for the LLM to call the function. OPTION_3 is incorrect because `properties` provides parameter details and does not replace `description`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9c627d1-dc33-418a-ad18-33a23f16b8f4",
+    "question_key": "tool_params_003_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer adds a `required` field to a tool definition schema. A colleague claims this field tells the LLM what the function does. Which option correctly identifies what the `required` field actually does and why the colleague's claim is wrong?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "ANALYZE",
+        "understand_tool_definition_fields",
+        "tool_params_003_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The colleague is wrong — `required` lists mandatory parameters, not the function's purpose",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The colleague is correct — `required` and `description` serve the same purpose",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The colleague is wrong — `required` specifies the function name the LLM will call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — the `required` field specifies which parameters must always be provided when calling the function. The `description` field explains what the function does, not `required`. OPTION_2 is incorrect because they serve distinct purposes. OPTION_3 is incorrect because the `name` field holds the function identifier.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44a1e3ab-aa92-4b15-8c86-22711dab73be",
+    "question_key": "tool_params_003_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is reviewing a tool definition schema. Match each field in **List I** with its correct purpose in **List II**.\n**List I**\nA. `name`\nB. `description`\nC. `required`\nD. `properties`\n**List II**\n1. Details about each individual parameter\n2. Which parameters must be included in every call\n3. What the function does\n4. The function identifier the LLM will invoke",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Tool Use & Function Calling in LLMs",
+        "Defining Tools for LLMs",
+        "APPLY",
+        "understand_tool_definition_fields",
+        "tool_params_003_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 4, B → 3, C → 2, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 4, C → 1, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 1, C → 3, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 4, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — `name` maps to \"The function identifier the LLM will invoke\" (4), `description` maps to \"What the function does\" (3), `required` maps to \"Which parameters must be included in every call\" (2), and `properties` maps to \"Details about each individual parameter\" (1), as defined in the tool definition structure.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

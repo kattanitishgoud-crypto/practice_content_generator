@@ -1,0 +1,51 @@
+[
+  {
+    "question_id": "75a232b5-73c8-4c6e-ac89-63cd7988921c",
+    "question_key": "gemini_install_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the setup instructions, the command `!pip install -U google-genai` is used instead of `!pip install google-genai`. What does the material say the `-U` flag does?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building an AI Study Assistant",
+        "Setting Up The Environment",
+        "UNDERSTAND",
+        "understand_package_installation_flags",
+        "gemini_install_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It installs the package only for the current user session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It updates the package to the latest version if already installed",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It runs the installation without showing any progress output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It installs the package without downloading optional dependencies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material explicitly states that the `-U` flag updates the package to the latest version if it is already installed, rather than skipping installation when the package is present.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

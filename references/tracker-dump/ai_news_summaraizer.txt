@@ -1,0 +1,105 @@
+Which parameter tells SERP API which search engine to use? || repharse it || Which parameter in the SERP API specifies the search engine to use?
+-----
+Which of the following statements correctly explains the function of an API in software applications?
+(did we explaned about software applications? || Which of the following statements correctly explains the function of an API?
+-----
+What does API stand for in the context of software applications?
+
+repharse it || What does API stand for?
+-----
+Which of the following statements correctly describes the purpose of the SERP API?
+
+The SERP API is used to send emails with the data retrieved from external sources.
+
+The SERP API retrieves pre-published articles from multiple websites for use in the workflow.
+
+The SERP API fetches real-time search results from Google and other search engines.
+
+None of the given options
+
+partial corectness also present || OPTION_1: The SERP API fetches real-time search results from Google and other search engines.
+OPTION_2: The SERP API stores and manages RSS feed subscriptions in the workflow
+OPTION_3: None of the given options
+OPTION_4: The SERP API is used to send emails with the data retrieved from external sources.
+-----
+What is the primary function of an API in software applications?
+repharse it || What is the main purpose of an API?
+-----
+True or False: The SERP API allows a workflow to fetch real-time search results from Google and other search engines.
+remove true or false in the question || done
+-----
+What type of information should be entered in the 'q' parameter?
+what is the outcome of this question instead it should ask like what is the use of q in the serp api parameters kind of || TOPIC: Workflow Automation Basics
+SUB_TOPIC: SERP API Parameters
+QUESTION_KEY: q_parameter_purpose_01
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the purpose of the 'q' parameter in SERP API?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_q_parameter_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To specify the search query or what to search for
+OPTION_2: To set the quantity of search results to return
+OPTION_3: To determine the quality level of search results
+OPTION_4: To enable quick search mode for faster results
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The 'q' parameter is used to specify the specific query to search for. For example, 'AI Tech Events in India' tells the API to search for AI technology events happening in India.
+BLOOM_LEVEL: Understanding
+-END-
+-----
+To fetch search results from Google and other search engines in real-time. || (PPT info) SERP API
+is a real-time service that lets you fetch and structure search results from Google (and other engines) through an API
+-----
+add the statement wise questions
+-----
+AI NEWS SUMMARIZER PART 2 MCQ
+-----
+Which of the following represent limitations of using RSS Feeds?
+
+Search results for specific topics from the entire internet
+
+Current weather updates
+
+Stock prices in real-time
+
+Events happening this week across all websites
+
+what are we trying to expect here (and is the options are clear) || What is a key limitation of RSS feeds?
+A) RSS feeds are too expensive for most users
+B) RSS feeds only work on mobile devices
+C) RSS feeds only display content that websites decide to publish
+D) RSS feeds require advanced programming skills
+Correct Answer: C
+-----
+What does API stand for and what is its primary function in software development?
+
+(what is software development here?) || What does API stand for and what is its primary function?
+A) Automated Process Interface, it automates software deployment
+B) Application Programming Interface, it allows communication between different applications
+C) Advanced Programming Interface, it improves performance
+D) Application Programming Interface, it stores data for future use
+-----
+What does API stand for and what is its primary function in software development?
+
+Automated Process Interface, it automates software deployment.
+
+Application Program Interface, it allows communication between different software applications.
+
+Advanced Programming Interface, it improves the performance of software.
+
+Application Programming Interface, it stores application data for future use.
+
+change this entirely || What is an API, and what is its main purpose?
+
+A. Automated Program Integration – It connects several programs into one.
+B. Application Programming Interface – It allows different applications to communicate with each other.
+C. Advanced Processing Interface – It helps in faster data processing.
+D. Application Performance Interface – It tracks and improves app performance
+-----
+Which parameter is required for authentication to use SERP API?
+
+rephrase it || Which parameter is needed to access the SERP API securely?
+-----
+What does the Merge Node do in the workflow?
+rephrase it || What is the function of the Merge Node in a workflow?

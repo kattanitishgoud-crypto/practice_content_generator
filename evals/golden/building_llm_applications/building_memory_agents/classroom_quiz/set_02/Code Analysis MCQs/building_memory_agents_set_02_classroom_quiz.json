@@ -1,0 +1,544 @@
+[
+  {
+    "question_key": "inmemorysaver_setup_q2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because passing checkpointer=checkpointer into create_agent is what enables persistence; since the checkpointer instance is created but never passed into create_agent in this code, the agent will not save any state",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Given the code below, what happens when the agent is invoked across multiple turns?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "UNDERSTAND",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "a3756976-5e97-4d30-8065-277f7e98d0e0",
+        "wrong_answers": [
+          "The agent stores messages in RAM regardless of whether `checkpointer` was passed to `create_agent`",
+          "The agent raises an error since `InMemorySaver` requires a `thread_id` at instantiation time",
+          "The agent switches to a persistent saver automatically since none was explicitly configured"
+        ],
+        "output": [
+          "The agent will not save any state because `checkpointer` was never passed into `create_agent`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langgraph.checkpoint.memory import InMemorySaver\ncheckpointer = InMemorySaver()\nagent = create_agent(\n    model=model,\n    system_prompt=SYSTEM_PROMPT,\n    tools=[skill_demand_tool, search_jobs],\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_co",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Since checkpointer is never passed into the Agent constructor, self.checkpointer remains None, so the if condition inside invoke is falsy and the method returns \"No state saved\" without saving anything.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print when executed?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "UNDERSTAND",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "9a1db922-82c0-4575-a6cc-ea006c161ece",
+        "wrong_answers": [
+          "Saved. History size: 1",
+          "Saved. History size: 0",
+          "An error is raised because checkpointer was never created"
+        ],
+        "output": [
+          "No state saved"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message):\n        if self.checkpointer:\n            self.checkpointer.save(message)\n            return f\"Saved. History size: {len(self.checkpointer.history)}\"\n        return \"No state saved\"\ncheckpointer = InMemorySaver()\nagent = Agent()\nprint(agent.invoke(\"Show me GenAI jobs\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_cotf",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The checkpointer instance is created but never passed to the Agent constructor, so self.checkpointer stays None and the code prints \"No state saved\" instead of a saved history message.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"Saved. History size: 1\" to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "REMEMBER",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "69de74ff-3831-488d-8962-313c7f94ff34",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message):\n        if self.checkpointer:\n            self.checkpointer.save(message)\n            return f\"Saved. History size: {len(self.checkpointer.history)}\"\n        return \"No state saved\"\ncheckpointer = InMemorySaver()\nagent = Agent()\nprint(agent.invoke(\"Show me GenAI jobs\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_cerr",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Since Agent() is called without a checkpointer argument, self.checkpointer defaults to None; calling self.checkpointer.save(message) then fails with an AttributeError because None has no save method.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is meant to save each invoked message to conversation history. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "ANALYZE",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ebed524e-3697-4bbd-870a-489c3e3f0497",
+        "wrong_answers": [
+          "A KeyError is raised because thread_id was not provided when creating the Agent",
+          "A TypeError is raised because InMemorySaver requires a message argument at instantiation",
+          "The code runs successfully because Agent automatically falls back to a default InMemorySaver instance"
+        ],
+        "output": [
+          "An AttributeError is raised because checkpointer was never passed into the Agent constructor, leaving self.checkpointer as None"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message):\n        self.checkpointer.save(message)\n        return f\"History size: {len(self.checkpointer.history)}\"\ncheckpointer = InMemorySaver()\nagent = Agent()\nprint(agent.invoke(\"Show me GenAI jobs\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_cfix",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Passing the checkpointer instance into the Agent constructor sets self.checkpointer to the actual InMemorySaver object, enabling save() to be called successfully and persistence to be enabled.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code raises an error because the agent cannot save conversation history. What is the minimal fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "APPLY",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "462460bc-0b17-4c82-8581-af21e412fee1",
+        "wrong_answers": [
+          "Change self.checkpointer.save(message) to checkpointer.save(message)",
+          "Add a thread_id parameter to the invoke method call",
+          "Replace InMemorySaver with a persistent saver such as SqliteSaver"
+        ],
+        "output": [
+          "Change agent = Agent() to agent = Agent(checkpointer=checkpointer)"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message):\n        self.checkpointer.save(message)\n        return f\"History size: {len(self.checkpointer.history)}\"\ncheckpointer = InMemorySaver()\nagent = Agent()\nprint(agent.invoke(\"Show me GenAI jobs\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_cfun",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Because checkpointer=checkpointer is passed into Agent, self.checkpointer is set to the InMemorySaver instance, so each invoke call under the same thread_id appends to the shared history rather than starting a new conversation.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish overall?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "UNDERSTAND",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "d8d81f93-b05f-40d9-869c-a04046e712b2",
+        "wrong_answers": [
+          "It demonstrates that thread_id must change between calls for the checkpointer to save messages",
+          "It demonstrates that InMemorySaver keeps conversation history permanently even after the program stops",
+          "It demonstrates that config is only required when no checkpointer is supplied"
+        ],
+        "output": [
+          "It demonstrates that passing a checkpointer into the agent enables conversation history to accumulate across multiple invoke calls under the same thread_id"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message, config=None):\n        if self.checkpointer:\n            self.checkpointer.save(message)\n        return f\"History size: {len(self.checkpointer.history) if self.checkpointer else 0}\"\ncheckpointer = InMemorySaver()\nagent = Agent(checkpointer=checkpointer)\nconfig = {\"configurable\": {\"thread_id\": \"1\"}}\nprint(agent.invoke(\"Show me GenAI jobs\", config=config))\nprint(agent.invoke(\"Tell me about Job 2\", config=config))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "inmemorysaver_setup_q2_clogic",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The condition evaluates truthy only when self.checkpointer holds an actual InMemorySaver object rather than None, so the save call only executes when a checkpointer was supplied to the agent.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional \"if self.checkpointer:\" inside the invoke method control?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Checkpointer Implementation",
+      "UNDERSTAND",
+      "identify_checkpointer_activation",
+      "inmemorysaver_setup_q2_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b82a50c4-d3df-4f3c-8bc4-2c49403a60af",
+        "wrong_answers": [
+          "It checks whether the thread_id matches the previous conversation before saving",
+          "It verifies that the checkpointer already has at least one saved message before allowing further saves",
+          "It decides whether to switch from InMemorySaver to a persistent saver"
+        ],
+        "output": [
+          "It determines whether to save the message to history, only saving when a checkpointer instance was actually passed to the agent"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "class InMemorySaver:\n    def __init__(self):\n        self.history = []\n    def save(self, message):\n        self.history.append(message)\nclass Agent:\n    def __init__(self, checkpointer=None):\n        self.checkpointer = checkpointer\n    def invoke(self, message, config=None):\n        if self.checkpointer:\n            self.checkpointer.save(message)\n        return f\"History size: {len(self.checkpointer.history) if self.checkpointer else 0}\"\ncheckpointer = InMemorySaver()\nagent = Agent(checkpointer=checkpointer)\nconfig = {\"configurable\": {\"thread_id\": \"1\"}}\nprint(agent.invoke(\"Show me GenAI jobs\", config=config))\nprint(agent.invoke(\"Tell me about Job 2\", config=config))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_co",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "config_2 uses a different thread_id than config_1, so it starts a fresh conversation with its own empty history. The single message passed under config_2 makes result a list of length 1.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print to the console?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "UNDERSTAND",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ff1b98b2-32e7-4488-883e-3918c7425a61",
+        "wrong_answers": [
+          "2",
+          "3",
+          "0"
+        ],
+        "output": [
+          "1"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    store.setdefault(thread_id, []).append(message)\n    return store[thread_id]\nconfig_1 = {\"configurable\": {\"thread_id\": \"1\"}}\nconfig_2 = {\"configurable\": {\"thread_id\": \"2\"}}\ninvoke(config_1, \"Show me GenAI jobs\")\ninvoke(config_1, \"Tell me about Job 2\")\nresult = invoke(config_2, \"Tell me about Job 2\")\nprint(len(result))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_cotf",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "config_2 carries a different thread_id, so it is treated as a brand-new conversation with an empty history. Only one message is stored under it, so the printed length is 1, not 2.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints 2 to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "UNDERSTAND",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "08298d91-797d-4a7e-aff2-5fae8a831a19",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    store.setdefault(thread_id, []).append(message)\n    return store[thread_id]\nconfig_1 = {\"configurable\": {\"thread_id\": \"1\"}}\nconfig_2 = {\"configurable\": {\"thread_id\": \"2\"}}\ninvoke(config_1, \"Show me GenAI jobs\")\ninvoke(config_1, \"Tell me about Job 2\")\nresult = invoke(config_2, \"Tell me about Job 2\")\nprint(len(result))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_cerr",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Since both calls reuse the same thread_id \"1\", the checkpointer treats every message as part of one continuous conversation, so the greeting-style and weather-style messages end up sharing the same history rather than staying separate.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is meant to keep two separate conversations, one greeting-style and one weather-style, isolated from each other. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "ANALYZE",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f870beb6-17b2-4e7f-a9d7-c86dd2a27fe1",
+        "wrong_answers": [
+          "The invoke function is missing a checkpointer argument, so no messages are stored at all",
+          "The store dictionary should be a list instead of a dictionary to hold conversation messages",
+          "The config dictionary needs a model field before it can be used to invoke the agent"
+        ],
+        "output": [
+          "Both intended conversations use the same thread_id, so all three messages are merged into a single conversation history instead of two isolated ones"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    store.setdefault(thread_id, []).append(message)\n    return store[thread_id]\nconfig = {\"configurable\": {\"thread_id\": \"1\"}}\ninvoke(config, \"Show me GenAI jobs\")\ninvoke(config, \"What's the weather today?\")\nresult = invoke(config, \"Tell me about Job 2\")\nprint(len(result))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_cfix",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Giving the weather-style message its own config with a distinct thread_id makes the checkpointer start a separate conversation for it, keeping it isolated from the greeting-style history saved under thread_id \"1\".",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is meant to keep two separate conversations, one greeting-style and one weather-style, isolated from each other, but they end up merged into one history. What is the minimal fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "ANALYZE",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e63a06c9-ddb5-44e7-a55d-b794d981b654",
+        "wrong_answers": [
+          "Replace the store dictionary with a plain list so messages are appended without any key",
+          "Remove the \"configurable\" key from the config dictionary entirely",
+          "Call invoke three times using the exact same message text each time"
+        ],
+        "output": [
+          "Create a second config dictionary with a different thread_id and use it for the weather-style message"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    store.setdefault(thread_id, []).append(message)\n    return store[thread_id]\nconfig = {\"configurable\": {\"thread_id\": \"1\"}}\ninvoke(config, \"Show me GenAI jobs\")\ninvoke(config, \"What's the weather today?\")\nresult = invoke(config, \"Tell me about Job 2\")\nprint(len(result))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_cfun",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The store dictionary keys messages by thread_id, so each thread_id accumulates only its own messages, mirroring how a checkpointer uses thread_id to keep conversations separate.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish overall?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "UNDERSTAND",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c3956b57-c122-4226-ac67-a1e6dee7ff33",
+        "wrong_answers": [
+          "It deletes older messages from every thread_id once a new message arrives",
+          "It combines all messages from every thread_id into a single shared conversation list",
+          "It sends every message to a persistent database such as SqliteSaver or PostgresSaver"
+        ],
+        "output": [
+          "It keeps each thread_id's messages in its own separate list, mimicking how a checkpointer isolates one conversation from another"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    store.setdefault(thread_id, []).append(message)\n    return store[thread_id]\nconfig_1 = {\"configurable\": {\"thread_id\": \"1\"}}\nconfig_2 = {\"configurable\": {\"thread_id\": \"2\"}}\ninvoke(config_1, \"Show me GenAI jobs\")\ninvoke(config_2, \"Search AI jobs\")\ninvoke(config_1, \"Tell me about Job 2\")\nprint(store)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "thread_id_config_q3_clogic",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The condition only initializes a fresh list the first time a given thread_id appears; on later calls with the same thread_id, the existing list is reused and appended to, keeping each thread's history separate and growing correctly.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the if statement inside the invoke function accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangGraph Agents",
+      "Thread Identification",
+      "UNDERSTAND",
+      "differentiate_conversation_threads",
+      "thread_id_config_q3_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "92ded8cb-73e4-4b4f-baa5-c08c8d3756b5",
+        "wrong_answers": [
+          "It merges the histories of all thread_id values into one combined list every time invoke runs",
+          "It deletes the existing history for a thread_id every time invoke is called, starting a fresh list each call",
+          "It checks whether a checkpointer object has been passed into the config dictionary"
+        ],
+        "output": [
+          "It creates a new empty message list only the first time a thread_id is seen, so each thread_id keeps building its own separate history afterward"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "store = {}\ndef invoke(config, message):\n    thread_id = config[\"configurable\"][\"thread_id\"]\n    if thread_id not in store:\n        store[thread_id] = []\n    store[thread_id].append(message)\n    return store[thread_id]\nconfig_1 = {\"configurable\": {\"thread_id\": \"1\"}}\nconfig_2 = {\"configurable\": {\"thread_id\": \"2\"}}\ninvoke(config_1, \"Show me GenAI jobs\")\ninvoke(config_2, \"Search for AI Engineer roles\")\ninvoke(config_1, \"Tell me about Job 2\")",
+        "default_code": true
+      }
+    ]
+  }
+]

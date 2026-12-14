@@ -1,0 +1,1768 @@
+[
+  {
+    "question_id": "9258a944-78ca-4cfd-bfb1-2948d3295cc2",
+    "question_key": "trad_web_dev_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which combination of technologies does traditional web application development require?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development Requirements",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTML/CSS for structure, Python for interactivity, and cloud storage for hosting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "JavaScript for styling, HTML for interactivity, and a Python backend for server management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "HTML/CSS for the interface, JavaScript for interactivity, and server setup and management",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "HTML/CSS for the interface, SQL for interactivity, and containerisation for deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Traditional web application development requires HTML/CSS for the interface, JavaScript for interactivity, and setting up and managing servers, along with understanding web development frameworks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91c2270e-d586-490f-a3a3-c34f06ea58cd",
+    "question_key": "ui_building_approaches_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How do UI-building frameworks like `Gradio` and `Streamlit` differ from full-code options such as HTML/CSS/JS frameworks?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "UI-Building Approaches",
+        "UNDERSTAND",
+        "compare_ui_building_approaches",
+        "ui_building_approaches_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Full-code options auto-generate the interface, while UI frameworks require manual HTML setup",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI frameworks let you focus on Python while handling the interface automatically, unlike full-code options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "UI frameworks are limited to static pages, while full-code options support dynamic interactivity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Full-code options manage hosting automatically, while UI frameworks require server configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because UI-building frameworks like Gradio and Streamlit are designed for AI/ML projects, allowing developers to focus on Python code while the framework automatically handles the interface — unlike HTML/CSS/JS approaches, where the interface must be built manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "43c5851b-62ab-49cb-9b29-5493638db400",
+    "question_key": "gradio_purpose_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the `Gradio` Python library?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing server infrastructure and database connections for AI apps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Translating Python functions into optimised machine learning models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Converting Python code into a shareable web app without traditional web development",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing a full-stack web development framework built on JavaScript",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because Gradio is an open-source Python library that simplifies turning Python code into a shareable web application, enabling interactive AI demos without requiring traditional web development technologies like HTML, CSS, or JavaScript.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5eca8fb0-4703-4e68-b16e-5b3d14fedadf",
+    "question_key": "gradio_io_types_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to build a `Gradio` app that accepts user text and returns a generated image. Which statement best explains why `Gradio` is suited for this use case?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gradio supports only text inputs and outputs, making it ideal for text-based tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio requires JavaScript to handle image outputs alongside text inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio natively supports both text-based inputs and image-based outputs in one interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio converts image outputs into JSON responses for display in the browser",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 3 is correct because Gradio natively supports multiple input types including text boxes and multiple output types including images, making it well-suited for an application that takes text input and returns a generated image — all without requiring additional web development work.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "faf8c294-bcac-4a9b-8835-1506f3f4428e",
+    "question_key": "gradio_workflow_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What happens between the moment a user submits input in a Gradio interface and the moment a result appears on screen?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gradio converts the input to HTML, sends it to a remote server, and renders the server's HTTP response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio takes the user's input from the UI, passes it to the Python function, and displays the function's result in a user-friendly format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio stores the input in a database, triggers a JavaScript event, and retrieves the output via an API call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio validates the input against a schema, compiles the Python function, and streams logs back to the interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gradio's workflow takes what the user types or selects from the UI, passes that input to the Python function, and then displays the result from the Python function in a user-friendly format, managing data flow between the UI and the function in real-time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ecd3a7b6-78c7-4da7-94b6-3375646bb65f",
+    "question_key": "trad_web_dev_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What role does JavaScript play in traditional web application development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development Requirements",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It handles interactivity in the web application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It manages server setup and hosting configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It defines the visual structure and styling of the interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides the backend logic for data processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. In traditional web development, JavaScript is responsible for interactivity, while HTML/CSS handles the interface structure and styling, and separate server setup handles hosting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0765fe88-4eba-4d86-9549-b75cda36b696",
+    "question_key": "trad_web_dev_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In traditional web application development, \\_\\_\\_\\_\\_\\_\\_ handles the visual structure and styling of the interface, while JavaScript is responsible for interactivity.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTML/CSS",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Python",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SQL",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A server-side framework",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. HTML/CSS defines the visual structure and styling of the interface in traditional web development, while JavaScript handles interactivity and servers must be set up and managed separately.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "882d0a00-ddc9-438e-845e-8d6110bb25e9",
+    "question_key": "trad_web_dev_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer building a traditional web application would need to write HTML/CSS, handle JavaScript interactivity, and manage server infrastructure — whereas a developer using Gradio can skip all three of those steps.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "ANALYZE",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Traditional web development requires HTML/CSS for the interface, JavaScript for interactivity, and manual server setup. Gradio eliminates all three of these requirements by automatically generating the interface and providing built-in sharing, allowing developers to focus solely on their Python code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "787cfbd1-7bf6-4e1e-9030-3a5476179680",
+    "question_key": "trad_web_dev_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer who wants to avoid writing HTML/CSS and managing servers would be better served by traditional web development than by a tool like Gradio.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "ANALYZE",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Traditional web development requires HTML/CSS for the interface and manual server management. A developer who wants to avoid those tasks should use a tool like Gradio, which automatically generates the interface and provides built-in sharing without requiring HTML/CSS or server setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9ff5354-46ef-46c3-807b-9f1082a3e16c",
+    "question_key": "trad_web_dev_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Traditional web development requires HTML/CSS for the interface and JavaScript for interactivity.\\nStatement II: Traditional web development does not require any server setup or management.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development Requirements",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — traditional web development uses HTML/CSS for the interface and JavaScript for interactivity. Statement II is false — traditional web development does require setting up and managing servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bf2a5d83-683f-4980-80f2-52a609d7b3ff",
+    "question_key": "trad_web_dev_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is building a web application the traditional way, without any AI/ML tools. Which of the following tasks would they need to handle themselves?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "APPLY",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing HTML/CSS to define the visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing JavaScript to add interactivity to the app",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Setting up and managing the servers for hosting",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing Python functions to handle business logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Traditional web development requires HTML/CSS for the interface, JavaScript for interactivity, and manual server setup and management. Writing Python functions for business logic is not listed as a traditional web development requirement in the material — it is associated with the Python-focused AI/ML approach using tools like Gradio.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f03d3e4c-8b43-4bd6-9314-933b2c2703c2",
+    "question_key": "trad_web_dev_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components required in traditional web application development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development Requirements",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTML/CSS for building the visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "JavaScript for adding interactivity to the app",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Setting up and managing servers for hosting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Traditional web application development requires HTML/CSS for the interface, JavaScript for interactivity, and setting up and managing servers — all three are explicitly listed as requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb29242f-a735-4289-a890-b29b55f1934d",
+    "question_key": "trad_web_dev_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is building a web application using only traditional methods. Which of the following correctly describes one of their responsibilities?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "ANALYZE",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Using a Python library to auto-generate the visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Relying on built-in sharing tools to publish the app instantly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using a no-code builder to handle server configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the other options describe traditional web development responsibilities. Auto-generating interfaces via Python libraries, built-in sharing tools, and no-code server configuration are all features of modern AI/ML-focused tools like Gradio — not traditional web development, which requires manual HTML/CSS, JavaScript, and server setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "07e47aa1-a1f0-470e-bf18-96ce1ff3b2a6",
+    "question_key": "trad_web_dev_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each traditional web development component in **Column A** with its correct role in **Column B**.\n**Column A**\nA. HTML/CSS\nB. JavaScript\nC. Server setup\n**Column B**\nP. Enables user interaction and dynamic behaviour in the application\nQ. Hosts the application and makes it accessible over the internet\nR. Defines the visual layout and styling of the application",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Traditional Web Development",
+        "UNDERSTAND",
+        "traditional_web_dev_requirements",
+        "trad_web_dev_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → R, B → P, C → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → P, B → R, C → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → R, B → Q, C → P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Q, B → P, C → R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. HTML/CSS defines the visual layout and styling of the application (R), JavaScript enables user interaction and dynamic behaviour (P), and server setup hosts the application and makes it accessible over the internet (Q).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5d50283b-c78e-4ce6-a61a-1875c1ac94a5",
+    "question_key": "gradio_purpose_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement best describes what Gradio enables a Python developer to do?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Build and deploy interactive AI demos without writing HTML, CSS, or JavaScript",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Optimise Python functions to run faster on cloud-based GPU servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connect Python scripts directly to relational databases and REST APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Convert Python notebooks into standalone desktop executable applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Gradio is an open-source Python library that lets developers create interactive AI demos — such as chatbots or image generators — and share them as web applications without needing traditional web development technologies like HTML, CSS, or JavaScript.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ac2dbfc-3f2d-4490-ab5c-4ecdd9a131e9",
+    "question_key": "gradio_purpose_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio is an open-source Python library that simplifies turning Python code into a \\_\\_\\_\\_\\_\\_\\_ without requiring traditional web development technologies.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "shareable web application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "compiled machine learning model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "server-side database interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "JavaScript-based front-end framework",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Gradio's defined purpose is to simplify the process of turning Python code into a shareable web application, enabling interactive AI demos without HTML, CSS, or JavaScript.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "06cfa032-86e7-4491-8e75-5127c694b5f7",
+    "question_key": "gradio_purpose_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio can automatically generate a web interface for a Python function without the developer writing any HTML or CSS.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because Gradio provides automatic web interface generation, meaning no HTML or CSS is needed — Gradio handles the interface creation entirely from Python code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c4efbfd-3186-4d17-b9ea-0758c7e089bb",
+    "question_key": "gradio_purpose_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio requires developers to write JavaScript to handle interactivity when building a web interface for a Python-based AI application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because Gradio explicitly removes the need for JavaScript — it automatically handles the interface and interactivity so developers can focus solely on their Python code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ebb2078-b186-45c7-9651-37f4456ff990",
+    "question_key": "gradio_purpose_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Gradio manages data flow between the UI and the Python function and displays results in real-time.\\n\\nStatement II: Gradio requires a separately configured web server to host and share the application publicly.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Statement I accurately reflects that Gradio manages data flow between the UI and Python function and displays results in real-time. Statement II is false because Gradio has built-in sharing that creates temporary public links instantly, eliminating the need for a separately configured web server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d5e87a53-27e0-40bf-a39d-976985b3d923",
+    "question_key": "gradio_purpose_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are capabilities that Gradio provides out of the box?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automatic web interface generation without writing HTML or CSS",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Built-in sharing via temporary public links created instantly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compilation of Python code into optimised binary executables",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Support for multiple input types such as text boxes, sliders, and dropdowns",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. Gradio provides automatic web interface generation (no HTML/CSS needed), built-in sharing with temporary public links, and a range of input types including text boxes, sliders, and dropdowns. Option 3 is incorrect — Gradio does not compile Python code into binary executables.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9ff9d87f-5107-4dc9-8a4e-5a2940dccc1b",
+    "question_key": "gradio_purpose_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe what Gradio handles when building a web interface for a Python AI application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing web components and the visual interface elements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling data flow between the UI and the Python function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Displaying results from the Python function in real-time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 (All of the given options) is correct because Gradio manages web components, handles data flow between the UI and the Python function, and displays results in real-time — all three responsibilities are explicitly described as part of Gradio's role.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ce146451-bd12-4b88-a784-af983b214008",
+    "question_key": "gradio_purpose_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to share a Python-based AI demo online without writing any HTML, CSS, or JavaScript. Which of the following correctly describes how Gradio supports this goal?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "UNDERSTAND",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gradio compiles the Python function into a standalone executable file",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio generates the web interface automatically and provides a shareable link",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio converts the Python code into an optimised JavaScript bundle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Gradio automatically generates a web interface from Python code without requiring HTML, CSS, or JavaScript, and provides built-in sharing that creates temporary public links instantly — directly supporting the goal of sharing an AI demo online without traditional web development.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "417a38ee-88aa-4f07-8aac-f5e64042a0f8",
+    "question_key": "gradio_purpose_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is evaluating Gradio for a new AI project. Match each scenario in **Column A** with the Gradio feature in **Column B** that directly addresses it.\n**Column A**\nA. The developer needs users to adjust a numeric parameter before submitting\nB. The developer wants to share a working demo with a colleague immediately\nC. The developer needs to display a chart generated by the Python function\n**Column B**\nP. Built-in sharing via temporary public links\nQ. Slider as a supported input type\nR. Plot as a supported output type",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "identify_gradio_primary_purpose",
+        "gradio_purpose_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Q, B → P, C → R",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → P, B → R, C → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → R, B → P, C → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Q, B → R, C → P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. A slider (Q) allows users to adjust a numeric parameter before submitting input. Built-in sharing via temporary public links (P) lets the developer share a working demo immediately. A plot (R) is a supported Gradio output type for displaying charts generated by the Python function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00ff9288-2869-4476-85e0-d42904f6e253",
+    "question_key": "gradio_io_types_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following input types does Gradio natively support for building interactive AI demos?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Text boxes, sliders, dropdowns, and webcam inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only text boxes and dropdown menus for user interaction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "HTML form elements rendered through a JavaScript layer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "JSON payloads submitted via REST API endpoints only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Gradio natively supports a variety of input types including text boxes, sliders, dropdowns, chat windows, image inputs, and webcam inputs — all without requiring HTML, CSS, or JavaScript.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1869c572-bc53-49ff-968b-05996cd11f53",
+    "question_key": "gradio_io_types_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio automatically generates a web interface and handles data flow between the UI and your Python function without requiring HTML or CSS.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 (True) is correct because Gradio provides automatic web interface generation and manages data flow between the UI and Python functions, eliminating the need for HTML or CSS from the developer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5050394e-5704-4062-a9af-fc25934dfcf1",
+    "question_key": "gradio_io_types_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio requires developers to write JavaScript to handle image outputs when building an AI demo application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 (False) is correct because Gradio natively supports image outputs without any JavaScript; it automatically handles the web components and data flow, requiring only Python code from the developer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b942c73d-8aa8-4cb9-a5c8-484aae4f1114",
+    "question_key": "gradio_io_types_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Gradio supports webcam inputs as one of its native input types.\\n\\nStatement II: Gradio can only output text and requires additional libraries to display images or audio.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Statement I is true — Gradio does support webcam inputs natively. Statement II is false — Gradio natively supports multiple output types including images, audio, and plots, not just text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8925b5fd-17ac-458b-a5fb-02115396f2da",
+    "question_key": "gradio_io_types_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are natively supported output types in Gradio? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Images",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Audio",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Plots",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "JavaScript event handlers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct because Gradio's native output types explicitly include text, images, audio, and plots. JavaScript event handlers are not an output type in Gradio — Gradio abstracts away JavaScript entirely.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc2f021e-e110-4d67-b864-80b16634f815",
+    "question_key": "gradio_io_types_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe Gradio's capabilities for building AI demo interfaces?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It supports multiple input types such as text boxes, sliders, and dropdowns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It supports multiple output types including images, audio, and plots",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates the web interface automatically without requiring HTML or CSS",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 (All of the given options) is correct because Gradio supports multiple input types (text boxes, sliders, dropdowns), multiple output types (images, audio, plots), and automatically generates the web interface without requiring HTML or CSS.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15daebda-fa15-4aeb-8de3-d37bd27933d3",
+    "question_key": "gradio_io_types_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a limitation or requirement of Gradio when handling inputs and outputs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gradio requires HTML and CSS to render image outputs in the browser",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio supports only a single input type per application interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio converts all outputs to JSON before displaying them to the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 (None of the given options) is correct because all three preceding options are false. Gradio does not require HTML/CSS, supports multiple input types simultaneously, and does not convert outputs to JSON — it displays results directly in a user-friendly format.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "405a6ede-7955-48f2-9476-2e349e109e5a",
+    "question_key": "gradio_io_types_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is designing a Gradio interface and needs to choose the right component for each use case. Match each use case in **Column A** with the correct Gradio component in **Column B**.\n**Column A**\nA. Letting the user type a question to send to the AI model\nB. Displaying a waveform or spoken response from the model\nC. Letting the user set a temperature value between 0 and 1\nD. Displaying a bar chart of token probabilities from the model\n**Column B**\nP. Slider (input component)\nQ. Plot (output component)\nR. Text box (input component)\nS. Audio (output component)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Introduction to Gradio",
+        "APPLY",
+        "apply_gradio_io_capabilities",
+        "gradio_io_types_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → R, B → S, C → P, D → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → P, B → Q, C → R, D → S",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → R, B → P, C → S, D → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → S, B → R, C → Q, D → P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. A text box (R) is the appropriate input for typing a question; audio (S) is the output type for a spoken or waveform response; a slider (P) is the input for selecting a numeric value like temperature; and a plot (Q) is the output type for displaying a chart such as token probabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ec357c0e-ebad-41cc-acba-96f0c4a58049",
+    "question_key": "gradio_workflow_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which component is responsible for managing data flow between the UI and the Python function in Gradio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The developer's custom JavaScript event handlers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio itself, automatically handling data flow in real-time",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "An external API gateway configured by the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A database layer that queues and routes user inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gradio manages the web components and handles data flow between the UI and the Python function, displaying results in real-time — no custom JavaScript, external API, or database layer is required from the developer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9bde5ef3-b1b3-41e7-b04f-fff83fb83e9c",
+    "question_key": "gradio_workflow_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gradio creates a visual interface for user input, passes that input to a Python function, and displays the function's result in real-time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. Gradio's workflow creates a visual interface for input, takes what the user types or selects, passes it to the Python function, and displays the result in real-time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bd98afbd-d095-48bc-bd88-7abc60981625",
+    "question_key": "gradio_workflow_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the Gradio workflow, the developer must write HTML/CSS to display the Python function's output to the user.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Gradio provides automatic web interface generation, meaning no HTML/CSS is needed — Gradio handles displaying the Python function's output in a user-friendly format automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc4f439d-478a-4698-937a-781e32fdfce0",
+    "question_key": "gradio_workflow_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Gradio passes user input from the UI directly to the Python function without requiring any manual data-routing code from the developer. Statement II: Gradio can only display text as output after the Python function returns a result.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — Gradio automatically manages data flow between the UI and the Python function. Statement II is false because Gradio supports multiple output types including text, images, audio, and plots.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16afcb5a-33a7-4e4e-958b-de37274e1870",
+    "question_key": "gradio_workflow_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are steps that Gradio performs as part of its workflow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Understanding the Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creates a visual interface for user input such as text boxes and buttons",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Passes the user's input to the Python function",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compiles the Python function into a deployable binary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Displays the result from the Python function in a user-friendly format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. Gradio's workflow involves creating a visual interface for input, passing that input to the Python function, and displaying the function's result in a user-friendly format. Gradio does not compile Python functions into binaries.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac79b12a-4ffd-416e-91c7-38aa5df25a96",
+    "question_key": "gradio_workflow_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is tracing what happens after a user submits input in a Gradio app. Which of the following correctly describes a step that occurs in the Gradio workflow at that point?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Gradio Workflow",
+        "UNDERSTAND",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gradio serialises the input to JSON and stores it in a local database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio re-renders the entire page from scratch before calling the function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gradio passes the user's input directly to the Python function for processing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. After a user submits input, Gradio takes what the user typed or selected from the UI and passes it to the Python function for processing — this is a core step in the Gradio workflow. Gradio does not store input in a database or re-render the entire page before calling the function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74b55a3a-109b-4801-964c-04f2fea5f050",
+    "question_key": "gradio_workflow_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is explaining the Gradio workflow to a peer. Match each workflow stage in **Column A** with the action that best describes what Gradio does at that stage in **Column B**.\n**Column A**\nA. Before the user interacts — Gradio prepares the app\nB. When the user submits their input — Gradio acts as a bridge\nC. After the Python function returns — Gradio presents the result\n**Column B**\nP. Passes the collected input to the Python function for processing\nQ. Renders a visual interface with input components for the user\nR. Displays the function's output in a user-friendly format",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building User Interfaces for LLM Applications",
+        "Gradio Workflow",
+        "APPLY",
+        "gradio_workflow_steps",
+        "gradio_workflow_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → Q, B → P, C → R",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → P, B → Q, C → R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → Q, B → R, C → P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → R, B → P, C → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Before interaction, Gradio renders a visual interface with input components (Q). When the user submits, Gradio passes the input to the Python function (P). After the function returns, Gradio displays the output in a user-friendly format (R). This sequence reflects Gradio's core workflow of creating the interface, routing input, and presenting results.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

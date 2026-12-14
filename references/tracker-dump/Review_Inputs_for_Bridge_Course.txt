@@ -1,0 +1,52 @@
+TOPIC:Introduction to Google Colab
+SUB_TOPIC:Introduction to Google Colab - Overview of Google Colab
+QUESTION_ID: bc0305cc-5df1-4d87-9176-17249ac00ed3 
+QUESTION_KEY: COL01
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is Google Colab primarily used for?
+LEARNING_OUTCOME: understand_google_colab_as_a_cloud_based_platform
+CONTENT_TYPE: TEXT
+QUESTION_TYPE: MULTIPLE_CHOICE
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: fcc99276-843f-46f5-908d-18b1cf2ec407
+OPTION_1: Writing and executing Python code in a browser-based environment
+OPTION_2_ID: e8843df5-752a-4ef4-9bf5-9e847c921346
+OPTION_2: Hosting websites and web applications
+OPTION_3_ID: 071f506e-a911-4c8d-a606-aceec5b0a499
+OPTION_3: Managing cloud storage for large datasets
+OPTION_4_ID: 1e2a98f4-1a35-4551-9457-946d5315a4d4
+OPTION_4: Creating and editing spreadsheets
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Google Colab is a cloud-based platform provided by Google that allows users to write and execute Python code directly in the browser. It is not used for hosting websites, managing cloud storage, or editing spreadsheets.
+BLOOM_LEVEL: REMEMBERING
+
+-END- || Modify the options option 2 and option 3, as the students might not aware of cloud storage,Hosting
+-----
+TOPIC:Introduction to Google Colab  
+SUB_TOPIC:Introduction to Google Colab - Overview of Google Colab  
+QUESTION_ID: 8d9b8ed0-75e3-4dd6-b35c-be150330e06c 
+QUESTION_KEY:COL01_v3  
+BASE_QUESTION_KEYS:COL01  
+QUESTION_TEXT:What is the output of the given code snippet?  
+CONTENT_TYPE:HTML  
+QUESTION_TYPE:CODE_ANALYSIS_MULTIPLE_CHOICE  
+LEARNING_OUTCOME:understand_google_colab_as_a_cloud_based_platform  
+CODE:  
+```python
+# This code demonstrates the primary use of Google Colab
+print("Google Colab is used for writing and executing Python code in a browser-based environment")
+```  
+CODE_LANGUAGE:PYTHON  
+OPTION_1_ID: 4ec6a643-c246-4919-aa4e-be3815fd77cf
+OPTION_1: Google Colab is used for writing and executing Python code in a browser-based environment  
+OPTION_2_ID: 800dc596-d5d9-4c01-a717-4b89764167c9
+OPTION_2: Google Colab is used for hosting websites and web applications  
+OPTION_3_ID: 1a842677-d333-43cd-8136-2fa08ab69067
+OPTION_3: Google Colab is used for managing cloud storage for large datasets  
+OPTION_4_ID: cca30871-a8c4-43a7-b45f-7ab3e9050ad4
+OPTION_4: Google Colab is used for creating and editing spreadsheets  
+CORRECT_OPTION:OPTION_1  
+EXPLANATION: The code snippet prints a string that describes the primary use of Google Colab, which is writing and executing Python code in a browser-based environment.  
+BLOOM_LEVEL:REMEMBERING  
+-END- || This question may not add any value kindly remove this and its variant questions

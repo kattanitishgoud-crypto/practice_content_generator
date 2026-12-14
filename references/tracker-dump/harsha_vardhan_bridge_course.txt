@@ -1,0 +1,575 @@
+Google colab || STATUS
+-----
+Regarding hardware access for computationally intensive tasks, what key feature does Google Colab provide?Free access to GPUs and TPU's with limits
+
+None of the given
+
+Lifetime free access of all types of GPU's and TPU's
+
+Complete paid access to local CPU .
+
+(did students know about these termonologies also what is the meaning of complete paid access to local cpu and also we are not sure regarding the lifetime access there is no proof )
+-----
+After successfully navigating to the Colab website and signing in with a Google account, what is the crucial next action to create a new Notebook?
+
+Download a Python application.
+
+Configure the settings.
+
+Install necessary Python libraries manually.
+
+Click "New Notebook".
+
+it can be anything right we are sure about it
+-----
+Which statement accurately describes Google Colab's fundamental role?
+
+A cloud service exclusively for storing large data and not for code execution.
+
+A paid, desktop application for developing Python code with extensive local configuration.
+
+A development environment specifically for JavaScript applications.
+
+A free, cloud-based platform provided by Google for writing and executing Python in a web browser.
+
+
+students dont know about these terminologies
+-----
+When working with Python code in Colab, which three specific components are used for entering code, initiating execution, and viewing results?
+
+Google Drive, Browser, Google docs .
+
+Text editor, Terminal window, Compiler.
+
+Code cell, Run button, Output cell.
+
+Variables, Functions, Classes.
+
+(what is value adding here)
+-----
+What is a fundamental characteristic of variables defined within a code cell in Colab notebooks?
+
+Any change to a variable in one cell requires a full notebook restart for reflection in other cells.
+
+Variables are strictly isolated to the cell in which they are defined and cannot be accessed elsewhere.
+
+Variables must be explicitly saved to Google Drive to be accessible across different cells.
+
+Variables defined in one cell can later be used in other cells within the same notebook.
+-----
+is the mcqs for required for this session because it is not adding any value
+-----
+Introduction to third part packages
+-----
+Reading materials
+-----
+2.Python Packages - Analogy
+Think of Python as a smartphone that comes with basic features.
+Third-party packages are like downloading new apps that add extra functionality to Python.
+
+we generally dont explain about the anologies remove thes concentarte on the concepts instead of anologies || done
+-----
+1.1 What Are Third-Party Packages?(remove the above line it does not adding any value) || done
+-----
+5.5.2 Common Attributes and Methods
+
+check the terminologies of the attrbutes || done
+-----
+pytorch
+tensorflow
+Tkinter
+NumPy
+Pandas
+Pillow
+Scikit-learn
+Beautiful Soup
+
+we generally use the `` for refering the syntax and imporatnt one dont use uncessaryly || done
+-----
+MCQS
+-----
+What is the correct command to install the matplotlib package?
+
+install matplotlib package
+python install matplotlib
+matplotlib install pip
+pip install matplotlib
+
+here also dont use `` || done
+-----
+What is the functionality of the weather application ?
+
+Display Historical weather patterns for a region.
+
+Display Long-term future weather predictions.
+
+Display Satellite imagery of global weather systems.
+
+here change the wrong options because students dont know about the the terms like weather patterns also Display Long-term future weather predictions.(it might be correct or worng we dont have proper evidence)
+
+showing the hostorical places 
+extracting the trending news 
+generating the social media content
+
+(format the above types of response) || done || OPTION_1: Display current weather of a given location.
+OPTION_2: Show historical tourist places in a region.
+OPTION_3: Extract trending news articles.
+OPTION_4: Generate social media content.
+-----
+What is the direct benefit of using the .json() method on a response object?
+
+It converts the response content into Unicode text.
+
+It parses the response object as JSON and returns a dictionary.
+
+It retrieves the URL of the response.
+
+It provides the textual reason for the HTTP status.
+____________________________________________
+what is mean by unicode text here 
+
+instead of those two options keep it as 
+A dictionary-like object allowing access to the response headers || done || OPTION_1: It parses the response object as JSON and returns a dictionary.
+OPTION_2: It compresses the response data to reduce memory usage.
+OPTION_3: It validates the JSON syntax and fixes any errors automatically.
+OPTION_4: None of the given options
+-----
+When should you use requests.get() in Python to make a web request?
+
+When submitting new data to a server.
+
+When retrieving data from a server.
+
+When modifying an existing resource on a server.
+
+When removing a resource from a server.
+
+___________________
+
+rephrase the text as  What is the use of requests.get() in Python? || done || TOPIC: Third Party Packages in Python
+SUB_TOPIC: Making API Calls in Python
+QUESTION_KEY: INT15
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the use of `requests.get()` in Python?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_requests_get
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To submit new data to a server.
+OPTION_2: To retrieve data from a server.
+OPTION_3: To modify an existing resource on a server.
+OPTION_4: To remove a resource from a server.
+CORRECT_OPTION: OPTION_2
+EXPLANATION: `requests.get()` is specifically used to send a GET request for retrieving data from a server. Submitting new data, modifying existing data, or removing resources correspond to other HTTP methods like POST, PUT/PATCH, and DELETE, respectively.
+BLOOM_LEVEL: ANALYZING
+-END-
+-----
+pip is a specific package that can be found and installed from PyPI.
+
+pip is the package manager that pulls libraries from PyPI, which acts as a catalog of packages.
+
+PyPI is a tool for installing packages, while pip is a repository for those packages.
+
+Both pip and PyPI are different names for the same central package index.
+
+check the technical correctness of remaining options || done || OPTION_1: `pip` is the package manager that pulls libraries from PyPI, which acts as a catalog of packages.
+OPTION_2: `pip` is used to create packages, while PyPI is used to install them.
+OPTION_3: PyPI is a tool for installing packages, while `pip` is a repository for those packages.
+OPTION_4: Both `pip` and PyPI are different names for the same central package index.
+CORRECT_OPTION: OPTION_1
+
+changed option 2 as it is technically right
+-----
+What is the correct command to install the requests package?
+
+python install requests
+install requests package
+pip install requests
+requests install pip
+
+rephrase the text Which of the following is the correct command to install the requests package? || done || TOPIC: Third Party Packages in Python
+SUB_TOPIC: Installing Python Packages
+QUESTION_KEY: INT08
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Which of the following is the correct command to install the `requests` package?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: remembering_installing_requests
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: pip install requests
+OPTION_2: python install requests
+OPTION_3: install requests package
+OPTION_4: requests install pip
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The command provided for installing the `requests` package is `pip install requests`.
+BLOOM_LEVEL: REMEMBERING
+-END-
+-----
+What is a key advantage of integrating third-party packages into software projects?
+
+They provide additional functionality to save time and effort.
+
+They are developed by the Python team.
+
+They enforce strict programming standards across all Python projects.
+
+They replace core Python features with other alternatives.
+
+here check the other options as well these are partially correct because python team only || done || TOPIC: Third Party Packages in Python
+SUB_TOPIC: Introduction to Third Party Packages
+QUESTION_KEY: INT01
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is a key advantage of integrating third-party packages into software projects?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_introduction_to_third_party_packages
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: They provide additional functionality to save time and effort.
+OPTION_2: They can only be used in web development projects.
+OPTION_3: They enforce strict programming standards across all Python projects.
+OPTION_4: They automatically update Python to the latest version.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Third-party packages provide additional functionality, which helps save time and effort while building applications. This allows developers to integrate ready-made solutions instead of creating them from scratch.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+-----
+Which of the following is a built-in HTTP method provided by the requests package?
+
+requests.send()
+requests.post()
+requests.receive()
+requests.query()
+
+check the technocal correctness of remaining options || done || TOPIC: Third Party Packages in Python
+SUB_TOPIC: Making API Calls in Python
+QUESTION_KEY: INT14
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Which of the following is a built-in HTTP method provided by the `requests` package?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: remembering_http_methods_in_requests
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: `requests.post()`
+OPTION_2: `requests.receive()`
+OPTION_3: `requests.query()`
+OPTION_4: `requests.fetch()`
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The `requests.post()` is one of the built-in methods provided by the `requests` package for making HTTP requests. The other options are not standard HTTP methods within the `requests` package.
+BLOOM_LEVEL: REMEMBERING
+-END-
+-----
+How does a Python package fundamentally differ from a module?
+
+Modules are always installed via pip, while packages are typically built-in.
+
+A package only contains functions, whereas a module can contain both functions and classes.
+
+A module is a folder containing multiple files, and a package is a single file.
+
+A package is a collection of modules, while a module is a single Python file.
+
+did we anywhere mentioned about the cointaining multiple types if we are not sure then it should be changed and there should not be partial correctness as well || done || TOPIC: Third Party Packages in Python
+SUB_TOPIC: Packages and Modules
+QUESTION_KEY: INT04
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: How does a Python package fundamentally differ from a module?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: analyzing_packages_and_modules
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A package is a collection of modules, while a module is a single Python file.
+OPTION_2: A package must be reinstalled every time you run your program, while a module stays installed.
+OPTION_3: Modules are always installed via `pip`, while packages are typically built-in.
+OPTION_4: A module is a folder containing multiple files, and a package is a single file.
+CORRECT_OPTION: OPTION_1
+EXPLANATION: A module is simply a single Python file that contains code such as functions or classes, while a package is a group of modules stored together like a folder containing multiple files.
+BLOOM_LEVEL: ANALYZING
+-END-
+-----
+Introduction to Flask
+-----
+In previous units, we explored third party packages in python. Now, we'll learn how to create the web applications that can power them. In this unit, we will be introduced to Flask, a popular Python framework used for building web applications and APIs. We will start from the basics and build our very first web application.
+
+
+here instead of we will be introduced rephrase it as we will learn || done
+-----
+Flask is a lightweight and flexible web framework primarily used for building Web Applications and RESTful APIs. It's known for its simplicity and minimal learning curve, making it a great choice for beginners.
+
+did we explaned anywhere about this? || no removed
+-----
+Make sure in every reaidng materials heaidngs side headings font should be taken care like sub headings should be small thean the main and introdcution should big
+-----
+Flask is mainly used for which purpose in Python development?
+
+Managing cloud services
+
+Compiling C programs
+
+Building web applications and RESTful APIs
+
+Designing mobile hardware components
+
+(check the partial correctness because here python can also be used as the cloud services managment) || done || TOPIC:Flask
+SUB_TOPIC:Introduction to Flask
+QUESTION_KEY:flask_intro_02
+BASE_QUESTION_KEYS:NA
+QUESTION_TEXT: Flask is mainly used for which purpose in Python development?
+CONTENT_TYPE:MARKDOWN
+QUESTION_TYPE:MULTIPLE_CHOICE
+LEARNING_OUTCOME:understanding_flask_usage
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1: Designing mobile hardware components
+OPTION_2: Building web applications and RESTful APIs
+OPTION_3: Editing images
+OPTION_4: Compiling C programs
+CORRECT_OPTION:OPTION_2
+EXPLANATION: Flask is a Python framework widely used for building web applications and RESTful APIs due to its lightweight and flexible nature.
+BLOOM_LEVEL:Remembering
+-END-
+-----
+The HTTP requests and responses be viewed in the browser _?
+
+Settings tab
+
+Home screen tab
+
+History tab
+
+Downloads tools
+
+what is the use of it also instead you can ask the questions related to code || instead replaced with the below question
+
+TOPIC:Flask
+SUB_TOPIC:Flask Basics
+QUESTION_KEY:flask_code_01
+BASE_QUESTION_KEYS:NA
+QUESTION_TEXT: Which decorator is used to bind a URL to a function in Flask?
+CONTENT_TYPE:MARKDOWN
+QUESTION_TYPE:MULTIPLE_CHOICE
+LEARNING_OUTCOME:understanding_flask_routing
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1: @app.run()
+OPTION_2: @app.route()
+OPTION_3: @app.start()
+OPTION_4: @app.connect()
+CORRECT_OPTION:OPTION_2
+EXPLANATION: The @app.route() decorator is used in Flask to bind a URL path to a Python function that handles requests to that path.
+BLOOM_LEVEL:Remembering
+-END-
+-----
+What element does the client send to a server in a web interaction?
+
+Hardware Configuration
+
+HTTP response
+
+HTML code
+
+HTTP request
+
+
+here vthe other options are also partially correct check that || done || TOPIC:HTTP Request
+SUB_TOPIC:Basic Web Flow
+QUESTION_KEY:http_basic_22
+BASE_QUESTION_KEYS:NA
+QUESTION_TEXT: What element does the client send to a server in a web interaction?
+CONTENT_TYPE:MARKDOWN
+QUESTION_TYPE:MULTIPLE_CHOICE
+LEARNING_OUTCOME:remembering_http_basics
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1:HTTP request
+OPTION_2:HTTP response
+OPTION_3:Database query
+OPTION_4:Hardware Configuration
+CORRECT_OPTION:OPTION_1
+EXPLANATION: Browser acts as client, sending HTTP requests to the server for processing.
+BLOOM_LEVEL:Remembering
+-END-
+-----
+In the given code, what will be returned when /name is accessed?
+`Python
+from flask import Flask
+
+app = Flask(name)
+
+@app.route('/name')
+def get_name():
+    return "Rahul"
+
+app.run(debug=True)
+`
+
+check the formmating(discuss with me regarding the code)
+-----
+In the given code, what will be displayed in the browser when the root URL is accessed?
+`Python
+from flask import Flask
+
+app = Flask(name)
+
+@app.route('/', methods = ['GET'])
+def home():
+    return "Hello World!"
+
+app.run(debug=True)
+`
+
+same with this
+-----
+Flask helps in building which type of applications?
+
+Desktop-only applications
+
+Firmware systems
+
+REST APIs and Web Applications
+
+Video game graphics engines
+instead keep option as all of the given because other options also partially correct || OptionAssessmentOPTION_1: Desktop-only applications❌ Clearly wrong
+OPTION_2: REST APIs and Web Applications✅ Correct
+OPTION_3: Video game graphics engines❌ Clearly wrong
+OPTION_4: Firmware systems❌ Clearly wrong
+-----
+Which of the following statements describes how Flask handles REST API requests?
+
+Flask only handles POST requests and ignores GET
+
+Flask cannot handle JSON-based API responses
+
+Flask converts APIs automatically into HTML forms
+
+Flask maps URLs to Python functions using route decorators
+
+check the technical correctness why making it complex || OptionAssessment
+OPTION_1: Flask converts APIs automatically into HTML forms❌ Clearly wrong
+OPTION_2: Flask maps URLs to Python functions using route decorators✅ Correct
+OPTION_3: Flask only handles POST requests and ignores GET❌ Clearly wrong (Flask defaults to GET)
+OPTION_4: Flask cannot handle JSON-based API responses❌ Clearly wrong
+Technically correct - no issues with partial correctness.
+-----
+What does a server send back after receiving a HTTP request from the client?
+
+API key
+
+HTTP response
+
+CSS file only
+
+Python code
+
+css and python code might also possible b? || changed
+-----
+Building Rest APIs using Flask
+-----
+Examples:
+- /products/1 will fetch the product with id = 1.
+- /products/3 will fetch the product with id = 3.
+(formatting should be there
+-----
+also include the update and delete product code as well following the same pattern
+-----
+Which function extracts JSON data sent by client in Add Product API?
+below the question add code also ask the questions related to code like question below is some code
+-----
+What is the main purpose of using Postman when working with REST APIs?
+
+To compile Python code into executable files
+
+To test, send, and debug HTTP requests to APIs
+
+To design website layouts using HTML and CSS
+
+To host backend servers
+what is meant by host backend servers did students know about these terminologies || done
+-----
+Which tool was used to test API routes like /products?
+
+Postman
+
+Google Colab
+
+Excel Sheet
+
+Notepad++
+
+for this question did students have to remember about products
+-----
+In Postman, which action is needed to test a simple GET API endpoint that returns JSON data?
+
+Select POST, leave the URL empty, and click Save
+
+Select DELETE, add JSON in Body, and click Export
+
+Select GET, enter the request URL, and click Send
+
+Select PUT, change the theme, and restart Postman
+
+what is the outcome we are getting here
+-----
+What does Add Product API return after adding new data?
+
+A new HTML page
+
+404 page
+
+Confirmation message and the new created product object
+
+Blank null body
+
+it is not fixed it can be anything right according to the user request
+-----
+In Postman, which action is needed to test a simple GET API endpoint that returns JSON data?
+
+{"id": 3, "name": "Shoes", "price": 519}
+
+product not found
+
+{"id": 1, "name": "Chopping Board", "price": 360}
+
+None of the given
+
+this can be anything right this is not the proper way to ask the questions
+-----
+Which tool is commonly used to test HTTP requests generated by REST APIs in this session?
+
+VSCode
+
+Google Cloud
+
+Google Colab
+
+Postman
+
+here the vs codealso correct answer right || done
+-----
+Inside Get Product API, how is the correct product selected?
+
+By looping and comparing product['id']
+
+By sorting list first
+
+By matching name text only
+
+By calculating average price
+
+what is the use of this question?
+-----
+What does the /products route return in the Get Products API implementation?
+
+A single product item
+
+The complete list of product dictionaries
+
+Only product names in JSON format
+
+An empty response with status 200
+
+write the code below this and ask questions || done

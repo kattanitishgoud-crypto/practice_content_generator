@@ -1,0 +1,1857 @@
+{
+ "session": "Data Ingestion",
+ "session_slug": "data_ingestion",
+ "files": [
+  "Data Ingestion (Colab).html"
+ ],
+ "avoid_terms": [
+  "DocuChat",
+  "NxtFlux",
+  "Colab",
+  "nxtflux-it-kb",
+  "Rahul",
+  "Priya",
+  "Neha",
+  "Daniel"
+ ],
+ "skip_sections": [
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S44",
+  "S45",
+  "S46",
+  "S47"
+ ],
+ "round": 2,
+ "quizzes": {
+  "A": {
+   "title": "Classroom Quiz A",
+   "sections": "S06–S26",
+   "topics": [
+    "Why a data ingestion pipeline",
+    "The pipeline steps",
+    "Load",
+    "Parsing",
+    "Comparing parsers",
+    "OCR"
+   ],
+   "packs": [
+    {
+     "base_key": "di_pipeline_steps_001",
+     "topic": "Data Ingestion Pipeline",
+     "outcome": "describing_the_data_ingestion_pipeline_steps",
+     "outcome_text": "Describe the steps of a data ingestion pipeline, their order and the job of each",
+     "bloom": "UNDERSTAND",
+     "toughness": "EASY",
+     "source": "S06–S09",
+     "variant_plan": [
+      "tf_true",
+      "tf_false",
+      "sb_two",
+      "fill",
+      "match",
+      "order"
+     ],
+     "variant_reasons": {
+      "scenario": "skipped: no situation where only this outcome decides the answer",
+      "code": "skipped: taught with diagrams, not code",
+      "multi": "removed: no multi-select; every question is single-answer"
+     },
+     "items": [
+      {
+       "key": "di_pipeline_steps_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A basic RAG pipeline runs load, split, embed and store. Why does a data ingestion pipeline add parse, clean and extract metadata before the split step?",
+       "options": [
+        {
+         "text": "To split every file into small chunks before reading any of its text",
+         "correct": false
+        },
+        {
+         "text": "To read files properly, fix mistakes and note version and access level",
+         "correct": true
+        },
+        {
+         "text": "To embed every file directly so that no text has to be read from it",
+         "correct": false
+        },
+        {
+         "text": "To skip the scanned files so that only clean PDFs reach the split step",
+         "correct": false
+        }
+       ],
+       "explanation": "The three new steps exist “to read files properly, fix mistakes and note version and access level”. The load step alone cannot read tables or pictures of text, so parse, clean and extract metadata run before splitting. Skipping scanned files would lose documents that the application must answer from.",
+       "status": "regenerate",
+       "remark": "change the \"the split step\" to \"splitting\" and keep everything as it is."
+      },
+      {
+       "key": "di_pipeline_steps_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the output of one step is the input of the next step.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. A data ingestion pipeline is a chain of steps: load passes its file list to parse, parse passes text to clean, and so on.",
+       "status": "regenerate",
+       "remark": "Instead ask \"Weather these steps belong to data ingestion pipeline\" ."
+      },
+      {
+       "key": "di_pipeline_steps_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the clean step runs before the parse step.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. The parse step first turns each file into text, and only then can the clean step fix the mistakes in that text.",
+       "status": "regenerate",
+       "remark": "Instead of using the word step use\" The document cleaningh runs before document parsing\""
+      },
+      {
+       "key": "di_pipeline_steps_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about a data ingestion pipeline:\n\nStatement I: The load step lists every file in the data source.\nStatement II: The extract metadata step fixes OCR mistakes in each document.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": true
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement I is correct: the load step lists every file in the data source. Statement II is incorrect, because fixing OCR mistakes is the job of the clean step; extract metadata records each document's ID, version and access level.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_pipeline_steps_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the \\_\\_\\_\\_\\_\\_\\_ step turns each file into text that keeps its headings and tables.",
+       "options": [
+        {
+         "text": "Load",
+         "correct": false
+        },
+        {
+         "text": "Clean",
+         "correct": false
+        },
+        {
+         "text": "Parse",
+         "correct": true
+        },
+        {
+         "text": "Store",
+         "correct": false
+        }
+       ],
+       "explanation": "The parse step turns each file into text that keeps its headings and tables. Load only lists the files, and clean fixes mistakes in text that parsing has already produced.",
+       "status": "regenerate",
+       "remark": "check weather the word \"step \" is correct."
+      },
+      {
+       "key": "di_pipeline_steps_001_match",
+       "variant": "match",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Match each step of a data ingestion pipeline with its job:\n\nSteps:\n1. Load\n2. Parse\n3. Clean\n4. Extract metadata\n\nJobs:\nA. Fixes OCR mistakes that follow a pattern\nB. Lists every file in the data source folder\nC. Records each document's ID, version and access level\nD. Turns each file into text that keeps headings and tables",
+       "options": [
+        {
+         "text": "1-D, 2-B, 3-A, 4-C",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-D, 3-C, 4-A",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-A, 3-D, 4-C",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-D, 3-A, 4-C",
+         "correct": true
+        }
+       ],
+       "explanation": "Load lists every file (1-B), parse turns each file into text that keeps headings and tables (2-D), clean fixes OCR mistakes that follow a pattern (3-A), and extract metadata records the ID, version and access level (4-C).",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_pipeline_steps_001_order",
+       "variant": "order",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Arrange these steps of a data ingestion pipeline in the order they run:\n\nA. Clean\nB. Split\nC. Load\nD. Extract metadata\nE. Parse",
+       "options": [
+        {
+         "text": "C → E → A → D → B",
+         "correct": true
+        },
+        {
+         "text": "C → A → E → D → B",
+         "correct": false
+        },
+        {
+         "text": "E → C → A → D → B",
+         "correct": false
+        },
+        {
+         "text": "C → E → D → A → B",
+         "correct": false
+        }
+       ],
+       "explanation": "The pipeline loads the files (C), parses them into text (E), cleans the text (A), extracts metadata (D) and then splits the text into chunks (B). Each step needs the output of the step before it.",
+       "status": "approved",
+       "remark": ""
+      }
+     ]
+    },
+    {
+     "base_key": "di_load_step_001",
+     "topic": "Load",
+     "outcome": "explaining_the_load_step",
+     "outcome_text": "Explain what the load step does and predict what collect_files() returns",
+     "bloom": "APPLY",
+     "toughness": "EASY",
+     "source": "S11–S13",
+     "variant_plan": [
+      "tf_true",
+      "tf_false",
+      "fill",
+      "sb_two",
+      "code",
+      "code_fix"
+     ],
+     "variant_reasons": {
+      "match": "skipped: no four parallel items",
+      "multi": "skipped: only one job (listing files)"
+     },
+     "items": [
+      {
+       "key": "di_load_step_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, what does the load step produce for the next step?",
+       "options": [
+        {
+         "text": "The plain text of every file, with its tables kept as tables",
+         "correct": false
+        },
+        {
+         "text": "A list of every folder in the data source, without the files",
+         "correct": false
+        },
+        {
+         "text": "The clean text of every file, with all OCR mistakes already fixed",
+         "correct": false
+        },
+        {
+         "text": "A list of every file in the data source, including sub-folders",
+         "correct": true
+        }
+       ],
+       "explanation": "The load step produces “a list of every file in the data source, including sub-folders”. Reading each file's text, with its tables, is the job of the parse step that comes next.",
+       "status": "regenerate",
+       "remark": "Rephrase the question, it feel vague."
+      },
+      {
+       "key": "di_load_step_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the load step lists every file in the data source, including the files inside its sub-folders.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. The load step searches the data source folder at any depth and keeps every file it finds.",
+       "status": "regenerate",
+       "remark": "Change the question completely with proper learning outcome."
+      },
+      {
+       "key": "di_load_step_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the load step fixes the OCR mistakes in each file.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. The load step only lists the files. Fixing OCR mistakes that follow a pattern is the job of the clean step, after parsing.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_load_step_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the \\_\\_\\_\\_\\_\\_\\_ step lists every file in the data source before any file is parsed.",
+       "options": [
+        {
+         "text": "Load",
+         "correct": true
+        },
+        {
+         "text": "Parse",
+         "correct": false
+        },
+        {
+         "text": "Clean",
+         "correct": false
+        },
+        {
+         "text": "Split",
+         "correct": false
+        }
+       ],
+       "explanation": "The load step lists every file in the data source. Parse then reads each listed file, and clean fixes the text that parse produces.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_load_step_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about the load step of a data ingestion pipeline:\n\nStatement I: The load step finds files inside sub-folders as well as in the main folder.\nStatement II: The load step keeps only files, so folders are left out of its list.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": true
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Both statements are correct. The load step searches every sub-folder of the data source, and it keeps only files, so the folders themselves are not in the list it passes to the parse step.",
+       "status": "regenerate",
+       "remark": "Replace this sttatement \"The load step finds files inside sub-folders as well as in the main folder.\""
+      },
+      {
+       "key": "di_load_step_001_code",
+       "variant": "code",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A folder `data/kb` holds the file `guide.pdf` and a sub-folder `scans` with the file `form.pdf`. What does the given code print?\n\n```python\nfrom pathlib import Path\n\ndef collect_files(folder):\n    return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n\nfor file in collect_files(Path(\"data/kb\")):\n    print(file)\n```",
+       "options": [
+        {
+         "text": "The paths of guide.pdf and the scans folder only",
+         "correct": false
+        },
+        {
+         "text": "The paths of guide.pdf and form.pdf, one per line",
+         "correct": true
+        },
+        {
+         "text": "The path of guide.pdf only, as scans is a sub-folder",
+         "correct": false
+        },
+        {
+         "text": "The paths of guide.pdf, the scans folder and form.pdf",
+         "correct": false
+        }
+       ],
+       "explanation": "The code prints “the paths of guide.pdf and form.pdf, one per line”. rglob(\"*\") finds every file and folder at any depth, so form.pdf inside scans is found, and is_file() drops the scans folder itself.",
+       "status": "regenerate",
+       "remark": "Dont use the word sub-folder in any question. And change this question"
+      },
+      {
+       "key": "di_load_step_001_code_fix",
+       "variant": "code_fix",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "This version of `collect_files()` should list only the files in a folder and its sub-folders. What is wrong with the given code?\n\n```python\nfrom pathlib import Path\n\ndef collect_files(folder):\n    return sorted(path for path in folder.rglob(\"*\"))\n\nprint(collect_files(Path(\"data/kb\")))\n```",
+       "options": [
+        {
+         "text": "It misses files in sub-folders, because rglob() checks one level",
+         "correct": false
+        },
+        {
+         "text": "It fails with an error, because sorted() cannot sort Path objects",
+         "correct": false
+        },
+        {
+         "text": "It also returns folders, because the is_file() check is missing",
+         "correct": true
+        },
+        {
+         "text": "It returns the files in a different order every time it runs",
+         "correct": false
+        }
+       ],
+       "explanation": "The problem is that “it also returns folders, because the is_file() check is missing”. rglob(\"*\") finds folders as well as files at any depth, and sorted() keeps the same order on every run.",
+       "status": "regenerate",
+       "remark": "Dont use the word sub-folder in any question. And change this question"
+      }
+     ]
+    },
+    {
+     "base_key": "di_parsing_001",
+     "topic": "Parse",
+     "outcome": "explaining_what_parsing_is",
+     "outcome_text": "Explain what parsing is and why a basic PDF reader is not enough",
+     "bloom": "UNDERSTAND",
+     "toughness": "EASY",
+     "source": "S15–S19",
+     "variant_plan": [
+      "v2",
+      "scenario",
+      "tf_true",
+      "tf_false",
+      "fill",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "match": "skipped: covered by the parser pack",
+      "all": "skipped: fewer than 3 independent true claims"
+     },
+     "items": [
+      {
+       "key": "di_parsing_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "What is parsing in a data ingestion pipeline?",
+       "options": [
+        {
+         "text": "Turning a file into text that keeps its headings and tables",
+         "correct": true
+        },
+        {
+         "text": "Splitting a file's text into small chunks for the vector store",
+         "correct": false
+        },
+        {
+         "text": "Listing every file in the data source folder and its sub-folders",
+         "correct": false
+        },
+        {
+         "text": "Fixing the OCR mistakes in a file's text that follow a pattern",
+         "correct": false
+        }
+       ],
+       "explanation": "Parsing is “turning a file into text that keeps its headings and tables”, and the tool that does it is a parser. Listing files is the load step, and fixing OCR mistakes is the clean step.",
+       "status": "regenerate",
+       "remark": "Add In RAG ."
+      },
+      {
+       "key": "di_parsing_001_v2",
+       "variant": "v2",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Why is a basic PDF reader such as pypdf not enough to parse a PDF that has a table?",
+       "options": [
+        {
+         "text": "It cannot open PDF files, so it returns an error for every one of them",
+         "correct": false
+        },
+        {
+         "text": "It labels each line as Title or ListItem, so the table is split",
+         "correct": false
+        },
+        {
+         "text": "It runs OCR on every page, which changes the words in the table",
+         "correct": false
+        },
+        {
+         "text": "It reads words in stored order, so table rows and columns are lost",
+         "correct": true
+        }
+       ],
+       "explanation": "pypdf “reads words in stored order, so table rows and columns are lost”: the table comes out as a list of words. It opens PDFs without trouble; the problem is that it keeps the words but loses the layout.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parsing_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A PDF has a table that shows which priority (P1 to P4) fits each level of impact and urgency. A basic PDF reader returns the table's cells as one long list of words. What does the pipeline need here?",
+       "options": [
+        {
+         "text": "A cleaner that removes the table's broken characters",
+         "correct": false
+        },
+        {
+         "text": "A parser that keeps the table's rows and columns",
+         "correct": true
+        },
+        {
+         "text": "A metadata step that records the table's version",
+         "correct": false
+        },
+        {
+         "text": "A splitter that cuts the table into smaller chunks",
+         "correct": false
+        }
+       ],
+       "explanation": "The pipeline needs “a parser that keeps the table's rows and columns”, so that each priority stays in its row and column. Cleaning, metadata or splitting cannot rebuild a table that has already become a list.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parsing_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, parsing turns a file into text where headings stay headings and tables keep their rows and columns.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. Parsing keeps the layout of the page, so headings stay headings and tables keep their rows and columns.",
+       "status": "regenerate",
+       "remark": "where headings stay headings: change this phrase, so question is clear"
+      },
+      {
+       "key": "di_parsing_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, a basic PDF reader keeps the rows and columns of every table in a PDF.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. A basic PDF reader such as pypdf reads the words in the order they are stored, so a table becomes a list of words.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parsing_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A parser keeps the page \\_\\_\\_\\_\\_\\_\\_ of a file, so headings stay headings and tables keep their rows and columns.",
+       "options": [
+        {
+         "text": "metadata",
+         "correct": false
+        },
+        {
+         "text": "version",
+         "correct": false
+        },
+        {
+         "text": "footer",
+         "correct": false
+        },
+        {
+         "text": "layout",
+         "correct": true
+        }
+       ],
+       "explanation": "A parser keeps the page layout: headings, tables with their rows and columns, and the reading order. Metadata and the version are recorded later, and page footers are left out by a parser such as Docling.",
+       "status": "regenerate",
+       "remark": "The blank should be at parser not layout."
+      },
+      {
+       "key": "di_parsing_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about parsing in a data ingestion pipeline:\n\nStatement I: Parsing removes the headings from a page so that only the plain words remain.\nStatement II: The layout of a page includes its headings, tables, and page header and footer.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": true
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement II is correct: a page's layout has headings, tables, and a page header and footer. Statement I is incorrect, because parsing keeps the headings as headings instead of removing them.",
+       "status": "regenerate",
+       "remark": "Why about layout \"The layout of a page includes its headings, tables, and page header and footer.\"? Change the statemnet."
+      }
+     ]
+    },
+    {
+     "base_key": "di_parser_types_001",
+     "topic": "Parse",
+     "outcome": "comparing_the_four_pdf_parsers",
+     "outcome_text": "Compare pypdf, PyMuPDF, Unstructured and Docling by how they read a page",
+     "bloom": "ANALYZE",
+     "toughness": "EASY",
+     "source": "S20–S26",
+     "variant_plan": [
+      "scenario",
+      "match",
+      "tf_true",
+      "tf_false",
+      "fill",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "order": "skipped: parsers have no fixed order",
+      "multi": "removed: no multi-select; every question is single-answer"
+     },
+     "items": [
+      {
+       "key": "di_parser_types_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A PDF page has a table. How does the output of Docling differ from the output of pypdf?",
+       "options": [
+        {
+         "text": "Docling returns a list of words, while pypdf returns a Markdown table",
+         "correct": false
+        },
+        {
+         "text": "Docling returns labelled elements, while pypdf returns a Markdown table",
+         "correct": false
+        },
+        {
+         "text": "Docling returns a Markdown table, while pypdf returns a list of words",
+         "correct": true
+        },
+        {
+         "text": "Docling returns an image of the table, while pypdf returns plain text",
+         "correct": false
+        }
+       ],
+       "explanation": "“Docling returns a Markdown table, while pypdf returns a list of words.” pypdf reads the text in stored order, so the cells lose their rows and columns, while Docling's AI models keep every value in its row and column.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parser_types_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A parser must keep the rows and columns of tables and also read scanned forms, with no separate OCR program to install. Which parser fits?",
+       "options": [
+        {
+         "text": "Docling",
+         "correct": true
+        },
+        {
+         "text": "pypdf",
+         "correct": false
+        },
+        {
+         "text": "PyMuPDF",
+         "correct": false
+        },
+        {
+         "text": "Unstructured",
+         "correct": false
+        }
+       ],
+       "explanation": "Docling fits: it returns Markdown tables and reads scans with its built-in OCR. pypdf and PyMuPDF return an empty string for a scan, and Unstructured needs the Tesseract OCR program installed separately.",
+       "status": "regenerate",
+       "remark": "change \"Which parser fits?\" to something like \"which parser best fits these constraints\""
+      },
+      {
+       "key": "di_parser_types_001_match",
+       "variant": "match",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Match each PDF parser with how it reads a page:\n\nParsers:\n1. pypdf\n2. Unstructured\n3. Docling\n\nHow it reads a page:\nA. Splits the page into labelled elements, such as Title and ListItem\nB. Uses AI models and returns Markdown with headings and tables\nC. Reads the text in the order it is stored in the file",
+       "options": [
+        {
+         "text": "1-A, 2-C, 3-B",
+         "correct": false
+        },
+        {
+         "text": "1-C, 2-A, 3-B",
+         "correct": true
+        },
+        {
+         "text": "1-C, 2-B, 3-A",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-A, 3-C",
+         "correct": false
+        }
+       ],
+       "explanation": "pypdf reads the text in the order it is stored (1-C), Unstructured labels elements such as Title and ListItem (2-A), and Docling uses AI models to return Markdown with headings and tables (3-B).",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parser_types_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The PDF parsers pypdf and PyMuPDF both read the text of a PDF in the order it is stored in the file.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. PyMuPDF works the same way as pypdf, so both return the same list of words for a table; PyMuPDF is built for speed.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parser_types_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The PDF parser Unstructured keeps the rows and columns of a table because it labels each element on the page.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. Unstructured gives every line a label such as Title, but the table cells still come out as a list.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parser_types_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "\\_\\_\\_\\_\\_\\_\\_ is a PDF parser that splits a page into labelled elements, such as Title and ListItem.",
+       "options": [
+        {
+         "text": "pypdf",
+         "correct": false
+        },
+        {
+         "text": "PyMuPDF",
+         "correct": false
+        },
+        {
+         "text": "Unstructured",
+         "correct": true
+        },
+        {
+         "text": "Docling",
+         "correct": false
+        }
+       ],
+       "explanation": "Unstructured splits a page into labelled elements such as Title and ListItem. pypdf and PyMuPDF return plain text in stored order, and Docling returns Markdown.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_parser_types_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about PDF parsers:\n\nStatement I: PyMuPDF keeps the rows and columns of a table, unlike pypdf.\nStatement II: Docling parses a PDF page faster than pypdf does.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": true
+        }
+       ],
+       "explanation": "Neither statement is correct. PyMuPDF returns the same list of words as pypdf, and Docling is the slowest of the compared parsers.",
+       "status": "regenerate",
+       "remark": "unlike pypdf means - make the statement feel complete to understand"
+      }
+     ]
+    },
+    {
+     "base_key": "di_ocr_001",
+     "topic": "OCR",
+     "outcome": "explaining_why_scans_need_ocr",
+     "outcome_text": "Explain what OCR is and why scans, photos and screenshots need it",
+     "bloom": "APPLY",
+     "toughness": "EASY",
+     "source": "S18, S26",
+     "variant_plan": [
+      "scenario",
+      "tf_true",
+      "tf_false",
+      "fill",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "match": "skipped: one concept, no four pairs",
+      "code": "skipped: OCR is not taught through code",
+      "multi": "removed: no multi-select; every question is single-answer"
+     },
+     "items": [
+      {
+       "key": "di_ocr_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "What is OCR in a data ingestion pipeline?",
+       "options": [
+        {
+         "text": "Reading the words of a PDF in the order they are stored",
+         "correct": false
+        },
+        {
+         "text": "Reading the letters of text from a picture of a page",
+         "correct": true
+        },
+        {
+         "text": "Fixing the dates in a text that follow a known pattern",
+         "correct": false
+        },
+        {
+         "text": "Finding the headings and tables on each page of a PDF",
+         "correct": false
+        }
+       ],
+       "explanation": "OCR, Optical Character Recognition, is “reading the letters of text from a picture of a page”. Reading words in stored order is what pypdf does, and it only works when the file has text inside it.",
+       "status": "regenerate",
+       "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)"
+      },
+      {
+       "key": "di_ocr_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A scanned access request form is uploaded as a PDF. A basic PDF reader returns an empty string for it. Why?",
+       "options": [
+        {
+         "text": "The form is a PDF, and the reader cannot open PDF files",
+         "correct": false
+        },
+        {
+         "text": "The reader needs the Tesseract program to open any PDF",
+         "correct": false
+        },
+        {
+         "text": "The reader keeps only the text that sits inside each table",
+         "correct": false
+        },
+        {
+         "text": "A scan is a picture of the page, so the file holds no text",
+         "correct": true
+        }
+       ],
+       "explanation": "The reader returns nothing because “a scan is a picture of the page, so the file holds no text”. Reading text from that picture needs OCR.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_ocr_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Scanned forms, photos and screenshots need OCR because they are pictures of text with no text inside the file.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. These files hold only an image of the text, so OCR has to read the letters from the picture.",
+       "status": "regenerate",
+       "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)"
+      },
+      {
+       "key": "di_ocr_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "OCR reads the letters of a scanned page without making any mistakes.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. OCR reads letters from a picture, so it makes mistakes, such as reading 5 as S or Full as Fuil.",
+       "status": "regenerate",
+       "remark": "add the full form of ocr in the question as OCR (Optical charater recognition)\nrephrase the question like in parsing the data the ocr .........."
+      },
+      {
+       "key": "di_ocr_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "OCR reads the letters of text from a \\_\\_\\_\\_\\_\\_\\_ of a page when the file has no text inside it.",
+       "options": [
+        {
+         "text": "picture",
+         "correct": true
+        },
+        {
+         "text": "table",
+         "correct": false
+        },
+        {
+         "text": "footer",
+         "correct": false
+        },
+        {
+         "text": "heading",
+         "correct": false
+        }
+       ],
+       "explanation": "OCR reads letters from a picture of a page, such as a scan, a photo or a screenshot. Tables, footers and headings are parts of a page's layout, which a parser finds.",
+       "status": "regenerate",
+       "remark": "provide the blank to the actual learning outcome that is ocr"
+      },
+      {
+       "key": "di_ocr_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about OCR in a data ingestion pipeline:\n\nStatement I: A photo of a printed notice needs OCR before its text can be used.\nStatement II: A PDF with stored text, such as a typed policy, needs OCR to be read.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": true
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement I is correct: a photo is a picture of text, so OCR must read its letters. Statement II is incorrect, because a typed PDF already stores its text, and a basic PDF reader can read it.",
+       "status": "regenerate",
+       "remark": "check the technical correctness of the question"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "title": "Classroom Quiz B",
+   "sections": "S27–S43",
+   "topics": [
+    "How Docling works",
+    "Why Docling",
+    "Cleaning OCR mistakes",
+    "Metadata",
+    "Joining the steps with ingest()"
+   ],
+   "packs": [
+    {
+     "base_key": "di_docling_001",
+     "topic": "Docling",
+     "outcome": "explaining_how_docling_reads_a_page",
+     "outcome_text": "Explain how Docling reads a page with its layout model, table model and OCR engine",
+     "bloom": "UNDERSTAND",
+     "toughness": "EASY",
+     "source": "S27",
+     "variant_plan": [
+      "match",
+      "tf_true",
+      "tf_false",
+      "fill",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "scenario": "skipped: covered by the why-Docling pack",
+      "multi": "removed: no multi-select; every question is single-answer"
+     },
+     "items": [
+      {
+       "key": "di_docling_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "How does the Docling parser read a PDF page?",
+       "options": [
+        {
+         "text": "It looks at the page like an image and uses AI models",
+         "correct": true
+        },
+        {
+         "text": "It reads the words in the order they are stored in the file",
+         "correct": false
+        },
+        {
+         "text": "It asks an LLM to rewrite the page as a short summary",
+         "correct": false
+        },
+        {
+         "text": "It splits the page into chunks and stores them as vectors",
+         "correct": false
+        }
+       ],
+       "explanation": "Docling “looks at the page like an image and uses AI models”: a layout model, a table model and an OCR engine. Reading words in stored order is how pypdf works, and splitting into chunks is a later step, after extract metadata.",
+       "status": "regenerate",
+       "remark": "check the technical correctness of the question and options"
+      },
+      {
+       "key": "di_docling_001_match",
+       "variant": "match",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Match each part of the Docling parser with its job:\n\nParts of Docling:\n1. Layout model\n2. Table model\n3. OCR engine\n\nJobs:\nA. Reads text from pages and images that have no text inside\nB. Finds headings, paragraphs, lists, tables, headers and footers\nC. Works out the rows and columns of each table",
+       "options": [
+        {
+         "text": "1-C, 2-B, 3-A",
+         "correct": false
+        },
+        {
+         "text": "1-A, 2-C, 3-B",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-C, 3-A",
+         "correct": true
+        },
+        {
+         "text": "1-B, 2-A, 3-C",
+         "correct": false
+        }
+       ],
+       "explanation": "The layout model finds headings, lists, tables, headers and footers (1-B), the table model works out rows and columns (2-C), and the OCR engine reads text from pictures (3-A).",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_docling_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The Docling parser returns Markdown, where # marks a heading and | separates the columns of a table.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. Docling returns Markdown, plain text in which # marks a heading and | separates table columns, so the LLM can read the table.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_docling_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In the Docling parser, the OCR engine works out the rows and columns of each table.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. The table model works out rows and columns. The OCR engine reads text from pages and images that have no text inside.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_docling_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In the Docling parser, the \\_\\_\\_\\_\\_\\_\\_ finds the headings, lists, tables, headers and footers on a page.",
+       "options": [
+        {
+         "text": "Layout model",
+         "correct": true
+        },
+        {
+         "text": "Table model",
+         "correct": false
+        },
+        {
+         "text": "OCR engine",
+         "correct": false
+        },
+        {
+         "text": "Text splitter",
+         "correct": false
+        }
+       ],
+       "explanation": "The layout model finds the headings, lists, tables, headers and footers on a page. The table model then works out each table's rows and columns, and the OCR engine reads pictures of text.",
+       "status": "regenerate",
+       "remark": "provide the blank to the actual learning outcome that is  for \"Docling\""
+      },
+      {
+       "key": "di_docling_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about the Docling parser:\n\nStatement I: The table model of Docling keeps each value of a table in its row and column.\nStatement II: The OCR engine of Docling reads text from scanned forms and screenshots.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": true
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Both statements are correct. The table model keeps each value in its row and column, and the OCR engine reads text from pages and images with no text inside, such as scans and screenshots.",
+       "status": "approved",
+       "remark": ""
+      }
+     ]
+    },
+    {
+     "base_key": "di_why_docling_001",
+     "topic": "Docling",
+     "outcome": "justifying_the_choice_of_docling",
+     "outcome_text": "Justify choosing Docling for ingestion even though it is the slowest parser",
+     "bloom": "UNDERSTAND",
+     "toughness": "EASY",
+     "source": "S28–S30",
+     "variant_plan": [
+      "scenario",
+      "all",
+      "tf_true",
+      "tf_false",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "none": "skipped: only one 'all' or 'none' per pack",
+      "fill": "removed after review: it repeated the base fact"
+     },
+     "items": [
+      {
+       "key": "di_why_docling_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Docling is the slowest of the compared PDF parsers. Why is that acceptable in a data ingestion pipeline?",
+       "options": [
+        {
+         "text": "Every user query waits for Docling, so slow parsing is safer",
+         "correct": false
+        },
+        {
+         "text": "Docling stores each answer, so later queries become faster",
+         "correct": false
+        },
+        {
+         "text": "Docling reads one page of each file, so its speed adds up",
+         "correct": false
+        },
+        {
+         "text": "Ingestion runs once per document, not on every user query",
+         "correct": true
+        }
+       ],
+       "explanation": "Slow parsing is acceptable because “ingestion runs once per document, not on every user query”. Users never wait for Docling; their queries search the text that ingestion has already saved.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_why_docling_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A new policy document is added every week, and users ask questions about it all day. When does the slow Docling parsing of that policy run?",
+       "options": [
+        {
+         "text": "Every time a user asks a question about the policy",
+         "correct": false
+        },
+        {
+         "text": "Once, when the document is added to the pipeline",
+         "correct": true
+        },
+        {
+         "text": "Every time an answer is shown to a user on screen",
+         "correct": false
+        },
+        {
+         "text": "Once a day, before users start asking any questions",
+         "correct": false
+        }
+       ],
+       "explanation": "Docling runs “once, when the document is added to the pipeline”. The data ingestion pipeline runs when a document is added or updated, and user questions only search what it saved.",
+       "status": "regenerate",
+       "remark": "remove the word \"slow\" \nand as you said \"A new policy document is added every week..\" buyt where it added?? make the question understandable"
+      },
+      {
+       "key": "di_why_docling_001_all",
+       "variant": "all",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Why does a data ingestion pipeline use Docling as its parser?",
+       "options": [
+        {
+         "text": "It keeps tables as Markdown tables",
+         "correct": false
+        },
+        {
+         "text": "It leaves out page headers and footers",
+         "correct": false
+        },
+        {
+         "text": "It reads scans with its built-in OCR",
+         "correct": false
+        },
+        {
+         "text": "All of the given options",
+         "correct": true
+        }
+       ],
+       "explanation": "All three are reasons to choose Docling. It keeps tables as Markdown tables, leaves page headers and footers out by default, and reads scans, photos and screenshots with OCR that installs with pip.",
+       "status": "regenerate",
+       "remark": "question should be more clear- like every time for evry poroject the docling is used- they can use different things so rephrase the question in a way that specifying our project"
+      },
+      {
+       "key": "di_why_docling_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The Docling parser leaves page headers and footers out of its Markdown by default.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. Docling finds the page header and footer and leaves them out, so a footer no longer lands in the middle of a list.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_why_docling_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The Docling parser needs a separate OCR program, such as Tesseract, before it can read scanned pages.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. OCR is built into Docling and installs with pip. It is Unstructured that needs the Tesseract program installed separately.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_why_docling_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about choosing Docling for a data ingestion pipeline:\n\nStatement I: Docling is chosen because it is the fastest parser for PDF tables.\nStatement II: Docling gives LangChain Document objects through the langchain-docling package.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": true
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement II is correct: DoclingLoader from langchain-docling returns LangChain Documents. Statement I is incorrect, because Docling is the slowest parser; it is chosen for its tables, OCR and header removal.",
+       "status": "regenerate",
+       "remark": "Statement I: Docling is chosen because it is the fastest parser for PDF tables.\nnot pdf table-- its like for the pdfs that consists tables"
+      }
+     ]
+    },
+    {
+     "base_key": "di_clean_001",
+     "topic": "Clean",
+     "outcome": "deciding_which_ocr_mistakes_clean_can_fix",
+     "outcome_text": "Decide which OCR mistakes the clean step can fix safely with patterns",
+     "bloom": "APPLY",
+     "toughness": "EASY",
+     "source": "S31–S35",
+     "variant_plan": [
+      "scenario",
+      "tf_true",
+      "tf_false",
+      "sb_two",
+      "fill",
+      "code"
+     ],
+     "variant_reasons": {
+      "match": "skipped: only two pattern types",
+      "multi": "removed: no multi-select; every question is single-answer"
+     },
+     "items": [
+      {
+       "key": "di_clean_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Which OCR mistake can the clean step fix safely with a regular expression?",
+       "options": [
+        {
+         "text": "A person's name read with two of its letters missing",
+         "correct": false
+        },
+        {
+         "text": "A label read as Fuil name instead of Full name",
+         "correct": false
+        },
+        {
+         "text": "A date read as 2S/02/2026 instead of 25/02/2026",
+         "correct": true
+        },
+        {
+         "text": "A handwritten word read as a different word",
+         "correct": false
+        }
+       ],
+       "explanation": "The clean step can fix “a date read as 2S/02/2026 instead of 25/02/2026”, because a date holds only digits, so an S or O inside it is always a mistake. Names and labels have no safe pattern, so a regular expression cannot fix them.",
+       "status": "regenerate",
+       "remark": "check the partial correctness of the options"
+      },
+      {
+       "key": "di_clean_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "OCR turns the warning icon in a screenshot into a line that holds only the character 十. What does the clean step do with that line?",
+       "options": [
+        {
+         "text": "Removes it, as it has no letters, digits or table bars",
+         "correct": true
+        },
+        {
+         "text": "Keeps it, as every line of OCR text carries some meaning",
+         "correct": false
+        },
+        {
+         "text": "Replaces it with the digit 5, as OCR confuses them",
+         "correct": false
+        },
+        {
+         "text": "Moves it into the metadata, as it marks a warning",
+         "correct": false
+        }
+       ],
+       "explanation": "The clean step “removes it, as it has no letters, digits or table bars”. A line like 十 carries no meaning, so this pattern is safe to remove.",
+       "status": "regenerate",
+       "remark": "change the question completely remove the + related questions"
+      },
+      {
+       "key": "di_clean_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The clean step of a data ingestion pipeline fixes only the OCR mistakes that follow a predictable pattern, such as S in place of 5 in a date.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. Pattern fixes work only on predictable mistakes, such as letters inside a date or lines with no letters or digits.",
+       "status": "regenerate",
+       "remark": ""
+      },
+      {
+       "key": "di_clean_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The clean step of a data ingestion pipeline can safely fix a misread person's name with a regular expression.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. A name has no safe pattern, so the clean step leaves misread names as they are.",
+       "status": "regenerate",
+       "remark": ""
+      },
+      {
+       "key": "di_clean_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about the clean step of a data ingestion pipeline:\n\nStatement I: The clean step removes every empty line, because Markdown does not use empty lines.\nStatement II: The clean step removes table lines such as |---|---|, because they hold no letters.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": false
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": true
+        }
+       ],
+       "explanation": "Neither statement is correct. Empty lines stay, because Markdown uses them between paragraphs. Table lines such as |---|---| stay too, because the clean step keeps any line with a table bar.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_clean_001_fill",
+       "variant": "fill",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In the clean step, a \\_\\_\\_\\_\\_\\_\\_ finds OCR mistakes that follow a pattern, such as S in place of 5 in a date.",
+       "options": [
+        {
+         "text": "parser",
+         "correct": false
+        },
+        {
+         "text": "table model",
+         "correct": false
+        },
+        {
+         "text": "layout model",
+         "correct": false
+        },
+        {
+         "text": "regular expression",
+         "correct": true
+        }
+       ],
+       "explanation": "A regular expression finds text that follows a pattern, such as a date with S or O in place of a digit. A parser and Docling's models read the file; they do not fix the text afterwards.",
+       "status": "regenerate",
+       "remark": ""
+      },
+      {
+       "key": "di_clean_001_code",
+       "variant": "code",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The clean step of a data ingestion pipeline uses the given code. What does it print?\n\n```python\nimport re\n\ndef fix_ocr_date(match):\n    return match.group().replace(\"S\", \"5\").replace(\"O\", \"0\")\n\ndef clean_text(text):\n    text = re.sub(r\"\\b[\\dSO]{2}/[\\dSO]{2}/[\\dSO]{4}\\b\", fix_ocr_date, text)\n    lines = [line for line in text.splitlines()\n             if not line.strip() or re.search(r\"[A-Za-z0-9|]\", line)]\n    return \"\\n\".join(lines)\n\nprint(clean_text(\"十\\nDate 2S/O2/2026\"))\n```",
+       "options": [
+        {
+         "text": "`Date 2S/O2/2026`",
+         "correct": false
+        },
+        {
+         "text": "`Date 25/02/2026`",
+         "correct": true
+        },
+        {
+         "text": "`Date 25/O2/2026`",
+         "correct": false
+        },
+        {
+         "text": "`Date 2S/02/2026`",
+         "correct": false
+        }
+       ],
+       "explanation": "It prints `Date 25/02/2026`. The date pattern allows S and O in place of digits, so fix_ocr_date() turns 2S into 25 and O2 into 02, and the 十 line is removed because it has no letters, digits or table bars.",
+       "status": "approved",
+       "remark": ""
+      }
+     ]
+    },
+    {
+     "base_key": "di_metadata_001",
+     "topic": "Extract Metadata",
+     "outcome": "explaining_why_metadata_is_extracted",
+     "outcome_text": "Explain what metadata is and why version and access level are extracted",
+     "bloom": "APPLY",
+     "toughness": "EASY",
+     "source": "S37–S40",
+     "variant_plan": [
+      "scenario",
+      "match",
+      "tf_true",
+      "tf_false",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "code": "skipped: regex details are syntax recall",
+      "multi": "removed: no multi-select; every question is single-answer",
+      "fill": "removed after review: it reversed the base definition"
+     },
+     "items": [
+      {
+       "key": "di_metadata_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "What is metadata in a data ingestion pipeline?",
+       "options": [
+        {
+         "text": "The plain text of a document, kept without its tables",
+         "correct": false
+        },
+        {
+         "text": "The OCR mistakes in a document, kept for later fixing",
+         "correct": false
+        },
+        {
+         "text": "The chunks of a document, kept inside the vector store",
+         "correct": false
+        },
+        {
+         "text": "Details about a document, kept alongside its text",
+         "correct": true
+        }
+       ],
+       "explanation": "Metadata is “details about a document, kept alongside its text”, such as its ID, version and access level. The text itself stays as it is, and metadata sits next to it.",
+       "status": "regenerate",
+       "remark": "what is metadata extraction - rephrase the question in complete way"
+      },
+      {
+       "key": "di_metadata_001_scenario",
+       "variant": "scenario",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Version 2.0 of an IT security policy says to change passwords every 90 days. Version 3.0 removed that rule, and both texts look alike. Which metadata field lets a RAG application prefer the newest policy?",
+       "options": [
+        {
+         "text": "`doc_id`",
+         "correct": false
+        },
+        {
+         "text": "`access_level`",
+         "correct": false
+        },
+        {
+         "text": "`version`",
+         "correct": true
+        },
+        {
+         "text": "`page_content`",
+         "correct": false
+        }
+       ],
+       "explanation": "The `version` field tells the old copy from the new one, so the application can prefer the newest policy. `doc_id` names the document, `access_level` records who may see it, and `page_content` holds the text itself.",
+       "status": "approved",
+       "remark": ""
+      },
+      {
+       "key": "di_metadata_001_match",
+       "variant": "match",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Match each metadata field with the question it answers:\n\nMetadata fields:\n1. `doc_id`\n2. `version`\n3. `access_level`\n\nQuestions it answers:\nA. Who may see this document?\nB. Which document is this?\nC. Is this the newest copy of the document?",
+       "options": [
+        {
+         "text": "1-B, 2-C, 3-A",
+         "correct": true
+        },
+        {
+         "text": "1-C, 2-B, 3-A",
+         "correct": false
+        },
+        {
+         "text": "1-B, 2-A, 3-C",
+         "correct": false
+        },
+        {
+         "text": "1-A, 2-C, 3-B",
+         "correct": false
+        }
+       ],
+       "explanation": "doc_id answers which document this is (1-B), version answers whether it is the newest copy (2-C), and access_level answers who may see it (3-A).",
+       "status": "regenerate",
+       "remark": "A. Who may see this document? ( grammatical checks and sentence formation)"
+      },
+      {
+       "key": "di_metadata_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the access level is metadata that records which users may see a document.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. Each user may see only some documents, so the pipeline records each document's access level alongside its text.",
+       "status": "regenerate",
+       "remark": "provide  a sample output"
+      },
+      {
+       "key": "di_metadata_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, metadata replaces a document's text, so the text is no longer kept.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. Metadata is kept alongside the text; each document keeps its text and gains its ID, version and access level.",
+       "status": "regenerate",
+       "remark": "In a data ingestion pipeline, metadata replaces a document's text, so the text is no longer kept.\n\nrephrase the question"
+      },
+      {
+       "key": "di_metadata_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about metadata in a data ingestion pipeline:\n\nStatement I: The `version` field helps a RAG application prefer the newest copy of a policy.\nStatement II: The `doc_id` field records which users may see a document.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": true
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement I is correct: the `version` field tells which copy is the newest. Statement II is incorrect, because the `access_level` field records who may see a document; `doc_id` identifies it.",
+       "status": "regenerate",
+       "remark": "sample output of the metadata extraction"
+      }
+     ]
+    },
+    {
+     "base_key": "di_ingest_001",
+     "topic": "Join the Steps",
+     "outcome": "tracing_how_ingest_joins_the_steps",
+     "outcome_text": "Trace how ingest() joins the steps and what each returned Document holds",
+     "bloom": "APPLY",
+     "toughness": "EASY",
+     "source": "S41–S43",
+     "variant_plan": [
+      "code",
+      "tf_true",
+      "tf_false",
+      "sb_two"
+     ],
+     "variant_reasons": {
+      "order": "skipped: the step order is tested in Quiz A",
+      "match": "removed after review: function-name recall",
+      "fill": "removed after review: it repeated the base fact"
+     },
+     "items": [
+      {
+       "key": "di_ingest_001",
+       "variant": "base",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "A function `ingest()` joins the load, parse, clean and extract metadata steps of a data ingestion pipeline. What does it return?",
+       "options": [
+        {
+         "text": "One chunk per page, with an embedding stored for every chunk",
+         "correct": false
+        },
+        {
+         "text": "One Document per file, with clean text and its metadata",
+         "correct": true
+        },
+        {
+         "text": "One list of file paths, with no text read from them",
+         "correct": false
+        },
+        {
+         "text": "One Markdown file per folder, with its files joined",
+         "correct": false
+        }
+       ],
+       "explanation": "ingest() returns “one Document per file, with clean text and its metadata”. Splitting into chunks and embedding them come after ingest(), as the next steps of the pipeline.",
+       "status": "regenerate",
+       "remark": "provide the ingest() funtion code in the question"
+      },
+      {
+       "key": "di_ingest_001_code",
+       "variant": "code",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "The given code runs `ingest()` on a folder that holds a screenshot, `screenshot_vpn_error.png`. The screenshot has no ID, no version and no Classification label in its text. What metadata does its Document get?\n\n```python\nfrom pathlib import Path\nimport re\n\nfrom langchain_docling import DoclingLoader\nfrom langchain_docling.loader import ExportType\n\nDATA_DIR = Path(\"data/it-kb\")\n\n\ndef collect_files(folder):\n    return sorted(path for path in folder.rglob(\"*\") if path.is_file())\n\n\ndef parse_files(files):\n    loader = DoclingLoader(\n        file_path=[str(path) for path in files],\n        export_type=ExportType.MARKDOWN,\n    )\n    return loader.load()\n\n\ndef fix_ocr_date(match):\n    return match.group().replace(\"S\", \"5\").replace(\"O\", \"0\")\n\n\ndef clean_text(text):\n    text = re.sub(r\"\\b[\\dSO]{2}/[\\dSO]{2}/[\\dSO]{4}\\b\", fix_ocr_date, text)\n    lines = [line for line in text.splitlines()\n             if not line.strip() or re.search(r\"[A-Za-z0-9|]\", line)]\n    return \"\\n\".join(lines)\n\n\ndef extract_metadata(path, text):\n    doc_id = re.match(r\"DOC-[A-Z-]+\\d+|CR-\\d{4}-\\d{4}\", path.name)\n    version = re.search(r\"Version:?\\s*\\|?\\s*([\\d.]+)\", text)\n    level = re.search(r\"Classification:?\\s*\\|?\\s*(Public|Internal|Confidential|Restricted)\", text)\n    return {\n        \"doc_id\": doc_id.group() if doc_id else path.stem,\n        \"version\": version.group(1) if version else None,\n        \"access_level\": level.group(1).lower() if level else \"internal\",\n    }\n\n\ndef ingest(folder):\n    documents = parse_files(collect_files(folder))\n    for document in documents:\n        path = Path(document.metadata[\"source\"])\n        document.page_content = clean_text(document.page_content)\n        document.metadata.update(extract_metadata(path, document.page_content))\n    return documents\n```",
+       "options": [
+        {
+         "text": "`doc_id` None, `version` None, `access_level` internal",
+         "correct": false
+        },
+        {
+         "text": "`doc_id` from the file name, `version` None, `access_level` None",
+         "correct": false
+        },
+        {
+         "text": "`doc_id` from the file name, `version` None, `access_level` internal",
+         "correct": true
+        },
+        {
+         "text": "`doc_id` from the file name, `version` 1.0, `access_level` restricted",
+         "correct": false
+        }
+       ],
+       "explanation": "The Document gets “`doc_id` from the file name, `version` None, `access_level` internal”. With no ID in the file name, `path.stem` is used; with no version, None is stored; and with no Classification label, the default access level internal is used.",
+       "status": "regenerate",
+       "remark": "The given code runs ingest() on a folder that holds a screenshot\nafter this sentence add the screenshot below it\nthe continue with the rest of the question The screenshot has no ID, no version and no Classification label in its text. What metadata does its Document get?"
+      },
+      {
+       "key": "di_ingest_001_tf_true",
+       "variant": "tf_true",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the function ingest() cleans each document's text before extracting its metadata.",
+       "options": [
+        {
+         "text": "True",
+         "correct": true
+        },
+        {
+         "text": "False",
+         "correct": false
+        }
+       ],
+       "explanation": "This is true. ingest() cleans the text first, so the version and access level are read from the clean text.",
+       "status": "regenerate",
+       "remark": "provide the ingest() code"
+      },
+      {
+       "key": "di_ingest_001_tf_false",
+       "variant": "tf_false",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "In a data ingestion pipeline, the function ingest() returns one Document per page, so a ten-page PDF gives ten Documents.",
+       "options": [
+        {
+         "text": "True",
+         "correct": false
+        },
+        {
+         "text": "False",
+         "correct": true
+        }
+       ],
+       "explanation": "This is false. ingest() returns one Document per file, so a ten-page PDF gives one Document with all its text.",
+       "status": "regenerate",
+       "remark": "provide the ingest() code"
+      },
+      {
+       "key": "di_ingest_001_sb_two",
+       "variant": "sb_two",
+       "type": "MULTIPLE_CHOICE",
+       "stem": "Consider the following statements about the function ingest() in a data ingestion pipeline:\n\nStatement I: A document with no Classification label gets the access level internal.\nStatement II: A document with no version on its cover gets the version 1.0.\n\nWhich of the given statements is/are correct?",
+       "options": [
+        {
+         "text": "Only Statement I",
+         "correct": true
+        },
+        {
+         "text": "Only Statement II",
+         "correct": false
+        },
+        {
+         "text": "Both Statement I and Statement II",
+         "correct": false
+        },
+        {
+         "text": "Neither Statement I nor Statement II",
+         "correct": false
+        }
+       ],
+       "explanation": "Statement I is correct: with no label, the default access level internal is used. Statement II is incorrect, because a document with no version gets None, not 1.0.",
+       "status": "regenerate",
+       "remark": "chnage the statements and provide the respective code"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "expand_terms": {
+  "OCR": "Optical Character Recognition"
+ }
+}

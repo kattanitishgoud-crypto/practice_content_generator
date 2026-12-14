@@ -1,0 +1,713 @@
+[
+  {
+    "question_id": "3f35c020-1df2-4e37-ad0a-806b195e7f73",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When Google AI Overviews produced harmful outputs like recommending glue in pizza sauce in May 2024, what was the root cause identified?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Google AI Overviews Failure",
+        "ANALYZE",
+        "google_ai_overviews_failure",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The underlying language model had a critical technical defect that caused hallucinations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The team launched without asking \"What could go wrong here?\" before deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Google engineers acted unethically by ignoring known safety warnings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The training data contained deliberate misinformation inserted by bad actors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Google AI Overviews failure was not caused by a broken model or unethical intent — the team simply skipped the foundational responsible AI question of \"What could go wrong here?\" before launch.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e54ef20-7270-4e55-906c-c80fb058e0e9",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI Ethics asks _\"Should we build this?\"_ while Responsible AI asks _\"How do we build it the right way?\"_ — this means Ethics provides the \\_\\_\\_\\_\\_\\_\\_ and Responsible AI provides the practice.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "AI Ethics vs Responsible AI",
+        "UNDERSTAND",
+        "ethics_vs_responsible_ai",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "regulation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "why",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The relationship between AI Ethics and Responsible AI is captured in the principle that \"Ethics is the why; Responsible AI is the how,\" where ethics supplies the values and responsible AI turns them into checks, tests, and documents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2e640f25-ed75-42f8-8442-77ad9adadbdf",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In modern AI products that use many models, keeping a human watching critical decisions is a core part of the oversight and testing checkpoint before launch.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Three Checkpoints Before Launch",
+        "UNDERSTAND",
+        "oversight_and_testing_checkpoint",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The oversight and testing checkpoint explicitly requires testing models often and keeping a human watching critical decisions, analogous to a cricket DRS where the AI suggests but a human decides.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9cfb4c75-be9a-4d34-8697-624b770d55e8",
+    "question_key": "q04_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are required properties of training data under the clean and accurate data checkpoint for responsible AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Three Checkpoints Before Launch",
+        "APPLY",
+        "clean_accurate_data_requirement",
+        "q04_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Good quality and diverse",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Free of obvious bias",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A fair picture of the people the AI will serve",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sourced exclusively from proprietary internal databases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The clean and accurate data checkpoint specifies that training data must be good quality, diverse, free of obvious bias, and a fair picture of the people the AI will serve — proprietary sourcing is not listed as a requirement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fb91a08e-4d55-488a-8bea-f1ad90e4dfa9",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Under the ethical design checkpoint, the goal of an AI system must align with the team's values, the law, and what society expects.\nStatement II: If a team cannot clearly state out loud what their AI is for, they should proceed with launch and clarify the purpose afterward.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Core Principles of Responsible AI",
+        "ANALYZE",
+        "ethical_design_principles",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The ethical design checkpoint states that the AI's goal must match the team's values, the law, and societal expectations, and that if the team cannot say out loud what the AI is for, they should pause — not proceed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fbf54d2-fcc1-455c-ab3e-93f7f4483375",
+    "question_key": "q06_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each question in the decision framework (Column A) with what it is designed to surface (Column B).\n**Column A**\n1. Is this an appropriate use?\n2. What could go wrong?\n3. Who checks the output?\n**Column B**\nP. Identifies the person responsible for verifying AI responses\nQ. Distinguishes legitimate use from misuse such as submitting AI work as one's own\nR. Surfaces risks like biased advice or data leakage",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Decision Framework for AI Use",
+        "UNDERSTAND",
+        "apply_decision_framework_questions",
+        "q06_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "1 → Q, 2 → R, 3 → P",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "1 → P, 2 → Q, 3 → R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1 → R, 2 → P, 3 → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1 → Q, 2 → P, 3 → R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — \"Is this an appropriate use?\" distinguishes legitimate use from misuse (Q), \"What could go wrong?\" surfaces risks like biased advice or data leakage (R), and \"Who checks the output?\" identifies the person responsible for verifying AI responses (P).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a64e35bf-fff7-4d89-be41-9c68b73e7974",
+    "question_key": "q07_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI tools like ChatGPT are reliable sources for real-time regulatory information because their training data is continuously updated to reflect current rules.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Understanding AI Limitations",
+        "UNDERSTAND",
+        "understanding_ai_limitations",
+        "q07_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI training data has a cutoff date and is not continuously updated, making AI tools unreliable for real-time information or current regulations without independent verification.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b43d5c42-ce28-4245-832b-3e35c7ce31d3",
+    "question_key": "q08_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following categories of information should never be pasted into an AI tool, based on responsible data privacy practice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Protecting Data Privacy",
+        "APPLY",
+        "protecting_data_privacy",
+        "q08_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Confidential company or organisational information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Personal data belonging to oneself or others",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Proprietary code, strategies, or client datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Responsible AI practice prohibits pasting confidential organisational information, personal data, and proprietary code or client datasets into AI tools, as illustrated by the Samsung 2023 incident where confidential code sent to ChatGPT reached third-party servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8a82ddf-e3f8-4fdf-9df9-1841c40f9c27",
+    "question_key": "q09_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why should every AI-generated output be treated as a draft requiring fact-checking, even when the AI expresses high confidence?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Verifying AI Outputs",
+        "UNDERSTAND",
+        "verifying_ai_outputs",
+        "q09_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI tools are legally prohibited from providing final answers in regulated industries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI can sound confident even when it is completely wrong, so outputs must be verified against trusted sources",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Drafts are required by most AI licensing agreements before outputs can be used",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Confident AI outputs are more likely to contain plagiarised content than uncertain ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The verification habit is grounded in the fact that AI can sound confident even when completely wrong, which is why every output must be checked for logical sense, corroboration from trusted sources, and professional agreement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "230b709f-794a-4fce-bd25-be13e0ac4a25",
+    "question_key": "q10_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Documenting AI use means recording which tool was used, what it was asked to do, how its output was used, and what was \\_\\_\\_\\_\\_\\_\\_ — because many industries now require this for AI-assisted decisions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Documenting AI Use",
+        "APPLY",
+        "documenting_ai_use",
+        "q10_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "published externally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "changed or verified",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "deleted after review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "approved by management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The documentation habit requires tracking what was changed or verified in the AI's output, alongside the tool used, the prompt, and how the output was applied, as industries increasingly mandate records of AI-assisted decisions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6b2037b4-cdea-40fd-bbb5-e7634003da8a",
+    "question_key": "q11_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes when full automation without human review is appropriate under responsible AI practice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Human Oversight in Decisions",
+        "EVALUATE",
+        "human_oversight_decisions",
+        "q11_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When the AI model has been tested and certified by an independent framework such as ISO/IEC 42001",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the decision affects only financial data and not personal information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the AI has consistently produced accurate outputs over a defined trial period",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Responsible AI practice holds that important recommendations and decisions affecting people should never be fully automated — a human must review or evaluate the AI's input before acting, regardless of certification or past accuracy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a12e0d7-c1e0-41f0-9c0e-cb8b8d1cb4a8",
+    "question_key": "q12_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each responsible AI framework or standard (Column A) with its defining characteristic (Column B).\n**Column A**\n1. NIST AI Risk Management Framework\n2. ISO/IEC 42001\n3. Responsible AI Institute\n**Column B**\nP. An international standard against which companies can be certified for AI management systems\nQ. An independent body that verifies how responsible an AI system actually is\nR. A US government framework structured around four steps: Govern, Map, Measure, Manage",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Frameworks and Resources",
+        "UNDERSTAND",
+        "identify_responsible_ai_frameworks",
+        "q12_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "1 → R, 2 → P, 3 → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "1 → P, 2 → R, 3 → Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1 → R, 2 → Q, 3 → P",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1 → Q, 2 → P, 3 → R",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct — the NIST AI RMF is the US government framework with four steps: Govern, Map, Measure, Manage (R); ISO/IEC 42001 is the international standard companies can be certified against (P); and the Responsible AI Institute is the independent body that verifies how responsible an AI system actually is (Q).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62e8877e-8596-4520-877d-d44f1a86f058",
+    "question_key": "q13_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does operationalising the fairness principle require a team to do, beyond a one-time check at launch?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Core Principles of Responsible AI",
+        "APPLY",
+        "fairness_in_practice",
+        "q13_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Publish the model's fairness scores publicly so users can audit them independently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Check whether the AI treats everyone equally across groups on a recurring basis, such as monthly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Restrict the AI's use to demographic groups that were well-represented in the training data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Delegate fairness monitoring to the external framework provider rather than the internal team",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fairness in practice means checking whether the AI applies the same rules to men, women, every region, and every age group — not just before launch but on an ongoing basis such as every month.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a9edba6d-7753-495f-975a-67c6a5e0c204",
+    "question_key": "q14_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following actions fulfil the transparency principle in responsible AI practice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Core Principles of Responsible AI",
+        "APPLY",
+        "transparency_requirements",
+        "q14_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Informing the user that they are interacting with an AI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Showing the user where the AI's answer came from",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Ensuring the AI never expresses uncertainty to avoid confusing users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Keeping the model's architecture confidential to protect intellectual property",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Transparency in practice requires telling users \"AI is talking to you\" and showing where the answer came from — suppressing uncertainty or hiding architecture details are not part of the transparency principle as defined.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "18dd642c-ca8a-4498-8c2e-10c59ed722e8",
+    "question_key": "q15_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The accountability principle in responsible AI requires that every AI version has a clear owner — someone who built it, approved it, and knows how to switch it off.\nStatement II: Accountability is satisfied once an AI system passes pre-launch testing, after which ownership responsibility transfers to the end users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Responsible AI",
+        "Core Principles of Responsible AI",
+        "ANALYZE",
+        "accountability_ownership",
+        "q15_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Accountability means every AI version has a clear owner responsible for who built it, who approved it, and how to switch it off — responsibility does not transfer to end users after launch testing.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

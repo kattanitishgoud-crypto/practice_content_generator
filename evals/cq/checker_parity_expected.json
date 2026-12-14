@@ -1,0 +1,441 @@
+{
+ "planted_t1": {
+  "errors": {
+   "di_parser_001": [
+    "given-missing",
+    "type"
+   ],
+   "di_parser_001_tf_true": [],
+   "di_parser_001_tf_false": [],
+   "di_parser_001_fill": [],
+   "di_bad_001": [
+    "avoid-term",
+    "banned-phrase",
+    "banned-phrase",
+    "dup-option",
+    "expl-option-ref",
+    "given-missing",
+    "hype",
+    "length",
+    "length",
+    "option-period",
+    "you"
+   ],
+   "di_bad_001_tf_true": [
+    "banned-phrase",
+    "explanation",
+    "option-count",
+    "tf",
+    "tf"
+   ],
+   "di_bad_001_fill": [
+    "fill",
+    "grammar",
+    "link"
+   ],
+   "di_bad_001_all": [
+    "all-none",
+    "banned-phrase"
+   ],
+   "di_bad_001_match": [
+    "match",
+    "match",
+    "match"
+   ],
+   "di_metadata_001": [],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": []
+  },
+  "warns": {
+   "di_parser_001": [
+    "length"
+   ],
+   "di_parser_001_tf_true": [
+    "step-name"
+   ],
+   "di_parser_001_tf_false": [
+    "step-name"
+   ],
+   "di_parser_001_fill": [],
+   "di_bad_001": [
+    "explanation"
+   ],
+   "di_bad_001_tf_true": [
+    "explanation",
+    "step-name"
+   ],
+   "di_bad_001_fill": [
+    "step-name"
+   ],
+   "di_bad_001_all": [
+    "analogy",
+    "explanation"
+   ],
+   "di_bad_001_match": [],
+   "di_metadata_001": [
+    "length"
+   ],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": []
+  },
+  "quiz": []
+ },
+ "data_ingestion_final": {
+  "errors": {
+   "di_pipeline_steps_001": [],
+   "di_pipeline_steps_001_tf_true": [],
+   "di_pipeline_steps_001_tf_false": [],
+   "di_pipeline_steps_001_sb_two": [],
+   "di_pipeline_steps_001_fill": [],
+   "di_pipeline_steps_001_match": [],
+   "di_pipeline_steps_001_order": [],
+   "di_load_step_001": [],
+   "di_load_step_001_tf_true": [],
+   "di_load_step_001_tf_false": [],
+   "di_load_step_001_fill": [],
+   "di_load_step_001_sb_two": [],
+   "di_load_step_001_code": [],
+   "di_load_step_001_code_fix": [],
+   "di_parsing_001": [],
+   "di_parsing_001_v2": [],
+   "di_parsing_001_scenario": [],
+   "di_parsing_001_tf_true": [],
+   "di_parsing_001_tf_false": [],
+   "di_parsing_001_fill": [],
+   "di_parsing_001_sb_two": [],
+   "di_parser_types_001": [],
+   "di_parser_types_001_scenario": [],
+   "di_parser_types_001_match": [],
+   "di_parser_types_001_tf_true": [],
+   "di_parser_types_001_tf_false": [],
+   "di_parser_types_001_fill": [],
+   "di_parser_types_001_sb_two": [],
+   "di_ocr_001": [],
+   "di_ocr_001_scenario": [],
+   "di_ocr_001_tf_true": [],
+   "di_ocr_001_tf_false": [],
+   "di_ocr_001_fill": [],
+   "di_ocr_001_sb_two": [],
+   "di_docling_001": [],
+   "di_docling_001_match": [],
+   "di_docling_001_tf_true": [],
+   "di_docling_001_tf_false": [],
+   "di_docling_001_fill": [],
+   "di_docling_001_sb_two": [],
+   "di_why_docling_001": [],
+   "di_why_docling_001_scenario": [],
+   "di_why_docling_001_all": [],
+   "di_why_docling_001_tf_true": [],
+   "di_why_docling_001_tf_false": [],
+   "di_why_docling_001_sb_two": [],
+   "di_clean_001": [],
+   "di_clean_001_scenario": [],
+   "di_clean_001_tf_true": [],
+   "di_clean_001_tf_false": [],
+   "di_clean_001_sb_two": [],
+   "di_clean_001_code": [],
+   "di_metadata_001": [],
+   "di_metadata_001_scenario": [],
+   "di_metadata_001_match": [],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": [],
+   "di_ingest_001": [],
+   "di_ingest_001_code": [],
+   "di_ingest_001_tf_true": [],
+   "di_ingest_001_tf_false": [],
+   "di_ingest_001_sb_two": []
+  },
+  "warns": {
+   "di_pipeline_steps_001": [
+    "length"
+   ],
+   "di_pipeline_steps_001_tf_true": [],
+   "di_pipeline_steps_001_tf_false": [],
+   "di_pipeline_steps_001_sb_two": [],
+   "di_pipeline_steps_001_fill": [],
+   "di_pipeline_steps_001_match": [],
+   "di_pipeline_steps_001_order": [],
+   "di_load_step_001": [],
+   "di_load_step_001_tf_true": [],
+   "di_load_step_001_tf_false": [],
+   "di_load_step_001_fill": [],
+   "di_load_step_001_sb_two": [],
+   "di_load_step_001_code": [],
+   "di_load_step_001_code_fix": [],
+   "di_parsing_001": [],
+   "di_parsing_001_v2": [],
+   "di_parsing_001_scenario": [],
+   "di_parsing_001_tf_true": [],
+   "di_parsing_001_tf_false": [],
+   "di_parsing_001_fill": [],
+   "di_parsing_001_sb_two": [],
+   "di_parser_types_001": [],
+   "di_parser_types_001_scenario": [],
+   "di_parser_types_001_match": [],
+   "di_parser_types_001_tf_true": [],
+   "di_parser_types_001_tf_false": [],
+   "di_parser_types_001_fill": [],
+   "di_parser_types_001_sb_two": [],
+   "di_ocr_001": [],
+   "di_ocr_001_scenario": [],
+   "di_ocr_001_tf_true": [],
+   "di_ocr_001_tf_false": [],
+   "di_ocr_001_fill": [],
+   "di_ocr_001_sb_two": [],
+   "di_docling_001": [],
+   "di_docling_001_match": [],
+   "di_docling_001_tf_true": [],
+   "di_docling_001_tf_false": [],
+   "di_docling_001_fill": [],
+   "di_docling_001_sb_two": [],
+   "di_why_docling_001": [],
+   "di_why_docling_001_scenario": [
+    "length"
+   ],
+   "di_why_docling_001_all": [],
+   "di_why_docling_001_tf_true": [],
+   "di_why_docling_001_tf_false": [],
+   "di_why_docling_001_sb_two": [],
+   "di_clean_001": [],
+   "di_clean_001_scenario": [],
+   "di_clean_001_tf_true": [],
+   "di_clean_001_tf_false": [],
+   "di_clean_001_sb_two": [],
+   "di_clean_001_code": [],
+   "di_metadata_001": [],
+   "di_metadata_001_scenario": [],
+   "di_metadata_001_match": [],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": [],
+   "di_ingest_001": [],
+   "di_ingest_001_code": [],
+   "di_ingest_001_tf_true": [],
+   "di_ingest_001_tf_false": [],
+   "di_ingest_001_sb_two": []
+  },
+  "quiz": []
+ },
+ "data_ingestion_before_r2": {
+  "errors": {
+   "di_pipeline_steps_001": [],
+   "di_pipeline_steps_001_tf_true": [],
+   "di_pipeline_steps_001_tf_false": [],
+   "di_pipeline_steps_001_sb_two": [
+    "expand"
+   ],
+   "di_pipeline_steps_001_fill": [],
+   "di_pipeline_steps_001_match": [
+    "expand"
+   ],
+   "di_pipeline_steps_001_order": [],
+   "di_load_step_001": [
+    "banned-phrase",
+    "banned-phrase"
+   ],
+   "di_load_step_001_tf_true": [
+    "banned-phrase"
+   ],
+   "di_load_step_001_tf_false": [
+    "expand"
+   ],
+   "di_load_step_001_fill": [],
+   "di_load_step_001_sb_two": [
+    "banned-phrase",
+    "banned-phrase"
+   ],
+   "di_load_step_001_code": [
+    "banned-phrase",
+    "banned-phrase"
+   ],
+   "di_load_step_001_code_fix": [
+    "banned-phrase",
+    "banned-phrase"
+   ],
+   "di_parsing_001": [
+    "banned-phrase"
+   ],
+   "di_parsing_001_v2": [],
+   "di_parsing_001_scenario": [],
+   "di_parsing_001_tf_true": [],
+   "di_parsing_001_tf_false": [],
+   "di_parsing_001_fill": [],
+   "di_parsing_001_sb_two": [],
+   "di_parser_types_001": [],
+   "di_parser_types_001_scenario": [
+    "expand"
+   ],
+   "di_parser_types_001_match": [],
+   "di_parser_types_001_tf_true": [],
+   "di_parser_types_001_tf_false": [],
+   "di_parser_types_001_fill": [],
+   "di_parser_types_001_sb_two": [],
+   "di_ocr_001": [
+    "expand"
+   ],
+   "di_ocr_001_scenario": [],
+   "di_ocr_001_tf_true": [
+    "expand"
+   ],
+   "di_ocr_001_tf_false": [
+    "expand"
+   ],
+   "di_ocr_001_fill": [
+    "expand"
+   ],
+   "di_ocr_001_sb_two": [
+    "expand"
+   ],
+   "di_docling_001": [],
+   "di_docling_001_match": [
+    "expand"
+   ],
+   "di_docling_001_tf_true": [],
+   "di_docling_001_tf_false": [
+    "expand"
+   ],
+   "di_docling_001_fill": [],
+   "di_docling_001_sb_two": [
+    "expand"
+   ],
+   "di_why_docling_001": [],
+   "di_why_docling_001_scenario": [],
+   "di_why_docling_001_all": [],
+   "di_why_docling_001_tf_true": [],
+   "di_why_docling_001_tf_false": [
+    "expand"
+   ],
+   "di_why_docling_001_sb_two": [],
+   "di_clean_001": [
+    "expand"
+   ],
+   "di_clean_001_scenario": [
+    "expand",
+    "glyph",
+    "glyph"
+   ],
+   "di_clean_001_tf_true": [
+    "expand"
+   ],
+   "di_clean_001_tf_false": [],
+   "di_clean_001_sb_two": [],
+   "di_clean_001_fill": [
+    "expand"
+   ],
+   "di_clean_001_code": [
+    "glyph"
+   ],
+   "di_metadata_001": [],
+   "di_metadata_001_scenario": [],
+   "di_metadata_001_match": [],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": [],
+   "di_ingest_001": [],
+   "di_ingest_001_code": [],
+   "di_ingest_001_tf_true": [],
+   "di_ingest_001_tf_false": [],
+   "di_ingest_001_sb_two": []
+  },
+  "warns": {
+   "di_pipeline_steps_001": [
+    "step-name"
+   ],
+   "di_pipeline_steps_001_tf_true": [
+    "step-name"
+   ],
+   "di_pipeline_steps_001_tf_false": [
+    "step-name"
+   ],
+   "di_pipeline_steps_001_sb_two": [
+    "step-name"
+   ],
+   "di_pipeline_steps_001_fill": [],
+   "di_pipeline_steps_001_match": [],
+   "di_pipeline_steps_001_order": [],
+   "di_load_step_001": [
+    "step-name"
+   ],
+   "di_load_step_001_tf_true": [
+    "step-name"
+   ],
+   "di_load_step_001_tf_false": [
+    "step-name"
+   ],
+   "di_load_step_001_fill": [],
+   "di_load_step_001_sb_two": [
+    "step-name"
+   ],
+   "di_load_step_001_code": [],
+   "di_load_step_001_code_fix": [],
+   "di_parsing_001": [],
+   "di_parsing_001_v2": [],
+   "di_parsing_001_scenario": [],
+   "di_parsing_001_tf_true": [],
+   "di_parsing_001_tf_false": [],
+   "di_parsing_001_fill": [],
+   "di_parsing_001_sb_two": [],
+   "di_parser_types_001": [],
+   "di_parser_types_001_scenario": [],
+   "di_parser_types_001_match": [],
+   "di_parser_types_001_tf_true": [],
+   "di_parser_types_001_tf_false": [],
+   "di_parser_types_001_fill": [],
+   "di_parser_types_001_sb_two": [],
+   "di_ocr_001": [],
+   "di_ocr_001_scenario": [],
+   "di_ocr_001_tf_true": [],
+   "di_ocr_001_tf_false": [],
+   "di_ocr_001_fill": [],
+   "di_ocr_001_sb_two": [],
+   "di_docling_001": [],
+   "di_docling_001_match": [],
+   "di_docling_001_tf_true": [],
+   "di_docling_001_tf_false": [],
+   "di_docling_001_fill": [],
+   "di_docling_001_sb_two": [],
+   "di_why_docling_001": [],
+   "di_why_docling_001_scenario": [],
+   "di_why_docling_001_all": [],
+   "di_why_docling_001_tf_true": [],
+   "di_why_docling_001_tf_false": [],
+   "di_why_docling_001_sb_two": [],
+   "di_clean_001": [
+    "step-name"
+   ],
+   "di_clean_001_scenario": [
+    "step-name"
+   ],
+   "di_clean_001_tf_true": [
+    "step-name"
+   ],
+   "di_clean_001_tf_false": [
+    "step-name"
+   ],
+   "di_clean_001_sb_two": [
+    "step-name"
+   ],
+   "di_clean_001_fill": [
+    "step-name"
+   ],
+   "di_clean_001_code": [
+    "step-name"
+   ],
+   "di_metadata_001": [],
+   "di_metadata_001_scenario": [],
+   "di_metadata_001_match": [],
+   "di_metadata_001_tf_true": [],
+   "di_metadata_001_tf_false": [],
+   "di_metadata_001_sb_two": [],
+   "di_ingest_001": [],
+   "di_ingest_001_code": [],
+   "di_ingest_001_tf_true": [],
+   "di_ingest_001_tf_false": [],
+   "di_ingest_001_sb_two": []
+  },
+  "quiz": []
+ }
+}

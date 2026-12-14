@@ -1,0 +1,980 @@
+[
+  {
+    "question_key": "playwright_browser_automation_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code first installs Playwright and then uses the `playwright codegen` command to generate a browser automation script for the given URL.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "9de1727f-caaf-49d3-be03-6ace4cf7d92b",
+        "wrong_answers": [
+          "Installs Playwright but fails to generate any script.",
+          "Generates a browser automation script without installing Playwright.",
+          "Outputs an error due to missing dependencies."
+        ],
+        "output": [
+          "Installs Playwright and generates a browser automation script."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npm install playwright\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code installs Playwright and uses the `playwright codegen` command to generate a browser automation script successfully.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code installs Playwright and generates a browser automation script successfully. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "2e8a74de-6041-47cd-a978-c509c0bc5771",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npm install playwright\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `npx playwright` command requires Playwright to be installed first. Without running `npm install playwright`, the command fails.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What error occurs in the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "22d6569d-42ac-4d6c-ba05-5697dad2a354",
+        "wrong_answers": [
+          "The `codegen` command is not supported by Playwright.",
+          "The URL provided is invalid, causing the script generation to fail.",
+          "The `--output` flag is not recognized by Playwright."
+        ],
+        "output": [
+          "Playwright is not installed, causing the `npx playwright` command to fail."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `npx playwright` command requires Playwright to be installed first using `npm install playwright`. Adding this installation step fixes the issue.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the minimal fix needed for the given code snippet to work correctly?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b05d7801-d61e-4780-b5f2-48f12e4c48ab",
+        "wrong_answers": [
+          "Replace `npx playwright` with `npm playwright`.",
+          "Remove the `--output` flag from the command.",
+          "Change the URL to `https://localhost:5173`."
+        ],
+        "output": [
+          "Add `npm install playwright` before running the `npx playwright` command."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code installs Playwright and uses its `codegen` feature to automate browser interactions and generate a test script for the EduReach chatbot.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the purpose of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "69011212-f9ac-4d1b-9e5e-be0a8e09f5a7",
+        "wrong_answers": [
+          "To manually test the EduReach chatbot.",
+          "To create AI-based test cases for the EduReach backend.",
+          "To replace all manual testing processes for EduReach."
+        ],
+        "output": [
+          "To automate browser interactions and generate a test script for the EduReach chatbot."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npm install playwright\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `codegen` command opens the specified URL in a browser, records user interactions, and generates a test script based on those interactions.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the `codegen` command in the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c9f39c04-bff1-4ff6-9258-56caed66f548",
+        "wrong_answers": [
+          "It validates the URL and generates a test script without opening a browser.",
+          "It installs Playwright and generates a test script simultaneously.",
+          "It opens the specified URL but does not generate any test script."
+        ],
+        "output": [
+          "It opens the specified URL in a browser and records user interactions to generate a test script."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npm install playwright\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "playwright_browser_automation_ctxt",
+    "question_id": "32440f14-4f59-4442-8f0b-f04c6031ded1",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Generates a test script named `playwright-script.js` for the EduReach chatbot hosted at `http://localhost:5173`."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "npm install playwright\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The code installs Playwright and uses its `codegen` feature to generate a browser automation test script for the specified URL.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "playwright_browser_automation_cfib",
+    "question_id": "93946176-def1-45ea-b8a7-0a790cba2821",
+    "question_text": "What should replace the blank to ensure the command generates a browser automation script successfully?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Automation Testing",
+      "Playwright",
+      "UNDERSTAND",
+      "using_playwright_for_browser_automation",
+      "playwright_browser_automation_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Generates a test script named `playwright-script.js` for the EduReach chatbot hosted at `http://localhost:5173`."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "<InlineBlank>npm install playwright</InlineBlank>\nnpx playwright codegen http://localhost:5173 --output=playwright-script.js",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Adding `npm install playwright` ensures Playwright is installed before running the `npx playwright codegen` command, allowing it to generate the script successfully.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "testsprite_in_cursor_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code uses `echo` to print the exact string describing TestSprite MCP's features, which matches OPTION_1.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7b1a71c9-da82-4898-a45a-1eea6bde22e3",
+        "wrong_answers": [
+          "TestSprite MCP generates scripts for browser automation.",
+          "TestSprite MCP exclusively tests backend systems.",
+          "TestSprite MCP only supports manual testing workflows."
+        ],
+        "output": [
+          "TestSprite MCP reads intent, runs tests, and identifies fixes."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"TestSprite MCP reads intent, runs tests, and identifies fixes.\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `echo` command outputs the exact string provided, which matches the statement in the question.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"TestSprite MCP reads intent, runs tests, and identifies fixes.\" True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f8471fba-ae21-4594-8dc5-5cad4fc00134",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"TestSprite MCP reads intent, runs tests, and identifies fixes.\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Without quotes, the `echo` command interprets the text as separate arguments, leading to incorrect formatting.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What error does the given code snippet contain?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7701e1d4-a5cc-45d3-a65a-6fb0d6c07cf1",
+        "wrong_answers": [
+          "The `echo` command is not valid in Shell.",
+          "TestSprite MCP does not support these features.",
+          "The command requires a semicolon at the end."
+        ],
+        "output": [
+          "Missing quotes around the string causes incorrect output."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo TestSprite MCP reads intent runs tests and identifies fixes",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Adding quotes ensures the `echo` command treats the entire string as one argument, producing the correct output.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What minimal fix makes the given code snippet output correctly?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "0b20988f-3f9e-474d-81b1-72409dd64e13",
+        "wrong_answers": [
+          "Replace `echo` with `print`.",
+          "Add a semicolon at the end of the command.",
+          "Use the `cat` command instead of `echo`."
+        ],
+        "output": [
+          "Add quotes around the string."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo TestSprite MCP reads intent runs tests and identifies fixes",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `echo` command outputs the provided string, describing TestSprite MCP's features.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "949622a7-b063-4bbb-8f62-79062624de25",
+        "wrong_answers": [
+          "Generates a browser automation script.",
+          "Tests backend systems exclusively.",
+          "Runs manual testing workflows."
+        ],
+        "output": [
+          "Prints a description of TestSprite MCP's features to the console."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"TestSprite MCP reads intent, runs tests, and identifies fixes.\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The conditional checks if the value of the variable `tool` is equal to \"TestSprite MCP\" using the `==` operator.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional in the given code snippet check?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f6041022-49a7-4f37-b152-5cc750ab924c",
+        "wrong_answers": [
+          "Whether `tool` is empty.",
+          "Whether `tool` contains a numeric value.",
+          "Whether `tool` is a valid Shell command."
+        ],
+        "output": [
+          "Whether the variable `tool` matches \"TestSprite MCP\"."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "if [[ \"$tool\" == \"TestSprite MCP\" ]]; then\n  echo \"Tool is TestSprite MCP.\"\nelse\n  echo \"Tool is not TestSprite MCP.\"\nfi",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_in_cursor_ctxt",
+    "question_id": "7bcf1ba8-5816-477c-82fb-ec3c414b3d0c",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "TestSprite MCP reads intent, runs tests, and identifies fixes."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"TestSprite MCP reads intent, runs tests, and identifies fixes.\"",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `echo` command outputs the exact string provided in the argument.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "testsprite_in_cursor_cfib",
+    "question_id": "dde28ae8-76b1-4b51-ac6b-6c99f0e06049",
+    "question_text": "What should replace the blank to achieve the stated result?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "UNDERSTAND",
+      "exploring_testsprite_in_cursor",
+      "testsprite_in_cursor_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "TestSprite MCP reads intent, runs tests, and identifies fixes."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo <InlineBlank>\"TestSprite MCP reads intent, runs tests, and identifies fixes.\"</InlineBlank>",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Adding quotes around the string ensures the `echo` command treats it as a single argument and outputs it correctly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "testsprite_cursor_connection_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code outputs the steps required to connect TestSprite MCP to Cursor, which involves creating an API key and installing the MCP.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet output?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "74eefbea-e036-462d-b076-352cb45349d7",
+        "wrong_answers": [
+          "Connecting TestSprite MCP to Cursor\nStep 1: Install a browser plugin\nStep 2: Restart Cursor",
+          "Connecting TestSprite MCP to Cursor\nStep 1: Write custom scripts for integration\nStep 2: Run the scripts",
+          "Connecting TestSprite MCP to Cursor\nStep 1: Use TestSprite in standalone mode\nStep 2: Skip integration"
+        ],
+        "output": [
+          "Connecting TestSprite MCP to Cursor\nStep 1: Create an API key on TestSprite\nStep 2: Add the API key and install the MCP in Cursor"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Create an API key on TestSprite\"\necho \"Step 2: Add the API key and install the MCP in Cursor\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code explicitly includes the line `echo \"Step 1: Create an API key on TestSprite\"`, which prints this text to the console.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"Step 1: Create an API key on TestSprite\" to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "6cb40a5b-be77-46c8-bd09-254fbf326c7c",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Create an API key on TestSprite\"\necho \"Step 2: Add the API key and install the MCP in Cursor\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The error is that the steps described are incorrect. Connecting TestSprite MCP to Cursor requires creating an API key and installing the MCP, not installing a browser plugin or restarting Cursor.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the error in the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "cff19fa0-a7e0-4154-a54f-1bc807df9f19",
+        "wrong_answers": [
+          "The code is missing the `echo` command for Step 2.",
+          "The code incorrectly uses `echo` instead of `print`.",
+          "The code fails to include a valid output redirection operator."
+        ],
+        "output": [
+          "The steps described are incorrect; they do not involve creating an API key or installing the MCP."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Install a browser plugin\"\necho \"Step 2: Restart Cursor\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because the original steps are incorrect; the correct steps involve creating an API key and installing the MCP in Cursor.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the minimal fix needed to correct the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "TestSprite in Cursor",
+      "Apply",
+      "Identify and fix incorrect steps in connecting TestSprite MCP",
+      "testsprite_cursor_connection_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c63786cb-b900-4803-9abe-6616cd599950",
+        "wrong_answers": [
+          "Add a comment explaining the incorrect steps",
+          "Replace `echo` with `print` for both lines",
+          "Add an output redirection operator to save the output to a file"
+        ],
+        "output": [
+          "Replace \"Install a browser plugin\" with \"Create an API key on TestSprite\" and \"Restart Cursor\" with \"Add the API key and install the MCP in Cursor\""
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Install a browser plugin\"\necho \"Step 2: Restart Cursor\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The snippet outputs the steps required to connect TestSprite MCP to Cursor, describing the process clearly.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the purpose of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b1e27c5d-ac6f-45c7-aef5-705325ce2d90",
+        "wrong_answers": [
+          "To install TestSprite MCP automatically.",
+          "To debug the TestSprite MCP installation process.",
+          "To verify that TestSprite MCP is already connected."
+        ],
+        "output": [
+          "To describe the process of connecting TestSprite MCP to Cursor."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Create an API key on TestSprite\"\necho \"Step 2: Add the API key and install the MCP in Cursor\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The conditional checks if the first argument is \"connect\" and executes the connection steps if true; otherwise, it shows an error message.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional logic in the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "988c8933-413e-4fee-baaf-067094e5fce1",
+        "wrong_answers": [
+          "It verifies the installation of TestSprite MCP.",
+          "It automatically installs TestSprite MCP without user input.",
+          "It checks for the existence of the API key before proceeding."
+        ],
+        "output": [
+          "It checks if the user provided \"connect\" as the argument and proceeds with the connection steps if true."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "if [ \"$1\" = \"connect\" ]; then\n  echo \"Connecting TestSprite MCP to Cursor\"\n  echo \"Step 1: Create an API key on TestSprite\"\n  echo \"Step 2: Add the API key and install the MCP in Cursor\"\nelse\n  echo \"Invalid command. Use 'connect' to proceed.\"\nfi",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "testsprite_cursor_connection_ctxt",
+    "question_id": "a43d2f51-d257-472c-997e-245f90087f6d",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Connecting TestSprite MCP to Cursor\nStep 1: Create an API key on TestSprite\nStep 2: Add the API key and install the MCP in Cursor"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: Create an API key on TestSprite\"\necho \"Step 2: Add the API key and install the MCP in Cursor\"",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The code uses `echo` to print each step required to connect TestSprite MCP to Cursor.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "testsprite_cursor_connection_cfib",
+    "question_id": "b5f1c769-4312-4322-9e91-5ed2cddf01aa",
+    "question_text": "What should replace the blank to achieve the stated result?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "AI-Assisted Testing",
+      "Connecting TestSprite",
+      "UNDERSTAND",
+      "connecting_testsprite_to_cursor",
+      "testsprite_cursor_connection_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Connecting TestSprite MCP to Cursor\nStep 1: Create an API key on TestSprite\nStep 2: Add the API key and install the MCP in Cursor"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "SHELL",
+        "code_data": "echo \"Connecting TestSprite MCP to Cursor\"\necho \"Step 1: <InlineBlank>Create an API key on TestSprite</InlineBlank>\"\necho \"Step 2: Add the API key and install the MCP in Cursor\"",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The blank should be filled with \"Create an API key on TestSprite\" to correctly describe the first step in connecting TestSprite MCP to Cursor.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

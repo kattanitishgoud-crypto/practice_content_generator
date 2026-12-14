@@ -1,0 +1,142 @@
+:root{--ink:#16181d;--muted:#6b7280;--line:#e6e8ec;--bg:#f7f8fa;--card:#fff;--accent:#3b5bdb;--accent-2:#e8edff;--ok:#1f9d55;--ok-bg:#e8f7ee;--bad:#c2410c;--bad-bg:#fff1e8;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+code,pre{font-family:"JetBrains Mono",ui-monospace,monospace}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 16px;cursor:pointer;color:var(--ink);transition:.15s}
+button:hover:not(:disabled){border-color:#c9ced6;background:#fafbfc}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+button.primary:hover:not(:disabled){background:#2f4bc4}
+button.link{border:0;background:none;padding:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+input,textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--accent-2);border-color:var(--accent)}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:24px;padding:12px 28px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top nav{margin-left:auto;display:flex;gap:16px;align-items:center;font-size:13px}
+.top nav a{color:var(--accent)}
+.steps{display:flex;gap:6px;list-style:none;margin:0;padding:0;font-size:13px;color:var(--muted)}
+.steps li{display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px}
+.steps li span{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--line);font-size:11px;font-weight:600}
+.steps li.now{background:var(--accent-2);color:var(--accent);font-weight:600}
+.steps li.now span{background:var(--accent);color:#fff}
+.steps li.done span{background:var(--ok);color:#fff}
+main{max-width:980px;margin:28px auto;padding:0 20px}
+footer{text-align:center;font-size:12px;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 28px;margin-bottom:18px}
+.card.narrow{max-width:420px;margin:60px auto}
+.card.center{text-align:center}
+.card.sticky{position:sticky;top:58px;z-index:4;box-shadow:0 6px 20px rgba(20,24,40,.06)}
+h2{margin:0 0 6px;font-size:22px}h3{margin:20px 0 8px;font-size:16px}h4{margin:16px 0 6px}
+.muted{color:var(--muted)}.err{color:var(--bad)}.warn{color:var(--bad)}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-top:16px}
+.row label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);flex:1;min-width:200px}
+.row label.inline{flex-direction:row;align-items:center;flex:0 1 auto;min-width:0}
+.row label.inline input{width:80px}
+.row.end{justify-content:flex-end}.row.between{justify-content:space-between;align-items:flex-start;margin-top:0}.gap{gap:10px}
+#loginForm{display:flex;gap:10px;margin-top:12px}#loginForm input{flex:1}
+.drop{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px dashed #cdd3dc;border-radius:var(--r);padding:36px;margin-top:16px;cursor:pointer;color:var(--muted);transition:.15s}
+.drop strong{color:var(--ink);font-size:16px}
+.drop.over,.drop:hover{border-color:var(--accent);background:var(--accent-2)}
+.files,.runs{list-style:none;padding:0;margin:12px 0 0}
+.files li,.runs li{padding:8px 0;border-bottom:1px solid var(--line)}
+.verdict{border-radius:12px;padding:16px 18px;background:var(--ok-bg)}
+.verdict.increase,.verdict.decrease{background:#fff7e0}
+.verdict strong{font-size:17px}.verdict p{margin:6px 0 0}
+.topics{list-style:none;padding:0}.topics li{padding:7px 0;border-bottom:1px solid var(--line)}
+.topics li.off{opacity:.65}
+.tag{font-size:11px;background:#f1f2f4;border-radius:6px;padding:2px 7px}
+.outcomes li{padding:4px 0}
+.fmt{display:inline-block;font:500 11px "JetBrains Mono",monospace;background:var(--accent-2);color:var(--accent);border-radius:6px;padding:2px 7px}
+.fmt.alt{background:#fff1d6;color:#9a5b00}
+.spinner{width:38px;height:38px;margin:10px auto;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.log{text-align:left;font:12.5px/1.6 "JetBrains Mono",monospace;color:#3c4250;background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:10px 14px;max-height:220px;overflow:auto;margin-top:14px}
+.log:empty{display:none}.log.tall{max-height:380px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:14px}
+.bar div{height:100%;width:0;background:var(--accent);transition:width .4s}
+.revhead p{margin:4px 0 14px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions .primary:last-child{margin-left:auto}.small{font-size:14px;font-weight:500}
+.q{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;margin-bottom:14px;border-left:4px solid #d4d8df}
+.q.ok{border-left-color:var(--ok)}
+.q header{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tick{display:flex;align-items:center;gap:8px;cursor:pointer}
+.tick input{width:20px;height:20px;accent-color:var(--ok)}
+.badge{font-size:11.5px;border-radius:99px;padding:2px 9px;background:#f1f2f4;color:var(--muted)}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}.badge.bad{background:var(--bad-bg);color:var(--bad)}.badge.new{background:var(--accent-2);color:var(--accent)}
+.outcome{font-size:13px;color:var(--muted);margin:10px 0 6px}
+.stem{font-weight:500;font-size:16px}
+.stem code,.opts code,.expl code{background:#f2f3f6;border-radius:5px;padding:1px 5px;font-size:.9em}
+pre.code{background:#0f1420;color:#e6e9f2;border-radius:10px;padding:14px 16px;overflow:auto;font-size:13px;line-height:1.5;margin:12px 0}
+.opts{list-style:none;padding:0;margin:12px 0}
+.opts li{display:grid;grid-template-columns:28px 1fr;gap:0 8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px}
+.opts li span{font-weight:600;color:var(--muted)}
+.opts li small{grid-column:2;color:var(--muted);font-size:12.5px}
+.opts li.right{border-color:#9bd8b4;background:var(--ok-bg)}
+.opts li.right span{color:var(--ok)}
+.expl{font-size:14px;margin:8px 0}
+.src{font-size:12.5px;color:var(--muted);font-style:italic}
+.issues{background:var(--bad-bg);border-radius:10px;padding:10px 14px;font-size:13.5px;margin:10px 0}
+.issues ul{margin:6px 0 0;padding-left:18px}
+.hist{font-size:13px;background:#fafbfc;border-radius:10px;padding:10px 14px;margin-top:6px}
+.hist div{padding:6px 0;border-bottom:1px solid var(--line)}
+.hide{display:none}
+.q textarea{width:100%;min-height:64px;margin-top:10px;resize:vertical}
+.zone{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.zone ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.lines{padding-left:18px}
+.modal{position:fixed;inset:0;background:rgba(15,20,32,.4);display:grid;place-items:center;z-index:20;padding:20px}
+.modal .card{max-width:520px;width:100%;margin:0;max-height:86vh;overflow:auto}
+.modal .card.wide{max-width:820px}
+.rules{padding-left:18px;font-size:14px}.rules li{margin-bottom:8px}
+@media (max-width:820px){.top{flex-wrap:wrap;gap:10px;padding:10px 16px}.steps{order:3;width:100%;overflow:auto}.card{padding:18px}.card.sticky{position:static}}
+
+/* ── Quiz Studio additions ─────────────────────────────────────────── */
+.brand small{font-weight:500;color:var(--muted,#687083);margin-left:6px;font-size:12px}
+.memory{max-width:1100px;margin:6px auto 0;padding:0 20px;font-size:12.5px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
+.mode{display:flex;flex-direction:column;gap:6px;border:1.5px solid #e4e7ec;border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .15s,box-shadow .15s}
+.mode input{display:none}
+.mode b{font-size:15px}
+.mode span{font-size:13px;color:#687083;line-height:1.45}
+.mode.on{border-color:#3b5bdb;box-shadow:0 0 0 3px rgba(59,91,219,.12)}
+.tabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.tabs button{border-radius:99px;padding:7px 14px}
+.tabs button.on{background:#3b5bdb;color:#fff;border-color:#3b5bdb}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.packs{padding-left:20px}
+.packs li{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}
+.pack{margin:18px 0 6px}
+.pack > h3{margin:0 0 2px}
+.q.variant{margin-left:22px;border-left:3px solid #e4e7ec}
+.q.base{border-left:3px solid #3b5bdb}
+.prev{background:#fff7e6;border:1px solid #f5d9a8;border-radius:8px;padding:6px 10px;font-size:13px}
+.warns{background:#f6f7f9;border-radius:8px;padding:6px 12px;font-size:13px;margin-top:8px}
+.warns ul{margin:4px 0 0;padding-left:18px}
+.done{margin-top:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.small{font-size:12.5px}
+@media (max-width:820px){.modes,.split{grid-template-columns:1fr}}
+
+.ptabs{display:flex;gap:4px;background:#eef1f6;border-radius:12px;padding:4px;margin-left:14px}
+.ptabs button{border:0;background:transparent;border-radius:9px;padding:8px 16px;font-weight:600;color:#4a5263;cursor:pointer}
+.ptabs button.on{background:#fff;color:#3b5bdb;box-shadow:0 1px 4px rgba(15,20,40,.12)}
+.ptabs button{white-space:nowrap}
+select{font:inherit;padding:10px 12px;border:1px solid var(--line,#e4e7ec);border-radius:10px;background:#fff;width:100%;margin-top:6px}
+.inline select{width:auto;margin:0 6px}
+#cost{white-space:nowrap}
+header.top{flex-wrap:wrap;row-gap:8px}
+.steps li{white-space:nowrap}
+.steps{flex:1;min-width:0;flex-wrap:wrap;justify-content:center}
+/* option text is one block, so inline code stays inside the sentence */
+.opts li .otext{min-width:0}
+.opts li .otext code{white-space:nowrap}
+/* compact pinned review bar; the help text scrolls away */
+.card.help{padding:14px 22px;margin-bottom:10px}
+.card.help p{margin:0}
+.card.sticky{padding:12px 22px;top:64px}
+.card.sticky h2{margin:0;font-size:20px}
+.card.sticky .revhead{align-items:center}
+.card.sticky .tabs{margin-top:8px}
+.hide{display:none!important}
+.q{scroll-margin-top:150px}
+.card.sticky{top:calc(var(--top-h, 64px) + 6px)}
+.q{scroll-margin-top:calc(var(--top-h, 64px) + 110px)}

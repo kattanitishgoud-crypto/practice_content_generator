@@ -1,0 +1,72 @@
+Productivity tools part2
+-----
+What is a key advantage of using QuizGecko?
+Saves time in creating quizzes and flashcards
+
+Transcribes live meetings
+
+Provides real-time citations
+
+Designs flowcharts automatically || here students dont know about citations
+-----
+What advantage does Perplexity provide to researchers?
+
+Converts spoken lectures into written transcripts
+
+Transforms plain text content into visual diagrams
+
+Provides accurate and referenced answers from web sources
+
+Creates practice quizzes and digital flashcards || Converts spoken lectures into written transcripts
+
+check it might provide partial correct answer
+-----
+Consider the following statements about AI Productivity Tools: || it is given statements not following
+-----
+Which tool is mentioned as similar to Napkin AI?
+
+( || where it is mentioned instead ask as 
+
+what are the laternative option to create ____ same sa napkin ai
+-----
+Which advantages does Otter AI provide?
+
+All of the above
+
+Never miss information
+
+Real-time transcription
+
+Hands-free note-taking || here in the 2nd option what is never miss information instead itr should be like in detail
+-----
+Miro AI
+
+Whimsical
+
+MyLens AI
+
+Scholar AI || check weather wrong options are wrong
+-----
+Never miss information
+
+Real-time transcription
+
+Hands-free note-taking
+
+All of the above || here option may jumbled 
+
+instead make it as all of the given options
+-----
+hightlight the keywords which are important consider this in all cases
+-----
+cq
+-----
+_______ works like a personal note-taker by transcribing and organizing lectures and meetings.
+
+Perplexity AI
+
+Otter AI
+
+Napkin AI
+
+QuizGecko || here the answer is otter ai but given napkin ai

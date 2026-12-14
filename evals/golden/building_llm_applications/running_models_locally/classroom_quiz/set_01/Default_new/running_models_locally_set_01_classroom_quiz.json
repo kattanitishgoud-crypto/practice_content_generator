@@ -1,0 +1,1866 @@
+[
+  {
+    "question_id": "980ba750-0879-437c-9efc-da6e6f3a4d74",
+    "question_key": "local_models_offline_benefit_01",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why can an AI chatbot running locally continue answering questions after the internet connection is lost?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model and the tool both run locally without any remote server",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model automatically reduces its own RAM usage when offline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tool caches earlier chatbot replies for reuse when offline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A one-time subscription fee unlocks a temporary offline mode",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because both the model and the tool running it operate entirely on the local computer, so no remote server connection is ever needed once the model is downloaded.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e745dae5-c393-49b3-936f-2d90bad854d5",
+    "question_key": "model_size_ram_match_02",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A laptop has exactly 8 GB of RAM and no dedicated GPU. Which model size is the best match for its capability?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "APPLY",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "3B, since it only needs 4 GB and leaves the most headroom",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "7B, since its 8 GB requirement fits the available RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "13B, since 16 GB is close enough to the available RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "70B, since more parameters always mean a better fit",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A 7B model needs 8 GB of RAM, which exactly matches the laptop's available memory, while 13B and 70B need far more RAM than is available.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c14299b0-3123-4ce9-8f5a-957fc03c5052",
+    "question_key": "coding_focused_model_03",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to run a local model mainly for writing and explaining code. Which model best fits this need?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Mistral",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Phi-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLaMA 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "CodeLlama is correct because it is built specifically for writing code and explaining code, unlike Mistral, which focuses on fast and efficient general responses, or Phi-3, which is valued for strong performance despite its small size.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b9989d66-88ac-4d06-8291-b41dfe075f58",
+    "question_key": "ollama_workflow_order_04",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the correct order of steps to get a chatbot running locally with Ollama?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "APPLY",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Install Ollama, then pull a model, then run the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Pull a model, then install Ollama, then run the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Run a model, then install Ollama, then pull the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Install Ollama, then run the model, then pull a model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The guide sets out installing Ollama first, then pulling the model with a command like ollama pull, and only then running it with ollama run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d263d701-a67c-401e-b815-f1e0119429a1",
+    "question_key": "local_models_offline_benefit_01_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which benefit of running AI models locally means your data never leaves your computer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Privacy",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Speed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cost",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Control",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Privacy is correct because running the model locally means your data never leaves your own computer, unlike sending it to a remote server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "797c279d-3e32-4437-addd-8e92f10006fc",
+    "question_key": "local_models_offline_benefit_01_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Running an AI model locally offers \\_\\_\\_\\_\\_\\_\\_ because your data never leaves your computer.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "REMEMBER",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Privacy",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Speed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cost",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Control",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Privacy fits the blank because keeping data on your own computer without sending it elsewhere is described as the privacy benefit.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c8cc958-f463-4028-9d09-98362b8d7f99",
+    "question_key": "local_models_offline_benefit_01_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Running an AI model locally lets you use it without paying a monthly subscription fee.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "REMEMBER",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because local models are free to use after the initial setup, with no subscription needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "51d4affe-c830-49af-be0e-1373f89264b0",
+    "question_key": "local_models_offline_benefit_01_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A locally running AI model must maintain an internet connection to generate responses.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "REMEMBER",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because a locally running model works completely offline once downloaded, requiring no internet connection.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47bf7b49-cf05-40cc-8e57-597d72b2cc8e",
+    "question_key": "local_models_offline_benefit_01_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Running an AI model locally keeps your data entirely on your own computer. Statement II: Running an AI model locally requires paying a monthly subscription fee. Which statement(s) are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because local models keep data on your own machine, while they remain free to use after setup with no subscription required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e35c9008-615a-4c2a-9df0-03b112c601ea",
+    "question_key": "local_models_offline_benefit_01_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are benefits of running an AI model locally?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Your data never leaves your computer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Responses arrive instantly without internet delays",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is free to use after the initial setup",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model automatically updates itself over the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2 and 3 are correct because privacy, speed and cost savings are the stated benefits of running models locally, while automatic internet updates are not mentioned.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d088ba58-0750-4159-8bf5-5d114d1d24a8",
+    "question_key": "local_models_offline_benefit_01_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes a benefit of running an AI model locally?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Your data stays on your own computer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "You get instant responses without internet delays",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "You avoid paying a monthly subscription fee",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options is correct because privacy, speed and cost savings are all genuine benefits of running an AI model locally.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "20dfc247-1db5-4457-9900-7087ff0cee76",
+    "question_key": "local_models_offline_benefit_01_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes running an AI model locally?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "UNDERSTAND",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires a constant internet connection to respond",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It sends your data to a remote server for processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It always requires a paid monthly subscription",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because local models work offline, keep data on your computer, and are free to use after initial setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "50f0ff46-0752-433a-b979-3e9bd9ca91c9",
+    "question_key": "local_models_offline_benefit_01_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each benefit in List I with its description in List II. List I: A. Privacy, B. Speed, C. Cost. List II: 1. Your data never leaves your computer, 2. No internet delays for responses, 3. Free to use after initial setup.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Benefits of Running Models Locally",
+        "REMEMBER",
+        "understand_offline_local_model_benefit",
+        "local_models_offline_benefit_01_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because privacy means data stays on your computer, speed means no internet delays, and cost means free use after setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d34284a7-ab86-4f07-b352-af2b386f4ca3",
+    "question_key": "model_size_ram_match_02_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A laptop has exactly 16 GB of RAM and is rated as a \"good\" laptop. Which model size fits this hardware exactly?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "APPLY",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "3B, since it needs only 4 GB, well below the available RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "7B, since it needs 8 GB, well below the available RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "13B, since it needs 16 GB, matching the laptop exactly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "70B, since it needs 64 GB, far exceeding the laptop's RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A 13B model requires 16 GB of RAM, which exactly matches the laptop's memory, while 3B and 7B underuse the capacity and 70B far exceeds it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b47719c7-f7de-46ca-a30a-633a889e30bb",
+    "question_key": "model_size_ram_match_02_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A model size of \\_\\_\\_\\_\\_\\_\\_ requires 16 GB of RAM to run.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "REMEMBER",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "3B",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "7B",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "13B",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "70B",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A 13B model needs 16 GB of RAM, unlike 3B (4 GB), 7B (8 GB), or 70B (64 GB+).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4fef81d1-b286-4080-812b-d87cc286b366",
+    "question_key": "model_size_ram_match_02_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A 3B model requires 4 GB of RAM to run.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "REMEMBER",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The 3B model needs 4 GB of RAM, making this statement true.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d081347-6dac-40b1-b12c-f8aa0e911fbc",
+    "question_key": "model_size_ram_match_02_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A 70B model requires 16 GB of RAM to run.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "REMEMBER",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A 70B model actually needs 64 GB or more of RAM, not 16 GB, so this statement is false.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eabea3f8-34ec-4d12-bcc5-2e3d7ae328a8",
+    "question_key": "model_size_ram_match_02_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A 7B model requires 8 GB of RAM. Statement II: A 13B model requires 16 GB of RAM.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "UNDERSTAND",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct since a 7B model needs 8 GB and a 13B model needs 16 GB of RAM.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e696c808-38c3-4629-95a2-8e5f54b15844",
+    "question_key": "model_size_ram_match_02_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which model sizes require at least 16 GB of RAM to run?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "UNDERSTAND",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "13B",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "70B",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "7B",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "3B",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "13B needs 16 GB and 70B needs 64 GB or more, while 7B needs only 8 GB and 3B needs only 4 GB.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c75fade0-5e6f-47de-af63-1d906028c876",
+    "question_key": "model_size_ram_match_02_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly pairs a model size with its RAM requirement?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "UNDERSTAND",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "3B requires 4 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "7B requires 8 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "13B requires 16 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three pairings are correct, so All of the given options is the right choice.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "beb24d9f-d395-4cb9-b21d-19ce75af7946",
+    "question_key": "model_size_ram_match_02_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly pairs a model size with its RAM requirement?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "UNDERSTAND",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "3B requires 8 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "7B requires 16 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "13B requires 4 GB of RAM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three pairings are wrong since 3B needs 4 GB, 7B needs 8 GB, and 13B needs 16 GB, so None of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1891374c-dd34-4eea-a699-738d7053bf96",
+    "question_key": "model_size_ram_match_02_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "List I\nA. 3B model\nB. 7B model\nC. 13B model\nD. 70B model\nList II\n1. 4 GB of RAM\n2. 8 GB of RAM\n3. 16 GB of RAM\n4. 64 GB or more of RAM\nMatch each model size in List I to its RAM requirement in List II.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "A Powerful Computer",
+        "Understanding Model Sizes",
+        "REMEMBER",
+        "hardware_requirements_model_sizes",
+        "model_size_ram_match_02_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct mapping is A-1, B-2, C-3, D-4 since 3B needs 4 GB, 7B needs 8 GB, 13B needs 16 GB, and 70B needs 64 GB or more.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c606248-15c3-4cd6-b4dc-d2a226c97123",
+    "question_key": "coding_focused_model_03_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer needs a local model known for fast, efficient responses. Which model fits best?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Mistral",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Phi-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLaMA 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Mistral is correct because it is recognized for fast and efficient responses, unlike CodeLlama which is built for code tasks, Phi-3 which is valued for smart performance despite its small size, and LLaMA 3 which handles general conversations and reasoning",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c3213a8c-b269-4ac7-8f9b-9abe6afbeaa0",
+    "question_key": "coding_focused_model_03_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ is the model best known for writing code and explaining code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "REMEMBER",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Mistral",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Phi-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLaMA 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "CodeLlama is correct because it is specifically built for writing code and explaining code, unlike the other models which focus on general conversation, speed, or compact performance",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cb3d04c8-7c8c-41c5-aa48-61c1b38484d0",
+    "question_key": "coding_focused_model_03_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "CodeLlama is good at writing code and explaining code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "REMEMBER",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true because CodeLlama is described as being good at writing code and explaining code",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc2be195-b9fd-4d03-83ce-469b2432ec47",
+    "question_key": "coding_focused_model_03_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Mistral is the model best suited for writing code and explaining code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false because Mistral is good at fast, efficient responses, while CodeLlama is the model built for writing and explaining code",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c3134d6-c195-4d0f-b4ee-8423669e0780",
+    "question_key": "coding_focused_model_03_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: CodeLlama is well suited for writing and explaining code. Statement II: LLaMA 3 is well suited for writing and explaining code. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because CodeLlama is built for writing and explaining code, while LLaMA 3 is good at general conversations, coding, and reasoning rather than specifically code writing and explaining",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c41eb5df-a480-4f0b-a4f5-9af714c96323",
+    "question_key": "coding_focused_model_03_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about CodeLlama?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CodeLlama is made by Meta",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama has a size of 7B",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama is good at writing code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama is good at fast, efficient responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "CodeLlama is made by Meta, comes in a 7B size, and is good at writing code, while fast and efficient responses describe Mistral, not CodeLlama",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "274483b9-70b1-42ae-9c54-87c21a27deaa",
+    "question_key": "coding_focused_model_03_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is true about CodeLlama?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "CodeLlama is made by Meta",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama is good at writing code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CodeLlama is good at explaining code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because CodeLlama is made by Meta and is good at both writing code and explaining code",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc5331c0-13f7-46b3-8a26-4cccacb28a1c",
+    "question_key": "coding_focused_model_03_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is true about Mistral for coding tasks?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Mistral is specifically built for writing code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Mistral is made by Meta",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Mistral is specifically built for explaining code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because Mistral is made by Mistral AI and is known for fast, efficient responses rather than being specifically built for writing or explaining code",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c434624f-2000-4993-82e7-d78ab02f0a50",
+    "question_key": "coding_focused_model_03_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each model in List I with its known strength in List II. List I: A. LLaMA 3, B. Mistral, C. Phi-3, D. CodeLlama. List II: 1. Fast and efficient responses, 2. Smart performance despite small size, 3. Writing and explaining code, 4. General conversations, coding, and reasoning",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Running Models Locally",
+        "Popular Models for Local Use",
+        "UNDERSTAND",
+        "select_model_for_coding_task",
+        "coding_focused_model_03_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-4, B-1, C-2, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-4, C-3, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-4, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-4, B-1, C-2, D-3 is correct because LLaMA 3 is good at general conversations, coding, and reasoning, Mistral is good at fast and efficient responses, Phi-3 is smart despite its small size, and CodeLlama is good at writing and explaining code",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2da1b5b2-82d1-4e2c-9251-4ca7a9c467ee",
+    "question_key": "ollama_workflow_order_04_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which step comes immediately after installing Ollama in the local setup workflow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pulling the model using the ollama pull command",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Running the model using the ollama run command",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Checking memory usage with free -h",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Removing a model using the ollama rm command",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Pulling the model with ollama pull is the step that follows installing Ollama, before the model can be run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5259cfd6-fc39-442f-9b1e-7cec97a44e9c",
+    "question_key": "ollama_workflow_order_04_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After installing Ollama, the command ollama \\_\\_\\_\\_\\_\\_\\_ is used to download a model before running it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "REMEMBER",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "pull",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "run",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "rm",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The word \"pull\" completes the command ollama pull, which downloads a model before it is run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cfeba871-1090-49ca-9690-7f092afb5cdb",
+    "question_key": "ollama_workflow_order_04_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Ollama must be installed before a model can be pulled or run",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "REMEMBER",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True, installing Ollama is the first step, done before pulling or running any model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4fb6ff3a-4701-4ded-b3f5-ef6b090e9b4e",
+    "question_key": "ollama_workflow_order_04_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A model is run with ollama run before it is downloaded with ollama pull",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "REMEMBER",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False, a model is first pulled with ollama pull and only afterward run with ollama run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d02fe47-1d4c-47dc-8585-f76de2993ee4",
+    "question_key": "ollama_workflow_order_04_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Ollama is installed on the computer before a model is pulled. Statement II: A model is run using ollama run before it is downloaded using ollama pull. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct, since Ollama is installed first, and a model must be pulled before it is run, contradicting Statement II.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c1c4b86-3003-49e7-988c-085912be2844",
+    "question_key": "ollama_workflow_order_04_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about the Ollama setup workflow are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ollama is installed before a model is pulled",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A model is downloaded using the ollama pull command",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A model is run using the ollama run command",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A model is run before Ollama is installed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Installing Ollama comes first, pulling uses ollama pull, and running uses ollama run, making OPTION_1, OPTION_2 and OPTION_3 correct while OPTION_4 reverses the order.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d1d2961-f45c-4679-9de6-5e7d0c9068f2",
+    "question_key": "ollama_workflow_order_04_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about the Ollama setup workflow are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ollama is installed as the first step of the workflow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A model is downloaded using the ollama pull command",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A model is run using the ollama run command",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are true, since installing Ollama, pulling with ollama pull, and running with ollama run are the three steps of the workflow, so All of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e9042fc8-ce7b-41cc-9825-9d14570cae35",
+    "question_key": "ollama_workflow_order_04_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these statements about the Ollama setup workflow is true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A model is run before Ollama is installed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A model is pulled only after it has already been run",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ollama is installed only after a model is downloaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements reverse the actual order, since Ollama is installed first, then a model is pulled, then run, so None of the given options is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "440d6e37-fa5f-4973-b1cc-02ac4fb39570",
+    "question_key": "ollama_workflow_order_04_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each workflow step in List I with its corresponding action in List II. List I: A. Install Ollama, B. Pull a Model, C. Run the Model. List II: 1. Type ollama run deepseek-r1:8b, 2. Download and install software from ollama.com, 3. Type ollama pull deepseek-r1:8b",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Ollama",
+        "Step-by-Step Guide Using Ollama",
+        "UNDERSTAND",
+        "ollama_setup_workflow",
+        "ollama_workflow_order_04_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-2, B-3, C-1 is correct because Ollama is installed via ollama.com, a model is pulled with ollama pull, and it is run with ollama run.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

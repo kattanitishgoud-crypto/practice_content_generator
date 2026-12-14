@@ -1,0 +1,38 @@
+Issue || description || status
+-----
+Add heading to the first section - Introduction || done
+-----
+Now that we’ve built a static website in Framer
+mention that in previous unit , we have built.... || done
+-----
+Now, let's make the portfolio website we built before responsive. We’ll go through this step-by-step.
+
+let's add responsiveness the port... || done
+-----
+keep the image instead of figma
+- download the image from figm, upload to S3 and add it here || done
+-----
+may be we should first set breakpoints and then preview? || done
+-----
+Click the "+" icon in the top-right corner of the view to add specific views for phone and tablet screens.
+
+add screenshot
+-  screenshot - where to click 
+- screenshot - after creating phone and tablet screens
+-----
+Making the Website Responsive
+
+
+keep all the steps in one section itself || done
+-----
+Best Practices for Responsive Design
+
+may not be needed i think as its not first time students doing responsive application || done
+-----
+Recap and Reflection
+
+may not be needed || done
+-----
+interactivity
+
+check if this is relevant here - as we are building static website || done

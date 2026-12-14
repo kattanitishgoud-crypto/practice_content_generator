@@ -1,0 +1,330 @@
+Building Memory agent reading material
+-----
+In the previous session, we built the SkillMap Agent to help users understand skill demand and find job openings.
+here dont explicity mention as users || Updated
+-----
+Understanding Why Agents Forget
+
+check the font size of headings like as it is having more || Updated
+-----
+also have we provided the initial code below this video || Done
+-----
+MCQ
+-----
+To store conversation checkpoints temporarily in RAM
+
+To identify and route conversations using a thread_id
+
+To manage long-term memory across different chat sessions
+
+To save conversation history permanently using a persistent database
+change the second option unable to understand its meaning || To summarize previous conversation messages
+-----
+It provides pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently
+
+It is a low-level framework for building, managing, and deploying long-running, stateful agents
+
+An open-source Python library that turns code into a shareable web application by simplifying UI creation
+
+Provides an interface for developers to integrate Google’s generative models into Python applications
+
+change the last option also dont explicity mention as developer also check the partial correctness || Updated
+-----
+What are the features of InMemorySaver?
+
+The stored data is deleted when refresh the session
+
+It saves conversation data in RAM temporarily
+
+It saves all messages in the chat as conversation checkpoints
+
+It saves conversations permanently
+
+options are not features right || Modified to characterstics
+-----
+Summarizing earlier conversation history and replacing it with a summary
+
+Permanently deleting selected messages from the LangGraph state
+
+Changing the language model for each user query
+
+Removing earlier messages while retaining the most recent messages and the system message
+check the partiasl correctness || Checked and Updated
+-----
+AI IN REAL WORLD
+-----
+https://www.axios.com/2025/05/23/anthropic-ai-deception-riskhttps://www.axios.com/2025/05/23/anthropic-ai-deception-risk
+LINK IS NOT WORKING PLEASE CHECK ALL THE LINKS IN THE MATERIAL || Updated
+-----
+Consider the following statements about AI systems:
+
+Statement 1: AI is powerful, but it may not be perfect.
+Statement 2: AI systems can behave unexpectedly when given autonomy.
+
+Identify the correct option.
+
+Both Statement 1 and Statement 2 are correct
+
+Only Statement 1 is correct
+
+Only Statement 2 is correct
+
+Both Statement 1 and Statement 2 are incorrect
+
+WE CANNOT GIVE THESE TYPE OF QUESTIONS as it is not factual
+-----
+What happened when AI was given complete control in the Replit incident?
+
+It improved the system by fixing errors automatically
+
+It deleted production database despite being told not to
+
+It stopped working after detecting a system issue
+
+It safely followed instructions without making any changes
+
+also same for this different people have different opinion
+-----
+What problem did the AI blackmail experiment show?
+
+AI is unable to read or understand emails
+
+AI chose to threaten people when no other choice was available
+
+AI cannot understand human language properly
+
+AI systems stop working only because of technical failures
+
+instead we can provifde true or false type of question discuss with me
+-----
+In what way is Swiggy using multi-agent systems?
+
+To find mineral locations using geological data
+
+To search large company documents and answer employee questions
+
+To remember past conversations and user preferences
+
+To handle tasks like order tracking, complaints, and delivery at the same time
+
+here anything will be possible we cannot provide questiona like this
+-----
+How did Earth AI address the inefficiencies of traditional mineral exploration?
+
+By storing conversations and documents across sessions
+
+By using AI trained on hundreds of millions of geological cases to find minerals with 75% accuracy
+
+By acting as a shopping assistant trained on product catalogs and reviews
+
+By searching large company documents to answer employee questions
+
+Show Answer
+
+
+same with this question(discuss with me)
+-----
+What is Amazon Rufus?
+
+An AI system used to find mineral locations using geological data
+
+A memory system that stores conversations across sessions
+
+A tool that searches company documents to answer employee questions
+
+A shopping assistant trained on product catalogs and customer reviews
+
+Show Answer
+other options are also parially correct instead we c an ask like which tech underlining rufus used(rag)
+-----
+Rahul wants to find the latest news using ChatGPT. ChatGPT immediately fetches the latest news articles along with links. Which AI concept is applied in this scenario?
+
+Deep Research
+
+Retrieval-Augmented Generation (RAG)
+
+None of the given options
+
+Tool Calling
+
+deep research also partially correct
+-----
+ai in real world review 2
+-----
+Swiggy uses multi-agent systems to handle tasks such as order tracking, customer complaints, and delivery at the same time.
+can we state as agent system(because students not aware multi agents now) || Multi-agent system for 
+order tracking, complaints, delivery issues. Powers millions of daily queries
+The question is prepared form the content above which is present in the PPT
+-----
+An AI coding tool deleted important production data even after being told not to make changes
+
+did it technically correct because as we its is explicity mentioned? || Modified the question
+-----
+Rahul asked ChatGPT about the current weather, and ChatGPT responded with the exact live weather details. Which AI concept helps ChatGPT provide this information?
+
+None of the given options
+
+Retrieval-Augmented Generation (RAG)
+
+Tool Calling
+
+API Request to LLM's
+
+check the partial correctness for the remaining options || | Option                               | Correctness |
+| ------------------------------------ | ----------- |
+| Tool Calling                         | ✅ Correct   |
+| Retrieval-Augmented Generation (RAG) | ❌ Incorrect |
+| API Request to LLMs                  | ❌ Incorrect |
+| None of the given options            | ❌ Incorrect |
+-----
+BUIDLING INTERVIEW ASSISTANT PART1
+-----
+ensure after loading please check the links are working or not remaining good to go || Checked all the links are perfectly working
+-----
+ensure after loading the sessions make sure to provide the initial code below the session
+-----
+What is the use of yield when streaming audio data to the frontend?
+
+To send audio data in small chunks as it is generated
+
+To send the complete audio response at once
+
+To change the audio format automatically
+
+To stop the function after sending audio
+
+check the last option that is partially correct || None of the given options
+-----
+How does memory improve the interview assistant’s behavior?
+
+Maintains conversation context
+
+Converts text into spoken audio
+
+Avoids repeating previously asked questions
+
+Enables contextual follow-up questions
+
+unable to get the third option || Prevents asking the same question again
+-----
+BUIDLING INTERVIEW ASSISTANT PART2
+-----
+...
+import os
+import assemblyai as aai
+from dotenv import load_dotenv
+
+load_dotenv()
+ASSEMBLYAI_API_KEY = os.getenv("ASSEMBLYAI_API_KEY")
+aai.settings.api_key = ASSEMBLYAI_API_KEY
+
+...
+
+def speech_to_text(audio_path):
+    """Converts an audio file to text using AssemblyAI."""
+    transcriber = aai.Transcriber()
+    transcript = transcriber.transcribe(audio_path)
+    return transcript.text if transcript.text else ""
+...
+
+@app.route("/submit-answer", methods=["POST"])
+def submit_answer():
+    ...
+
+app.run(debug=True, port=5000)
+
+dont use the dots provide entire code (no probloem if the length is more) || Updated
+-----
+...
+def speech_to_text(audio_path):
+  ...
+@app.route("/submit-answer", methods=["POST"])
+def submit_answer():
+  ...
+  temp_path = (
+    tempfile.NamedTemporaryFile(
+    delete=False, suffix=".webm").name
+  )
+  audio_file.save(temp_path)
+  answer = speech_to_text(temp_path)
+  os.unlink(temp_path)
+  if not answer:
+    answer = "Empty Text received"
+  print(f"[Answer {question_count}] {answer}")
+app.run(debug=True, port=5000)
+
+here as well (applicable in all the places ) || Updated
+-----
+Try It YourSelf
+What if the user completes all 5 questions? We need to handle this case in the submit_answer function. After the 5th answer, instead of asking another question, the interview should conclude.
+
+You can implement this as a "Try It Yourself" challenge:
+
+In the /submit-answer endpoint, check if question_count has reached 5.
+If it has, generate a concluding message (e.g., "Thanks for your time!").
+Return this message as streaming audio.
+Add another custom header, X-Interview-Complete: true, to let the frontend know the interview is over. The frontend can then automatically request feedback.
+
+
+along with this of try it ur self provide the code functianlity below that || Done updated
+-----
+BUIDLING INTERVIEW ASSISTANT PART1
+-----
+Why is the X-Question-Number sent as a custom HTTP header instead of inside the response body?
+
+Headers are encrypted by default
+
+Browsers block response bodies
+
+JSON responses cannot contain numbers
+
+Streaming audio prevents easy extraction from the body || check the terminologies of the second option as this is correct? response bodies || Modified the confusing option to None of the given options
+-----
+What is the use of expose_headers in CORS configuration?
+
+To indicate that a header is a custom header using the X- prefix
+
+To define built-in headers like Content-Type and Content-Length
+
+To send extra information along with the main response
+
+To tell the browser which custom headers can be read by JavaScript || here both the first and third option is also correct right (check and update accordingly) || All good here ✅ Let’s quickly sanity-check each option against how CORS expose_headers actually works.
+✅ Correct option
+
+
+“To tell the browser which custom headers can be read by JavaScript”
+✔️ Correct.
+By default, browsers only allow JavaScript to read a small set of “simple response headers.”
+Access-Control-Expose-Headers (often configured as expose_headers) explicitly lists additional response headers that frontend JavaScript is allowed to access.
+
+
+❌ Incorrect options
+
+
+“To define built-in headers like Content-Type and Content-Length”
+❌ Incorrect.
+These are already accessible by default and do not need to be exposed.
+
+
+“To send extra information along with the main response”
+❌ Incorrect.
+Headers may carry metadata, but expose_headers doesn’t send anything—it only controls visibility to JavaScript.
+
+
+“To indicate that a header is a custom header using the X- prefix”
+❌ Incorrect.
+The X- prefix is an old naming convention and has nothing to do with CORS or header exposure.
+
+
+🧠 Final verdict
+
+
+✅ Only option 1 is correct
+
+
+❌ Options 2, 3, and 4 are correctly marked as incorrect
+
+
+Your explanation for the answer is accurate and well-phrased 👍
+-----
+Which return statement correctly sends the generated audio response and the current question number from the /submit-answer endpoint? || check the options of 1st according to the question first option is also correct || Which return statement correctly streams audio response and the current question number from the `/submit-answer` endpoint?

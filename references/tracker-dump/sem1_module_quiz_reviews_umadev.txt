@@ -1,0 +1,514 @@
+Productivity tools
+-----
+Maria is conducting research interviews for her thesis. She needs accurate records of what each interviewee says but finds manual note-taking distracting and worries about missing important quotes. She needs to maintain eye contact and engage naturally with interviewees. Which tool would help her most? || consise the text maintaining the same context || done
+-----
+David is a college student attending a complex biochemistry lecture. He finds it difficult to listen, understand, and take detailed notes simultaneously. He wants to focus on understanding the concepts during class and review the complete lecture content later. What tool should David use? || consise the text maintaining the same context || done
+-----
+applicable for all the realted questions as above || done
+-----
+AI WORKFLOWS FOR ENHANCED PRODUCTIVITY
+-----
+QUESTION_TEXT: What is the primary purpose of the RSS Read node?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingrssfeedpurpose_quiz
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To schedule workflow execution
+OPTION_2: To import feed content from specified sources
+OPTION_3: To consolidate data into a unified object
+OPTION_4: To deliver results to external systems || check the last option as iot is partially correct || done
+-----
+QUESTIONTEXT: The \____________ node is used to import feed content from specified sources.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingrssfeedpurpose_quiz
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Schedule Trigger
+OPTION_2: RSS Read
+OPTION_3: HTTP Request
+OPTION_4: Aggregate || here http request also current right? || done
+-----
+Statement I: The HTTP Request node fetches published content from designated RSS feeds. || what is mean by designated || done
+-----
+QUESTION_TEXT: The HTTP Request node makes generic API calls to any external service endpoint. || why we are using generic || done
+-----
+QUESTION_TEXT: What is a key advantage of using HTTP Request node in n8n?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandinghttprequestpurpose_quiz
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It only works with specific popular APIs
+OPTION_2: It provides access to real-time data from any API service
+OPTION_3: It is limited to published feed content
+OPTION_4: It requires manual configuration for each request || what is mean by 4th option unable to understand || done change 4th option
+-----
+What is the missing node in the following workflow diagram? || instead can we repharse the text like which node is missing that is used to combine the data from  both the rss feed || done
+-----
+as discussed change the workflow related diagram which should not be rememebered instead it should be thinking || -
+-----
+QUESTION_TEXT: In the workflow shown below, which node is used to fetch published content from designated RSS feed sources? || what is meant by designated || done
+-----
+In a workflow, when you need to make an API call using the HTTP Request node, what role does the API endpoint play? || did api plays role instead make it as 
+what are the essential parameters required to send the request || done
+-----
+AI Image Generation
+-----
+LEARNINGOUTCOME: quizunderstandingimagetoimagegeneration
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Printing images on physical paper
+OPTION_2: Transforming one image into another based on style, content, or specific modifications
+OPTION_3: Copying images to different folders
+OPTION_4: Resizing images to fit different screens || check partial correctness here last option is also correct right || done
+-----
+QUESTION_TEXT: How do diffusion models work to generate an image from noise?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingdiffusionworking_mechanism
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: They start with noise and refine it step by step into a clear image.
+OPTION_2: They use a pre-trained model to directly generate the image.
+OPTION_3: They apply a neural network to transform random noise into structured patterns.
+OPTION_4: They combine multiple input images to create a new image. || same with this last two options also partially correct || done
+-----
+QUESTION_TEXT: Consider the following statements about AI image generation models:
+Statement I: Claude 3 Haiku is a closed source model created by Anthropic.
+Statement II: Open source models like FLUX.1 are freely available without licensing restrictions.
+Which statement is correct? || is claude 3 haliku is image generetion model
+
+also check for the remaining modals used in the questions the students must aware of it || done
+-----
+TOPIC: AI Image Generation
+SUB_TOPIC: AI Models
+QUESTIONKEY: closedsourcemodelsmultiplecorrect002
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: Which of the following are closed source AI image generation models? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: quizunderstandingclosedsource_models
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: GPT-4V (Vision)
+OPTION_2: Claude 3 Haiku
+OPTION_3: Gemini 2.5 Flash Image
+OPTION_4: QWEN2.5-VL
+CORRECTOPTION: OPTION1, OPTION2, OPTION3
+EXPLANATION: GPT-4V (Vision) from OpenAI, Claude 3 Haiku from Anthropic, and Gemini 2.5 Flash Image from Google are all closed source models. QWEN2.5-VL is an open source model from Alibaba that is freely available. Closed source models require licensing or API access.
+BLOOM_LEVEL: UNDERSTAND
+-END || remove the cluade related thing || done
+-----
+TOPIC: AI Image Generation
+SUB_TOPIC: AI Models
+QUESTIONKEY: closedsourcemodelsalloptions001
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: Which of the following statements about AI image generation models is correct?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingclosedsource_models
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: DALL-E 3 is a closed source model from OpenAI that requires API access
+OPTION_2: Stable Diffusion 3.5 is an open source model that is freely available
+OPTION_3: Claude 3 Haiku is a closed source model from Anthropic
+OPTION_4: All of the given options
+CORRECTOPTION: OPTION4
+EXPLANATION: All statements are correct. DALL-E 3 is indeed a closed source model requiring API access, Stable Diffusion is freely available open source software, and Claude 3 Haiku is a closed source model from Anthropic. These examples represent the key differences between open and closed source models in AI image generation.
+BLOOM_LEVEL: UNDERSTAND
+-END- || remove all the relavent occurence || done
+-----
+Claude 3 Haiku is a \____________ AI image generation model created by Anthropic. || remove this || done
+-----
+remove the questions related to open and closed source modals || done
+-----
+QUESTION_TEXT: Stable Diffusion 3.5 is best at rendering text in images. || check the technical correctness || technically right and used the sentence from tthe material
+-----
+QUESTIONTEXT: \____________ is a user-friendly web interface that acts as a control panel for Stable Diffusion. || dont use anologies as questions || done
+-----
+Online platforms for Stable Diffusion have credit systems and daily limits that can become expensive. || check the meaning and rephrase the text || done
+-----
+Stable Diffusion requires a paid subscription and monthly payments to use. || it is also true right because platforms offer stable diffusion are cost 
+instead rephrase the text like locally downloaded stable diffusion || done
+-----
+Statement I: Stable Diffusion is a powerful AI image generation model.
+Statement II: Stable Diffusion is completely free with no licensing costs. || did we talk about licensing cost anywhere || dpne
+-----
+AI Audio Generation
+-----
+QUESTION_TEXT: In the AI Podcast Generator workflow, why are two HTTP Request nodes used instead of just one? || repharse the text || done
+-----
+TOPIC: AI Audio Generation
+SUB_TOPIC: Platforms
+QUESTIONKEY: aiaudioplatformsv1
+BASEQUESTIONKEYS: NA
+QUESTION_TEXT: What is the main purpose of AI audio platforms like Murf.ai?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaiaudio_platforms
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To convert text or scripts into natural-sounding audio
+OPTION_2: To generate images from audio files
+OPTION_3: To host video conferencing sessions
+OPTION_4: To analyze network traffic patterns || change the third option || done
+-----
+QUESTIONTEXT: \_______ and _________ are popular platforms for AI speech/audio generation.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaiaudio_platforms
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: ElevenLabs and Murf.ai
+OPTION_2: Midjourney and DALL-E
+OPTION_3: Stable Diffusion and Adobe Firefly
+OPTION_4: Spotify and Apple Music || why not fourth option || done
+-----
+QUESTION_TEXT: What is the missing node in the following AI Podcast Generator workflow diagram? || repharse instead make it as whgich node is responsible for sending the murf api request and identify the missing node (kind of) || done
+-----
+QUESTION_TEXT: In the workflow below, what is the primary role of this missing node || same repharse the text as discussed || done
+-----
+QUESTION_TEXT: What would happen if the missing node was removed from the workflow? || same repharse the text as discussed || done
+-----
+QUESTION_TEXT: What is the missing node in the following AI Podcast Generator workflow diagram? || same repharse the text as discussed || done
+-----
+QUESTION_TEXT: What would happen if the missing node was removed from the workflow?
+
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizidentifyingmissinghttpnodeinpodcastworkflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The workflow would still work because Basic LLM Chain already generates audio
+OPTION_2: The podcast script would never reach Murf.ai for audio generation
+OPTION_3: The audio file would be downloaded automatically without conversion
+OPTION_4: The workflow would send data directly to email without processing
+CORRECTOPTION: OPTION2 || check the technical correctness because with the existing node as well we can directly call the mutf api || done
+-----
+check all the diagram questions and change the text accordingly || done
+-----
+In the workflow below, what is the primary role of this missing node? || instead which node is missing to send the audio back to frontend || done
+-----
+QUESTION_TEXT: Consider the following statements about No-Code platforms:
+
+Statement I: Claude Artifacts and V0 by Vercel are No-Code platforms with AI assistance.
+Statement II: No-Code platforms use visual builders for application development. || what is mean bu visual builder || done
+-----
+QUESTION_TEXT: What functionality does a Webhook provide in connecting a No-Code frontend application to n8n workflows?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingwebhooknode
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It stores data permanently in a cloud database
+OPTION_2: It encrypts all communication between frontend and backend
+OPTION_3: It receives incoming data from the frontend and automatically triggers the workflow execution
+OPTION_4: It manages user login credentials and authentication || check the partial correctness for the remaining questions as well || done
+-----
+QUESTION_TEXT: F5-TTS stores user data on cloud servers for future access and backup purposes. || did students know about cloud services || done
+-----
+AI AGENTS REVIEW
+-----
+QUESTION_TEXT: Which of the following best describes an AI agent?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaiagents
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A system that operates independently to achieve specific goals without constant human intervention
+OPTION_2: A tool that only provides suggestions and requires human approval for every action
+OPTION_3: A service that needs continuous human control and micromanagement to function
+OPTION_4: A platform for running pre-written scripts only || here students dont know about the scripts  check the 4th option it is incomplete || done
+-----
+QUESTIONTEXT: \____________ operates independently, reasons about problems, executes actions, and learns from successes and failures.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaiagent_capabilities
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: An AI Agent
+OPTION_2: A chatbot
+OPTION_3: A database
+OPTION_4: A software program || here chatbot can be ai agent right?
+check the partial correctness || Chatbots typically do not operate autonomously or learn from failures
+
+but i will chane the options
+-----
+Statement I: The AI Model performs goal understanding, planning and reasoning
+Statement II: The AI Model stores information and learns from past interactions
+
+Which statement is correct?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaimodel_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Only Statement I is correct
+OPTION_2: Only Statement II is correct
+OPTION_3: Both Statement I and II are correct
+OPTION_4: Neither Statement I nor II is correct
+CORRECTOPTION: OPTION1 || here stement two is also correct right || no because
+“Memory allows the agent to store information, learn from past interactions, and maintain context.”
+-----
+QUESTION_TEXT: Which statements correctly describe AI Model functions? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaimodel_role
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Goal understanding and planning and reasoning
+OPTION_2: Adaptive learning and decision-making
+OPTION_3: Web search and API interface access
+OPTION_4: Interpreting instructions and deciding on actions || here option 3 also correct right what is the difference || ❌ Option 3:
+
+“Web search and API interface access”
+
+Material clearly categorizes these under Tools.
+
+✅ Clearly incorrect
+✅ No overlap
+✅ Strong distractor
+-----
+QUESTION_TEXT: Which of the following are commonly used tools in AI agents? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingcommonaiagenttools
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Web Search for fetching up-to-date information
+OPTION_2: Image Generation for creating images from text
+OPTION_3: Retrieval for fetching information from external sources
+OPTION_4: Email application for sending notifications || what is the meaning of last option? || done
+-----
+QUESTIONTEXT: \____________ allows agents to store information, learn from past interactions, and maintain context and continuity
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingaiagent_memory
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Memory
+OPTION_2: Tools
+OPTION_3: AI Model
+OPTION_4: External systems || here external systems also correct right? || done
+-----
+MAKE SURE THE CORRECT ANSWER ALSO HAVE THE SAME LENGTH COMAPRED TO THE REMAINING OPTIONS
+-----
+QUESTION_TEXT: Which of the following tools are used in the Learning Path Generator?
+(Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandinglearningpathgeneratortools
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Serp API
+OPTION_2: Google Docs
+OPTION_3: Google Calendar
+OPTION_4: Slack || students dont know about slack || they know about it we introduced it in social meadia workfloe session
+-----
+In the Learning Path Generator workflow, which node is responsible for creating and updating the learning path  document in Google Docs?
+
+workflow
+
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandinglearningpathgeneratortools_image
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Google Gemini Chat Model
+OPTION_2: Create a document in Google Docs 
+OPTION_3: SerpAPI 
+OPTION_4: Create an event in Google Calendar
+CORRECTOPTION: OPTION2
+EXPLANATION: The "Create a document in Google Docs" node is responsible for creating and updating the learning path document in Google Docs.
+BLOOM_LEVEL: APPLICATION
+-END- || here in the image we are using the same docs image that makingit redundant instead use the names below it
+
+applicable for all the places || here i am only using one google doc option in the given options, so i guess there wont be any confusion to students
+-----
+AI shopping Assistant
+-----
+QUESTION_TEXT: Consider the following statements about the AI Shopping Assistant workflow:
+
+Statement I: The workflow fetches real-time product data from Amazon including prices and ratings.
+Statement II: Users receive personalized styling advice based on their preferences.
+Statement III: All interaction happens within Telegram without opening external websites.
+
+Which statements are correct? || here we are opening the external websites right when we click on the link || done changed the statement
+-----
+QUESTION_TEXT: Why is the Telegram Get File Node needed for audio messages in AI Shopping Assistant workflow?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizunderstandingfileretrieval
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Telegram only provides a File ID, so the node fetches the actual audio file
+OPTION_2: Telegram automatically deletes audio after 5 seconds of receiving it
+OPTION_3: The node converts audio from stereo to mono for processing
+OPTION_4: Users must manually upload files through this node to Telegram || change the third option unable to understand || done changed option to 
+
+OPTION_3: The node converts the voice message into text so the AI can understand it
+-----
+QUESTION_TEXT: In the AI Shopping Assistant workflow shown below, which node starts the workflow when a user sends a message?
+
+
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: quizidentifyingshoppingasstworkflowtrigger
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: The Telegram Trigger
+OPTION_2: The If Node 
+OPTION_3: The Code Node 
+OPTION_4: The AI Agent
+CORRECTOPTION: OPTIO || in the image we haven't provided the if node right then how can we put in the options || but in the sescond session we have used as it is a combined questions, i have used these node
+-----
+QUESTION_TEXT: Consider the following statements about the Telegram Trigger node in the workflow given below:
+
+
+Statement I: The node starts the workflow when a user sends a message via Telegram.
+Statement II: The node is used to fetch product data from Amazon using Scraper API || here clearly mention that which node is refaring in the statements || done
+-----
+QUESTION_TEXT: Consider the following statements about the Telegram Trigger node in the workflow given below:
+
+
+Statement I: The node starts the workflow when a user sends a message via Telegram.
+Statement II: The node checks message type and routes to different processing paths. || here clearly mention that which node is refaring in the statements || done
+-----
+QUESTION_TEXT: Consider the following statements about the If Node in the workflow given below:
+
+Statement I: The node checks message type and routes to appropriate processing paths.
+Statement II: The node retrieves audio files from Telegram using File ID. || here clearly mention that which node is refaring in the statements
+
+applicable in all the places || done
+-----
+Consider the following statements about the Code Node in the workflow given below: || image is not visible check properly || done
+-----
+QUESTION_TEXT: Match the following nodes with their primary purposes in the AI Shopping Assistant workflow:
+
+Nodes:
+
+If Node
+Telegram Trigger Node
+HTTP Request Node || images are not working check that || done
+-----
+QUESTION_TEXT: Examine the workflow shown in the image. Identify what is incorrect about this workflow sequence.
+
+OPTION_1: The workflow is perfectly correct
+OPTION_2: The true and false paths from the If Node are swapped
+OPTION_3: The Telegram Trigger node is missing
+OPTION_4: The AI Agent is in the wrong position || why it will be incorrect because the questioin itself not clear 
+
+discuss with me || done
+-----
+QUESTION_TEXT: Examine the workflow shown in the image. Identify what is incorrect about this workflow sequence.
+OPTION_1: The workflow is perfectly correct
+OPTION_2: The true and false paths from the If Node are swapped
+OPTION_3: The Telegram Trigger node is missing
+OPTION_4: The AI Agent is in the wrong position || same for this || done
+-----
+Agents with memory and Intro to MCP
+-----
+QUESTION_TEXT: What are the two main types of memory used in AI agents?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingmemory_types
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Short-Term Memory and Long-Term Memory
+OPTION_2: Active Memory and Passive Memory
+OPTION_3: Primary Memory and Secondary Memory
+OPTION_4: Temporary Memory and Permanent Memory || check the patial correctness becasue remaining are also can be called || check the partial correctness its right , but i will change the options
+-----
+QUESTIONTEXT: \____________ and _____________ are the two main types of memory used in AI agents.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingmemory_types
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Short-Term Memory and Long-Term Memory
+OPTION_2: Active Memory and Passive Memory
+OPTION_3: Working Memory and Storage Memory
+OPTION_4: Temporary Memory and Permanent Memory || check the patial correctness becasue remaining are also can be called || check the partial correctness its right , but i will change the options
+-----
+QUESTION_TEXT: Which of the following are main types of memory used in AI agents?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: identifyingmemory_types
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Short-Term Memory
+OPTION_2: Long-Term Memory
+OPTION_3: Primary memory
+OPTION_4: Temporary memory || check the patial correctness becasue remaining are also can be called || check the partial correctness its right , but i will change the options
+-----
+QUESTION_TEXT: What information does short-term memory include?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingshorttermmemory_content
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Recent messages, tool call results, and current task context
+OPTION_2: User preferences, historical data, and learned behaviors
+OPTION_3: System configurations, database schemas, and API endpoints
+OPTION_4: Long-term goals, strategic plans, and future predictions || second option is also correct right? || second option is for Long term memory
+-----
+QUESTION_TEXT: Short-term memory includes user preferences, historical interaction data, and learned behaviors. || same here || the statement is true for long term
+-----
+QUESTIONTEXT:  includes recent messages, results from tool calls, and current task context.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyingshorttermmemory_content
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Short-term memory
+OPTION_2: Long-term memory
+OPTION_3: Active memory 
+OPTION_4: AI Model
+CORRECTOPTION: OPTION1 || felt like incomplete question || QUESTION_TEXT: \_\_\_\_\_\_\_\_\_\_\_\_\_ includes recent messages, results from tool calls, and current task context.
+-----
+QUESTION_TEXT: What type of information does long-term memory retain?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: identifyinglongtermmemory_content
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: User preferences, historical interaction data, and learned behaviors
+OPTION_2: Recent messages, current session data, and active tasks
+OPTION_3: Temporary variables, cache data, and session tokens
+OPTION_4: System logs, error messages, and debug information || check the opartial correctness of third aand fourth option || checked the options are not partially correct
+-----
+QUESTIONTEXT: The \____________ is the maximum amount of text the model can process at once to generate a response.
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingcontextwindowlimitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Context window
+OPTION_2: Short-term memory
+OPTION_3: Chat history
+OPTION_4: Session key
+CORRECTOPTION: OPTION1 || third option can also be correct right || Context window = the capacity/limit
+Chat history = the content stored (different concept)
+-----
+QUESTION_TEXT: What are characteristics of the context window? (Select all that apply)
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MORETHANONEMULTIPLE_CHOICE
+LEARNINGOUTCOME: understandingcontextwindowlimitations
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It is the maximum amount of text the model can process at once
+OPTION_2: It limits short-term memory
+OPTION_3: It automatically expands when needed
+OPTION_4: It stores information permanently
+CORRECTOPTION: OPTION1, OPTION_2 || unable tro connect with the 2nd option || Short-term memory is limited by the context window
+-----
+QUESTION_TEXT: How does an agent without memory handle interactions? || rephrase the text || QUESTION_TEXT: What happens when an agent operates without memory?
+-----
+QUESTION_TEXT: Which image represents the node that enables standardized tool integration through MCP servers rather than storing conversation history? || why conversation history is discussed here || done
+-----
+QUESTION_TEXT: In the workflow shown below, which node provides the AI model for the agent? || not adding value for this
+-----
+QUESTION_TEXT: In the workflow shown below, what is the purpose of connecting Mistral Cloud Chat Model to the AI Agent's Chat Model input? || same here || removed
+-----
+QUESTION_TEXT: What is the role of Mistral Cloud Chat Model in the workflow shown below? || checkj all and relavent varients as well || removed

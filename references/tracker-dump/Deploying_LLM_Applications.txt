@@ -1,0 +1,23 @@
+Building UI for LLM Applications
+-----
+Question || Input
+-----
+What happens to the temporary link generated using demo.launch()? || Are we mentioned about temporary link the session
+
+Check and update accordingly
+-----
+Which command installs google-generativeai? || I think this is from the previous session
+
+Check and update
+-----
+When using a Gradio Interface with multiple input components, how does Gradio know which input is passed to which parameter of the function? || Did we mentioned this in the session
+-----
+Deploying LLM Applications
+-----
+What happens to the temporary link created using demo.launch() once the Colab notebook is closed? || Use the correct option as It stops after closing notebook.
+
+In question we asked what happens right?
+-----
+General Inputs || Maintain proper question text format
+
+For one question code like app.py in backticks and in some questions it is missing ans appearing like plain text.

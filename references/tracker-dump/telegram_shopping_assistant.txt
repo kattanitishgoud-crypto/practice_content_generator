@@ -1,0 +1,3 @@
+What are the common challenges users face when searching for products online in traditional e-commerce platforms? || I think we shouldn't touch these in mcqs becuase, now the amazon has rufus which is an AI shopping assistant
+-----
+QUESTION_TEXT: What types of input does the AI Shopping Assistant on Telegram support? || Basically it supports image as well. But we haven't added that support in our workflow

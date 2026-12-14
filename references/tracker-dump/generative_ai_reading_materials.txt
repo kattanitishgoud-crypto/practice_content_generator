@@ -1,0 +1,717 @@
+Introduction to Generative ai Reading material || Status || Introduction to Generative ai Reading material(review-2)
+-----
+including how they work and their role in text generation.(here not only text right include audio video images ) || done
+-----
+add the introduction part  after the main heading like 
+
+AI is revolutionizing the way we build websites. In this unit we will build a static website using Gen AI and understand the importance of learning technologies to make the best use of Generative AI(change accordingly) || done || 1.1 Generative AI Applicationscheck the font as 1 and 1.1 are same instead keep it as 2 || done
+-----
+segregate the sections properly as provided in the refarence example md file || done || 1.1.1 Text Generation
+
+add samll description below it like what is text generation tools
+
+applicable to audio mucic video ,code ,applications || done
+-----
+https://learning.ccbp.in/course?c_id=6d41f350-76d5-4337-9be0-3fe0b26b1b26&t_id=2eb327eb-536d-4a33-ba64-4b93efe5dbd1&s_id=33f377d3-9b7d-4d60-8a87-480a456d3182 use this style for prompt || check the note as it should be keep in 
+
+<MultiLineNote><MultiLineNote/> || done
+-----
+add the generative ai introduction image || done || Pre-trained models are trained on large, general-purpose datasets. They have broad knowledge and can perform a variety of tasks out-of-the-box.
+change the defination refer the speaker notes for your refarence || done
+-----
+It is one of the most powerful tools for creativity and problem-solving.(this is relavent to the topic)
+-----
+2. Generative AI Overview
+Generative AI is shaping the future of technology, tackling global challenges like climate change, poverty, and disease. It has the potential to revolutionize creativity, making it one of the most transformative tools ever created.
+
+2.1 Knowledge Capabilities of Generative AI
+Millions of books
+1 billion websites
+Wikipedia
+Analytical thinking
+Problem-solving
+Creativity
+(no need this instead use image) || done
+-----
+use the links separetly as it is not visible properly(applicable in all) || done
+-----
+These tools help in generating creative content quickly. For instance, Rytr can generate creative story plots, titles, and outlines within seconds, while Claude can help with generating educational content by filling in gaps in understanding through recursive questioning.
+
+(as recursive questioning is not understood properly refer the speaker notes for any terminologies if its have and use the handson part also) || done
+-----
+text generation traditional way and using gen ai is not explaned explain that (refer in all cases) || done
+-----
+AI image generation tools like DALL·E 3 are trained on large datasets of images, enabling the creation of visuals without the need for expensive equipment or models. These tools make it possible to generate highly creative images from text descriptions, which significantly streamlines the creative process.
+
+include the prompt and link clearly(check in all cases) || done
+-----
+Generative AI can also create full-length videos from text descriptions, eliminating the need for manual shooting and editing. Tools like Runway ML and Kling make video creation easier by transforming written descriptions into visually stunning video content. These tools are trained on large datasets and can generate complex video narratives in a fraction of the time it would take to create them manually.
+
+same here (incldue the links and  prompt ) || done
+-----
+generative ai created a movie(not included include the video) || video unable to download
+-----
+code generation and application building is not added || done
+-----
+enormous possibilities not added || done
+-----
+include landscape image || done
+-----
+Microsoft: $80B in AI data centers, $13B into OpenAI.
+Google: $75B in AI infra (Gemini), integrated into Workspace and Cloud.
+Apple: Leading AI acquisitions, with 32 AI startups purchased in 2023.
+
+
+instead add images || done
+-----
+5. LLMs – The Brain Behind Generative AI
+
+
+check the font as it is part of main session right so the font size should be less || done
+-----
+massive text datasets (students nit aware of the datasets here)
+-----
+include llm image || done
+-----
+pretrained llm modals not included || done
+-----
+Hugging Face is a leading hub for AI models, datasets, and tools, providing a platform for sharing and accessing cutting-edge models. It is an essential tool for developers and researchers in the field of Natural Language Processing (NLP).
+
+here the defination and termonologies are not known to students || done
+-----
+7.2 Key Features of Hugging Face
+Models: Hugging Face hosts a large repository of pre-trained models, including transformers for NLP tasks like text generation, summarization, translation, and more.
+Transformers: Hugging Face’s transformer library is one of the most popular open-source libraries for working with transformer models like GPT, BERT, and T5.
+Datasets: The platform also provides a range of datasets, making it easy for developers to experiment with AI models.
+Inference Providers: Hugging Face integrates with providers like Together AI, Replicate, and Cohere to run models on cloud servers.
+
+
+the above part is not discussed in the session right? || done
+-----
+include the data which are discussed in the session dont include out of box content here || done
+-----
+8.1 What are AI Workflows?
+AI workflows are sequences of steps that connect large language models (LLMs) with other digital tools like calendars, social media accounts, and apps to automate specific tasks.
+
+9. Building AI Workflows with Tools
+9.1 Tools for Building AI Workflows
+Power Automate
+Zapier
+Make.com
+These platforms allow users to connect AI services with everyday applications like Gmail, Slack, or Google Sheets.
+
+9.2 Example Workflow: Summarizing an Article and Posting on Social Media
+Trigger: Upload an article to Google Sheets.
+AI Summarization: Use LLMs to summarize the article.
+Route to Platforms: Customize the post for LinkedIn, Instagram, or Facebook.
+Auto Post: Publish the content on the chosen platforms.
+
+
+this is not present in trhe session right || done
+-----
+self review before send for review main points to note
+
+- check the content present in the ppt is covered in the reading material
+- dont include the keywwords and termoinalogies which are not present and unfamiliar to students || done
+-----
+Working with Files || Status
+-----
+https://learning.ccbp.in/course?c_id=62e43c70-ee74-4afe-8d1c-26ca9c22947a&t_id=9d06355e-30ad-41c5-aac5-722191f53567&s_id=edbf6b8b-b775-4a07-991f-a7d7f0b25d23
+
+refer this and update the recap in the same type
+-----
+Agenda of the Session
+Working with Image Files
+Working with Audio and Video
+Working with Excel, CSV, PDF, DOC & PPT Files
+
+(write this in explanation type)
+-----
+not included about the providers and missed the information
+-----
+Compare and analyze data:
+Combining or analyzing information from files and documents to create something new:
+                    Understand and visualize the data
+                    Compare two documents
+                    Analyze trends over time
+
+Extract data:
+Pulling out specific information from a document or spreadsheet:
+                     Find a topic inside a document
+                     Extract specific sections of a document
+                     Get key quotes or important lines
+
+Understand and Reformat information:
+Reshaping information from documents without changing its essence:
+                     Give feedback on what’s written
+                     Summarize the main points
+                     Rewrite in a new style or tone
+                     Turn a presentation into a document
+
+
+
+
+check the formatting here
+-----
+upload s3 urls in all type of images
+-----
+prompt strcuture should be as discussed
+-----
+divide in to sectrions also segregate it properly same as provided in the resource (looking confused)
+-----
+Working with Files
+Agenda of the Session
+Working with Image Files
+Working with Audio and Video
+Working with Excel, CSV, PDF, DOC & PPT Files
+1. Understanding the Power of Generative AI
+AI models like Gemini, Claude, and Llama are designed to analyze different file types, helping users:
+
+Compare and analyze data:
+Combining or analyzing information from files and documents to create something new:
+                    Understand and visualize the data
+                    Compare two documents
+                    Analyze trends over time
+
+Extract data:
+Pulling out specific information from a document or spreadsheet:
+                     Find a topic inside a document
+                     Extract specific sections of a document
+                     Get key quotes or important lines
+
+Understand and Reformat information:
+Reshaping information from documents without changing its essence:
+                     Give feedback on what’s written
+                     Summarize the main points
+                     Rewrite in a new style or tone
+                     Turn a presentation into a document
+
+2. Working with Image Files
+Supported Image Formats: .jpg, .png, .gif
+
+Food & Nutrition Advice:
+
+AI can analyze food images to estimate nutritional content, such as the number of calories and protein levels. This can be especially useful for health-conscious individuals looking to monitor their food intake or plan meals.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124644/calory-count_iyz5to.jpg 
+Prompt:
+
+AI can provide a fun and lighthearted review of food images. This could be used in a casual context where the user wants both a rating and some humorous or constructive feedback.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1751969580/mess-food_uzcnxy.jpg
+Prompt:
+
+AI can analyze an image of ingredients and suggest recipes based on what’s available. This is useful for people trying to eat healthier or reduce food waste by using up what they already have.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124541/food-ingrediants_wyffqi.jpg
+Prompt:
+
+Agriculture & Plant Advice
+ Generative AI can help us analyze photos of plants, soil, and farming conditions to provide insights
+
+AI can analyze soil images to determine the type of soil and assess its suitability for plant growth. This helps gardeners, farmers, or anyone interested in gardening understand their soil conditions before planting.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124798/Sandy-Soil_p84khk.jpg
+Prompt:
+
+AI can identify plant diseases from images, offering potential diagnoses and treatment suggestions. This is crucial for gardeners and farmers who want to manage plant health without needing to consult experts for every issue.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124961/sick-tomato_atbuje.jpg
+Prompt:
+
+Quick Note: ChatGPT has some free-tier limits for uploading files Try using Gemini, Claude, or Llama
+
+Money & Budget
+Generative AI can analyze financial documents and help youmanage your money better
+
+AI can analyze transaction data from images and categorize spending (e.g., groceries, entertainment, bills). It helps individuals track their financial habits and find areas to save money.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752291482/expenses_xfpxat.png
+Prompt:
+
+Health & Medicine Help
+Gen AI can provide basic information about medicines and health
+
+AI can interpret handwritten or typed prescriptions and explain what the doctor has prescribed. It helps patients understand medical instructions more clearly, especially when the prescription is unclear or in medical terminology.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752126995/prescription_tighhc.webp
+Prompt:
+
+AI can identify over-the-counter medications from images and provide details about their uses, including what symptoms they treat. This helps users make informed decisions about their health treatments.
+Image: https://res.cloudinary.com/dpvbaiyus/image/upload/v1752229551/cofsils-cough-lozenges-500x500_vdwlk3.webp
+Prompt:
+
+Use Cases Across Industries for Working with Image-Related Files
+1. Healthcare & Medicine
+Medical Imaging: AI can analyze images such as X-rays, MRIs, and CT scans to identify abnormalities or diseases, such as tumors or fractures. It can assist doctors in diagnosing conditions quickly and accurately.
+
+Example: Upload an X-ray image and get AI-generated insights on potential fractures or infections.
+
+Use Case: Doctors use AI to analyze medical images for early diagnosis and treatment planning.
+
+Prescription Analysis: AI can read and interpret prescription images to help patients understand their medications, dosages, and instructions.
+
+Example: Upload a prescription image, and AI will extract information about the prescribed medications.
+
+2. Education & Training
+Interactive Learning: Teachers and educators can use AI to analyze and simplify complex diagrams, charts, or illustrations, providing easy-to-understand explanations.
+
+Example: Upload a diagram of the human respiratory system, and AI will provide a simplified explanation.
+
+Assignment Evaluation: Teachers can use AI to analyze student-submitted diagrams, charts, and sketches and provide automated feedback or grading.
+
+Example: Upload a student’s flowchart or diagram, and AI will give feedback on the clarity and correctness of the structure.
+
+3. Creative Industries
+Fashion & Design: AI can analyze fashion sketches, photographs, and designs to recommend fabric choices, color schemes, or potential improvements.
+
+Example: Upload a fashion sketch, and AI will suggest fabrics and colors that align with the latest trends.
+
+Art Critique: For visual artists, AI can analyze digital art or traditional artwork and provide feedback on composition, colors, and style, helping artists refine their creations.
+
+Example: Upload an artwork, and AI will suggest color adjustments and improve visual balance.
+
+
+y this explaned after all the prompts as it should be in sequence right when ever a division is there expolain there itself and provide relavent promopt and defination there
+-----
+check for the numberings as it is not proper and not formatted clearly
+-----
+go through each slide and ensure all are covered as the current process creating confusion organaize it properly and separate it with borders
+-----
+upload to cloudinary (becasue all the sheets are not uploaded to cloudinary here)
+ https://docs.google.com/spreadsheets/d/1gMR_3piFF5Np_QUcgBc5rIBcdw3aUObZQ-1RC5-BWD8/edit?usp=sharing
+-----
+4. Working with Excel &CSV Data Files
+Gen AI can help us understand what the data means and find specific information without getting confused
+
+Supported File Types
+Excel Files: .xls, .xlsx
+CSV Files: .csv
+Use Cases Across Industries
+
+
+its not there right in excels y you have kept
+-----
+In this, we are analyzing student exam scores to identify which students scored above 85% in the Mathematics subject. This analysis can help educators identify high-performing students or determine whether any interventions are needed for students who may be struggling. AI can automatically filter out the students who meet this criteria, saving time and effort in manually sorting through data.the 
+
+
+check the length of the text what is the use of this much explanation ensure consistency is maintained
+-----
+5. Working with Files across Domains
+
+
+check the above comment is all cases in working with files
+-----
+6. Working with Text Documents/PDFs
+1. GenerativeAIYoutubeTranscript.txt
+This transcript contains a detailed record of a YouTube video discussing Generative AI. Using AI, we can quickly extract key information from the transcript, such as the main topic, points discussed, and any important conclusions. This helps to save time compared to reading through the entire transcript manually.
+File Link: GenerativeAIYoutubeTranscript.txt
+
+
+check the font styles
+-----
+8. Key Takeaways
+AI and Files:
+Generative AI simplifies the process of understanding and working with different file types (audio, video, documents, spreadsheets, etc.).
+
+Real-Time Insights:
+By uploading files, users can extract insights quickly—whether it's for personal, academic, or professional use.
+
+
+__________________
+
+no need to mention key take ways here
+-----
+Working with Files(review 2)
+-----
+Agenda of the Session
+Working with Image Files
+Working with Audio and Video
+Working with Excel, CSV, PDF, DOC & PPT Files
+
+remove this || done
+-----
+https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124541/food-ingrediants_wyffqi.jpg
+
+image should be in the form of link || done
+-----
+https://res.cloudinary.com/dpvbaiyus/image/upload/v1752124798/Sandy-Soil_p84khk.jpg
+
+check for this || done
+-----
+:https://res.cloudinary.com/dpvbaiyus/image/upload/v1752128989/flow-diagram_vmavsj.jpg
+
+please check extra colon in all the images || done
+-----
+https://aistudio.google.com-(use Gemini for audio and video) 
+
+check this || done
+-----
+:https://res.cloudinary.com/dpvbaiyus/video/upload/v1752131486/whistle_znbdxs.mp3
+
+remove colon || done
+-----
+GenerativeAIYoutubeTranscript.txt
+
+check the font || done
+-----
+once check all the links after uploading to s3 || done
+except youtube transcript .txt file -->s3
+
+and
+
+last slide ppts
+-----
+GEN AI IN ACTION
+-----
+In the previous session, we learned that Generative AI is like a super-smart friend, and LLMs are the powerful engine behind it.In this unit, we’ll see how Gen AI can help us in daily life—from communication and creativity to learning and career support.
+
+____________
+
+check the introduction as (Generative AI is like a super-smart friend its not proper to keep analogy here instead make it clear what we have leraned and what we are going to leran and check the sentence formation here) || done
+-----
+also dont add any bullet points as it not proper follow the working with files styles 
+
+ensure consistency should be maintained acorss the course ,follow the same pattern || done
+-----
+Introduction to Generative AI
+Generative AI is a type of artificial intelligence that can create new things like:
+
+Text (messages, emails, stories)
+
+Images (posters, designs)
+
+Code (for websites or apps)
+
+Music, videos, and more
+
+
+________
+
+y you kept here also add the 7 th slide formation also || done
+-----
+In this session, we will explore how ChatGPT can assist 
+with daily communication, decision-making, and learning
+
+
+where did you mentioned this? || done
+-----
+promte
+Describe the country India in two lines
+
+keep the prompt also as output type ,applicable in all the places || done
+-----
+promte
+Describe the country India in two lines
+Output 
+
+
+promte
+How was England declared the winner in the 2019 Cricket World Cup final?
+Output 
+
+
+
+mention explicity to try on these prompts in gpt gemini llama3 claude
+-----
+self review  everything before sending ( formating ,content and all)
+-----
+Smart Ways to Convince Parents
+Prompt
+
+Making New Friends - Where to Begin?
+Prompt
+
+Handling Conflicts Without Being Rude
+Prompt
+
+Making Polite Request
+Prompt
+
+Asking for Favors
+Prompt
+
+Handling Situations
+Prompt
+
+
+__________
+
+why you have kept the bullet points use exact similar format same as working with files dont change the format applicable in all the places || done
+-----
+"https://res.cloudinary.com/dpvbaiyus/image/upload/v1751694851/friends-having-80s-theme-party-min_og8nv8.jpg"
+iamges should be in the form of links not as string
+-----
+check all the links provided as it should be working
+-----
+[Upload photo]
+insted of upload photo mention explicity stating to upload photo
+-----
+remember to check all the review inputs in the entire reading material not only at the provided place
+-----
+dont keep the bullet points, applicable in all places
+-----
+BETA REVIEW (READING MATERIALS)
+-----
+Introduction to generative AI || Status
+-----
+including how they work and their role in text generation.(not only in text generation right change it )not resloved || done
+-----
+Introduction to Generative AI | Reading Material(no need to add this) || will update wile loading
+-----
+Topics Covered
+Introduction to Generative AI
+Understanding Image, Audio & Video Generation
+Prompting Fundamentals
+Introduction to AI Workflows
+Agents & MCP
+Building Multi-Agent Systems
+
+why adding this as it is already covered in introduction right || done
+-----
+based on previously learned data. It is one of the most powerful tools for creativity and problem-solving.(is it mentioned in the session also students dont know about previously leraned data why yoiu have included that) || done
+-----
+highlight where ever it is necessary
+(Example: Rytr generates story plots in seconds,including a title, plot outline, and what should happen in each act)
+in the above case highlight the title,plot,outline etc) || done
+-----
+check all the links in beta as it is not redirecting to new tab (applicable in all the places )
+- Windows: <a href="https://www.youtube.com/watch?v=ExJHGEn6gt0&t=213s" target="_blank">Python installation in Windows</a>
+(follow this pattern)
+
+- some links are not working( https://claude.ai/) check all the links in all sessions (IMPORTANT) || done
+-----
+Settings:
+ Language: US English
+ Tone: Convincing
+ Use Case: Story Plot
+
+include a text that (in the application choose the language tone  usecase ) || done
+-----
+Music Generation is when AI creates original songs, beats, or instrumentals from text prompts.
+(what is original songs here? || done
+-----
+add the video for movie
+
+[Task-manager-output](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat_programming_foundations/niat_coding_questions/my-task-list_part-4.mp4)
+
+use the above format || done
+-----
+Generative AI In Action
+-----
+session(main tain consistency lets keep it as unit only)
+In the previous session, we explored the fundamentals of Generative AI and understood the role of Large Language Models (LLMs) as the core technology powering these systems. In this unit, we will learn how Generative AI can assist us in everyday tasks — from enhancing communication and creativity to supporting learning and career growth. || done
+-----
+Working with LLMs is an iterative process. We should try improving your prompt until we get a good response.
+
+keep the quick tip outside the prompt || done
+-----
+"https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/friends-having-80s-theme-party-min_og8nv8.jpg"
+
+dont keep images inside the ""
+
+applicable in all || done
+-----
+check all the links as they are not working in the beta || again after loading i will verify
+-----
+conclusiomn should be proper missed the content from 79,80,81 slide || done
+-----
+Exploring Gen AI Capabilities
+-----
+Exploring Gen AI Capabilities | Reading Material(no need to include this) || done
+-----
+Topics Covered
+Search (Web Browsing)
+Deep Research
+Voice Interaction
+Screen Sharing
+Comparing Different LLMs
+
+no need to include this as it already covered in the main introduction part right || done
+-----
+Search (Web Browsing) is the process where AI models access current information from the internet to provide up-to-date responses.
+
+
+missed the information check the slides properly 
+
+creating confusion check the sildes properly(not included why this feature is helpful etc) || done
+-----
+Trending Reels
+ Use Case: Current Events 
+Response Time: 10–30 seconds 
+Features: Information search, source verification 
+Expected Outcome: Get the latest trending reel challenges with source-backed results 
+
+Prompt
+ "What are the trending Instagram reel challenges right now?" 
+
+what is the above pattern (follow the previous session pattern for consistency) || done
+-----
+Use Case: Local Recommendations 
+Response Time: 10–30 seconds 
+Features: Nearby search, personalized suggestions 
+Expected Outcome: Find the best nearby restaurants based on your location 
+
+as response time is not mentioned expected outcome also not given then what is the need to include it 
+
+instead of this provide a sentence to elobarate it(applicable in all ) || removed
+-----
+not included the usecases across the domains || done
+-----
+When Search is Most Helpful
+Current Events: Breaking news, trending topics, recent developments
+Unfamiliar Topics: New subjects requiring background research
+Source-backed Responses: Information that needs verification and citations
+
+incomplete statements || removed and inclded ppt info
+-----
+Deep Research is the process where AI conducts multi-step, in-depth research using multiple web sources to provide comprehensive analysis.
+use the defination mentioned in the slide as it is creating a confusion || done
+-----
+Example: Deep research for laptop purchasing decisions, comparing specs, reviews, and prices across multiple sources
+also include the examples provided in the slide 23 || done
+-----
+Deep Research for Purchasing
+ Timeline: 5–30 minutes depending on complexity 
+Process: Using many websites or sources 
+Output: Generate reports 
+Expected Outcome: Get a clear comparison of 3–5 laptops that match your needs and budget 
+
+follow the same pattern as previous sessions also not added the anology in the material ,not having proper segration also not mentioned how to do deepserach like mention explicity to choose the run deep reaserch from the tools section || done
+-----
+also add the note regarding the chatgpt limit || done
+-----
+1.2.2 Deep Research Applications
+
+the above one is usecases not the applications || done
+-----
+1.3.1 Natural Speech Processing
+
+voice input and output (change in this way) || done
+-----
+1.3.2 Voice Interaction Use Cases
+Voice capabilities enable natural, conversational AI experiences across different scenarios.
+
+Applications:
+
+Language Learning
+Interview Practice
+Presentation Feedback
+Real-time Information
+Mock Interview
+Prompt
+Speaking Practice
+Prompt
+Speech Preparation
+Prompt
+
+alot of confusion better to follow the previous session pattern for clear understamding also segregate properly ,use the appropiate heading as mentioned in the slides || done
+-----
+1.4.1 Visual Context Understanding
+Screen Sharing is when AI models can see and analyze what's displayed on your screen to provide contextual assistance.
+contextual assistance (these are not understood for the students clearly)
+also not mentioned the slides information here like usecases and Screen sharing is currently in the experimental phase within ChatGPT's Advanced Voice Mode
+also not provided anologfies properly || done
+-----
+1.4.2 Screen Sharing Applications
+what are applications here (its called as usecases )
+also provide the heading clearly (as mentioned in the ppt) || done
+-----
+1.5 Understanding Different AI Models(not provided the analogy)
+-----
+Key Principle
+Make sure you choose the 'best' LLM depending on your needs..!
+
+add in note
+-----
+- OpenAI GPT-4.1 nano
+- Anthropic Claude 3.5 Haiku
+- Gemini 2.5 Flash-Lite
+- DeepSeek-V3
+check the formatting
+-----
+Key Takeaways
+Summary of Advanced Gen AI Capabilities
+Search (Web Browsing): Real-time information access with citations and verification
+Deep Research: Comprehensive, multi-source analysis in minutes instead of hours
+Voice Interaction: Natural conversations enabling hands-free, accessible AI interaction
+Screen Sharing: Visual context understanding for real-time assistance
+Model Selection: Choosing the right AI model for specific tasks and requirements
+
+no need to include the key takeways here
+-----
+Working With Files
+-----
+Working with Files | Reading Material (no need to include this) || ok
+-----
+also include the question in the material also || done
+-----
+Extract data from documents
+    Summarize key points
+    Analyze and visualize data
+
+format properly || done
+-----
+all the image should be redirect to the new page || done
+-----
+Food & Nutrition Advice: 
+(increase the font size applicable to all) || actually if i change the font size it impacts on other side headings also , but i have changed just chheck it once if u r ok then its fine if not i will change again
+-----
+also include about what the prompt does here like a one line sentence 
+Teachers & Education Professionals
+Evaluating Assignment & Providing Feedback  
+applicable in all the places || ther is no side heading mentioned in ppt
+-----
+For Software/Tech
+Professionals(not included ) || becoz there is no images link in notion
+-----
+conclusion should be given properly as the slides
+-----
+Power of Generative AI in Business Applications
+-----
+Power of Gen AI in Business Applications | Reading Material
+
+no need to include this || done
+-----
+In the last session, we saw how Gen AI helps us in daily life. Now, we’ll look at how businesses use it to improve user experience. From Swiggy’s smart food search to Amazon’s shopping assistant, Gen AI is making apps more useful and personal. We’ll also imagine how apps like BookMyShow can use it in fun ways.
+here the previous recap is not proper not elobarated properly mention explicity that in this unit we will look in to kind of || done
+-----
+We’ll also imagine how apps like BookMyShow can use it in fun ways.
+
+it will be like we will also look in to || done
+-----
+Quick Activity
+
+dont mention explicitly as an activity here || but same in ppt
+-----
+- 24/7 customer support
+- Instant Translation
+- Ideate - New design and product
+- Social media content
+- Customized experiences
+
+format it properly || done
+-----
+- Helping us in Deciding what to eat
+- Showing us Attractive Images/videos
+- Answering your questions
+- Helping their Own Partners (Restaurants)
+
+check the formatting || done
+-----
+Those suggestions are not random; they are driven by generative AI analyzing your browsing and purchase history.
+
+not present in the session || done
+-----
+highlights the points wherever necessary
+-----
+Working with Files: Many leading platforms support various file types, making it easier to integrate Gen AI capabilities across different business applications.
+Key Takeaways
+Power of Generative AI in Business Applications covers:
+
+Swiggy: Conversational search, personalized recommendations, and AI-generated content
+Amazon: Product recommendations, review summaries, shopping assistant (Rufus), and seller tools
+BookMyShow: Brainstorming potential applications like chatbots, voice search, and interactive features
+Common Gen AI Applications in Business:
+- Personalized user experiences
+- Natural language processing for search
+- Content generation (images, videos, text)
+- Customer support automation
+- Review and feedback summarization
+- Voice-enabled interactions
+
+
+why it is added remove from this || done

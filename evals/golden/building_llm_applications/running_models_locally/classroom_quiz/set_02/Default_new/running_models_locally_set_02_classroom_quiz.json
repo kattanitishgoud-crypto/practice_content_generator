@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "22fdc209-b8c6-4540-87aa-dcb28937ea61",
+    "question_key": "lmstudio_purpose_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What distinguishes LM Studio from tools that require typing commands to run AI models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "UNDERSTAND",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides a desktop application with a visual interface, eliminating the need to type commands",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It operates entirely through a command-line interface for advanced users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It functions as a cloud-based service accessible only through a web browser",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires writing scripts before any model can be loaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LM Studio is a desktop application with a visual interface, so no commands need to be typed to use it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00aabecc-d7f3-4ea3-9c9c-a0884797df6c",
+    "question_key": "lmstudio_benefits_q2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is `LM Studio` particularly suited to someone who wants to try out many different models without programming?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It offers one-click browsing and downloading of many models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires manual memory configuration before every download",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It limits users to a single preloaded model with no browsing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates original training data for building new models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because `LM Studio`'s visual interface lets users browse and download many different models with a single click, making it easy to explore options without any coding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e2753efa-94c1-442b-8199-4776912dfd9c",
+    "question_key": "lmstudio_install_q3",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After downloading and installing `LM Studio`, what must you do before you can begin chatting with a model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Download a model via Search or Discover, then load it in Chat",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Write a configuration file specifying memory allocation settings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connect the application to an external server for model weights",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Install a separate command-line tool to manage model downloads",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because a model must first be found and downloaded using the Search or Discover icon, and then loaded in the Chat interface before chatting can begin.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "febc3992-9ff2-4bed-8425-8c6c8fc04b18",
+    "question_key": "lmstudio_hardware_q4",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why would running a large, powerful model on an older computer likely be unsuccessful?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "ANALYZE",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Older computers can typically only run smaller models, while more capable models need more powerful hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Older computers automatically increase their memory to accommodate any model size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Model size has no relationship to the hardware needed to run it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gaming laptops and desktops are unable to run models of any size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Better, more capable models require more powerful hardware, and older computers can generally only run smaller models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7a375e0a-e626-4603-952e-8e1fdb057304",
+    "question_key": "lmstudio_limitations_q5",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which limitation applies to local models regardless of how capable they become?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "EVALUATE",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They cannot access current information beyond what they were trained on",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They cannot be used without a graphical chat interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They require gaming-level hardware to install at all",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They will always be less capable than GPT at every task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Local models only know what they were trained on and cannot search the internet for current information, unlike the quality gap with GPT which is described as closing over time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "86a30c3a-aa21-42f3-87f3-78519679ebd0",
+    "question_key": "lmstudio_purpose_q1_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A beginner who has never used a terminal wants to try AI models without typing any commands. Which feature of LM Studio directly addresses this need?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "LM Studio Overview",
+        "APPLY",
+        "Explain why LM Studio's visual interface removes the need to type commands for beginners",
+        "lmstudio_purpose_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Its graphical desktop interface for browsing, loading, and chatting with models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Its requirement to learn command-line syntax before first use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its function as a web browser extension only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its need for custom scripts written for every model load",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LM Studio's visual interface lets users browse, load, and chat with models entirely through clicks, with no command-line typing required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e327f64-d73a-4f01-8c6f-eb0bfc7803e5",
+    "question_key": "lmstudio_purpose_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio is a desktop application with a \\_\\_\\_\\_\\_\\_\\_, so no commands need to be typed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "REMEMBER",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "command-line interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "web browser",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "scripting engine",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LM Studio has a visual interface, which removes the need to type any commands.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c639382-c9ec-411c-a291-aa6f0c1a33f6",
+    "question_key": "lmstudio_purpose_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio is a desktop application with a visual interface, so no commands need to be typed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "REMEMBER",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True, because LM Studio is described as a desktop application with a visual interface that requires no typed commands.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "483c45de-0842-4df8-8520-e6f57377527e",
+    "question_key": "lmstudio_purpose_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio requires typing commands to run and manage AI models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "REMEMBER",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False, because LM Studio has a visual interface and explicitly needs no typed commands.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f735acca-c5e7-4f4a-82c8-a85a766625ec",
+    "question_key": "lmstudio_purpose_q1_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A person who wants to avoid typing commands can still fully use LM Studio because it relies on a visual interface for downloading and chatting with models. Statement II: Such a person would still need to type commands to load a model for chatting in LM Studio.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "LM Studio Overview",
+        "APPLY",
+        "Explain why LM Studio's visual interface removes the need to type commands for beginners",
+        "lmstudio_purpose_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because LM Studio's visual interface handles downloading, loading, and chatting with models without any command typing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "89c84698-7b31-4414-aa29-a71d95d54e69",
+    "question_key": "lmstudio_purpose_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about LM Studio's interface?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "UNDERSTAND",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It has a beautiful, easy-to-use interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Its chat interface looks like ChatGPT",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires typing commands for every action",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It operates only through a command-line terminal",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because LM Studio has an easy-to-use interface and its chat interface looks like ChatGPT, unlike the false command-line claims.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0dce69cc-b18a-4656-bcf8-23b8cfc99669",
+    "question_key": "lmstudio_purpose_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about LM Studio are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "UNDERSTAND",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It has a beautiful, easy-to-use interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its chat interface looks like ChatGPT",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It shows how much memory each model needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because LM Studio has an easy-to-use interface, a ChatGPT-like chat interface, and displays each model's memory needs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e7f00d1c-30f1-4fb8-9df7-1b83c16da81c",
+    "question_key": "lmstudio_purpose_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describes LM Studio's interface?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "UNDERSTAND",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires typing commands to load models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It operates only as a web-based service accessed through a browser",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires writing scripts before any model can be loaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because LM Studio is a desktop application with a visual interface that needs no typed commands, browser access, or scripts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9100881a-7b66-4a98-8721-a43175d751a7",
+    "question_key": "lmstudio_purpose_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match List I with List II. List I: A. Interface style B. Model browsing C. Memory information D. Chat interface | List II: 1. Beautiful, easy-to-use interface 2. Browse & download models with one click 3. Shows how much memory each model needs 4. Chat interface looks like ChatGPT",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "What is it?",
+        "UNDERSTAND",
+        "identifying_lm_studio_purpose",
+        "lmstudio_purpose_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because interface style matches the easy-to-use interface, model browsing matches one-click download, memory information matches memory display, and chat interface matches the ChatGPT-like look.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "73bfd2d0-eb50-4e3f-a1b4-2dd8f42d0151",
+    "question_key": "lmstudio_benefits_q2_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which feature of LM Studio helps users judge if their computer can handle a model before downloading it?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It shows how much memory each model needs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires manual command line configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It restricts downloads to a single model only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It disables chat until a model is finetuned",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LM Studio displays the memory requirement for each model, helping users pick one their hardware can run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "330eff28-7dc1-4876-8d91-90c54be52686",
+    "question_key": "lmstudio_benefits_q2_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio lets users \\_\\_\\_\\_\\_\\_\\_ many different models with a single click.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "REMEMBER",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "browse and download",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "manually compile",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "uninstall automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "benchmark performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "\"browse and download\" is correct because LM Studio's interface allows browsing and downloading many models with one click.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ee85822-deb7-4870-87af-de6ad299684f",
+    "question_key": "lmstudio_benefits_q2_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio allows users to browse and download many models with one click.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "REMEMBER",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because LM Studio's visual interface supports one-click browsing and downloading of many different models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2fb593ae-bea9-4c23-914a-b9f994461e0a",
+    "question_key": "lmstudio_benefits_q2_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LM Studio requires users to type commands to browse and download models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because LM Studio is a desktop application with a visual interface, so no typing of commands is needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6de19db6-9c02-42d7-ae27-9d95c88dda71",
+    "question_key": "lmstudio_benefits_q2_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LM Studio's chat interface looks like ChatGPT. Statement II: LM Studio requires typing commands to install models. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because LM Studio's chat interface resembles ChatGPT, while no typing of commands is needed to use it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3e4f48c1-4c8d-442d-8ad8-4e013a3f6dbf",
+    "question_key": "lmstudio_benefits_q2_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are benefits of using LM Studio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Beautiful, easy-to-use visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "One-click browsing and downloading of models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Display of memory needed for each model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Mandatory typing of commands before every chat",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2 and OPTION_3 are correct because LM Studio offers a visual interface, one-click model browsing/downloading, and memory requirement display, unlike OPTION_4 which contradicts its no-typing design.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "834f1e13-7b07-4107-8744-752380018a47",
+    "question_key": "lmstudio_benefits_q2_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these is true about LM Studio's design for users who dislike typing commands?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It offers a beautiful, easy-to-use visual interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It lets users browse and download models with one click",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It shows how much memory each model needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because LM Studio provides an easy visual interface, one-click model browsing/downloading, and memory display, all without typing commands.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3015ecd5-2643-48cd-bf9d-de71c7850be3",
+    "question_key": "lmstudio_benefits_q2_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these describes a drawback of LM Studio for someone wanting to try many models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It limits users to installing only one model at a time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires typing commands to browse available models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It hides memory requirements for downloaded models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because LM Studio actually supports browsing and downloading many models with one click, requires no typing, and displays memory needs for each model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd991078-7547-46b9-87d4-817f589c8e51",
+    "question_key": "lmstudio_benefits_q2_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the LM Studio installation step in List I with its corresponding action in List II. List I: A. Search or Discover icon, B. Chat interface, C. Final setup step. List II: 1. Download a model, 2. Load the model, 3. Chat and configure settings",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "REMEMBER",
+        "understand_lm_studio_benefits",
+        "lmstudio_benefits_q2_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-1, B-2, C-3 is correct because the Search or Discover icon is used to download a model, the Chat interface is used to load the model, and the final step is to chat and configure settings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bd8e47be-3ede-4707-b78c-3ebfa1aaf757",
+    "question_key": "lmstudio_install_q3_v2",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LM Studio, what can you do right after a model has been loaded in the Chat interface?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Chat with the model and configure its settings",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Write a configuration file for memory allocation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connect the application to an external model server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Install a separate command-line tool for downloads",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because once a model is loaded in the Chat interface, the next step is to chat with it and configure its settings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a4754804-880b-4dc9-98b7-5d0b349a528c",
+    "question_key": "lmstudio_install_q3_fill",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After downloading a model via the Search or Discover icon, you must \\_\\_\\_\\_\\_\\_\\_ it in the Chat interface before chatting.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "REMEMBER",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "load",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "compile",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "encrypt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "uninstall",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (load) is correct because Step 4 requires loading the downloaded model in the Chat interface before chatting can begin.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1e74bbc9-a0c0-40af-9f7b-fe52a6e91546",
+    "question_key": "lmstudio_install_q3_tf_true",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LM Studio, a model must be loaded in the Chat interface before you can chat with it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "REMEMBER",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is True because Step 4 explicitly requires loading the model in the Chat interface before chatting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ebc2c62-82a9-476f-946b-33d64687cd08",
+    "question_key": "lmstudio_install_q3_tf_false",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LM Studio, you can begin chatting with a model immediately after installing the software, without downloading one.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is False because a model must first be downloaded via the Search or Discover icon and then loaded in Chat before chatting can begin.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "feccf777-d372-4f89-8dd8-75e675b48b10",
+    "question_key": "lmstudio_install_q3_sb_two",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A model is downloaded using the Search or Discover icon. Statement II: The downloaded model is then loaded in the Chat interface. Which statement(s) are true?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are true because Step 3 involves downloading a model via Search or Discover and Step 4 involves loading that model in the Chat interface.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30c02ea7-3ca9-4346-b05a-78ed636eff54",
+    "question_key": "lmstudio_install_q3_multi",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these are required steps before you can chat with a model in LM Studio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Download a model using the Search or Discover icon",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Load the downloaded model in the Chat interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Write a configuration file for memory allocation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connect the application to an external model server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because Step 3 requires downloading a model via Search or Discover and Step 4 requires loading it in the Chat interface before chatting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "187102e4-7625-4ca2-bd7b-e256cda23699",
+    "question_key": "lmstudio_install_q3_all",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are steps in setting up and running a model in LM Studio after installation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Download a model using the Search or Discover icon",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Load the downloaded model in the Chat interface",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Chat and configure settings after the model is loaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because Steps 3, 4 and 5 respectively involve downloading a model, loading it in Chat, and then chatting while configuring settings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47300f6d-dc0e-494b-ba71-7367cd8fe4ea",
+    "question_key": "lmstudio_install_q3_none",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is required before chatting with a model in LM Studio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing a configuration file for memory allocation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connecting to an external server for model weights",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Installing a separate command-line tool for downloads",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because the only requirements before chatting are downloading a model via Search or Discover and loading it in the Chat interface.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7913c65f-e029-438f-9d45-54caeceebf70",
+    "question_key": "lmstudio_install_q3_match",
+    "skills": [],
+    "toughness": "MEDIUM",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each step in List I with its correct action in List II.\nList I\nA. Step 3\nB. Step 4\nC. Step 5\nList II\n1. Load the downloaded model\n2. Download a model using Search or Discover\n3. Chat and configure settings",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Local LLM Tools",
+        "LM Studio",
+        "UNDERSTAND",
+        "recall_lm_studio_setup_steps",
+        "lmstudio_install_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A-2, B-1, C-3 is correct because Step 3 is downloading a model, Step 4 is loading it, and Step 5 is chatting and configuring settings.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d28a971-2ca8-42c4-af83-220b55d09b56",
+    "question_key": "lmstudio_hardware_q4_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which type of computer is best suited for running powerful models in LM Studio?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gaming laptops or desktops, since they provide sufficient power",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Older computers, since they use less memory overall",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Basic computers without graphics cards, for simplicity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Any computer, since model size does not affect performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gaming laptops or desktops work best because more powerful models need more powerful hardware to run.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd06123a-990c-4800-b8ab-7d4255dfe6e9",
+    "question_key": "lmstudio_hardware_q4_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Older computers can only run \\_\\_\\_\\_\\_\\_\\_ models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "REMEMBER",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "smaller",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "larger",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "all",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "no",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Older computers can only run smaller models, while more capable models require more powerful hardware.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3cba5a8d-de6a-4214-93e4-9ae9f6679911",
+    "question_key": "lmstudio_hardware_q4_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Gaming laptops or desktops work best for running powerful models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "REMEMBER",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because gaming laptops or desktops work best for running powerful models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "079f717d-efaf-4040-9a3b-cbc30da894a8",
+    "question_key": "lmstudio_hardware_q4_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Older computers can run models of any size without any hardware limitations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because older computers can only run smaller models, not models of any size.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48d2f3a6-7f6e-44bf-b5b4-d3c299bff945",
+    "question_key": "lmstudio_hardware_q4_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Better models need more powerful computers to run. Statement II: Older computers can run models of any size without restriction.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct since better models need more powerful computers, while older computers can only run smaller models, not any size.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ea074be2-4173-4453-8d5b-3bc3cd48126d",
+    "question_key": "lmstudio_hardware_q4_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about hardware requirements are true? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Better models need more powerful computers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gaming laptops or desktops work best for running models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Older computers can only run smaller models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Older computers can upgrade their own memory automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Better models need more powerful computers, gaming laptops or desktops work best, and older computers can only run smaller models; computers cannot upgrade their own memory automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15d7344e-2d44-419d-90ea-7a99578e08eb",
+    "question_key": "lmstudio_hardware_q4_all",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is true about hardware requirements for running models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Better models need more powerful computers to run well",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gaming laptops or desktops work best for running models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Older computers can only run smaller models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are true, since better models need more powerful computers, gaming laptops or desktops work best, and older computers can only run smaller models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ec1ce4b-e159-4cd8-b341-6819a6e65716",
+    "question_key": "lmstudio_hardware_q4_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is true about hardware requirements for running models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Older computers can run models of any size without limits",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Model power requirements decrease as models become smarter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gaming laptops perform worse than older computers for large models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the statements are true, since older computers can only run smaller models and gaming laptops or desktops work best, not older computers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "856cef94-1075-4736-812f-816372bb235b",
+    "question_key": "lmstudio_hardware_q4_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match List I (computer or model types) with List II (their hardware characteristics).\\n\\nList I:\\nA. Gaming laptops or desktops\\nB. Older computers\\nC. Better, more powerful models\\n\\nList II:\\n1. Work best for running models\\n2. Can only run smaller models\\n3. Need more powerful computers to run",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Hardware Requirements",
+        "UNDERSTAND",
+        "understanding_hardware_requirements",
+        "lmstudio_hardware_q4_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Gaming laptops or desktops work best (A-1), older computers can only run smaller models (B-2), and better models need more powerful computers (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91793c47-20ed-4842-b759-6bdf63912b5d",
+    "question_key": "lmstudio_limitations_q5_v2",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which limitation of local models is described as narrowing over time?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The gap in intelligence compared to GPT",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The need for powerful gaming hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The inability to access real-time information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The size of the initial model download",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The quality gap between local models and GPT is described as closing fast, unlike the other fixed limitations such as hardware needs and lack of real-time access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9804e41f-8f6f-497f-8677-e2a2e80973cb",
+    "question_key": "lmstudio_limitations_q5_fill",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Local models cannot search the internet for \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "REMEMBER",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "current information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "installation files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "chat interface designs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "memory requirement data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Local models only know what they were trained on and cannot search the internet for current information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d4a770d-1990-4868-af4f-87f0ae74ac55",
+    "question_key": "lmstudio_limitations_q5_tf_true",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Local models only know information from their training data and cannot browse the internet.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "REMEMBER",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is true — local models only know what they were trained on and cannot search the internet for current news.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f94ff25b-a141-4b8d-b0cb-4b5cf2cdff5c",
+    "question_key": "lmstudio_limitations_q5_tf_false",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Local models can search the internet to retrieve current news updates.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "REMEMBER",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This is false — local models cannot search the internet for current news; they only know what they were trained on.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "495d641b-21af-4511-a3ad-d081593535fa",
+    "question_key": "lmstudio_limitations_q5_sb_two",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Local models cannot access information beyond their training data. Statement II: The quality gap between local models and GPT is closing fast. Which is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct — local models only know their training data and cannot access newer information, while the quality gap with GPT is closing fast.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ff642a8-3c65-4209-b68f-18af0d48061e",
+    "question_key": "lmstudio_limitations_q5_multi",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are limitations of local models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They cannot access real-time information from the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Better models need more powerful computer hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The first model download can be very large",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They can automatically update their own knowledge over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Local models cannot access real-time information, better models require more powerful hardware, and the first download can range from 2 to 40 GB; they cannot update their knowledge automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c199b127-2044-4ac9-8294-b2f3bdd9267f",
+    "question_key": "lmstudio_limitations_q5_all",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are genuine limitations of local models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Better models require more powerful computer hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The first model download can range from 2 to 40 GB",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They cannot access real-time information from the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct limitations — local models need more powerful hardware for better performance, have large initial downloads, and cannot access real-time information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "28161daf-afb8-4bb8-af03-375ade00ed89",
+    "question_key": "lmstudio_limitations_q5_none",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following limitations applies to local models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They can search the internet for breaking news",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They automatically become smarter without any hardware upgrade",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They run equally well on any old computer regardless of model size",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the statements are correct — local models cannot search the internet, better performance needs stronger hardware, and older computers can only run smaller models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "212c32f3-02db-4c19-ab79-9da811ecf2ab",
+    "question_key": "lmstudio_limitations_q5_match",
+    "skills": [],
+    "toughness": "HARD",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each limitation category in List I with its correct description in List II.\nList I\nA. Hardware Requirements\nB. Initial Setup\nC. Quality Gap\nD. No Real-Time Information\nList II\n1. First download can be 2 to 40 GB per model\n2. Cannot search the internet for current news\n3. Better models need more powerful computers\n4. Not always as smart as GPT",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LM Studio",
+        "Limitations to Know About",
+        "UNDERSTAND",
+        "recognizing_local_model_limitations",
+        "lmstudio_limitations_q5_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hardware Requirements matches needing more powerful computers, Initial Setup matches large downloads, Quality Gap matches not always being as smart as GPT, and No Real-Time Information matches inability to search for current news.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,211 @@
+Running Python in VS Code
+
+here i want you to do hands on and provide the screenshot in every step || Done
+-----
+for ted talks we have 2 links || Done
+-----
+Explore the other IDEs on your own. 
+atlast add the above sentence in a interactive way || Done
+-----
+dont include conclution || Done
+-----
+online coding platforms review inputs
+-----
+add links instead of text in providing examples || Done
+-----
+View your Profile (and earn stars!): Upon signing up, you can see you profile.
+ The profile page contains the stats of all your activity in leetcode.
+
+change the keyword such that begineers should understand || Done
+-----
+5. Solving a Problem in LeetCode
+Let's walk through solving a problem in LeetCode:
+
+Topic - Palindrome Number
+By clicking on above link we will be navigated to palindrome number problem in leetcode.
+ Now, we can see a detailed description of question along with it’s difficulty level and topics 
+this problem based upon.(below the topic heading).
+On the right hand side we can see a code editor where we have to write our solution. 
+we can also choose the programming language we want to code in(top left of code editor). 
+below the code editor we can see a terminal along with default test cases.
+On bottom right, we can see a submit button to submit our final code.
+Upon submission we get the result. 
+To get a correct solution all the test cases that the question have internally must be passed.
+
+
+slove each and every step and take the screenshot and update in tutorial
+-----
+remove conclusion part || Done
+-----
+Introduction-to-third party packages
+-----
+remove summary
+-----
+Installing spaCy Package:
+Installing Tkinter package:
+change the size as it is merging with the remaining text
+-----
+"Press the button" instead use **Press the button**
+ "Click me"."Hello, Tkinter!".
+-----
+The application window will display the text "Press the button" and a button labeled "Click me". 
+When the button is clicked, the text changes to "Hello, Tkinter!". The change_label function updates the text 
+of the label widget. It's tied to the button click via the command parameter.  A Tk root window is created, where the title and size 
+of the window are set using title() and geometry() methods, respectively. Widgets like Label and Button are created and added to the root window.
+ The pack() method is used to arrange widgets in blocks before the window is displayed. The mainloop() function is called to start the GUI's event loop, 
+which waits for events from the user, such as button clicks, and responds accordingly.
+-----
+make it as bullet points
+-----
+More on third part pacages review inputs
+-----
+Installing NumPy:  and Installing Matplotlib:
+make the above one in ### becuase it looks small
+-----
+Gamma Review
+-----
+Online Coding Platforms
+-----
+Online coding platforms include online compilers, online editors, coding platforms like codechef, codewars, leetcode and many more.
+
+creating confusion || Done
+-----
+Seems the words online compilers, online editors, online coding platforms are creating confusion
+
+Shall we directly go with online coding platforms
+
+Online coding platforms are a web-based tools that not only allows us to write code but also compiles and executes it directly from the browser. || Done
+-----
+Examples
+
+- add some more known platforms
+- add many more or etc at the end || Done
+-----
+Links are not opening - leetcode, hackerrank, etc || Done
+-----
+5. Solving a Problem in LeetCode
+
+Topic - Palindrome Numbe - Palindrome Number is not a topic right? || Done
+-----
+Python Installation --> Setting Up Python Locally and Coding in VS Code || Done
+-----
+- add many more or etc whenever we are giving some top names among many
+ - add many more or etc for each section, in Industry Insights and Innovations || Done
+-----
+Check formatting for Ted Talks || Done
+-----
+Introduction to Third Party Packages
+-----
+-  not the original creators of the programming language or platform
+can remove this may be || Done
+-----
+- Simplify the sentences - some are like gpt generated
+ - widespread, enormous || Done
+-----
+- organizations outside of the core Python development team
+
+should be tell this || Doubt
+-----
+Third-party packages can be used for a wide range of purposes such as data analysis, machine learning, web development, automation, and much more.
+
+what are we expecting instructor to explain here || Done
+-----
+Installing requests package: - highlight || Done
+-----
+Requests Package
+
+- Mention that request packages provide multiple methods and give small description for most widely used methods || Done
+-----
+first show the data that we get on making API call
+
+and then print the Temperature || Done
+-----
+1.2 Pillow - Image Processing Magic
+
+
+Mention the modules provided by Pillow package (why: because, from starting onwards we are explaining package vs module.. here they will get clear explanation on the same)
+
+### Key Modules
+
+1. **Image Module**
+2. **ImageFilter Module**
+3. ImageDraw
+4. ImageDraw || Done
+-----
+Web Scraping
+-----
+- Make sure the Reading Materials are explained with inclusiveness - instead of you.. refer as we wherever possible || Done
+-----
+- malformed HTML gracefully. - simplify
+- parsers  - student doesn't know what is parser || Done
+-----
+Project: - colon is not needed at the end of headings
+
+check in all the tutorials || Done
+-----
+4. Your First Web Scraping Project:
+
+add complete code as well after adding that specific chunk of code || Done
+-----
+4.5 The overall code --> Final Code || Done
+-----
+Output:
+
+output should be in bash || Done
+-----
+4.6 Updated Script to Output in JSON Format:
+
+why should we do this.. what's the usecase
+-----
+Can use for tkinter explanation by re-phrasing
+
+. tkinter is a toolkit used in python to make graphical user interface applications. tkinter is the most commonly used and basic GUI framework used in python programming. we can easily develop window applications on our desktops by using tkinter package.
+-----
+- Explain this - https://www.notion.so/Exploring-third-party-packages-12a4a57d974d80079b07d061df060ecc?pvs=4#12a4a57d974d80e6ba80ca889ea02818
+-----
+More 1.3 spaCy Package - Advanced Natural Language Processing and tkinter to More third party packages RM
+-----
+CHeck if students knows What is Natural Language Processing
+-----
+Whenever a new package is being explained, make sure its real world usecases are also explained in understandable way
+
+- spaCy
+- matlab
+- etc
+-----
+Course Projects
+-----
+- Connect the project with real world show worthy projects
+
+netflix like website
+chatbot similar to chatgpt
+-----
+**In this tutorial, we discussed only a few Python packages. You can explore different packages using Python documentation according to your requirements.**
+-----
+Should convey that we can build interface similar to how we did with HTML
+-----
+When we say "desktop application", we mean a program with windows and buttons that you can click and interact with - just like the apps you use every day!
+
+????
+
+Student already know about building web applications. Can we use the same term here?
+-----
+Let's understand Tkinter by creating a task management application where you can:
+
+
+Add the screenshot of the application
+-----
+List the steps to build the application
+-----
+In each step.
+
+Ex; Creating a application Window
+
+- For any application, by defualt, a new window should be created
+
+Tkinter allows us to do that
+
+....
+...
+-----
+window provides some properties

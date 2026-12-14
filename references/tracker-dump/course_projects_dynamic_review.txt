@@ -1,0 +1,417 @@
+Generalinputs
+-----
+check the toNe of the md file like instead of can use should implement (check in all md files)
+remove the headings and description specifically related to styling as we need to focus on functionlity part 
+try to include the apis which are used in the project
+main heading description should take examples relavent to the project  (for chatbot take example as chatgpt)
+description should in understandable way like instead of using direct keywords elobarate it properly
+Use the basic and understandable language (dont use complex keywords)
+if any inbuild data is present try to include its template for the users refarence(Ex:music player also check for other)
+Try to elobarate on the functinalities what exactly need to achieve and to get the logic 
+check all the videos to ensure the arrow is visible 
+provide the sample data example  if present
+Include the point stating the users to explore the functinalities which are not known to them
+for every project if some thing is required to get the logic include those .(text editor document.execommand)
+self review the md files atleast once
+md file should be in such a way that when user reads that they should get clear idea on what functinalities need to achieve properly
+-----
+age-calculator || External Libraries Used || Future Updates || Status
+-----
+user should know how to
+ calculate age and relavent data || No || No
+-----
+Blog Application
+-----
+user should explore how to 
+implement paginantion filters
+,searching categories wise sorting etc || No || Video need to be recorde once again - done
+-----
+Brick Breaker Game
+-----
+user should explore on maths angles
+ velocity and speed to implement
+ the logic also math library || No || Power-up System
+Special glowing bricks contain power-ups
+Power-up orbs fall when special bricks are broken
+Catching power-ups with paddle activates them
+Double Ball power-up splits the current ball into two
+Each power-up brick can only be used once
+(confusing user don't know what is poweup then how they can implement
+use proper keywords and it should be easy to understand)
+
+Visual Effects
+Smooth brick breaking animations
+Glowing power-up bricks
+Animated power-up orbs
+Visual feedback messages
+Clean and modern UI design
+
+(no need to elobarate on ui part)
+
+
+provide clear description of what we have to achieve  Record video again || done
+-----
+Chat Bot
+-----
+should know how to fetch the data from apis || apis used || video need to be taken again 
+in md file 
+Real-time message sending and receiving(this is applicable for only
+ joke and facts that need to be clear to the user)
+Animated message bubbles with proper spacing and alignment
+remove all css related topics(as we are focusing on js functinality only)
+User Experience
+Smooth animations and transitions
+Visual feedback for user actions
+Intuitive interface design
+Accessibility considerations
+(no need to add user experince here)
+Voice input capability (browser-dependent)(is it present or not if present (elobarate bit more)
+
+remove voice related functinality
+description should be relavent to the project functinality don't add extra things which are not present in project
+-----
+currency-convertetr
+-----
+local storage concept for persisting the history || apis used and icons used || Intuitive User Interface
+Clean, modern design with responsive layout
+Currency selection with country flag icons
+Quick swap between currencies
+Dark and light theme support
+
+change the heading focus on functinality and dont mention like clean modern and responsive 
+
+Option to revisit previous conversions
+One-click conversions for popular currency pairs
+Quick access to USD, EUR, GBP, and JPY conversions
+
+
+change the above description in a easy way 
+it is not in proper order what to achive exactly 
+
+also mention the apis(used for flags and conversion of currency)
+mention about flag cdn 
+
+Persistent theme preference
+Eye-friendly color schemes|
+
+focus on functinality what is the use of eye frendly and all 
+
+
+check the md file from starting to end and update according to the above and previous inputs
+-----
+Dictionary-app
+-----
+for audio we used audio class || apis used || no
+-----
+Flight booking app
+-----
+in the md file instead of explaining what to implement you used the keywords directly
+from that we are not getting clarity on what to achieve exactly here refer the previous md files of food hub,blog application follow that pattern to create the md file 
+
+focus on functinality like (increasing prices accordig to the selected flight class)this is not mentioned in the md file 
+tone should be clear instead of using keywords 
+
+
+also provide sample data preview type
+-----
+Food hub
+-----
+apis used || add api end point
+(need to update ui and again have to record video)
+-----
+Github Profile
+-----
+should know about local storage || apis used || No change is needed
+-----
+Image Color Extractor
+-----
+students shpould explore how to
+ convert in to different color codes and about vibrant class etc || vibrant.js class for image extraction 
+navigator for copy functinalitry 
+(related to functinalities)
+file upload and drag and drop functinality || Responsive Design
+Application should be fully responsive:
+Desktop layout: Two-row grid (3-2 arrangement)
+Mobile layout: Stacked color cards
+
+remove the above one || done
+-----
+Image Editor
+-----
+students should know about css tranforms filters
+students should explore about canvas and its methods || // Save the current image with applied filters and transformations
+  const saveImage = () => {
+      const canvas = document.createElement("canvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = previewImg.naturalWidth;
+      canvas.height = previewImg.naturalHeight;
+
+      // Apply filters to context
+      ctx.filter = `brightness(${brightness}%) saturate(${saturation}%) invert(${inversion}%) grayscale(${grayscale}%)`;
+      
+      // Handle rotation and flips
+      ctx.translate(canvas.width / 2, canvas.height / 2);
+      ctx.rotate(rotate * Math.PI / 180);
+      ctx.scale(flipHorizontal, flipVertical);
+      ctx.drawImage(
+          previewImg,
+          -canvas.width / 2,
+          -canvas.height / 2,
+          canvas.width,
+          canvas.height
+      );
+
+      // Download the image
+      const link = document.createElement("a");
+      link.download = "edited-image.jpg";
+      link.href = canvas.toDataURL("image/jpeg");
+      link.click();
+  }; || Users can upload images through a file picker
+instead of can use should 
+
+Users can upload images through a file picker
+Displays a preview of the selected image
+Shows a placeholder when no image is selected
+Supports common image formats (JPEG, PNG, etc.)
+
+change the tense of the above one || done
+-----
+Loan Calculator
+-----
+student need to explore about chart.js 
+also exploring how to calculate all the intrest etc || chart.js || Supports different loan types (Personal, Auto, Home)
+Each type comes with preset default values for:
+Interest rates
+Maximum loan terms
+Minimum down payment requirements
+
+check the tense here(you are not explaning the project to students instead you are making student to achieve those functinality 
+so tone should be in that way)
+-----
+memory-matching-game
+-----
+should explore on logic || NO || Responsive grid layout that adjusts to screen size
+remove above line
+
+Card Interactions
+Smooth flip animation when cards are clicked
+Visual feedback for matched and unmatched pairs
+Cards remain flipped when matches are found
+Non-matching cards automatically flip back
+Prevention of clicking same card twice
+ensure functinalitiy related ones should be present but styling related should be removed 
+
+elapsed
+remove difficult keywords ensure to use begineer friendly language
+
+Note: change the tone of sentences in all 
+
+
+Option to restart or change difficulty
+
+as the above functinality not present in the project why you have included it ?
+
+
+Note:recheck the md file twice specifically for functinalities which are actually present in the project or not
+
+Visual Design
+Modern gradient backgrounds
+Card hover and click effects
+Smooth transitions and animations
+Responsive layout for all screen sizes
+Clear typography and spacing
+Performance Optimization
+Efficient card matching logic
+Smooth animations without lag
+Proper event handling
+Memory management
+Touch device support
+Error Prevention
+Block clicks during card animations
+Prevent multiple card flips
+Handle edge cases in game logic
+Maintain game state consistency
+Graceful error handling
+
+the above points are not required 
+
+Note:Mainly focus on the functinality
+-----
+Movie-Ticket
+-----
+should focus on extrating the
+ data from api and usage of that and navigaring logic etc || Responsive Design
+Fully responsive layout for:
+Desktop
+Tablet
+Mobile devices
+Adaptive navigation and content display
+remove trhis
+-----
+Music-player
+-----
+explore on swiper for css and functinality || take the video again (sound should be audible) also picture quality is not proper
+-----
+Password-generator
+-----
+shold explore on local storage || need to change the code
+-----
+PrimeView
+-----
+NO || need to take the video again as it is not showing the arrow
+
+Results display in a responsive grid layout
+Updates position on window resize/scroll
+remove above line 
+
+check the tone of md file should maintain same from start to end 
+
+also add the movies list type for users refarence
+-----
+QUIZ App
+-----
+explore on each functinality logic || NO || video need to retake as it is blur and arrow is not visible 
+
+How far along you are
+A nice message about how well you did
+Why each answer was right or wrong
+change the above one with proper sentence (what is why each answer instead use the words like explanation for each right or wrong answer)
+-----
+Resume Builder
+-----
+No || video need to retake as it is blur and arrow is not visible
+-----
+Scientific-calculator
+-----
+should know the usage of math module to implement || No || video need to retake as it is blur and arrow is not visible
+-----
+Shop Ease
+-----
+No || Video need to retake as it is blur and arrow is not visible 
+also check the md file as serch functinality is repeating twice 
+
+provide sample list of data used in project
+-----
+Sticky notes
+-----
+video need to retake again as the arrow is not working
+-----
+Text Editor
+-----
+need to explore on document.execCommand inorder to execute those commands
+should know about loca; storage and date library || No || remove name as enhanced text editor in the project
+Print functionality(what we have to achieve here elobarate properly)
+Version restoration(what exactly it means
+
+
+UI Features
+Clean, modern interface
+Responsive design
+Toolbar with grouped functionality
+Status bar with word count
+
+no need of above context
+-----
+MAZE
+-----
+maze logic should be explore by students || NO || Implement smooth animations for movement
+Add visual feedback for collisions
+Include particle effects for completion
+Create engaging UI transitions
+
+remove above one 
+
+Create procedurally generated mazes
+replacxe with other word
+-----
+Sudoko Slover
+-----
+should know the logic || NO || Basic Game Mechanics
+
+replace with other word
+
+Numbers (1-9) placed in a 9x9 grid
+Grid divided into 9 3x3 sub-grids
+(not understood)
+
+
+Auto-validation of number placement
+Visual feedback for correct/incorrect moves
+Clear board option for mistakes
+Solution revealer
+Game completion detection
+
+make it elobarive and should understand for students check in all cases 
+
+
+try to modify every thing didnt mention properly what functinalities need to achieve exactly also not included about themes 
+
+try to include all the functionalities present in the project like hints show solution (make the md file in such a way that when it is read user should have clear understanding of the functianlity)
+
+Game completion detection(why it is used?)
+-----
+Text Based Drawing
+-----
+here student should explore on canvas || User Interface
+Clean, responsive header design
+Theme selector
+Color picker for text
+Font size adjustment slider
+Clear canvas button
+
+(here try to include the functionality related one but not styling)
+-----
+Full stack application course projects (flask and javascript)
+-----
+md file creation instruction || main description should be same 
+functinality need to be changed accordig to the application 
+provide proper explanation that what are the apis are used (get,post ,delete,put)
+provide  sample data template used in the api
+-----
+Project Name || Review Input
+-----
+Flight booking app || change the background Image
+increase max width for container
+remove unnecessary commented code 
+check the functinality for airlines (when i select the airlines as indio for flight del to mumbai iam still able to see the airindia only)
+check the ui for checkbox as its animation is noit proper looking like something not working
+check padding margin amd alignment properly
+(remove unneccessary code and comments )
+reslove the errors occuring in the console
+-----
+blog application || check for the pagination as it is not worlking properly and unable to add the new post || done
+-----
+prime-view || in the carosole section add the language genre and type as it is not added in the frontend part 
+for genre instead of keeping "." use the ","
+remove the uncessary code also remove comments if present || done
+-----
+blog application(2nd review) || add read timefield  in post creation 
+check for the like functinality it si not present in the ui but have the methods and api for that(provide clarification on this)
+check for the pagination functinality flow (frontend and backend) || done
+-----
+quiz app || no
+-----
+shopease || no
+-----
+music player || for the front page try to include the background image top look appeling 
+try to change the stylings for back button 
+(keep this project for hold as of now becuase for styling used the swiper)
+-----
+blog-application(description review) || - change the video
+- Filters are applied from the backend(change this to should)
+- Send post data as request to backend(here i main part is that post the data and posted blog should be visible that point need to be included)
+ Post Metadata Display(no need you can merge above point with this)
+ Display formatted date
+ Show category label
+ Display tags with hashtags (#vintage, #photography, etc.)
+
+Maintains same post ID and other metadata(no need to add )
+Post should appear in same place after update(no need)
+Updates are saved by sending a request to the backend(change this creating ambiguity like what request have to send)
+Maintains current page if possible(not getting what exactly you are talking about)
+Delete Request is sent to backend.(what it is)
+Keep user on current page when possible(what it is?)
+Show post in correct position(no required)
+Add/Update post immediately f(check the spelling mistake)
+
+ensure remove backend related data in every point || done

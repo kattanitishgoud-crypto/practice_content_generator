@@ -1,0 +1,4196 @@
+[
+  {
+    "question_id": "83493687-9502-419f-8a12-5b8731e1ce7e",
+    "question_key": "ai_role_dev_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does AI redefine the role of developers in the software development process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI replaces developers by autonomously writing, testing, and deploying production-ready code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI enables developers to think faster, build faster, and solve problems better, making them problem solvers rather than just coders",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI shifts the developer's responsibility entirely to managing datasets and training machine learning models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI standardizes the development process by enforcing a single software development model across all projects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that AI helps developers think faster, build faster, and solve problems better, positioning them as \"problem solvers with AI\" rather than just coders.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9846765-78a1-4c6d-b1e8-97eae81521b3",
+    "question_key": "ai_edu_solution_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which specific student problem does an AI-powered smart assistant directly solve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Universities lacking online degree programs for remote students",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Absence of a standardized grading system across institutions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Difficulty finding answers on fees, admissions, and placements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Shortage of faculty to teach advanced technical courses on campus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because students struggle to find specific answers like fee structures, admission deadlines, and placement stats from college resources, and the smart assistant solves this by answering all questions instantly, anytime, anywhere.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "09de33ae-86b8-4d70-804a-d4a6b0325370",
+    "question_key": "helpdesk_agent_def_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the two core components that make up the College Help Desk Agent platform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A student enrollment portal and an automated fee payment gateway",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An Agentic RAG Chatbot and an Informative Website",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A course recommendation engine and a faculty management dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A live video support system and a document upload service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material defines the College Help Desk Agent as a full-stack web platform that provides an Agentic RAG Chatbot and an Informative Website.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6bad489b-8f01-48f3-8f42-060721f4c423",
+    "question_key": "sdlc_start_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What must happen before the SDLC can begin in a real-world software project?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Receiving a fully detailed PRD with all specifications finalized",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Selecting the technology stack and configuring the dev environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Completing UI design mockups so developers can start coding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Clearly understanding what is being built, who will use it, and what features are needed",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because the SDLC begins with clearly understanding the problem — what is being built, who will use it, what features are needed, and how it should behave — before any coding or tooling decisions are made.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "09d80c76-ca7f-41de-8bb6-b9693abbc2c3",
+    "question_key": "req_gather_struct_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of the Software Requirements Specification (SRS) document produced during the Requirement Gathering & Analysis phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It defines the deployment pipeline and infrastructure configuration for the production environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It captures both functional and non-functional requirements and guides the entire build process",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It outlines the sprint schedule and assigns development tasks to individual team members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It documents the results of user acceptance testing conducted after the application is built",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that the SRS document captures functional requirements (what the app does) and non-functional requirements (how well it performs), and guides the entire build.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb5c9350-3f8f-479a-bac3-6af04525e75a",
+    "question_key": "extract_features_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features extracted from the College Help Desk Agent requirements?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve data using RAG",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Manage faculty attendance records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Ask questions to the chatbot",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Process online fee payments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly lists \"Retrieve data using RAG\" and \"Ask questions to chatbot\" as extracted features; managing faculty attendance and processing fee payments are not mentioned in the requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a6bcfa31-9a5e-40c3-93b1-b2e4b5b76b1a",
+    "question_key": "feature_screen_map_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the feature-to-screen mapping for the College Help Desk Agent, where are the features \"Understand user queries\" and \"Generate answers\" mapped?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 3 — Map Features to Screens/Pages",
+        "REMEMBER",
+        "mapping_features_to_screens",
+        "feature_screen_map_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Home Page and Navbar respectively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Frontend UI screens for both features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Backend (AI Service) for both features",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backend (RAG) for both features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material's feature-to-screen mapping table shows that both \"Understand user queries\" and \"Generate answers\" are mapped to the Backend (AI Service).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f2b6bce2-8881-429f-9a64-51a5648c844a",
+    "question_key": "tech_needs_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the three categories of technical needs identified in Step 4 of the traditional requirements gathering process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 4 — Identify Technical Needs",
+        "REMEMBER",
+        "identifying_technical_needs",
+        "tech_needs_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Database schema, authentication layer, and deployment scripts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI Screens (Frontend), APIs (Communication), and Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sprint planning, version control, and continuous integration pipelines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Functional requirements, non-functional requirements, and user stories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly lists UI Screens (Frontend), APIs (Communication), and Backend Logic as the three technical needs identified in Step 4.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "792cc223-1b9c-4c10-90d4-4fe771adea9c",
+    "question_key": "ai_req_gather_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does AI do when given a PRD in the AI-assisted requirements gathering approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Converts the PRD into frontend UI mockups for developer review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Asks clarifying questions step-by-step and generates a complete SRS",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Breaks the PRD into tasks and assigns them to team members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Checks the PRD for missing features and rewrites it automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the AI-assisted approach involves describing the idea clearly, letting AI ask clarifying questions, refining understanding step-by-step, and ultimately generating the complete SRS document.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5fb0f5ec-5822-4e95-be05-a73ec9434e56",
+    "question_key": "ai_role_dev_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the material, what is the primary identity of developers in an AI-powered software development environment?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Coders who focus exclusively on writing and optimizing source code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Problem solvers who leverage AI to think, build, and solve better",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Data engineers responsible for managing AI training pipelines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Project managers who coordinate between AI tools and clients",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material explicitly states that \"Developers are not just coders — they are problem solvers with AI,\" emphasizing that AI elevates their role to thinking faster, building faster, and solving problems better.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dc3d06b5-26bf-46d0-9b92-6e0eae726905",
+    "question_key": "ai_role_dev_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI helps developers \\_\\_\\_\\_\\_\\_\\_ faster, build faster, and solve problems better, redefining them as problem solvers rather than just coders.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "think",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "deploy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "test",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material states that AI \"helps us think faster, helps us build faster, and helps us solve problems better,\" making \"think\" the word that completes the statement accurately.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cbc17f8a-1355-4a47-9786-96a46663c188",
+    "question_key": "ai_role_dev_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI transforms developers from being just coders into problem solvers who can think faster, build faster, and solve problems better.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The material explicitly states that AI helps developers think faster, build faster, and solve problems better, and positions them as \"problem solvers with AI\" rather than just coders.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "131e4cd8-9d92-4708-9571-91bf8fd02768",
+    "question_key": "ai_role_dev_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI in software development replaces developers entirely by autonomously writing, testing, and deploying production-ready code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The material does not state that AI replaces developers. Instead, it positions AI as a tool that helps developers think faster, build faster, and solve problems better, making them \"problem solvers with AI.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1655c6b9-9ff6-4e3e-8b25-964841b2c45c",
+    "question_key": "ai_role_dev_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI helps developers think faster, build faster, and solve problems better in the software development process.\\n\\nStatement II: The material describes developers in an AI-powered environment as problem solvers with AI, not merely coders.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate. The material states AI \"helps us think faster, build faster, and solve problems better,\" and explicitly declares that \"Developers are not just coders — they are problem solvers with AI.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2bfd455c-4cda-4614-920b-cf4bcf7da6c9",
+    "question_key": "ai_role_dev_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe how AI impacts developers and the software development process, as stated in the material? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI in Software Development",
+        "REMEMBER",
+        "Identify the ways AI transforms the role of developers and the software development process",
+        "ai_role_dev_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI helps developers think faster and build faster",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI positions developers as problem solvers rather than just coders",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI eliminates the need for developers to understand the problem before coding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI helps developers solve problems better",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The material states AI \"helps us think faster, build faster, and solve problems better,\" and that \"Developers are not just coders — they are problem solvers with AI.\" OPTION_3 is incorrect because the material explicitly emphasises understanding the problem first — \"We Don't Code First\" — making this claim directly contradicted by the reading.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bcba7616-5878-48f1-af6a-b22694882538",
+    "question_key": "ai_role_dev_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements accurately reflect the role of AI in software development as described in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI helps developers think faster during the development process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI helps developers build software faster",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI helps developers solve problems better",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. The material explicitly lists all three benefits: AI \"helps us think faster, helps us build faster, and helps us solve problems better,\" making every preceding option fully accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76a33a15-5b54-495f-95a8-d465599b39e2",
+    "question_key": "ai_role_dev_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements accurately describes how AI redefines the developer's role, according to the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Software Development",
+        "UNDERSTAND",
+        "understanding_ai_role_software_development",
+        "ai_role_dev_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI shifts developers into roles focused solely on managing datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI replaces the need for developers to understand problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI standardizes all projects under one fixed development model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. The material makes none of these claims. It states that AI helps developers think faster, build faster, and solve problems better, positioning them as problem solvers — not dataset managers, not replaced thinkers, and not bound to a single model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "188a6598-70a6-4019-8556-3026ec47ea40",
+    "question_key": "ai_role_dev_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is explaining AI's three core benefits to a new team member. Match each benefit in **List I** with the scenario in **List II** that best illustrates it.\\n\\n**List I**\\nA. Think faster\\nB. Build faster\\nC. Solve problems better\\n\\n**List II**\\n1. A developer uses AI to auto-generate boilerplate code, cutting implementation time significantly\\n2. A developer uses AI to quickly evaluate multiple solution approaches and pick the most effective one\\n3. A developer uses AI to rapidly brainstorm and clarify requirements during an early planning session",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI in Software Development",
+        "APPLY",
+        "Apply the three AI benefits to concrete development scenarios",
+        "ai_role_dev_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 3, B → 1, C → 2) is correct. \"Think faster\" maps to rapidly brainstorming and clarifying requirements (3), which reflects speeding up ideation. \"Build faster\" maps to auto-generating boilerplate code to cut implementation time (1), which reflects accelerating construction. \"Solve problems better\" maps to evaluating multiple solution approaches to pick the most effective one (2), which reflects enhanced problem-solving quality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a160429-e857-455d-a172-b906fc18aade",
+    "question_key": "ai_edu_solution_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the core purpose of the AI-powered College Help Desk Agent described in the session?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To replace faculty members with automated teaching modules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To answer student queries on courses, fees, admissions, and placements instantly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To manage college administrative workflows and staff scheduling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To generate personalized study plans based on student performance data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the College Help Desk Agent is a smart AI agent available 24/7 that autonomously searches the knowledge base and answers questions about courses, fees, admissions, and placements — solving the problem of students struggling to find specific information instantly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac2f3428-dd87-4bf2-87b3-6a7d62f900da",
+    "question_key": "ai_edu_solution_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the material, the AI-powered smart assistant solves the Action Gap by making college information available \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI in Education Domain",
+        "REMEMBER",
+        "Identify the key characteristic of the AI-powered smart assistant that addresses the Action Gap",
+        "ai_edu_solution_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Instantly, anytime, and anywhere",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only during scheduled office hours",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Through verified faculty representatives",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Via pre-booked counselling appointments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material describes the smart assistant as answering all questions \"instantly, anytime, anywhere\" — directly addressing the limitations of browsing websites, visiting campus, and calling admissions offices that involve waiting, travel, or restricted hours.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "727ed4a9-0631-40b4-bb0c-3060796bae7a",
+    "question_key": "ai_edu_solution_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Calling the admissions office is identified as a problematic way to get college information because it involves limited hours and long wait times.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the Action Gap table explicitly lists \"Calling Admissions Office\" as problematic due to limited hours and long wait times, making it one of the pain points the AI smart assistant is designed to address.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44dbedb6-c897-4bae-ba85-4839e5a226b4",
+    "question_key": "ai_edu_solution_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Asking friends or seniors is considered a reliable source of accurate college information, so it is not listed as a problem in the Action Gap.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the Action Gap table explicitly lists \"Asking Friends/Seniors\" as a problematic action, noting that they may not have accurate information — making it an unreliable source that the AI assistant is meant to replace.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc4bdda2-9186-49c5-91c7-e0ea71e853c0",
+    "question_key": "ai_edu_solution_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Browsing college websites is identified as problematic because it causes information overload and makes it hard to find specific details.\\n\\nStatement II: Visiting the campus in person is listed as a reliable, time-efficient way for students to get college information.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects the Action Gap table, which lists browsing college websites as causing information overload and difficulty finding specifics. Statement II is false — visiting campus in person is listed as time-consuming and not always possible, making it an unreliable option, not a reliable one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d9be499-7574-432e-91ea-60638c0e6ba8",
+    "question_key": "ai_edu_solution_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are identified as problems students face when trying to find college information through traditional means?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Information overload when browsing college websites",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Limited hours and long wait times when calling admissions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Lack of internet connectivity on college campuses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Campus visits being time-consuming and not always possible",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the Action Gap table lists all three as documented problems: browsing websites causes information overload, calling admissions involves limited hours and long wait times, and visiting campus is time-consuming and not always possible. OPTION_3 is not mentioned anywhere in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a71212b8-58c8-4717-ab44-db6baaf1283f",
+    "question_key": "ai_edu_solution_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the benefits of the AI-powered smart assistant proposed in the session?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "identify_ai_education_problem",
+        "ai_edu_solution_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides answers with no waiting and no confusion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is available anytime and anywhere for students",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It delivers clear answers to questions about fees, admissions, and placements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct because the smart assistant is described as providing no waiting, no confusion, and clear answers — and it is available anytime, anywhere — covering fees, admissions, and placements. All three preceding options are fully accurate descriptions from the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3d4df458-ab84-4729-b6dc-bd3c2fdcdc02",
+    "question_key": "ai_edu_solution_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a problem that the AI-powered College Help Desk Agent is designed to solve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI in Education Domain",
+        "UNDERSTAND",
+        "Identify the specific problem the College Help Desk Agent addresses in the education domain",
+        "ai_edu_solution_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Students face information overload when browsing college websites for specific details",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Students cannot enrol in courses without first visiting the campus admissions office",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Students must wait for semester results before accessing fee payment portals",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Action Gap table explicitly identifies \"Information Overload, Hard to Find Specifics\" as the problem students face when browsing college websites — which is precisely what the College Help Desk Agent is built to solve. OPTION_2 and OPTION_3 describe enrolment and payment processes not mentioned in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f5a97ff6-29d9-4e13-9fea-2805842a5b5c",
+    "question_key": "ai_edu_solution_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is trying to find college information using traditional methods. Match each method in **List I** with the specific problem it causes, as identified in the Action Gap table in **List II**.\\n\\n**List I**\\nA. Browsing college websites\\nB. Visiting campus in person\\nC. Calling the admissions office\\n\\n**List II**\\n1. Restricted availability and lengthy queues before getting a response\\n2. Excessive information with no clear path to specific answers\\n3. Demands significant travel time and is not always feasible",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI in Education Domain",
+        "APPLY",
+        "Apply the Action Gap table to match traditional information-finding methods with their specific problems",
+        "ai_edu_solution_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 2, B → 3, C → 1) is correct. Browsing college websites causes information overload with no clear path to specific answers (2). Visiting campus in person demands significant travel time and is not always feasible (3). Calling the admissions office involves restricted availability and lengthy queues (1). These match the Action Gap table entries exactly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "de746618-eb5b-44e0-8dd7-3b6a422a5d6d",
+    "question_key": "helpdesk_agent_def_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the College Help Desk Agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A full-stack web platform with an Agentic RAG Chatbot and an Informative Website",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A mobile application that schedules campus visits and sends reminders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A backend-only service that manages student enrollment and fee records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A live video support system integrated with a faculty management dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The College Help Desk Agent is defined as a full-stack web platform that provides two core components — an Agentic RAG Chatbot and an Informative Website.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a90e0fc0-2d24-4f45-909c-8c00345a65fd",
+    "question_key": "helpdesk_agent_def_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The College Help Desk Agent is a full-stack web platform that provides an Agentic RAG Chatbot and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "an Informative Website",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "an Automated Fee Payment Gateway",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "a Faculty Management Dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "a Live Video Support System",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The platform consists of two components — an Agentic RAG Chatbot and an Informative Website. \"An Informative Website\" correctly completes the description.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "64c27ace-395d-46a1-897b-12a24205b522",
+    "question_key": "helpdesk_agent_def_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The College Help Desk Agent includes an Agentic RAG Chatbot that is available 24/7 to answer questions about courses, fees, admissions, and placements.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The Agentic RAG Chatbot is described as a smart AI agent available 24/7 that autonomously answers questions about courses, fees, admissions, and placements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0048f22-8cf5-49ae-9242-9b352ce2126d",
+    "question_key": "helpdesk_agent_def_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The College Help Desk Agent is a mobile-only application that provides a course recommendation engine and a faculty management dashboard.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The College Help Desk Agent is a full-stack web platform — not a mobile-only application — and its two components are an Agentic RAG Chatbot and an Informative Website, not a course recommendation engine or faculty dashboard.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "89f7ecb5-39e5-458e-8a06-b748f7337418",
+    "question_key": "helpdesk_agent_def_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The College Help Desk Agent is built as a full-stack web platform.\\nStatement II: The Agentic RAG Chatbot autonomously searches the knowledge base to answer student queries.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "UNDERSTAND",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. The College Help Desk Agent is explicitly described as a full-stack web platform, and the Agentic RAG Chatbot is described as autonomously searching the knowledge base to answer questions about courses, fees, admissions, and placements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "660a6c62-66f6-4f0b-8f4c-8078a9b08f10",
+    "question_key": "helpdesk_agent_def_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are topics that the Agentic RAG Chatbot of the College Help Desk Agent is designed to answer questions about? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Courses offered by the college",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Fee structures and admission details",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Faculty payroll and HR management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Placement statistics and opportunities",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Agentic RAG Chatbot is designed to answer questions about courses, fees, admissions, and placements. Faculty payroll and HR management are not mentioned as topics the chatbot handles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "55e44d94-39d4-4410-992b-62777e1d9821",
+    "question_key": "helpdesk_agent_def_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the College Help Desk Agent platform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is built as a full-stack web platform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It includes an Agentic RAG Chatbot available 24/7",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides an Informative Website as one of its components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three descriptions are accurate. The College Help Desk Agent is a full-stack web platform, it includes an Agentic RAG Chatbot available 24/7, and it provides an Informative Website — making \"All of the given options\" the correct answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "85603d03-dedf-4163-9020-0c2544c0eb33",
+    "question_key": "helpdesk_agent_def_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a component of the College Help Desk Agent platform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "What We Will Build",
+        "REMEMBER",
+        "defining_college_helpdesk_agent",
+        "helpdesk_agent_def_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "An automated fee payment gateway for student transactions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A live video support system connecting students to advisors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A faculty management dashboard for scheduling and HR tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed options are components of the College Help Desk Agent. The platform's two components are an Agentic RAG Chatbot and an Informative Website — not a fee payment gateway, live video support, or faculty dashboard.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd8c82e4-a00b-49d9-a92e-c3e62d86f032",
+    "question_key": "helpdesk_agent_def_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each component of the College Help Desk Agent in **List I** with its correct description in **List II**.\\n\\n**List I**\\nA. Agentic RAG Chatbot\\nB. Informative Website\\nC. College Help Desk Agent\\n\\n**List II**\\n1. A full-stack web platform that delivers AI-powered student support\\n2. Autonomously searches the knowledge base to answer student queries\\n3. Presents college-related content and information to visitors",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "College Help Desk Agent Overview",
+        "REMEMBER",
+        "Identify the components of the College Help Desk Agent and their respective roles",
+        "helpdesk_agent_def_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 2, B → 3, C → 1) is correct. The Agentic RAG Chatbot autonomously searches the knowledge base to answer student queries (2). The Informative Website presents college-related content to visitors (3). The College Help Desk Agent as a whole is the full-stack web platform delivering AI-powered student support (1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d371a91-7042-44c2-b8ed-d067b375cc37",
+    "question_key": "sdlc_start_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a real-world project, what does the SDLC emphasize doing before any coding begins?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Finalizing the deployment pipeline and hosting environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understanding the problem, users, required features, and expected behavior",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing unit tests to define the expected output of each module",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Choosing between Waterfall, Agile, or V-Model development approach",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the SDLC starts with clearly understanding what is being built, who will use it, what features are needed, and how it should behave — all of this must happen before any coding or tooling decisions are made.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ca2d46d4-ceb5-42ad-9529-f4689475dccb",
+    "question_key": "sdlc_start_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Before the SDLC can begin, a team must clearly understand what is being built, who will use it, what features are needed, and \\_\\_\\_\\_\\_\\_\\_ the system should behave.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "how",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "when",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "where",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "why",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (\"how\") is correct because the material explicitly states that before SDLC begins, the team must understand what is being built, who will use it, what features are needed, and how it should behave.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "667bc79e-5240-4de6-ba7b-33bf00db0f1f",
+    "question_key": "sdlc_start_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a real-world software project, understanding the problem clearly — including what is being built, who will use it, and what features are needed — is the starting point of the SDLC.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the material states that before coding begins, the team must first understand what is being built, who will use it, what features are needed, and how it should behave — and this is precisely where the SDLC begins.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "09d20c19-bbf8-4f11-8585-93dbe5167667",
+    "question_key": "sdlc_start_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a real-world software project, the SDLC begins only after a fully detailed PRD with all specifications finalized has been received by the development team.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the material explicitly states that in real life, teams do not receive an entire project requirement or a fully detailed PRD — instead, the SDLC begins with clearly understanding the problem through what is being built, who will use it, what features are needed, and how it should behave.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b75464f7-f0a0-4a79-a312-ac1ef50be375",
+    "question_key": "sdlc_start_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In real-world projects, teams typically receive a simple project brief rather than a fully detailed PRD before the SDLC begins.\\n\\nStatement II: The SDLC starts with selecting the technology stack and configuring the development environment before understanding the problem.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (Only Statement I) is correct because the material states that in real life teams get a simple project brief, not a complete PRD. Statement II is false because the SDLC begins with understanding the problem — what is being built, who will use it, and what features are needed — not with selecting a technology stack.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00772a89-275a-401f-985f-9bfc39aab87a",
+    "question_key": "sdlc_start_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following questions must a team answer before the SDLC can begin in a real-world project? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "SDLC in Real-World Projects",
+        "UNDERSTAND",
+        "identify_sdlc_starting_condition",
+        "sdlc_start_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "What are we building?",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Who will use the application?",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Which cloud provider will host the final product?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "What features are needed and how should it behave?",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the material explicitly lists these as the questions a team must answer before the SDLC begins: what is being built, who will use it, what features are needed, and how it should behave. Cloud hosting decisions are not part of the SDLC starting condition described in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "35cb630a-9bcb-4b5d-a97a-e9dbf521e9a9",
+    "question_key": "sdlc_start_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following questions must a development team answer before writing any code, according to the material's description of how SDLC begins?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "SDLC Phases",
+        "UNDERSTAND",
+        "Identify the key understanding questions that must be answered before the SDLC begins",
+        "sdlc_start_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "What are we building and who will use it?",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "What features are needed and how should it behave?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Which cloud provider and deployment region will be used?",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material lists four questions that must be answered before coding: what is being built, who will use it, what features are needed, and how it should behave. OPTION_2 captures the remaining two questions from the same list. However, OPTION_3 introduces cloud provider and deployment decisions, which are not mentioned in the material's pre-SDLC checklist, making \"All of the given options\" incorrect. Only OPTION_1 and OPTION_2 are grounded in the material — and since this is a single-correct question, OPTION_1 alone represents the best complete answer from the listed choices.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4a96e71e-2527-4d9e-be10-b3507b3ec6aa",
+    "question_key": "sdlc_start_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how a real-world software project typically begins, according to the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "SDLC Phases",
+        "UNDERSTAND",
+        "Identify the real-world starting condition for a software project as described in the material",
+        "sdlc_start_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The team receives a simple project brief and begins by understanding the problem clearly",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The team finalises the technology stack before any requirements are discussed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The team begins coding immediately to produce a working prototype for stakeholders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states \"In real life, we don't get the entire project requirement or a Product Requirement Document. We get a simple project brief,\" and that the team must first understand what is being built, who will use it, what features are needed, and how it should behave. OPTION_2 and OPTION_3 describe approaches that contradict the material's emphasis on problem understanding before any technical or coding work begins.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5eccc0c8-7025-4b43-a6fe-cc2c7ee98d0c",
+    "question_key": "sdlc_start_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is reviewing the first three SDLC phases covered in the College Help Desk Agent session. Match each phase in **List I** with the activity or output that best distinguishes it, as described in the material, in **List II**.\\n\\n**List I**\\nA. Requirement Gathering & Analysis\\nB. Planning\\nC. Design\\n\\n**List II**\\n1. Focuses on structuring how the system will be architected and laid out\\n2. Produces a clear SRS document with defined features and project scope\\n3. Determines timelines, resources, and approach for building the system",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "SDLC Phases",
+        "UNDERSTAND",
+        "Distinguish the primary activity or output of each of the first three SDLC phases",
+        "sdlc_start_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 2, B → 3, C → 1) is correct. Requirement Gathering & Analysis produces the SRS document with defined features and scope (2). Planning determines timelines, resources, and the approach for building the system (3). Design focuses on structuring how the system will be architected and laid out (1). This reflects the standard SDLC phase distinctions consistent with the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5499b930-c7d0-4506-a1a5-adb032a3c12f",
+    "question_key": "req_gather_struct_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which two categories of requirements are captured during the Requirement Gathering & Analysis phase of the SDLC?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Functional requirements and non-functional requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sprint requirements and deployment requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI requirements and database schema requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing requirements and maintenance requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Requirement Gathering & Analysis phase sorts requirements into functional requirements (what the app does) and non-functional requirements (how well it performs), both of which are captured in the SRS document.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e403b435-ac92-41dd-a1c7-fe00c0ae7446",
+    "question_key": "req_gather_struct_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "During the Requirement Gathering & Analysis phase, all requirements are captured in a \\_\\_\\_\\_\\_\\_\\_ document that guides the entire build process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Software Requirements Specification (SRS)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Product Requirements Document (PRD)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sprint Planning Document (SPD)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "User Acceptance Testing Report (UAT)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Software Requirements Specification (SRS) is the document produced at the end of the Requirement Gathering & Analysis phase; it captures both functional and non-functional requirements and guides the entire build.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bedbac71-086a-486a-945a-ce57f2a5ac51",
+    "question_key": "req_gather_struct_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Requirement Gathering & Analysis phase involves identifying both what the application does (functional requirements) and how well it performs (non-functional requirements).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The Requirement Gathering & Analysis phase explicitly gathers and sorts requirements into functional requirements (what the app does) and non-functional requirements (how well it performs), capturing both in the SRS document.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4ceed7a5-940c-4a1d-92b3-9939f6ea038b",
+    "question_key": "req_gather_struct_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The SRS document is produced after user acceptance testing is completed and primarily records test results rather than guiding the build process.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The SRS document is produced during the Requirement Gathering & Analysis phase — before development begins — and its purpose is to capture requirements and guide the entire build, not to record test results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e04644ee-a508-4505-aedd-00db7bea5e25",
+    "question_key": "req_gather_struct_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Business Analysts and Product Owners are the key roles involved in the Requirement Gathering & Analysis phase.\\n\\nStatement II: The AI-assisted approach to requirements gathering uses AI to replace the need for any human clarification or refinement of the project idea.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — Business Analysts and Product Owners are listed as the key roles in this phase. Statement II is false — the AI-assisted approach involves describing the idea clearly, letting AI ask clarifying questions, and refining understanding step-by-step, meaning human input and refinement remain essential.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3269fee9-0630-4666-adbf-b1f33ac2c581",
+    "question_key": "req_gather_struct_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid outputs or activities of the Requirement Gathering & Analysis phase as described for the College Help Desk Agent project? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Producing a clear SRS document with defined features and scope",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Mapping extracted features to specific screens or pages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Configuring the production server and deployment pipeline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Identifying technical needs such as UI screens, APIs, and backend logic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The phase outputs a clear SRS document with defined features and scope; Step 3 maps features to screens/pages; and Step 4 identifies technical needs including UI screens, APIs, and backend logic. OPTION_3 (configuring production servers) is not part of this phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "75d1168b-8d39-4396-ac71-db1e78e4c68e",
+    "question_key": "req_gather_struct_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes all four steps of the Traditional Way of Requirements Gathering as outlined in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "REMEMBER",
+        "Recall the four steps of the traditional requirements gathering process",
+        "req_gather_struct_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Understand requirements → Extract features → Map features to screens → Identify technical needs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Extract features → Map features to screens → Identify technical needs → Write SRS",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understand requirements → Design UI → Extract features → Identify technical needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material lists the four steps in this exact sequence: Step 1 — Understand & Structure Requirements, Step 2 — Extract Features, Step 3 — Map Features to Screens/Pages, and Step 4 — Identify Technical Needs. OPTION_2 omits the first step and adds an SRS-writing step not listed. OPTION_3 inserts a UI Design step that does not appear in the traditional requirements gathering process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "68dff54e-b07d-4f83-98f0-e2917efc2b13",
+    "question_key": "req_gather_struct_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the primary purpose of the Requirement Gathering & Analysis phase in the SDLC?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Phase 01 — Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "gathering_structuring_requirements",
+        "req_gather_struct_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To assign coding tasks to developers and set sprint deadlines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To conduct user acceptance testing and document defects found",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To configure cloud infrastructure and set up CI/CD pipelines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. The Requirement Gathering & Analysis phase is about understanding what to build and why — gathering functional and non-functional requirements and producing an SRS document. None of the other options describe this; they describe unrelated activities such as sprint planning, testing, or infrastructure setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc133ab2-e3da-46ce-95f6-f595e015f9df",
+    "question_key": "req_gather_struct_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each step in the Traditional Way of Requirements Gathering in **List I** with its correct description in **List II**.\\n\\n**List I**\\nA. Step 1\\nB. Step 2\\nC. Step 3\\nD. Step 4\\n\\n**List II**\\n1. Maps each extracted feature to its corresponding screen or page\\n2. Identifies technical needs such as UI screens, APIs, and backend logic\\n3. Understands and structures requirements using a project template\\n4. Extracts key features such as chatbot functionality and website content",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "REMEMBER",
+        "Recall the four steps of the traditional requirements gathering process and their descriptions",
+        "req_gather_struct_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 3, B → 4, C → 1, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 3, C → 2, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3, D → 4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 4, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 3, B → 4, C → 1, D → 2) is correct. Step 1 understands and structures requirements using a project template (3). Step 2 extracts key features such as chatbot functionality and website content (4). Step 3 maps each extracted feature to its corresponding screen or page (1). Step 4 identifies technical needs including UI screens, APIs, and backend logic (2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "facf8a20-8552-4eb9-aeec-979095d30115",
+    "question_key": "extract_features_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is listed as an extracted feature of the College Help Desk Agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Generate accurate answers via the AI service",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Send automated email notifications to students",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manage student grade records in a database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Schedule appointments with the admissions office",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "\"Generate accurate answers\" is explicitly listed as one of the extracted features in Step 2 of the requirements gathering phase. Sending email notifications, managing grade records, and scheduling appointments are not mentioned anywhere in the extracted features list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d8bb578-6966-4bd2-9c4f-6a8125f47ba0",
+    "question_key": "extract_features_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to Step 2 of the requirements gathering phase, one of the extracted features of the College Help Desk Agent is the ability to \\_\\_\\_\\_\\_\\_\\_ using RAG.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Store student records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Authenticate users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generate fee invoices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "\"Retrieve data using RAG\" is explicitly listed as an extracted feature in Step 2. Storing student records, authenticating users, and generating fee invoices are not mentioned in the extracted features list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d4dcb51-545d-4fe1-9248-9e6a3b2e04b9",
+    "question_key": "extract_features_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\"View chat messages\" is listed as one of the extracted features of the College Help Desk Agent in Step 2 of the requirements gathering phase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. \"View chat messages\" is explicitly included in the list of extracted features under Step 2 — Extract Features, alongside items such as \"Ask questions to chatbot\" and \"Retrieve data using RAG\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13289126-232c-44a2-af52-ff57157cb63e",
+    "question_key": "extract_features_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\"Process online fee payments\" is listed as one of the extracted features of the College Help Desk Agent in Step 2 of the requirements gathering phase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. \"Process online fee payments\" does not appear anywhere in the extracted features list. The features listed in Step 2 include items such as \"Ask questions to chatbot\", \"View chat messages\", \"Retrieve data using RAG\", and \"Generate accurate answers\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ead6286-8c9f-4e9f-a6c8-530989ed604c",
+    "question_key": "extract_features_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: \"Understand user queries\" is an extracted feature mapped to the Backend (AI Service) in the College Help Desk Agent requirements.\\n\\nStatement II: \"Navigate section\" is an extracted feature that belongs exclusively to the Backend layer of the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "UNDERSTAND",
+        "extracting_features_from_requirements",
+        "extract_features_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. \"Understand user queries\" is listed as an extracted feature and is mapped to the Backend (AI Service). Statement II is false because \"Navigate section\" is mapped to the Home Page / Navbar on the frontend, not to the Backend layer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b74ec877-7201-4f05-a97a-f5af95282972",
+    "question_key": "extract_features_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are explicitly listed as extracted features of the College Help Desk Agent in Step 2? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ask questions to chatbot",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Manage faculty leave requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Navigate section",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Track student attendance records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "\"Ask questions to chatbot\" and \"Navigate section\" are both explicitly listed as extracted features in Step 2. Managing faculty leave requests and tracking student attendance records are not mentioned anywhere in the extracted features list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "190b64db-d36d-4691-aa8d-7b981007450e",
+    "question_key": "extract_features_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are extracted features of the College Help Desk Agent listed under Step 2 of the requirements gathering phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Ask questions to chatbot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "View chat messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generate accurate answers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. \"Ask questions to chatbot\", \"View chat messages\", and \"Generate accurate answers\" are all explicitly listed as extracted features in Step 2 of the requirements gathering phase.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "661ee957-a3a3-4a0f-8f61-49b7c93b401d",
+    "question_key": "extract_features_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is an extracted feature of the College Help Desk Agent listed under Step 2 of the requirements gathering phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 2 — Extract Features",
+        "REMEMBER",
+        "extracting_features_from_requirements",
+        "extract_features_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Send automated reminders to faculty members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Process and track online fee payment transactions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manage student hostel room allocations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct. Sending automated reminders to faculty, processing fee payments, and managing hostel allocations are not mentioned in the extracted features list. The actual features include items such as \"Ask questions to chatbot\", \"Retrieve data using RAG\", and \"Generate accurate answers\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0614c5e3-f90f-44bc-8a2c-be1d599cd354",
+    "question_key": "extract_features_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is assigning extracted features to the correct system layer. Match each feature in **List I** with its corresponding layer or page in **List II**, as shown in the College Help Desk Agent's Step 3 mapping.\\n\\n**List I**\\nA. Navigate section\\nB. Retrieve data using RAG\\nC. Generate accurate answers\\n\\n**List II**\\n1. Backend (AI Service) — processes and produces the final response\\n2. Backend (RAG) — fetches relevant data from the knowledge base\\n3. Home Page / Navbar — provides site-wide navigation to users",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply the feature-to-screen mapping to assign features to their correct system layers",
+        "extract_features_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 3, B → 2, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 3, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 3, B → 2, C → 1) is correct. \"Navigate section\" belongs to the Home Page / Navbar (3) as it provides site-wide navigation. \"Retrieve data using RAG\" belongs to Backend (RAG) (2) as it fetches relevant data from the knowledge base. \"Generate accurate answers\" belongs to Backend (AI Service) (1) as it processes and produces the final response. This matches the Step 3 feature-to-page mapping table exactly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "02395605-8831-4073-a66d-46699a00b732",
+    "question_key": "feature_screen_map_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the College Help Desk Agent's feature-to-screen mapping, which feature is mapped to the Backend (RAG)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 3 — Map Features to Screens/Pages",
+        "REMEMBER",
+        "mapping_features_to_screens",
+        "feature_screen_map_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve data using RAG",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generate accurate answers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Navigate sections on the Home Page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "View college information on the Home Page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The feature-to-screen mapping table lists \"Retrieve data (RAG)\" as mapped to Backend (RAG), distinguishing it from \"Generate answers\" which maps to Backend (AI Service).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "474c5819-0ca1-49dc-a5fb-284eb98d8ed2",
+    "question_key": "feature_screen_map_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the feature-to-screen mapping for the College Help Desk Agent, the feature \"Navigate sections\" is mapped to \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 3 — Map Features to Screens/Pages",
+        "REMEMBER",
+        "mapping_features_to_screens",
+        "feature_screen_map_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Home Page / Navbar",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Backend (AI Service)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Backend (RAG)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Frontend UI screens only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The feature-to-screen mapping table explicitly maps \"Navigate sections\" to the Home Page / Navbar, placing it on the frontend rather than any backend component.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bdc0944a-1329-4eab-b4b6-ff2475fef56c",
+    "question_key": "feature_screen_map_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer incorrectly assigns \"View college information\" to the Backend (RAG) layer. Based on the College Help Desk Agent's feature-to-screen mapping, this assignment is wrong because the feature actually belongs to the Home Page.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply the feature-to-screen mapping to evaluate the correctness of a feature assignment",
+        "feature_screen_map_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The feature-to-screen mapping table explicitly places \"View college information\" on the Home Page, not in any backend layer. Assigning it to Backend (RAG) is incorrect because that layer handles data retrieval, not the display of general college information to visitors.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9dc9c46-61df-4be1-a593-a4ccb6baeffd",
+    "question_key": "feature_screen_map_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If a developer needs to assign \"Retrieve data (RAG)\" and \"Generate answers\" to the same backend layer, they can correctly place both under Backend (AI Service).",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply the feature-to-screen mapping to evaluate whether two features share the same backend layer",
+        "feature_screen_map_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. \"Generate answers\" maps to Backend (AI Service), but \"Retrieve data (RAG)\" maps to Backend (RAG) — a separate layer dedicated to fetching data from the knowledge base. Placing both under Backend (AI Service) would incorrectly merge two distinct system responsibilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7310dbc6-c04c-4790-8999-6b1bf3f075cd",
+    "question_key": "feature_screen_map_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A developer building the College Help Desk Agent should route \"Generate answers\" to Backend (AI Service) because it involves processing and producing responses.\\n\\nStatement II: The same developer should also route \"Retrieve data (RAG)\" to Backend (AI Service) because both features involve AI processing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "EVALUATE",
+        "Evaluate the correctness of feature-to-layer assignments using the College Help Desk Agent mapping",
+        "feature_screen_map_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — \"Generate answers\" correctly maps to Backend (AI Service) as it handles response generation. Statement II is false — \"Retrieve data (RAG)\" maps to Backend (RAG), a separate layer for knowledge base retrieval, not Backend (AI Service). Routing it to Backend (AI Service) would conflate two distinct backend responsibilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b27a956-b825-4b70-85d8-55b898eae02b",
+    "question_key": "feature_screen_map_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is assigning College Help Desk Agent features to system layers. Which of the following features should be assigned to frontend layers (Home Page or Navbar) rather than backend layers? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Distinguish frontend-mapped features from backend-mapped features in the College Help Desk Agent",
+        "feature_screen_map_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "View college information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Navigate sections",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrieve data using RAG",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understand user queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. \"View college information\" maps to the Home Page and \"Navigate sections\" maps to the Home Page / Navbar — both are frontend layers. \"Retrieve data (RAG)\" maps to Backend (RAG) and \"Understand user queries\" maps to Backend (AI Service), making them backend features that should not be assigned to frontend layers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "025bdb2d-3271-438d-9487-43d980108c25",
+    "question_key": "feature_screen_map_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the backend layer assignments in the College Help Desk Agent's feature-to-screen mapping?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "Identify which features are assigned to backend layers in the College Help Desk Agent mapping",
+        "feature_screen_map_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Understand user queries and Generate answers both map to Backend (AI Service), while Retrieve data (RAG) maps to Backend (RAG)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Understand user queries maps to Backend (RAG), while Generate answers and Retrieve data (RAG) both map to Backend (AI Service)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All three features — Understand user queries, Retrieve data (RAG), and Generate answers — map to Backend (AI Service)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The feature-to-screen mapping table assigns \"Understand user queries\" and \"Generate answers\" to Backend (AI Service), and \"Retrieve data (RAG)\" to Backend (RAG) — a separate layer for knowledge base retrieval. OPTION_2 and OPTION_3 incorrectly merge or swap these assignments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c71ddd6d-1549-4826-b6ab-6e5808a439e0",
+    "question_key": "feature_screen_map_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is reviewing the College Help Desk Agent's feature-to-screen mapping. Which of the following assignments would be considered correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "EVALUATE",
+        "Evaluate feature-to-screen assignments for correctness using the College Help Desk Agent mapping",
+        "feature_screen_map_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "\"Navigate sections\" assigned to Backend (AI Service) to handle routing logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "\"Retrieve data (RAG)\" assigned to Backend (AI Service) since it involves AI processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "\"View college information\" assigned to Backend (RAG) to serve content dynamically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. All three preceding options contain incorrect assignments. \"Navigate sections\" maps to Home Page / Navbar, not Backend (AI Service). \"Retrieve data (RAG)\" maps to Backend (RAG), not Backend (AI Service). \"View college information\" maps to the Home Page, not Backend (RAG). Each distractor presents a plausible-sounding but incorrect rationale for a wrong layer assignment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "114bd299-c696-43ab-97d3-237b073914d5",
+    "question_key": "feature_screen_map_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each feature in **List I** with its correctly mapped screen or system layer in **List II** for the College Help Desk Agent.\\n\\n**List I**\\nA. View college information\\nB. Navigate sections\\nC. Retrieve data (RAG)\\nD. Generate answers\\n\\n**List II**\\n1. Backend (RAG) — fetches relevant data from the knowledge base\\n2. Home Page / Navbar — provides site-wide navigation to users\\n3. Backend (AI Service) — processes queries and produces responses\\n4. Home Page — displays general college information to visitors",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply the feature-to-screen mapping to correctly assign College Help Desk Agent features to their system layers",
+        "feature_screen_map_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 4, B → 2, C → 1, D → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 2, C → 3, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 4, C → 1, D → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 3, C → 1, D → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 4, B → 2, C → 1, D → 3) is correct. \"View college information\" maps to the Home Page (4), \"Navigate sections\" maps to Home Page / Navbar (2), \"Retrieve data (RAG)\" maps to Backend (RAG) (1), and \"Generate answers\" maps to Backend (AI Service) (3). This matches the Step 3 feature-to-page mapping table exactly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a46a0630-5417-4ea0-a930-433462739d25",
+    "question_key": "tech_needs_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is building the College Help Desk Agent and needs to decide how the React frontend will send student queries to the Node.js backend. Which technical need category from Step 4 directly governs this interaction?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply the Step 4 technical needs categories to identify which handles frontend-to-backend communication",
+        "tech_needs_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI Screens (Frontend)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "APIs (Communication)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Software Requirements Specification",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 (APIs — Communication) is correct. Step 4 identifies APIs as the technical need responsible for communication between system components. In this scenario, the React frontend sending queries to the Node.js backend is precisely the kind of frontend-to-backend data exchange that APIs govern. UI Screens handle the visual interface, Backend Logic handles server-side processing, and the SRS is a requirements document, not a technical component.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "27dd8e0f-de0a-4e68-a711-f430eadf276e",
+    "question_key": "tech_needs_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to Step 4 of the traditional requirements gathering process, the three technical needs are UI Screens (Frontend), Backend Logic, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "Step 4 — Identify Technical Needs",
+        "REMEMBER",
+        "identifying_technical_needs",
+        "tech_needs_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "APIs (Communication)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Sprint Planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database Schema",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "User Stories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "APIs (Communication) is the correct fill-in. Step 4 explicitly lists UI Screens (Frontend), APIs (Communication), and Backend Logic as the three technical needs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5bc5d61f-9fe3-4cdd-ab35-81b4d3ca382e",
+    "question_key": "tech_needs_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A project team completes Step 4 of traditional requirements gathering and lists only UI Screens (Frontend) and APIs (Communication) as their technical needs. This list is incomplete because it is missing a third category.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "EVALUATE",
+        "Evaluate the completeness of a Step 4 technical needs list against the material",
+        "tech_needs_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Step 4 identifies three technical needs: UI Screens (Frontend), APIs (Communication), and Backend Logic. A list containing only the first two is incomplete because it omits Backend Logic, which handles server-side data processing and business rules.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "75ac92dd-984e-493a-9adc-15a023f662e5",
+    "question_key": "tech_needs_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "APIs (Communication), as identified in Step 4, serve the same purpose as Backend Logic because both operate on the server side of the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "UNDERSTAND",
+        "Distinguish between the roles of APIs and Backend Logic as separate technical needs in Step 4",
+        "tech_needs_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Step 4 lists APIs (Communication) and Backend Logic as two distinct technical needs with different roles. APIs handle communication — the exchange of data between the frontend and backend — while Backend Logic handles server-side processing and business rules. Treating them as the same would collapse two separate system responsibilities into one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "239bed15-02c9-4d06-aea7-751d1140ac31",
+    "question_key": "tech_needs_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In the College Help Desk Agent, the React-based interface that students use to type and view messages falls under the UI Screens (Frontend) technical need from Step 4.\\n\\nStatement II: The Node.js service that processes student queries and applies business rules falls under the APIs (Communication) technical need from Step 4.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply Step 4 technical need categories to classify specific College Help Desk Agent components",
+        "tech_needs_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — the React-based interface that students interact with directly is a UI Screen (Frontend), which Step 4 defines as the visual layer users engage with. Statement II is false — a Node.js service that processes queries and applies business rules falls under Backend Logic, not APIs (Communication). APIs handle data exchange between frontend and backend, not server-side processing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6168b1c7-53ca-4239-9726-48968457a27f",
+    "question_key": "tech_needs_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is categorising the College Help Desk Agent's components using Step 4's technical needs. Which of the following components correctly belong to one of the three Step 4 categories? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply Step 4 technical need categories to classify College Help Desk Agent components",
+        "tech_needs_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The React chatbot interface that students use to submit questions — UI Screens (Frontend)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The Node.js endpoints that transfer data between the chatbot and the AI service — APIs (Communication)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The RAG service that processes queries and retrieves knowledge base answers — Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The sprint planning board used to track development tasks — Sprint Management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The React chatbot interface is a UI Screen (Frontend). The Node.js endpoints transferring data between components are APIs (Communication). The RAG service processing queries is Backend Logic. OPTION_4 describes a project management activity — sprint planning — which is not one of the three technical needs identified in Step 4.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dc942b87-b097-4d66-849d-ffaed56cd3fa",
+    "question_key": "tech_needs_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes all three technical need categories identified in Step 4 of the traditional requirements gathering process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "REMEMBER",
+        "Recall and distinguish all three technical need categories from Step 4 of traditional requirements gathering",
+        "tech_needs_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "UI Screens (Frontend), APIs (Communication), and Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "UI Screens (Frontend), Database Schema, and Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "APIs (Communication), Deployment Scripts, and Backend Logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Step 4 explicitly lists exactly three technical needs: UI Screens (Frontend), APIs (Communication), and Backend Logic. OPTION_2 incorrectly substitutes Database Schema for APIs, and OPTION_3 incorrectly substitutes Deployment Scripts for UI Screens — neither of which appears in Step 4.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8328334-1443-4621-8b24-aee74cdee350",
+    "question_key": "tech_needs_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer claims that Step 4 of traditional requirements gathering requires teams to identify authentication layers, deployment scripts, and database schemas as their three technical needs. Which of the following correctly evaluates this claim?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "EVALUATE",
+        "Evaluate claims about Step 4 technical needs against the material",
+        "tech_needs_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The claim is correct — these three items cover all system security and infrastructure needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The claim is partially correct — database schemas are listed but authentication layers are not",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The claim is partially correct — deployment scripts are listed but authentication layers are not",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. The developer's claim is entirely incorrect — none of the three items they listed appear in Step 4. The actual technical needs are UI Screens (Frontend), APIs (Communication), and Backend Logic. OPTION_1, OPTION_2, and OPTION_3 all accept parts of the incorrect claim, making each of them wrong.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "08ca6c5b-6dbd-4c60-a320-ebc499d9e352",
+    "question_key": "tech_needs_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each technical need in **List I** with the College Help Desk Agent component that best represents it in **List II**.\\n\\n**List I**\\nA. UI Screens (Frontend)\\nB. APIs (Communication)\\nC. Backend Logic\\n\\n**List II**\\n1. The RAG pipeline that retrieves answers from the college knowledge base\\n2. The React pages and chatbot interface that students interact with\\n3. The Node.js endpoints that transfer data between the frontend and AI service",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "Requirement Gathering & Analysis",
+        "APPLY",
+        "Apply Step 4 technical need categories to classify specific College Help Desk Agent components",
+        "tech_needs_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 3, C → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 1, B → 2, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 1, C → 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 1, C → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 2, B → 3, C → 1) is correct. UI Screens (Frontend) maps to the React pages and chatbot interface that students interact with (2), as this is the visual layer. APIs (Communication) maps to the Node.js endpoints transferring data between the frontend and AI service (3), as APIs handle data exchange. Backend Logic maps to the RAG pipeline that retrieves answers from the knowledge base (1), as this involves server-side processing and business rules.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1558412f-fb04-4a13-a6ce-d1b5c7c87ada",
+    "question_key": "ai_req_gather_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the final output produced by the AI-assisted requirements gathering phase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A complete SRS document with defined features and clear scope",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A set of UI wireframes mapped to each functional requirement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A task board with requirements assigned to development team members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A revised PRD with missing sections filled in by the AI model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the AI-assisted requirements gathering phase produces a clear SRS document, defined features, and a clear scope — these three outputs are explicitly listed as the final deliverables of Phase 01.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94b36183-3f60-4248-94c1-7e2ed3ca0bf9",
+    "question_key": "ai_req_gather_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the AI-assisted requirements gathering approach, after describing the idea clearly and letting AI ask clarifying questions, the AI ultimately generates a complete \\_\\_\\_\\_\\_\\_\\_ document.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SRS (Software Requirements Specification)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "PRD (Product Requirements Document)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "UI Wireframe and Screen Mapping",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Technical Architecture and API Design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the AI-assisted approach concludes with the AI generating a complete SRS (Software Requirements Specification) document, which captures the structured requirements derived from the PRD through iterative clarification.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "39ddc01a-4a44-4bbf-85fb-77bce535d3a3",
+    "question_key": "ai_req_gather_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the AI-assisted requirements gathering approach, AI asks clarifying questions step-by-step to refine understanding before generating the SRS document.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the AI-assisted approach explicitly involves describing the idea clearly, letting AI ask clarifying questions, and refining understanding step-by-step before the complete SRS is generated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "040e62e9-e163-4832-8cff-401cdabb4ca7",
+    "question_key": "ai_req_gather_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The AI-assisted requirements gathering approach eliminates the need for a PRD, allowing teams to describe their idea directly to AI without any prior documentation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the AI-assisted approach uses the PRD as its starting input — the prompt explicitly instructs the AI to create an SRS based on a provided PRD document, meaning the PRD is still required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ad69e752-fdd3-4112-b1e3-a1d98c57d9bd",
+    "question_key": "ai_req_gather_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: In the AI-assisted requirements gathering approach, the developer provides a PRD and the AI generates a complete SRS through iterative clarification.\\n\\nStatement II: The traditional requirements gathering approach and the AI-assisted approach both produce the same final output — a Software Requirements Specification (SRS) document.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "Compare the AI-assisted and traditional requirements gathering approaches in terms of process and output",
+        "ai_req_gather_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I accurately describes the AI-assisted process — the PRD is provided to the AI, which asks clarifying questions iteratively before generating a complete SRS. Statement II is also correct — both the traditional and AI-assisted approaches conclude with an SRS document as their final output, as explicitly stated in the material's Phase 01 output section.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "77467bbc-49a8-4dfa-800f-80f658af83cd",
+    "question_key": "ai_req_gather_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are steps involved in the AI-assisted requirements gathering approach?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Describing the project idea clearly to the AI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Letting the AI ask clarifying questions to refine understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Having the AI assign extracted features to team members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generating a complete SRS once understanding is refined",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the AI-assisted approach consists of three explicit steps: describing the idea clearly, letting AI ask clarifying questions to refine understanding step-by-step, and ultimately generating the complete SRS. OPTION_3 is incorrect — assigning features to team members is not part of this approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1166f629-581e-4837-8f1b-3dc35ff75cc1",
+    "question_key": "ai_req_gather_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the outputs produced at the end of the requirements gathering phase, regardless of whether the traditional or AI-assisted approach is used?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI-Assisted Requirements Gathering",
+        "REMEMBER",
+        "Identify the outputs of the requirements gathering phase as described in the material",
+        "ai_req_gather_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A clear SRS document is produced as the primary deliverable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Defined features are established as part of the phase output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A clear project scope is determined as part of the phase output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. The material explicitly lists the final output of the requirements gathering phase as: a clear SRS document, defined features, and a clear scope. Each of the three preceding options independently and completely describes one of these three outputs, making all of them individually correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d7b3a715-8ce6-40f7-84fe-a61ec00ed8a1",
+    "question_key": "ai_req_gather_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the AI-assisted requirements gathering approach described in the session?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building College Help Desk Agent",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "describe_ai_requirements_gathering_role",
+        "ai_req_gather_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI generates UI wireframes directly from the PRD without human input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI rewrites the PRD by adding missing features automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI assigns extracted requirements to developers on the project team",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct because none of the other options describe the actual AI-assisted approach. The approach involves describing the idea clearly, letting AI ask clarifying questions, refining understanding step-by-step, and generating a complete SRS — not generating wireframes, rewriting PRDs, or assigning tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c485997d-d0b0-49b1-b9f2-7850327f3129",
+    "question_key": "ai_req_gather_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each item in **List I** with its correct role in the requirements gathering process in **List II**.\\n\\n**List I**\\nA. PRD (Product Requirements Document)\\nB. SRS (Software Requirements Specification)\\nC. AI-assisted approach\\nD. Traditional approach\\n\\n**List II**\\n1. Manually maps features to screens and identifies technical needs step by step\\n2. Serves as the starting input that is provided to the AI for analysis\\n3. Iteratively refines understanding by letting AI ask clarifying questions\\n4. Serves as the final structured deliverable of the requirements gathering phase",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Development Life Cycle",
+        "AI-Assisted Requirements Gathering",
+        "UNDERSTAND",
+        "Distinguish the roles of key documents and approaches in the requirements gathering process",
+        "ai_req_gather_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A → 2, B → 4, C → 3, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A → 4, B → 2, C → 1, D → 3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 2, B → 3, C → 4, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A → 3, B → 4, C → 2, D → 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A → 2, B → 4, C → 3, D → 1) is correct. The PRD is the starting input provided to the AI for analysis (2). The SRS is the final structured deliverable of the requirements gathering phase (4). The AI-assisted approach iteratively refines understanding by letting AI ask clarifying questions (3). The traditional approach manually maps features to screens and identifies technical needs step by step (1), as described in Steps 1–4 of Phase 01.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

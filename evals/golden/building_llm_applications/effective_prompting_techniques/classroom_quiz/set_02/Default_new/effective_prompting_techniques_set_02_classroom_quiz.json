@@ -1,0 +1,2332 @@
+[
+  {
+    "question_id": "3db5af6d-61fb-42ab-a6d4-26c867361dfd",
+    "question_key": "pq_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why does prompt chaining produce a more coherent and accurate final result compared to a single large prompt?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "UNDERSTAND",
+        "understanding_prompt_chaining",
+        "pq_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It sends all subtasks to the model simultaneously, allowing parallel processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It breaks a task into smaller prompts where each output feeds the next, guiding the model step by step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It stores intermediate outputs in a database so the model can retrieve them on demand",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the model's context window with a structured memory system for long tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Prompt chaining works by splitting a task into smaller prompts and passing the output of one prompt as the input to the next, which guides the model toward a more coherent and accurate final result.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b200b861-4c0e-42dd-9456-abe70fd6af9d",
+    "question_key": "pq_002",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to build a prompt chain that summarizes a topic, generates questions from the summary, and combines both into a revision sheet. Which approach correctly applies `prompt chaining` to this task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Write one large prompt combining all three goals and let the model split the work",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Split the task into subtasks, write a prompt for each, and feed each output into the next step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Write separate prompts for each subtask but run them independently without sharing outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generate the revision sheet first, then derive the summary and questions from it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 correctly applies prompt chaining — the task is split into logical subtasks (summarize, generate questions, combine), a prompt is written for each, and the output of each step becomes the input for the next, producing a coherent final result.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f1dbbac-f906-419f-be5b-d2a6c514fbb4",
+    "question_key": "pq_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes what PromptBase is?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "An open-source library for generating and testing prompts locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A marketplace where people can buy and sell high-quality prompts for AI tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A fine-tuning platform that trains custom AI models on user-supplied prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A browser extension that automatically improves prompts before sending them to an AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "PromptBase is a marketplace website where people can buy and sell high-quality prompts for AI tools such as ChatGPT, DALL-E, and Midjourney.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2efc8480-4c1b-45ae-826d-b6254f7c9d44",
+    "question_key": "pq_005",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why should a seller use relevant keywords when uploading prompts to PromptBase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To satisfy the platform's mandatory quality-review checklist before a prompt is published",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To set the price tier automatically based on the prompt's subject matter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To make the prompts easier for people to find",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To link the prompt to a specific AI tool such as ChatGPT or Midjourney",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Using relevant keywords when uploading prompts to PromptBase ensures that people can find those prompts easily when searching the marketplace.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "213d93c9-028b-4e25-8614-70687d481912",
+    "question_key": "pq_006",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does the precise prompt \"Describe the parts of a human cell in 3 sentences: nucleus, cytoplasm, and membrane\" improve on the generic prompt \"Describe a cell\"?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "APPLY",
+        "applying_clarity_in_prompts",
+        "pq_006"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It adds background information about the intended audience so the AI can adjust its reading level",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It specifies a format and tone, which falls under the output guidance principle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses simple and clear wording that tells the AI exactly what is wanted, including scope and specific parts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It provides a reusable template structure so the prompt can be applied to other biology topics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Clarity means using simple and clear wording so the AI understands exactly what you want; the precise cell prompt achieves this by naming the specific parts and limiting the response to 3 sentences.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "517c4974-9154-46b4-bff6-adb590c07ed1",
+    "question_key": "pq_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In prompt chaining, what role does the output of one prompt play in the overall process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "UNDERSTAND",
+        "understanding_prompt_chaining",
+        "pq_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It becomes the input for the next prompt in the sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is discarded and the model starts fresh at each step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is stored externally and retrieved only at the final step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is sent back to the user for approval before continuing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In prompt chaining, the output of one prompt is passed sequentially as the input to the next prompt, guiding the model step by step toward a coherent final result.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a33a2530-d96c-4350-bfcc-9ce542c9d37e",
+    "question_key": "pq_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer uses prompt chaining to build a study tool. After Step 1 generates a topic summary, Step 2 fails to produce relevant questions. What is the most likely cause of this failure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "understanding_prompt_chaining",
+        "pq_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Step 2 did not receive Step 1's summary as its input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Step 1 produced too many bullet points in the summary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model was not given a system-level instruction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Step 2 used a different AI model than Step 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. In prompt chaining, each step depends on receiving the previous step's output as its input. If Step 2 did not receive Step 1's summary, it lacks the context needed to generate relevant questions — breaking the chain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e84d959c-74e5-4c17-ac14-d8c86a305e6a",
+    "question_key": "pq_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Prompt chaining involves breaking a task into a series of smaller prompts, where each prompt's output feeds into the next.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "UNDERSTAND",
+        "understanding_prompt_chaining",
+        "pq_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. Prompt chaining is defined as breaking a task into smaller prompts and passing the output of one prompt sequentially as the input to the next.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f345e68f-3871-482f-b0a5-c65ac9d7c743",
+    "question_key": "pq_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In prompt chaining, all subtasks are submitted to the model at the same time in a single combined prompt.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "UNDERSTAND",
+        "understanding_prompt_chaining",
+        "pq_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Prompt chaining does not submit all subtasks simultaneously; instead, it passes the output of one prompt sequentially as the input to the next prompt.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a489b1d5-d8df-4c15-bfb6-8af2cff541eb",
+    "question_key": "pq_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Prompt chaining improves output coherence by breaking a complex task into smaller, sequentially connected prompts.\\n\\nStatement II: Prompt chaining can be applied to tasks beyond revision sheets, such as any multi-step workflow where earlier outputs inform later steps.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "ANALYZE",
+        "understanding_prompt_chaining",
+        "pq_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Statement I reflects the core definition — prompt chaining breaks tasks into smaller prompts connected sequentially to produce more coherent results. Statement II is a valid inference: since the technique is defined by its sequential output-to-input structure, it applies to any multi-step workflow where earlier outputs inform later steps, not just revision sheets.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b110f08e-735e-43b2-9645-313d78b84c71",
+    "question_key": "pq_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is building a prompt chain to generate a research brief. Which of the following practices correctly apply the principles of prompt chaining? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "understanding_prompt_chaining",
+        "pq_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Dividing the research brief task into distinct logical subtasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Feeding the outline generated in Step 1 as input into Step 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing a focused prompt tailored to each individual subtask",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Collecting all subtask outputs and combining them in a single final prompt without sequential passing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. Prompt chaining requires dividing the task into logical subtasks, writing a focused prompt for each, and passing each step's output as input to the next. OPTION_4 contradicts prompt chaining — it describes a batch approach rather than the sequential output-to-input flow that defines the technique.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bf4eb436-1098-4b02-b76b-c344bdb6c061",
+    "question_key": "pq_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a benefit of using prompt chaining over a single combined prompt for a complex task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "UNDERSTAND",
+        "understanding_prompt_chaining",
+        "pq_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It allows each step to be focused and refined before the next step begins",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need to write any prompts after the first step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It guarantees the model will never produce incorrect outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Prompt chaining allows each subtask to be handled by a focused prompt, and the output of each step can be reviewed and refined before being passed to the next — this is what guides the model toward a more coherent and accurate final result. OPTION_2 and OPTION_3 are false: chaining requires a prompt for every step, and no technique guarantees error-free outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "60c43e49-b386-40f3-ad99-e379685fe456",
+    "question_key": "pq_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to use prompt chaining to produce a final report. Which of the following approaches correctly implements prompt chaining?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "understanding_prompt_chaining",
+        "pq_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Write one large prompt combining all subtasks and submit it once",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Run all subtask prompts in parallel and merge their outputs manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generate the final report first, then create earlier steps to justify it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the listed approaches implements prompt chaining. Prompt chaining requires splitting the task into subtasks, writing a prompt for each, and passing each step's output sequentially as input to the next. OPTION_1 avoids chaining entirely, OPTION_2 runs steps in parallel rather than sequentially, and OPTION_3 reverses the required order.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "06914a37-16b6-412b-8a3f-3841719bbe15",
+    "question_key": "pq_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the revision sheet example, each chain step serves a distinct purpose. Match each step in Column A with the role it plays in the chain in Column B.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Chain Step 1 | 1. Uses both the summary and questions to produce the final output |\\n| B. Chain Step 2 | 2. Produces the initial content that all later steps depend on |\\n| C. Chain Step 3 | 3. Transforms the first step's output into a new form of content |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "ANALYZE",
+        "understanding_prompt_chaining",
+        "pq_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Chain Step 1 produces the summary — the initial content all later steps depend on (A-2). Chain Step 2 takes that summary and transforms it into exam questions — a new form of content derived from Step 1's output (B-3). Chain Step 3 consumes both the summary and questions to produce the final revision sheet (C-1), demonstrating how later steps can draw on multiple earlier outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "79e9b9a1-8c19-47f1-a8cf-e6d2c75d6d68",
+    "question_key": "pq_002_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In prompt chaining, what happens to the output of one prompt step?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is discarded and each step starts fresh with the original input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is passed as the input to the next prompt in the sequence",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is stored separately and only used in the very final step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is averaged with other outputs before being passed forward",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. In prompt chaining, the output of each step is passed sequentially as the input to the next step, allowing the model to build on previous results toward a coherent final output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3af5e169-01d3-475a-adc0-0116a67e1d99",
+    "question_key": "pq_002_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A prompt chain for writing a report has three steps: outline, draft, and polish. The polish step produces generic content unrelated to the draft. Which correction would most directly fix this problem?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pass the draft output explicitly as input to the polish step's prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Rewrite the outline step to include more detail",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Combine the draft and polish steps into a single prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Run the polish step before the draft step to set expectations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. In prompt chaining, each step must receive the previous step's output as its input. If the polish step is producing generic content, it is not receiving the draft as input. Explicitly passing the draft output into the polish step's prompt restores the sequential dependency that defines prompt chaining.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1dec4ffd-c867-4ccd-9f9c-7bf5cc47cacf",
+    "question_key": "pq_002_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In prompt chaining, a complex task is split into smaller subtasks, and each subtask's output is fed as input to the next prompt step.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Prompt chaining involves splitting a task into smaller logical subtasks, writing a prompt for each, and passing each step's output as the input to the next step sequentially.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a0f81ccd-e8b4-4a25-a638-5e12f561eb17",
+    "question_key": "pq_002_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In prompt chaining, all subtasks are run independently without sharing outputs between steps.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Prompt chaining explicitly requires that the output of each step is passed as input to the next step; running subtasks independently without sharing outputs is not prompt chaining.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19d2fad8-41af-4ea1-ae05-891802143047",
+    "question_key": "pq_002_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "**Statement I:** The first implementation step of prompt chaining is to split the task into smaller, logical subtasks.\\n\\n**Statement II:** In prompt chaining, each prompt step runs in parallel and outputs are merged at the end.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — the first implementation step is splitting the task into smaller logical subtasks. Statement II is false — prompt chaining is sequential, not parallel; each step's output feeds into the next step individually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "434b7cbb-3f90-4232-9f77-ba4191e33632",
+    "question_key": "pq_002_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are correct implementation steps of prompt chaining? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Split the task into smaller, logical subtasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Write clear prompts for each individual step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Pass the output of one step as input to the next step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Combine all subtasks into a single prompt before running",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The three implementation steps of prompt chaining are: splitting the task into logical subtasks, writing clear prompts for each step, and passing each step's output sequentially as input to the next. OPTION_4 describes a single-prompt approach, which is the opposite of prompt chaining.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b0a849d-8b75-47dc-a264-de2e2c226022",
+    "question_key": "pq_002_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe characteristics of prompt chaining?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A complex task is broken down into a series of smaller prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The output of one prompt step becomes the input for the next step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The technique guides the model to produce a more coherent final result",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Prompt chaining is defined as breaking a task into smaller prompts, using each step's output as the next step's input, and this sequential approach guides the model toward a more coherent and accurate final result — all three statements are accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4843cf64-fe5f-4988-9445-13d2c5490262",
+    "question_key": "pq_002_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes a valid implementation of prompt chaining for a three-step task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "APPLY",
+        "apply_prompt_chaining_technique",
+        "pq_002_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Submit all three subtask prompts together and let the model sequence them internally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Run the three subtask prompts simultaneously and select the best output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Write the final-step prompt first, then reverse-engineer the earlier steps from it",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. A valid prompt chain splits the task into subtasks, writes a focused prompt for each, and passes each step's output sequentially as input to the next. OPTION_1 delegates sequencing to the model rather than controlling it externally, OPTION_2 runs steps in parallel rather than sequentially, and OPTION_3 reverses the required order — none of these implement prompt chaining correctly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3d7fd4d7-71cd-4fcc-9673-e0408d96b409",
+    "question_key": "pq_002_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Each implementation step of prompt chaining has a distinct role in the workflow. Match each step in Column A with the action it describes in Column B.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. First implementation step | 1. Ensures each subtask has a dedicated, focused instruction |\\n| B. Second implementation step | 2. Connects the steps so earlier outputs inform later ones |\\n| C. Third implementation step | 3. Identifies the boundaries of each subtask before any prompting begins |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Prompt Chaining",
+        "ANALYZE",
+        "apply_prompt_chaining_technique",
+        "pq_002_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The first implementation step is splitting the task into subtasks — identifying boundaries before any prompting begins (A-3). The second step is writing clear prompts for each subtask — ensuring each has a focused instruction (B-1). The third step is passing each step's output as input to the next — connecting the steps so earlier outputs inform later ones (C-2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a13f9386-e0cb-4f31-ad09-1a841b7640cf",
+    "question_key": "pq_004_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A freelancer wants to monetize the prompts they have developed for image generation and chatbot tasks. Which platform would best serve this goal based on its described purpose?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "APPLY",
+        "understanding_promptbase_marketplace",
+        "pq_004_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "PromptBase, because it is a marketplace for buying and selling AI prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "GitHub, because it hosts open-source code and scripts for developers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hugging Face, because it provides pre-trained models for download",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Google Colab, because it runs Python notebooks in the cloud",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. PromptBase is specifically described as a marketplace where people can buy and sell high-quality prompts for AI tools. It directly serves a freelancer's goal of monetizing prompts — the other options are platforms for code hosting, model distribution, or cloud computing, not prompt sales.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "953c0c94-af02-44ce-8306-420639b80649",
+    "question_key": "pq_004_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "PromptBase is a \\_\\_\\_\\_\\_\\_\\_ where people can buy and sell high-quality prompts for AI tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "marketplace website",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "open-source library",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "fine-tuning platform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "browser extension",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "PromptBase is described as a marketplace website — the correct fill-in is \"marketplace website\" — where people can buy and sell high-quality prompts for AI tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "389c9b77-c446-4273-a1ea-4ddb366eec30",
+    "question_key": "pq_004_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Free prompts are available on PromptBase in addition to paid ones.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is True. PromptBase is primarily a buy-and-sell marketplace, but free prompts are also available on the platform.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dcf27810-e5d6-4c81-9a3b-e80e2b2dbc9f",
+    "question_key": "pq_004_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "PromptBase is a fine-tuning platform that trains custom AI models on user-supplied prompts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is False. PromptBase is a marketplace website for buying and selling prompts — it does not train or fine-tune AI models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "498969b6-8593-4497-be9f-68a53b2defdd",
+    "question_key": "pq_004_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: PromptBase allows users to both buy and sell prompts for AI tools.\\nStatement II: PromptBase only hosts prompts for text-based AI tools and excludes image-generation tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — PromptBase is a marketplace where people can buy and sell prompts. Statement II is false because PromptBase explicitly supports image-generation tools such as DALL-E and Midjourney alongside text-based tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b1edd34-006f-46ae-8c47-a6576aa93e70",
+    "question_key": "pq_004_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about PromptBase? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is a marketplace website for buying and selling prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It supports AI tools such as ChatGPT, DALL-E, and Midjourney",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires users to fine-tune an AI model before uploading prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Free prompts are available on the platform alongside paid ones",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct. PromptBase is a marketplace website where prompts for tools like ChatGPT, DALL-E, and Midjourney can be bought and sold, and free prompts are also available. Option 3 is false — no fine-tuning of AI models is involved.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0714ee6c-be60-47b8-bab4-562b8747f6f6",
+    "question_key": "pq_004_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A user is deciding whether to join PromptBase as a seller. Which of the following statements about the platform would correctly inform that decision?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "EVALUATE",
+        "understanding_promptbase_marketplace",
+        "pq_004_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prompts can be listed for image tools such as DALL-E and Midjourney, not only text tools like ChatGPT",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Free prompts can be offered on the platform alongside paid listings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding relevant keywords to a listing helps buyers find the seller's prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each statement is independently accurate: PromptBase covers prompts for image tools such as DALL-E and Midjourney as well as ChatGPT; free prompts are available on the platform alongside paid ones; and using relevant keywords is a stated getting-started step so buyers can find a seller's prompts easily.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "83e6e447-5e1e-4902-9de9-4c4d741cb758",
+    "question_key": "pq_004_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is evaluating platforms to share and monetize AI prompts. Which of the following platform descriptions matches PromptBase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "APPLY",
+        "understanding_promptbase_marketplace",
+        "pq_004_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A plugin that automatically improves prompts before sending them to an AI model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A community forum where users discuss prompting strategies without buying or selling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A training platform that fine-tunes AI models using user-submitted prompt datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. PromptBase is a marketplace where people can buy and sell high-quality prompts for AI tools — it is not a plugin, a discussion forum, or a model fine-tuning platform. Each distractor describes a plausible but incorrect type of platform, requiring the learner to apply their understanding of what PromptBase actually does.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d3aabde-57e5-463c-a3a0-753feeeba79f",
+    "question_key": "pq_004_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Each getting-started step on PromptBase serves a specific purpose for sellers. Match each action in Column A with the outcome it achieves in Column B.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Make an account and set up your profile | 1. Helps buyers locate your prompts when searching the marketplace |\\n| B. Upload clear, creative, and tested prompts | 2. Establishes your identity and presence as a seller on the platform |\\n| C. Use relevant keywords | 3. Ensures the prompts you offer meet the quality standard buyers expect |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "UNDERSTAND",
+        "understanding_promptbase_marketplace",
+        "pq_004_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Creating an account establishes your seller identity on the platform (A-2). Uploading clear, creative, and tested prompts ensures the quality buyers expect (B-3). Using relevant keywords helps buyers find your prompts when searching the marketplace (C-1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fe39497-80e2-48e9-8220-a885d60e22bf",
+    "question_key": "pq_005_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A seller on PromptBase notices their prompts are not appearing in search results despite being high quality. Which getting-started recommendation, if overlooked, most directly explains this problem?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "APPLY",
+        "getting_started_promptbase",
+        "pq_005_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Not using relevant keywords when uploading the prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Not setting up a complete profile before uploading",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Uploading prompts that have not been tested beforehand",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Listing prompts at a price higher than the marketplace average",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. PromptBase advises sellers to use relevant keywords so that people can find their prompts easily. If a seller skips this step, their prompts will not surface in search results regardless of quality — making keyword use the most direct explanation for the discoverability problem described.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be4b720d-6ff5-491f-8394-7b3679353604",
+    "question_key": "pq_005_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A new PromptBase seller has created high-quality prompts and set up their profile, but buyers cannot find their listings. Which missing action from the getting-started steps most directly explains this?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "APPLY",
+        "getting_started_promptbase",
+        "pq_005_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The seller did not add relevant keywords to their prompt listings",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The seller did not include a price for each prompt uploaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The seller did not request a verification badge from PromptBase",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The seller did not link their profile to a social media account",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. PromptBase advises sellers to use relevant keywords so people can find their prompts easily. Since the seller has already set up their profile and uploaded prompts, the missing step is adding relevant keywords — without them, the listings will not appear in search results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "539822dd-0515-4e1b-ae70-f8bffd00543d",
+    "question_key": "pq_005_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "PromptBase is a marketplace where people can buy and sell prompts for AI tools such as ChatGPT, DALL-E, and Midjourney.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. PromptBase is described as a marketplace website where people can buy and sell high-quality prompts for AI tools including ChatGPT, DALL-E, and Midjourney.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c836681d-3694-49bf-a896-dbb855e05494",
+    "question_key": "pq_005_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "PromptBase only allows paid prompts; no free prompts are available on the platform.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Free prompts are also available on PromptBase; the platform is not restricted to paid prompts only.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d5305306-8792-45d7-af7d-1d3113265f23",
+    "question_key": "pq_005_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: PromptBase allows sellers to offer both paid and free prompts on the platform.\\n\\nStatement II: A seller who uploads prompts without relevant keywords risks their listings being difficult for buyers to discover.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "ANALYZE",
+        "getting_started_promptbase",
+        "pq_005_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct and independently verifiable. Statement I reflects the noted availability of free prompts on PromptBase alongside paid ones. Statement II is a logical consequence of the getting-started advice to use relevant keywords — without them, discoverability is reduced. The two statements address distinct aspects of the platform: its pricing model and its search discoverability mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eeb98460-6faf-4243-8aac-d3536fdf12ab",
+    "question_key": "pq_005_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are recommended steps for getting started as a seller on PromptBase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Make an account and set up your profile",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Use relevant keywords so people can find your prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Upload only prompts that have been tested and are clear",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Purchase a premium subscription before listing any prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are all correct. PromptBase recommends making an account and setting up a profile, using relevant keywords for discoverability, and uploading prompts that are clear, creative, and tested. A premium subscription requirement is not mentioned.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2107bc9-5900-43a0-86af-861be1475485",
+    "question_key": "pq_005_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe PromptBase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is a marketplace where people can buy and sell prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It supports AI tools such as ChatGPT, DALL-E, and Midjourney",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It offers free prompts in addition to paid ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. PromptBase is a marketplace for buying and selling prompts, it supports tools like ChatGPT, DALL-E, and Midjourney, and free prompts are also available on the platform.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "69264a03-86e5-4823-b779-9cec0cd2c33a",
+    "question_key": "pq_005_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a stated requirement for sellers on PromptBase?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase Marketplace",
+        "UNDERSTAND",
+        "getting_started_promptbase",
+        "pq_005_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sellers must pay a listing fee for every prompt uploaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sellers must obtain platform certification before publishing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Sellers must restrict each prompt to one AI tool only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are stated requirements. PromptBase does not mention listing fees, platform certification, or single-tool restrictions; the stated steps are creating an account, uploading tested prompts, and using relevant keywords.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e68dd1cb-bd9c-4088-b61b-1f1409535bc2",
+    "question_key": "pq_005_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Each PromptBase getting-started step addresses a different seller need. Match each step in Column A with the seller need it addresses in Column B.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Make an account and set up your profile | 1. Ensures buyers can locate your listings through search |\\n| B. Upload clear, creative, and tested prompts | 2. Establishes your credibility and presence on the platform |\\n| C. Use relevant keywords | 3. Demonstrates the value and reliability of what you are selling |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "PromptBase",
+        "ANALYZE",
+        "getting_started_promptbase",
+        "pq_005_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Setting up an account establishes your credibility and presence as a seller (A-2). Uploading clear, creative, and tested prompts demonstrates the value and reliability of what you are selling (B-3). Using relevant keywords ensures buyers can locate your listings through search (C-1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cedfa377-6e6a-42eb-bc78-65e155f195fd",
+    "question_key": "pq_006_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which principle is applied when a prompt uses simple, clear wording and names exactly what the AI should address?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clarity, because it ensures the AI understands exactly what is wanted",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Specificity, because it adds details like length, tone, or format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Contextual Awareness, because it defines the audience and role for the AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Output Guidance, because it tells the AI the exact structure to follow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Clarity is defined as using simple and clear wording so the AI understands exactly what you want. Naming exactly what the AI should address directly satisfies this principle, not Specificity, Contextual Awareness, or Output Guidance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f20fb286-b016-4dd3-ab74-c8e77284c16e",
+    "question_key": "pq_006_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student writes the prompt \"Describe a cell.\" The AI returns a vague, unfocused answer. Which effective prompting principle was most neglected in this prompt?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "APPLY",
+        "applying_clarity_in_prompts",
+        "pq_006_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clarity — the prompt lacks simple, clear wording that tells the AI exactly what is wanted",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Adaptability — the prompt is not structured as a reusable template",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Output Guidance — the prompt does not specify a format or structure for the response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Contextual Awareness — the prompt does not identify the audience or role for the AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The prompt \"Describe a cell\" is the generic example given under the Clarity principle. Clarity means using simple and clear wording so the AI understands exactly what you want — the prompt fails this by being too vague about which type of cell, which parts, and what depth is expected.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a818b587-e210-4716-ad1c-2efd128bd7f1",
+    "question_key": "pq_006_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A prompt that names specific parts and limits the response length demonstrates the Clarity principle by telling the AI exactly what is wanted.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. Clarity means using simple and clear wording so the AI understands exactly what you want. Naming specific parts and limiting response length are precisely the features that make the precise cell prompt an example of Clarity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d381636-2ca3-422e-ae0e-9c99caa7b3c3",
+    "question_key": "pq_006_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The prompt \"Describe the parts of a human cell in 3 sentences: nucleus, cytoplasm, and membrane\" is an example of the Specificity principle because it names the exact parts to cover.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The material classifies this prompt as an example of Clarity, not Specificity. Clarity means using simple and clear wording so the AI understands exactly what you want; Specificity refers to adding details like length, tone, or format to get a more precise answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "01525d7d-95db-4e8d-973a-2fde0e794209",
+    "question_key": "pq_006_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Clarity in prompting means using simple and clear wording so the AI understands exactly what you want. Statement II: The generic prompt \"Describe a cell\" is considered a precise prompt under the Clarity principle.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Clarity is defined as using simple and clear wording so the AI understands exactly what you want. Statement II is false because \"Describe a cell\" is explicitly listed as the generic prompt, not the precise one, under the Clarity principle.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cb099918-1517-45b2-ad9d-5015401968be",
+    "question_key": "pq_006_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe the Clarity principle in effective prompting? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "ANALYZE",
+        "applying_clarity_in_prompts",
+        "pq_006_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clarity involves using simple and clear wording in the prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A clear prompt ensures the AI understands exactly what the user wants",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Clarity requires specifying the audience and the role the AI should play",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Naming specific elements to include in the response can improve clarity",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct because Clarity is defined as using simple and clear wording so the AI understands exactly what you want. OPTION_4 is correct because the precise cell prompt — which names nucleus, cytoplasm, and membrane — is the given example of Clarity, showing that naming specific elements contributes to it. OPTION_3 is incorrect; specifying audience and role describes Contextual Awareness, not Clarity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7dd91902-3214-4862-9d05-2b2ad00c0c98",
+    "question_key": "pq_006_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A teacher compares two prompts: \"Describe a cell\" vs \"Describe the parts of a human cell in 3 sentences: nucleus, cytoplasm, and membrane.\" Which prompting principle does the improved version most directly demonstrate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "APPLY",
+        "applying_clarity_in_prompts",
+        "pq_006_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Clarity — it uses clear wording that tells the AI exactly what is wanted",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Adaptability — it can serve as a reusable template for similar biology prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Output Guidance — it specifies a comparison format with defined columns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The improved cell prompt is the material's own example of Clarity — using simple and clear wording so the AI understands exactly what is wanted. OPTION_2 is incorrect because Adaptability refers to reusable templates, not this specific prompt. OPTION_3 is incorrect because Output Guidance involves specifying format structures like tables, which this prompt does not do.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8066f369-2deb-4d1a-8af8-74311f86e4cf",
+    "question_key": "pq_006_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the Clarity principle in effective prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Adding background about the audience so the AI adjusts its reading level",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specifying a reusable template structure for consistent results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Telling the AI the exact output format or structure expected",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options correctly describes Clarity. Option 1 describes Contextual Awareness, Option 2 describes Adaptability, and Option 3 describes Output Guidance. Clarity is specifically defined as using simple and clear wording so the AI understands exactly what you want.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0cdca340-d26e-47db-b1e3-15168c875c93",
+    "question_key": "pq_006_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Each effective prompting principle targets a different aspect of prompt quality. Match each principle in Column A with its defining characteristic in Column B.\\n\\n| Column A | Column B |\\n|---|---|\\n| A. Clarity | 1. Provide background such as audience, role, or situation |\\n| B. Specificity | 2. Use simple and clear wording so the AI knows exactly what you want |\\n| C. Contextual Awareness | 3. Add details like length, tone, or format for a precise answer |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering",
+        "Effective Prompting Tips",
+        "UNDERSTAND",
+        "applying_clarity_in_prompts",
+        "pq_006_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Clarity (A) is defined as using simple and clear wording so the AI knows exactly what you want (2). Specificity (B) means adding details like length, tone, or format to get a precise answer (3). Contextual Awareness (C) involves providing background such as audience, role, or situation (1).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,134 @@
+Bubble.io review inputs
+-----
+inputs || Status
+-----
+below the core components try to include the
+ image of main page || done
+-----
+3.1 Visual Design
+3.2 Database Structure
+3.3 Workflows
+3.4 Properties Panel
+
+
+try to include corresponding images for each explanation || done
+-----
+Reference:
+refarnce should be gif not a static image || done
+-----
+Create the App
+In the navbar, navigate to Build → Create an App.
+
+be specific where to navigate || done
+-----
+change the container element to group element as the container element does not exists || done
+-----
+second review
+-----
+in 4.7.2 add todo in repeting group properties || done
+-----
+in 4.5 instead of minimum height use height of rows || done
+-----
+Fields to Set: instead use the word present in that 
+change another filed || done
+-----
+make it eloborate like click on button || done
+-----
+in 4.8 instead of mentioning directly to go to datasource 
+mention its path like where it is present || done
+-----
+in repeting groups text area set it to dynamic || done
+-----
+third review
+-----
+update gif below the refarnce instead of image
+-----
+format note properly
+-----
+Three.js framework review inpujts review inputs
+-----
+inputs || status
+-----
+in place of session replace with sessions (introduction part) || done
+-----
+remove all icons || done
+-----
+Like a theater stage that will hold all your actors and props!
+change the above sentence in 7.1 as students doesnot understand what the prop is || done
+-----
+wiki search application review
+-----
+"Your first deploy is just a sign-up away" already in bold y to include "" again 
+"I'm working on personal projects" same here
+ "Continue with Email"  same here
+"Continue with GitHub" 
+"Add New"
+"Import"
+"Deploy" || done
+-----
+Now, that's it. Your website is now live and hosted by Vercel.
+remove now
+-----
+Gamma Review
+-----
+what students did till now, and what they are going to do
+
+- Inspire intro flow from Introduction to Framer || done
+-----
+Think of it as your digital workshop where you can create anything from simple websites to complex applications.
+
+Didn't understand this || updated - done
+-----
+3.2 Database Structure
+
+Student don't know about databases yet right!
+
+WHy do we need databases to create dynamic application (may be some application requires it) || done
+-----
+3.3 Workflows
+
+explain in detail about workflows
+ - and explain with example 
+
+like If we take an application, what will be workflow for it
+
+take a cat example or any other application from dynamic course || done
+-----
+Make the application UI better
+ - todo text just after the checkbox || done
+-----
+Add a description of what the todo application and what features are we building in todo application || done
+-----
+4.7 Adding Workflows
+
+clearly describe what workflow means in interms of todo application || done
+-----
+4.7 Adding Workflows
+
+can we add output after adding workflows || done (i assume you mean the workflow image itself)
+-----
+4.7.2 Workflow to Remove Todos
+
+Did we show this in the application we are going to build in reference added here - 4. Practical Exercise || yes, we did
+-----
+4.7.2 Workflow to Remove Todos
+
+explain what we are going to do here and then do hands on
+
+follow the same in other places as well || done
+-----
+Display todos before adding workflow for remove todos || didnt understand
+-----
+For PPTs - 
+
+- We don't need to add all the hands on steps in the PPTs a broad steps would be fine
+  - like, creating the app, adding main container, like this
+-----
+try to add workflow tree || done
+-----
+remove keywords related to database || done
+-----
+kindly check the workflow and do handson becuase some of the content is no proper || done
+-----
+Applications can be built with Three.js
+ - examples

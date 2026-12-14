@@ -1,0 +1,146 @@
+Issue || Reference || Status || Remarks
+-----
+remove question id, option ids || Doubt
+-----
+CSSTRANSITION01
+
+- is this question misleading? || Kept as it is
+-----
+CSSTRANSITION02
+
+can be effective
+
+which of the following css features enable... || Completed
+-----
+CSSTRANSITION05
+
+get in touch with dhiraj on writing test cases for hover and checking transition
+-----
+CSSTRANSITION06
+
+update this similar to CSSTRANSITION05 || Completed
+-----
+CSSTRANSITION08
+CSSTRANSITION10
+
+mention css code with a comment
+
+
+<!DOCTYPE html>
+<html>
+<head> </head>
+<body>
+  <div class="box-container">
+    <div class="box">1</div>
+  </div>
+</body>
+</html>
+
+// CSS Code
+
+.box-container {
+  display: flex;
+  justify-content: center;
+  ...
+}
+.box {
+  display: flex;
+  ...
+  width: 100px;
+  height: 100px;
+  background-color: #1abc9c;
+  transition-property: width; 
+}
+.box:hover {
+  width: 300px;
+}
+</style> || Completed
+-----
+CSSTRANSITION09
+
+QUESTION_TEXT:Which of the following correctly specifies the CSS property for defining which properties to transition?
+
+
+question is bit ambigous( can we update so that it will be clearly understandable.) || Completed
+-----
+CSSTRANSITION10
+
+consistency:
+
+Observe the given Code. -> Choose the correct statements considering the below code
+
+statement 1: the transition will be applied to width property on hover
+statement 2: the transition will be applied to height property... || Completed
+-----
+CSSTRANSITION11
+
+statements are not given
+
+can rephrase to
+
+Considering the given code, which of the following options are correct? || Completed
+-----
+CSSTRANSITION10 & 11 are both similar i think
+
+can remove 10 || Completed
+-----
+CSSTRANSITION12
+
+start options with it specifies or 
+
+question text - can be which of the following options are correct about transition-duration property || Completed
+-----
+CSSTRANSITION13
+- check question text.
+
+What are the valid units of measurement for the CSS transition-duration property?
+
+can we rephrase the text || Completed
+-----
+CSSTRANSITION15
+
+CORRESPONDING - to pascal case || Completed
+-----
+CSSTRANSITION16
+
+repeated || Completed
+-----
+CSSTRANSITION18
+
+can give blank for entire transition-property
+- check criteria, what if user won't give space after comma || Completed
+-----
+CSSTRANSITION19
+
+check question text - not specifically about css transition right? || Completed
+-----
+CSSTRANSITION20
+
+update the question text - Fill in the blank space ... || Completed
+-----
+CSSTRANSITION22
+
+- question text can be rephrased
+ex: which of the following css transition property ..specifies the speed for implementing the transition at various intervals of its duration || Completed
+-----
+CSSTRANSITION23
+CSSTRANSITION28
+
+
+add clear explanation || Completed
+-----
+CSSTRANSITION25
+
+question text: options are about timing-function-property values right? || Yes
+-----
+CSSTRANSITION29
+
+rephrase question text || Completed
+-----
+can add one more question for transition: || Completed
+-----
+Concepts not covered
+-----
+transition-property: all || Completed
+-----
+save FIB questions somewhere

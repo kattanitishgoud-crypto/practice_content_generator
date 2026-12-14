@@ -1,0 +1,1719 @@
+[
+  {
+    "question_id": "b2c7a384-a5ee-4bec-beb7-b27d514639b1",
+    "question_key": "llm_py_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What capability does building with code provide that no-code tools like n8n do not?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Introduction to Code vs No-Code Tools",
+        "UNDERSTAND",
+        "understanding_code_vs_nocode",
+        "llm_py_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Access to a wider range of pre-built workflow templates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The ability to build custom UIs and add detailed logging for debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Faster execution of simple, straightforward workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Built-in support for non-technical team members to maintain the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Programming languages like Python provide more control by allowing developers to build custom User Interfaces and add detailed logging for enhanced debugging — capabilities that no-code tools do not offer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d2aca43-8913-4eb8-81eb-eaca567c2660",
+    "question_key": "llm_py_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which three methods can an application use to connect to an LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "REMEMBER",
+        "identifying_llm_connection_methods",
+        "llm_py_003"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Running the LLM locally on your machine",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Making direct HTTP requests to the LLM's API endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Embedding the LLM model weights directly into the application binary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using packages or libraries provided by the LLM provider",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The three methods for connecting to an LLM are running it locally, making direct HTTP requests to its API endpoint, and using provider-supplied packages or libraries; embedding model weights into an application binary is not one of the stated methods.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da82ffaf-4a37-4ac6-a6b4-d6c24aa1840a",
+    "question_key": "llm_py_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why do developers prefer using LLM provider libraries over making direct HTTP requests?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "understand_library_advantages",
+        "llm_py_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Libraries expose more LLM models than the direct HTTP API provides",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Libraries handle authentication, errors, and raw HTTP formatting automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Libraries auto-generate prompts so no instructions need to be written",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Libraries reduce the computational load on the LLM during inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Provider libraries remove manual steps like formatting raw HTTP calls, handle authentication and errors internally, and let developers focus on building the application rather than managing low-level request details.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0aad41bc-e0ce-49d8-bec4-e948ea0b8a40",
+    "question_key": "llm_py_005",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What role does the API play in the three essential components of an LLM application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It generates and returns the text output to the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It stores and retrieves the instructions given to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It acts as the link between your application and the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It interprets and understands the natural language in the prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "In the three essential components, the API is the Connector — the link between your application and the LLM — while the LLM itself handles understanding and generating text, and the prompt carries the instructions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "837381b3-22b7-4676-aeba-473d6cc6fa96",
+    "question_key": "llm_py_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A development team needs to build a customer-facing application that requires custom business logic and robust error handling. Which tool is the better fit?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "APPLY",
+        "understanding_code_vs_nocode",
+        "llm_py_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Python, because it supports custom logic and complex error handling",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "n8n, because it is designed for customer-facing deployments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "n8n, because it handles complex error handling natively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Python, because it requires no prior programming knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Python is the appropriate choice when custom logic is required and complex error handling is necessary — both conditions apply to the scenario described. n8n is recommended for quick prototypes, simple workflows, and non-technical maintainability, not for complex, customer-facing applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e5b19347-667c-4c7f-a4fc-4945a9b4753b",
+    "question_key": "llm_py_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to connect their LLM application to a niche third-party payment API that no no-code tool officially supports. Using Python would allow them to do this, while n8n would not.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "APPLY",
+        "understanding_code_vs_nocode",
+        "llm_py_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Python provides the flexibility to integrate with any API or service, which is explicitly listed as an advantage of using code over no-code tools. n8n is limited to the integrations it natively supports, making Python the right choice when a custom or unsupported API is required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "37251759-7857-4bb6-93d2-af95a9527792",
+    "question_key": "llm_py_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A startup needs to deploy an LLM-powered chatbot to thousands of end users with custom error recovery logic. n8n is the better tool for this deployment than Python.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "APPLY",
+        "understanding_code_vs_nocode",
+        "llm_py_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Python — not n8n — is the recommended choice when deploying at scale for customer-facing applications and when complex error handling is required. n8n is suited for quick prototypes, simple workflows, and teams with non-technical maintainers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9d5d531-68e7-4dfb-8bd0-61c3a8acefcf",
+    "question_key": "llm_py_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: n8n is a suitable choice when a working prototype needs to be delivered within a few hours.\\n\\nStatement II: Python is the recommended tool when an LLM application must be deployed at scale for customer-facing use.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "UNDERSTAND",
+        "understanding_code_vs_nocode",
+        "llm_py_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Statement I is independently supported — quick prototypes needed in hours is explicitly listed as a reason to use n8n. Statement II is independently supported — deploying at scale for customer-facing applications is explicitly listed as a reason to use Python. The two statements address distinct use-case criteria for different tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a8129f9e-5688-44fb-bd48-a290e13070a0",
+    "question_key": "llm_py_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is evaluating whether to switch from n8n to Python for their LLM project. Which of the following capabilities would Python provide that justify the switch? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "APPLY",
+        "understanding_code_vs_nocode",
+        "llm_py_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Integration with any external API or third-party service",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Building a custom user interface for the chatbot",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Eliminating the need to write any application logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding detailed logging to help with debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. Python provides more flexibility (integrate with any API or service) and more control (build custom UIs and add detailed logging for debugging) — all three are explicitly listed advantages of using code over no-code tools. OPTION_3 is incorrect; Python requires writing application logic, not eliminating it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "590e7ea7-55f4-456f-b35c-fa797a01c25d",
+    "question_key": "llm_py_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A project manager is deciding whether to use n8n. Which of the following project characteristics would support choosing n8n?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "n8n vs Python",
+        "APPLY",
+        "understanding_code_vs_nocode",
+        "llm_py_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The prototype must be ready within a few hours",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The workflow is simple with no complex branching",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The tool will be maintained by non-technical team members",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. All three characteristics — needing a quick prototype, having a simple workflow, and requiring non-technical maintainability — are explicitly listed as reasons to choose n8n. When all three conditions apply, n8n is clearly the appropriate tool.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b158058-841c-4c43-a64a-e5a9909a83a5",
+    "question_key": "llm_py_003_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which method for connecting to an LLM does the material describe as the most common and efficient approach used by developers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "REMEMBER",
+        "identifying_llm_connection_methods",
+        "llm_py_003_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Using packages or libraries provided by the LLM provider",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Making direct HTTP requests to the LLM's API endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Running the LLM locally on your own machine",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embedding the LLM weights into the application at build time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Using packages or libraries provided by the LLM provider is identified as the most common and efficient approach; it removes manual HTTP formatting, handles authentication, and lets developers focus on building the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3e234a3-2dd2-444d-acf1-4bd7b36004f1",
+    "question_key": "llm_py_003_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to connect to an LLM without using any third-party library, instead sending requests directly over the network. This approach is known as making direct \\_\\_\\_\\_\\_\\_\\_ to the LLM's API endpoint.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "identifying_llm_connection_methods",
+        "llm_py_003_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTTP requests",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "SDK function calls",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Local model invocations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Encrypted socket connections",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Making direct HTTP requests to the LLM's API endpoint is the second of the three stated connection methods. It involves sending network requests without a provider-supplied library, unlike SDK function calls which abstract that process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "560c7d3b-07c3-4f1f-8745-2900823da7d2",
+    "question_key": "llm_py_003_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer who wants full control over their environment and has no internet connectivity could still run an LLM application by using the local execution method described in the material.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "APPLY",
+        "identifying_llm_connection_methods",
+        "llm_py_003_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Running the LLM locally on your own machine is explicitly listed as one of the three connection methods. This approach does not require an internet connection to an external API, making it viable in offline or fully controlled environments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af893479-333a-4254-a460-81819431eb2d",
+    "question_key": "llm_py_003_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team that wants to avoid managing raw HTTP calls and authentication manually should use the direct HTTP request method, as it is the most efficient approach described.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "APPLY",
+        "identifying_llm_connection_methods",
+        "llm_py_003_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The direct HTTP request method requires developers to handle raw request formatting and authentication manually. The provider-supplied library method is described as the most common and efficient approach precisely because it removes those manual steps.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2bf54c4e-159f-49e8-a8b8-910311b26bf0",
+    "question_key": "llm_py_003_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Provider-supplied libraries are described as the most common and efficient method for connecting to an LLM because they abstract authentication and request formatting.\\n\\nStatement II: Running an LLM locally is only possible when an internet connection is available.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "ANALYZE",
+        "identifying_llm_connection_methods",
+        "llm_py_003_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is accurate — provider-supplied libraries are explicitly called the most common and efficient approach because they handle authentication and request formatting internally. Statement II is incorrect — running an LLM locally on your machine does not require an internet connection to an external endpoint; that is the defining characteristic of local execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d7fd9e4-e15c-4c0e-ac37-765bdad4b9ce",
+    "question_key": "llm_py_003_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is choosing between making direct HTTP requests and using a provider-supplied library. Which of the following are concrete benefits the library approach offers? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "APPLY",
+        "identifying_llm_connection_methods",
+        "llm_py_003_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Removes the need to manually format raw HTTP calls",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Handles authentication and error management internally",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Frees the developer to focus on building the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Allows the LLM to execute faster on local hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. These are the three explicitly stated advantages of using provider-supplied libraries over direct HTTP requests. OPTION_4 is incorrect — library usage does not affect how fast an LLM executes on local hardware; that is unrelated to the connection method.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e3095428-4bb8-4dad-b340-641ae21080ec",
+    "question_key": "llm_py_003_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is documenting all valid ways to connect an application to an LLM. Which of the following connection approaches should be included in the documentation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "APPLY",
+        "identifying_llm_connection_methods",
+        "llm_py_003_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Running the LLM locally on your own machine",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Making direct HTTP requests to the LLM's API endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using packages or libraries provided by the LLM provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. All three approaches — local execution, direct HTTP requests, and provider-supplied libraries — are explicitly listed as valid methods for connecting an application to an LLM. A complete documentation of connection methods must include all three.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e1a44c60-8ef1-4944-9e4f-d2c9d2a5e09d",
+    "question_key": "llm_py_003_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is listed as a method for connecting an application to an LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "REMEMBER",
+        "identifying_llm_connection_methods",
+        "llm_py_003_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embedding model weights directly into the application binary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Streaming LLM outputs through a dedicated hardware bus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Compiling the LLM into the application's source code at build time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed options are valid connection methods. The three stated methods are running the LLM locally, making direct HTTP requests to the API endpoint, and using provider-supplied packages or libraries.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "206feae5-a28a-4032-85ca-3bd7d43a0068",
+    "question_key": "llm_py_003_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LLM connection method with its defining characteristic.\\n\\n**Connection Method** | **Defining Characteristic**\\nRunning the LLM locally | ?\\nMaking direct HTTP requests | ?\\nUsing provider-supplied libraries | ?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "identifying_llm_connection_methods",
+        "llm_py_003_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Local → executes on your own machine; HTTP → sends requests to the API endpoint; Library → removes manual formatting and handles authentication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Local → sends requests to the API endpoint; HTTP → removes manual formatting; Library → executes on your own machine",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Local → removes manual formatting; HTTP → executes on your own machine; Library → sends requests to the API endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Local → executes on your own machine; HTTP → removes manual formatting; Library → sends requests to the API endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Running locally means the model executes on your own machine; direct HTTP requests means sending requests to the LLM's API endpoint; provider-supplied libraries remove manual formatting steps and handle authentication internally. OPTION_4 incorrectly swaps the characteristics of the HTTP and library methods.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1be52d04-c0ce-4ce7-a2bd-07bf4c290ab0",
+    "question_key": "llm_py_004_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary benefit of using a provider-supplied library instead of making direct HTTP requests to an LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "UNDERSTAND",
+        "understand_library_advantages",
+        "llm_py_004_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It handles authentication and formatting so developers can focus on the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires developers to write and manage raw HTTP headers manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It trains a new model version each time a request is made",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the need for a prompt when calling the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Provider-supplied libraries handle authentication, request formatting, and error handling internally, which removes unnecessary manual steps and allows developers to focus on building the actual application rather than managing low-level request details.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "63b6957c-7289-4ea1-8b8c-91df19e9c954",
+    "question_key": "llm_py_004_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LLM provider libraries handle authentication and errors internally, and remove the need to manually format \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "understand_library_advantages",
+        "llm_py_004_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "raw HTTP calls",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "system prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "model weights",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "user interface components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that provider libraries remove unnecessary manual steps like formatting raw HTTP calls, in addition to handling authentication and errors internally.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2243b0a0-6fd6-430e-880e-782e193319f4",
+    "question_key": "llm_py_004_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer switching from direct HTTP requests to a provider-supplied library would no longer need to manually write authentication logic for each API call.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "APPLY",
+        "understand_library_advantages",
+        "llm_py_004_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Provider-supplied libraries handle authentication internally, which means developers no longer need to write authentication logic manually for each API call. This is one of the explicitly stated advantages of using libraries over direct HTTP requests.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76c3ed1b-dd39-474a-81dc-cbd03928aa29",
+    "question_key": "llm_py_004_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team that adopts a provider-supplied library will still need to manually construct and format every HTTP request before it is sent to the LLM.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "APPLY",
+        "understand_library_advantages",
+        "llm_py_004_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. One of the key advantages of provider-supplied libraries is that they remove the need to manually format raw HTTP calls. The library handles that step internally, freeing the team to focus on building the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "51fadb64-c55a-47ff-8848-e88ff9d8e7d2",
+    "question_key": "llm_py_004_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LLM provider libraries handle authentication and errors internally without requiring manual intervention.\\n\\nStatement II: LLM provider libraries eliminate the need for developers to write any prompts for the LLM.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "understand_library_advantages",
+        "llm_py_004_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true — libraries handle authentication and errors internally. Statement II is false — libraries do not eliminate the need for prompts; prompts (instructions) remain one of the three essential components developers must provide.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76f3f756-2114-4791-b577-36ba193c0aa8",
+    "question_key": "llm_py_004_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are stated advantages of using LLM provider libraries?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "How Applications Talk to LLMs",
+        "UNDERSTAND",
+        "understand_library_advantages",
+        "llm_py_004_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They remove the need to manually format raw HTTP calls",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They handle authentication and errors internally",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They automatically select the best LLM model for each task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They allow developers to focus on building the actual application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The material lists three advantages of provider libraries: removing manual HTTP formatting steps, handling authentication and errors internally, and allowing developers to focus on building the application. OPTION_3 is not mentioned — libraries do not automatically select models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "29e2e944-67f7-454e-912f-02abaaa4abb6",
+    "question_key": "llm_py_004_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is justifying the use of a provider-supplied library to their team. Which of the following points accurately support that choice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "APPLY",
+        "understand_library_advantages",
+        "llm_py_004_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The library removes manual steps like formatting raw HTTP calls",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The library handles authentication and errors without extra code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The library lets the team focus on building the actual application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. All three points are explicitly stated advantages of using provider-supplied libraries. Together they form a complete justification: the library reduces boilerplate, manages authentication and errors, and keeps the team focused on application development.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "38d50ea0-32c7-4d0f-9500-1f941f0db28c",
+    "question_key": "llm_py_004_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A colleague lists possible benefits of provider-supplied libraries. Which of the following is a stated advantage of provider-supplied libraries in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "ANALYZE",
+        "understand_library_advantages",
+        "llm_py_004_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They automatically generate optimised prompts for the developer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They reduce the token cost of each API call to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They allow the LLM to run faster by offloading computation to the cloud",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the three listed claims are stated advantages of provider-supplied libraries. The material states that libraries remove manual HTTP formatting, handle authentication and errors, and let developers focus on building — not prompt generation, cost reduction, or computation offloading.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "efd0a364-1d1b-4f62-9b3a-314254449abd",
+    "question_key": "llm_py_004_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is setting up a new project and must install the correct package for each AI provider. Match each provider with its corresponding Python package.\\n\\n**AI Provider** | **Python Package**\\nGoogle Gemini models | ?\\nOpenAI GPT models | ?\\nAnthropic Claude models | ?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "Python Packages for LLMs",
+        "APPLY",
+        "understand_library_advantages",
+        "llm_py_004_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gemini → google-genai; GPT → openai; Claude → anthropic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Gemini → anthropic; GPT → google-genai; Claude → openai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gemini → openai; GPT → anthropic; Claude → google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gemini → google-genai; GPT → anthropic; Claude → openai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material lists google-genai for Google's Gemini models, openai for OpenAI's GPT models, and anthropic for Anthropic's Claude models. Knowing which package to install for a given provider is a practical prerequisite for starting any LLM project with these tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ef57c9d-1ceb-4bf2-a2ea-652c33e1719c",
+    "question_key": "llm_py_005_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which component of an LLM application is responsible for understanding and generating text?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The Prompt, which carries the instructions for the task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The API, which connects the application to the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The LLM, which is the AI model that processes language",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The SDK, which handles authentication and formatting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The LLM is called \"The Brain\" — it is the AI model responsible for understanding and generating text. The API is the connector, and the prompt carries the instructions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "17140842-ba68-43da-8107-ea0f7c3f6295",
+    "question_key": "llm_py_005_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In an LLM application, the component responsible for telling the AI model what task to perform is called the \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "API",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDK",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connector",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Prompt — described as \"Your Instructions\" — is the component that provides the LLM with instructions to perform a specific task. The API is the connector between the application and the LLM, not the instruction-giver.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "98175b6e-6ed9-4dfb-9b84-2a648e706172",
+    "question_key": "llm_py_005_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "If a developer removes the Prompt from an LLM application, the LLM would have no instructions specifying what task to perform.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "APPLY",
+        "three_essential_components",
+        "llm_py_005_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The Prompt is defined as the component that provides instructions for the LLM to perform a specific task. Without it, the LLM receives no task-specific guidance, making the Prompt an essential component of any LLM application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49c1b14b-f44c-44b2-9254-e3d70aa9b0d2",
+    "question_key": "llm_py_005_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the three essential components of an LLM application, the API is responsible for generating and returning text output to the user.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Generating text is the role of the LLM (the Brain), not the API. The API serves as the Connector — the link between the application and the LLM.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "46baee4d-9f85-47a1-ae7b-b1ca0198fdb5",
+    "question_key": "llm_py_005_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The LLM is the component that understands and generates text in an LLM application.\\n\\nStatement II: The Prompt acts as the link between the application and the LLM.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct — the LLM is \"The Brain\" that understands and generates text. Statement II is false; it is the API (the Connector) that acts as the link, not the Prompt. The Prompt provides instructions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a66a6a8-2e31-42a2-86c8-5a6019b29a81",
+    "question_key": "llm_py_005_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is auditing an LLM application to confirm all essential components are present. Which of the following components must be included? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "APPLY",
+        "three_essential_components",
+        "llm_py_005_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The LLM, which understands and generates text",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The API, which connects the application to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A database, which stores user conversation history",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Prompt, which provides task instructions to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The three essential components are the LLM (the Brain), the API (the Connector), and the Prompt (the Instructions). A database for storing conversation history is not listed as one of the three essential components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bcfddfd9-6f80-42b3-87db-7adea15707ad",
+    "question_key": "llm_py_005_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student is verifying their understanding of the three essential components. Which of the following role descriptions are accurate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The LLM is the AI model that understands and generates text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The API is the link that connects the application to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The Prompt provides task-specific instructions to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Each option independently and accurately describes a distinct component: the LLM processes and generates text, the API connects the application to the LLM, and the Prompt instructs the LLM on what task to perform. All three descriptions are explicitly supported by the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d038d98-5ec0-4ba5-9f1c-f75304b7ac40",
+    "question_key": "llm_py_005_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes the role of the API in an LLM application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "ANALYZE",
+        "three_essential_components",
+        "llm_py_005_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The API is the AI model that understands and generates text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The API provides task-specific instructions to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The API trains the LLM on new data before each request",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. The API is the Connector — the link between the application and the LLM. OPTION_1 describes the LLM's role, OPTION_2 describes the Prompt's role, and OPTION_3 describes a process not attributed to any of the three components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "646e4714-b620-4bde-b70c-d3d350aa3c4a",
+    "question_key": "llm_py_005_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A new developer is learning the architecture of an LLM application. Match each component with its correct role.\\n\\n**Component** | **Role**\\nLLM | ?\\nAPI | ?\\nPrompt | ?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Building LLM Applications using Python",
+        "The Three Essential Components",
+        "UNDERSTAND",
+        "three_essential_components",
+        "llm_py_005_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLM → understands and generates text; API → links the application to the LLM; Prompt → provides task instructions to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLM → links the application to the LLM; API → provides task instructions; Prompt → understands and generates text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM → provides task instructions; API → understands and generates text; Prompt → links the application to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM → understands and generates text; API → provides task instructions; Prompt → links the application to the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The LLM (the Brain) understands and generates text; the API (the Connector) links the application to the LLM; and the Prompt (the Instructions) provides task-specific instructions to the LLM. OPTION_4 incorrectly swaps the roles of the API and the Prompt.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,75 @@
+tailwind css part1 review inputs || status
+-----
+But before we dive in, let's start with a quick exercise.
+in the above we are not directly going in to exercise instead we are explaning
+ what is tailwind css better re,move that sentence. || done
+-----
+It's becoming more common in developer surveys and job interviews.
+
+1.4 as the sentence is not meaning ful || done
+-----
+Tailwind CSS's predefined classes simplify learning and usage,
+ reducing the learning curve and accelerating the development process.
+
+
+instead of accelerating use the speed up becuase students may 
+not be familar with the words like accelarating || done
+-----
+missed 19th and 20th slide information in the tutorial 
+most commonly asked interview questions || already did add
+-----
+Provides pre-designed components for common UI patterns.
+Uses utility classes to control layout and design by adding only the classes needed.
+here we didn't mentioned about file sizes in (differences blw bootstrap and tailwind css) || done
+-----
+first focus on the points given in the ppt then try to add extra in the 
+diffrences between bootstrap and tailwind css || done
+-----
+try to add refarnce link which are mentioned in the ppt 
+ex:for seeting up tailwind css using cdn || done
+-----
+The initial code provided in Code Playground.
+
+change the setnec like consider the below initial code || done
+-----
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+need to check weather students know rem || converted them to px. done
+-----
+Though our outptut is sames as Expected output, we can that the font-family is different.
+in 3.8 instead of sames change it to same || done
+-----
+You can explore more tailwind utilities in thE documentation link provided below.
+change the 
+You can explore more tailwind utilities in the documentation link provided below. || done
+-----
+In this unit, we learned about Tailwind CSS, a utility-first framework that offers customization
+ and performance advantages, making 
+it a strong alternative to Bootstrap for developers seeking more design control.
+
+no need to mention that || done
+-----
+tailwind css part2 review inputs
+-----
+try to add more tailwind classes example taking the baisc code snippet || how?
+-----
+also update the image urls with s3 || done
+-----
+no need to add the conclusion || done
+-----
+Building a Responsive Website with Tailwind CSS
+-----
+Now, Let's how to make the websites Responsive using Tailwind CSS.
+
+change it to 
+Now, Let's see how to make the websites Responsive using Tailwind CSS. || done
+-----
+We need, main section to span across 3 columns in small devices and across 2 columns from medium devices.
+instead correct the sentence
+We need, main section to span across 3 columns in small devices and across 2 columns for medium devices. || done
+-----
+In this Unit, We have learned to build a Responsive Website using Tailwind CSS.
+
+no need to add this || done

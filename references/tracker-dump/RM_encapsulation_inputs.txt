@@ -1,0 +1,332 @@
+Issue || Status
+-----
+No need to add ur information at the top like created by..
+remove that
+-----
+Introduction is fine no need to elobarate like (Introduction to encapsulation)
+-----
+below the introduction add the content relavent to the previous section what 
+students have learnt and in this section what they are going to learn 
+
+(In the previous session, we learned about Attributes & Methods. Now, we are going to learn about Encapsulation)
+-----
+start heading with Encapsulation followed by description about that .which is present in the ppt
+Note:(don't use the keywords or definations which are not present in the ppt )
+ex:Encapsulation is the concept of bundling data (attributes) and methods (functions) that operate on the data into a single unit, or class.
+(data,functions,unit)
+Instead use 
+Encapsulation is the concept of Bundling related attributes and methods of an object into a single entity(class)
+-----
+try to add every thing from the ppt like in the ppt we have mentioned example try to include that example in the tutorial also
+(Example of car)
+-----
+For example: instead use #### Example
+-----
+use the example which are mentioned in the ppt only
+-----
+use images where ever necessary 
+example: for purpose of encapsulation in the ppt we have images (try to include that in tutorials)
+-----
+No need to write in detail description  which are not explaned in the ppt like 
+
+1.1 Data Hiding
+Encapsulation allows you to hide the internal state of an object and only expose a controlled interface for interacting with that state. 
+This reduces the risk of accidental or unintended modification of the object’s state.
+
+1.2 Improved Code Maintainability
+By encapsulating data and methods within a class, you separate the internal workings from the external interface. 
+This makes your code easier to maintain, test, and modify. Changes to the internal implementation can be made without affecting the 
+external code that uses the class, as long as the interface remains the same.
+
+1.3 Control Access to Data
+Through the use of getter and setter methods, encapsulation provides fine control over how data is accessed 
+or modified. For example, you can validate data before setting an attribute or prevent invalid values from being assigned.
+
+1.4 Code Reusability
+Encapsulation makes it easier to reuse code. Once the class is defined, you can use it in multiple parts of your program, 
+and the internal implementation details are hidden. You only need to know how to interact with the class via its public methods.
+-----
+try to include code for every step which is present in ppt 
+example: for analogy we explaned with code try to add that in tutorials along with output step also
+-----
+Access Mdifiers: check spelling mistakes 
+also defination should be similar to the ppt
+-----
+public access modifier 
+here also add the defination which is present in the ppt like 
+"Specified without any explicit symbol and Accessible both inside and outside of the class"
+ followed by code used in the ppt
+-----
+instead of code use ####code
+instead of output use ####output 
+
+applicable for all the places
+-----
+private access modifier
+here also add the defination which is present in the ppt like 
+
+"Contain double underscore (__) symbol as prefix before their names"
+followed by code example and output used in ppt 
+try to reflect each and every slide from the ppt to tutorial 
+example: accessing private attribute from outside the class (example with code)
+-----
+for getters and setters also 
+add the defination mentined in the ppt (along with example code and output)
+-----
+Abstraction
+-----
+add introduction and below that 
+In the previous unit , we learned about Inheritance - Part 2. Now, we are going to learn about Abstraction. || Done
+-----
+remove section tag || Done
+-----
+add heading as abstraction below that add 
+
+Abstraction is the process of  **hiding complexity** and showing only the **essential information** in a simpler way to the user.
+
+Note:highlight the keyword which are important || Done
+-----
+below the abstract class add 
+
+Abstraction can be achieved with **Abstract Classes**
+also while adding the description highlight the keywords which are important refer to the ppt. || Done
+-----
+Abstract Class act as a template for other classes and defines methods that must be implemented by subclasses.
+
+replace with 
+
+**Abstract Classes** act as a template for other classes and defines methods that **must be implemented** by subclasses || Done
+-----
+In Python, abstract classes are created using the abc (Abstract Base Class) module, which provides the functionality to define abstract methods that must be implemented in subclasses.
+
+ remove the above sentence becuase in the next silde we are having the same information || Done
+-----
+keep #### Example as heading
+below that include the anology example present in ppt || Done
+-----
+1.1 Defining Abstract Class
+
+To define an abstract class, the class must inherit from Python's built-in ABC class from abc(Abstract Base Classes).
+
+Let’s define an abstract class Vehicle:
+
+Code:
+
+```python
+from abc import ABC
+class Vehicle(ABC):
+```
+(note:here it is syntax not code)
+________________________________________________
+inplace of this add
+
+ heading as  1.1 Creating abstract class 
+below that add 
+
+abstract classes are created using the abc (Abstract Base Class) module
+
+Let’s Import the ABC class from the abc module
+
+
+#### Syntax
+
+```
+from abc import ABC
+```
+
+Let’s define an abstract class Vehicle and inherit from ABC class.
+
+####Syntax
+
+from abc import ABC
+class Vehicle(ABC): || Done
+-----
+Similar to regular classes, abstract classes can have constructors, attributes and methods
+here hightlight the **constructors**,**attributes** and **methods** || Done
+-----
+2. Abstract Methods
+below this include analogy as follows
+
+consider the below image 
+![anology-image](url)
+![anology-image](url)
+
+
+- Car can define its own start and stop methods according to its specific needs
+- Bike can define its own start and stop methods according to its specific needs
+
+
+This is exactly what abstract methods do:
+
+2. Abstract Methods
+
+Abstract method define common  functionalities in abstract class
+The abstract methods do not contain 
+any implementation
+
+So what cars and bikes naturally do (having their own ways of starting/stopping) is what abstract methods are designed for - defining shared actions that each type implements differently! || Done
+-----
+2.1 Declaring Abstract Method
+
+inplace of declare replace with Defining Abstract Methods || Done
+-----
+Code: replace with #### code || Done
+-----
+for note use below tag
+
+<MultiLineNote>
+
+ 
+</MultiLineNote> || Done
+-----
+Classes that are defined by inherting from abstract classes are called sub classes. The definition of sub class should have the implementation of the abstract methods that are defined in the base abstract cass.
+
+Every sub class that got inherited from the base abstract class can have a different abstract method definition according to the charecteristics of the sub class.
+
+
+make the above one clear and short
+
+
+Every sub class that got inherited from the base abstract class can have a different abstract method definition according to the charecteristics of the sub class.
+remove this line || Done
+-----
+istead of 1,2,3 use  dots || Done
+-----
+Note 
+for main heading use #
+for heading use ##
+for sub heading use ###
+for code ,example,syntax and remaining use ####
+highlight the keywords using **keyword**
+for declaring syntax use ```syntax``` || Done
+-----
+ENCAPSULATION -REVIEW-INPUT-2
+-----
+add introduction as main heading and below that 
+
+In the previous session, we learned about Attributes & Methods. Now, we are going to learn about Encapsulation
+-----
+highlight the keywords also use the 
+
+Note 
+for main heading use #
+for heading use ##
+for sub heading use ###
+for code ,example,syntax and remaining use ####
+highlight the keywords using **keyword**
+for declaring syntax use ```syntax```
+-----
+after the code elobarate about the code like 
+
+Here, the related attributes like brand, model, engine, and speed_limit, along with the methods drive and stop of an object, are bundled together into a single entity.
+-----
+here outputs should be the data present in the ppt only
+-----
+refer the speaker notes below and update the explanation accordigly
+-----
+add types of access modifiers
+
+- public access modifiers 
+- private access modifiers
+-----
+ater the code make
+-----
+abstraction-review-2
+-----
+check the numberings and 
+Similar to regular classes, abstract classes can have constructors, attributes and methods.
+above line is duplicated || Done
+-----
+To declare an abstarct method in an abstarct class, import abstractmethod decorator from abc(Abstract Base Classes) module.
+
+highlight the keywords like abc(abstract base classes) || Done
+-----
+note should be return in multinote section
+<MultiLineNote>
+
+ 
+</MultiLineNote> || Done
+-----
+from abc import ABC
+from abc import abstractmethod
+class Vehicle(ABC):
+  @abstractmethod
+  def start(self):
+    pass
+        
+  @abstractmethod
+  def stop(self):
+    pass
+
+
+two imports are there || Done
+-----
+Note : An abstract class can have regular methods along with abstract methods. A regular method defined in an abstract class can be used by all sub classes.
+
+
+again note is not required
+-----
+key-ponts are missed || Done
+-----
+#### Encapsulation:  here use ### instead 4 as it is sub heading
+
+
+
+hight lighing is mandatory check all and hight the keywords || Done
+-----
+ABSTRACTION-REVIEWINPUT-3
+-----
+check the numberings || Done
+-----
+Abstract Class act as a template for other classes and defines methods that must be implemented by subclasses.
+
+replace above with abstract classes instead abstract class || Done
+-----
+To declare an abstarct method in an abstarct class, import abstractmethod decorator from abc(Abstract Base Classes) module.
+
+instead use 
+to define || Done
+-----
+add keypoints || Done
+-----
+check for highlighting the keywords || Done
+-----
+write the encapsulation vs abstraction definations from the ppt refering to the code || Done
+-----
+final review inputs for abstraction
+-----
+code present below keypoints,abstraction,Encapsulation should have #### code tag || Done
+-----
+once check for all important tags because you are not highting the important once || Done
+-----
+final review inputs for encapsulation
+-----
+In the previous session 
+change into In the previous unit || Done
+-----
+check the numbering of the unit || Done
+-----
+after the code elobarate about the code like 
+
+Here, the related attributes like brand, model, engine, and speed_limit, along with the methods drive and stop of an object, are bundled together into a single entity. || Done
+-----
+here outputs should be the data present in the ppt only || Done
+-----
+always include #### code if any code snippet is provided check in all cases || Done
+-----
+remove last methods inplace of that add images || Done
+-----
+final review inputs for encapsulation
+-----
+### 2.2 Operator Overloading  change all the headings in this type instead #### 2.2. **Opeartor Overloading** (check for all) || Done
+-----
+len() on string: Length of string.
+
+len() on dicitonary: Number of keys.
+
+len()on list: Number of items.
+check the spaces for len() and on || Done
+-----
+Python allows different classes to have methods with the same name. This is called class polymorphism.
+
+in the last case just highlight the class polymorphism || Done

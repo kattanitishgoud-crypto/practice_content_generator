@@ -1,0 +1,19 @@
+What is Structured Prompting?
+
+A process of using the language model itself to generate or improve prompts before execution
+
+A technique where a task is broken into multiple steps and each step uses the output of the previous one
+
+A method of writing prompts in formal formats like JSON
+
+A reusable prompt marketplace where users buy, sell, and share AI prompts
+
+
+change the last option
+-----
+A user wants a clear and informative summary of Generative AI in approximately 300 words. Identify the structured JSON prompt that best fulfills his requirement?
+
+
+impressive(nice thought)
+-----
+tool use and function calling reading material should be updated properly there are few formatting issues

@@ -1,0 +1,1158 @@
+AI Image Generation | Classroom Quiz - A
+-----
+What is the primary method through which image generation models acquire their ability to create new images?
+
+Copying and modifying existing images
+
+Manually programming artistic rules
+
+Training on millions of images to learn patterns
+
+None of the given options
+
+______________
+
+what is the outcome of tjis question? unable to understand also options are not proper
+-----
+In Stable Diffusion, the _________ transformation type takes _________ as input and generates _________ as output.
+
+Text-to-Image, images, text
+
+Image-to-Image, text, images
+
+Text-to-Image, text, images
+
+Text-to-Text, text, modified text
+
+
+
+what we expecting students to get? also check for the remaing option is it the proper way to create the question?
+-----
+Which of the following best describes the AI image generation process?
+
+Editing text descriptions using AI
+
+None of the given options
+
+Creating new images using AI models
+
+Creating new videos usng AI models
+
+repharse the question
+-----
+Consider the following statements about AI image generation:
+Statement I: AI image generation uses artificial intelligence models to create new images.
+Statement II: The generated images can be based on text prompts or existing images as input.
+
+
+is this the statement type of questions?
+because statement shopuld be separate right?
+-----
+AI image generation is the process of using _________ to create _________.
+
+neural networks, image edits
+
+machine learning, text from images
+
+AI models, realistic and visually appealing images
+
+traditional software, compressed image files
+
+what we are expectring here?
+-----
+The primary purpose of AI image generation is to:
+
+Analyze existing images for data extraction
+
+Create new, realistic images from text or image inputs
+
+Compress images for storage efficiency
+
+Edit and enhance existing videos
+
+check the partial correctness of the options for the 1st and 2nd option
+-----
+Image generation models learn to create images by _________ during the training process.
+
+storing and retrieving existing images from databases
+
+looking at millions of pictures and learning data patterns
+
+calculating pixel values using preset formulas
+
+analyzing text documents and converting them to images
+
+__________
+calculating pixel values using preset formulas
+what it is 
+also is database is used
+-----
+Consider the following statements about how image generation models learn:
+Statement I: Image generation models are trained by analyzing millions of pictures.
+Statement II: These models learn data patterns and relationships from the training images.
+
+
+
+is this statement type of question?
+-----
+Consider the following statements about AI image generation in industries:
+Statement I: Creative Industries use AI image generation for creating concept art.
+Statement II: Game and movie studios use AI to quickly generate environment concepts.
+
+
+what is this questiobn?
+-----
+Consider the following statements about transformation types in AI image generation:
+Statement I: Text-to-Image transformation takes text descriptions as input.
+Statement II: Text-to-Image transformation generates corresponding images as output.
+
+
+repharse the text
+-----
+Game and movie studios primarily use AI image generation for which of the following purposes?
+(here you are telling the usage and asking)
+-----
+Creative Industries use AI image generation for concept art to quickly generate environment concepts for game and movie studios.
+what is envinormental concept?
+-----
+AI Image Generation | Classroom Quiz - B
+-----
+Which of the following best describes how negative prompts work in image generation?
+
+They specify the main subject or desired content of the image
+
+They list elements that should NOT appear in the generated image
+
+They adjust the overall artistic style or mood of the image
+
+They are used to increase the speed of image generation
+
+_______
+They specify the main subject or desired content of the image
+They adjust the overall artistic style or mood of the image
+(what is the meaning this options?
+
+ensure if your using options that should be easily understanble.
+-----
+Consider the following statements about sampling steps in diffusion models:
+Statement I: Higher sampling steps (e.g., 40) produce crystal-clear, high-quality images.
+Statement II: Lower sampling steps (e.g., 15) generate images faster but may look rough or unfinished.
+did we mentioned about numvber of sampling steps?
+-----
+Automatic1111 is a user-friendly interface for controlling Stable Diffusion that provides visual controls, sliders, and buttons instead of requiring code.
+is it technically correct? automatic 1111 is for controlling
+-----
+Statement I: The seed number acts like a unique ID for image generation.
+Statement II: Using the same seed with the same prompt ensures reproducibility of the generated image.
+
+ensure the keywords should be known to students
+-----
+Automatic1111 serves as a _________ for Stable Diffusion, providing _________ instead of requiring users to type commands.
+dont use anologies in the mcqs because we will use anologies to explain the concept
+-----
+In diffusion models, which approach correctly describes how images are generated?
+
+A forward process that adds noise to create images
+
+A direct conversion from text descriptions to pixels
+
+A modification process that alters existing images
+
+A reverse process that removes noise from random patterns
+
+
+confusing
+-----
+Consider the following statements about Automatic1111:
+Statement I: Automatic1111 is a user-friendly interface for Stable Diffusion.
+Statement II: It provides visual controls similar to Photoshop for AI image generation.
+
+is it the proper way for creating the statement type of questions?
+-----
+Which of the following best describes the purpose of Automatic1111 for Stable Diffusion users?
+
+It provides a user-friendly interface for controlling Stable Diffusion.
+
+
+is it controlling (check the technical correntness of it)
+-----
+When generating an image, adding blurry, ugly, deformed to the negative prompt will _________
+
+Add these features to the image
+
+Make the image more blurry and deformed
+
+Help the AI avoid these problems in the output
+
+Speed up the generation process
+
+(what it is)
+-----
+When adjusting the number of sampling steps in diffusion models, which trade-off should be considered?
+
+None of the above
+
+Resolution vs Memory usage
+
+File size vs Color accuracy
+
+Image quality vs Generation time
+(what is tradeoff here? also what is the outcome we expecting here)
+-----
+In Stable Diffusion, the seed number acts like a _________ that ensures _________ when used with the same prompt.
+
+timer; faster generation
+
+password; security
+
+unique ID; image reproducibility
+
+filter; better quality
+
+dont use anologies to create the fill in the blanks also dont use terminologies which are not known to lot of students
+-----
+In the generation phase, diffusion models start with _________ and gradually _________ to create a clear image.
+
+existing images; colorize
+
+clear images; add noise
+
+pure random noise; denoise
+
+text prompts; pixelate
+
+what is colorize and pixelate here?
+-----
+Consider the following statements about the generation phase in diffusion models:
+Statement I: The process begins with pure random noise.
+Statement II: The model gradually denoises the random pattern to create a clear image.
+is this stement type of question?
+-----
+What is the primary purpose of using seed numbers in Stable Diffusion image generation?
+
+To increase image resolution
+
+To ensure reproducibility and consistency
+
+To reduce processing time
+
+To improve color accuracy
+
+
+use the keywords whcih are known to students
+-----
+AI Image Generation | MCQ Practice
+-----
+How do image generation models learn to create images?
+
+By using mathematical formulas to calculate pixel values
+
+By looking at millions of pictures and learning data patterns
+
+By analyzing text documents and written content
+
+By copying existing images from databases
+
+check the last option
+-----
+What is AI image generation?
+
+The process of using AI models to create realistic and visually appealing images
+
+None of the given options
+
+The process of analyzing images to extract text information
+
+The process of compressing images using machine learning algorithms
+
+check the option3 as it is also part of ai image generation right
+-----
+Which of the following describes the generation phase process in diffusion models?
+
+Start with pure random noise and gradually denoise to create a clear image
+
+Start with text and convert it directly to pixels
+
+Start with existing images and modify their colors
+
+Start with a clear image and add noise gradually
+
+why ir=t is present here it is part of part1 right?
+-----
+Which transformation type takes an image as input and generates a descriptive text as output?
+
+Text-to-Text
+
+Text-to-Image
+
+Image-to-Text
+
+Image-to-Image
+
+its not in part1 right
+-----
+Which of the following is NOT a parameter directly used in the image generation process of Stable Diffusion?
+
+what is meant by directly
+-----
+What is the purpose of negative prompts in image generation?
+
+To specify what elements to avoid in the generated image
+
+All the given options
+
+To add more details to the image
+
+To increase the generation speed
+__
+what is meant by adding more details here
+-----
+What is Automatic1111 in the context of Stable Diffusion?
+
+A text editor for writing prompts
+
+A cloud platform for hosting AI models
+
+A user-friendly interface for controlling Stable Diffusion
+
+A database for storing generated images
+
+
+what is meant by controlling
+-----
+Which of the following industries utilizes AI image generation for various applications?
+
+Creative Industries
+
+All of the above
+
+E-Commerce
+
+Entertainment and Media
+
+why it is presnet here? are we discussed anywhere
+-----
+Which transformation type takes an image as input and generates a modified image as output?
+
+Text-to-Image
+
+Text-to-Text
+
+Image-to-Text
+
+Image-to-Image
+
+is it mentioned in the ppt
+-----
+Mastering image generation part2 (Review 2) class room quiz a
+-----
+How does a diffusion model learn to generate images during the training phase?
+
+It randomly generates pixels until a recognizable image appears.
+
+It takes millions of real images, gradually adds noise to them, and learns how to remove that noise step by step.
+
+It copies existing images directly from the internet and stores them in a database.
+
+It uses text descriptions only without learning from actual images.
+
+
+change the option3
+-----
+During training, a diffusion model learns by adding _______ to real images and then learning to _______ it.
+
+noise, remove
+
+text, translate
+
+filters, apply
+
+colors, enhance
+
+check the technical correctness for the 2nd option
+-----
+Which statement best describes what Automatic1111 does?
+
+It is a coding tool for expert programmers only
+
+It speeds up your computer hardware for faster image creation
+
+It removes the need for AI models like Stable Diffusion
+
+It provides an easy-to-use interface for creating AI art without coding
+
+dont mention as ai art instead mention its functinality(dont use analogy)
+-----
+AI Image Generation | Classroom Quiz - A(2nd Review Inputs) 19
+-----
+For creating posters and memes with clear text, the best Stable Diffusion version to use is _______.
+(repharse the text) || 1.0
+-----
+Which of the following best describes Stable Diffusion?
+
+A closed model only for large companies
+
+A physical device for creating art
+
+An online service that requires payment
+
+A free open source model for own computer
+
+
+________
+
+wrong options should not be directly irrelevant to the context also that should be meaningful 
+what is the meaning of each option here || 1.0
+-----
+What makes Stable Diffusion different from many online image generation platforms?
+
+It is completely free with unlimited generations and full control
+
+It has strict daily limits on how many images can create
+
+It requires monthly payments for basic features
+
+It offers no customization options for users
+_____________
+
+repharse the options and check the grammatical sentence here || 1.0
+-----
+What is Stable Diffusion?
+
+A closed-source model available only to large companies.
+
+A popular open source model can freely download and run on own computer.
+
+A paid subscription service for generating images online.
+
+A hardware device for creating digital art.
+
+______________
+change the first option(when ever  providing any option that should be meaningful) || 1.0
+-----
+What is the main purpose of Automatic1111?
+
+It is a hardware device that speeds up image generation.
+
+It acts as a user-friendly interface to control AI art generation without coding.
+
+It is a coding platform for advanced programmers only.
+
+It replaces the need for Stable Diffusion models completely.
+
+____________
+
+what is the emenaing of last two options 
+(here when ever the options you are creating that should have some meaning acocrding to the question it should be like out of box content) || 1.0
+-----
+Which statement best describes what Automatic1111 does?
+
+It speeds up computer hardware for faster image creation
+
+It removes the need for AI models like Stable Diffusion
+
+It is a coding tool for expert programmers only
+
+It provides an easy-to-use interface for creating AI art without coding
+
+what is the outcome of it getting confusion while reading this || 1.0
+-----
+What is the special strength of Stable Diffusion 3.5 compared to other versions?
+
+It uses less computer power than others
+
+It makes the best text in images for posters and memes
+
+It only works with black and white images
+
+None of the given options
+_______________
+why only this question you can also ask for the the other versions || 1.0
+-----
+Which of the following is NOT an advantage of using Stable Diffusion?
+
+100% Free with no subscriptions.
+
+Unlimited generations.
+
+Daily limits on image generation.
+
+Complete control and customizable settings.
+
+____________
+
+its confusing iam not getting here (here dont use the exact terminolgy explain in such a way that when ever student attempt the question they should not spend time on understanding the question itself it should be self explanatory) || 1.0
+-----
+Which Stable Diffusion version is best for text in images and great for posters and memes?
+
+Stable Diffusion v1.5
+
+Stable Diffusion 3.5
+
+Stable Diffusion XL
+
+All versions are equally good for text.
+
+_______________
+
+again repeated || 1.0
+-----
+Automatic1111 works like a _______ for AI art, allowing users to adjust settings using _______ instead of writing code.
+
+hardware device, cables
+
+programming tool, commands
+
+remote control, sliders and buttons
+
+storage system, files
+
+________________
+why usage of anologies as previosuly mentioned dont use the terminologies || 1.0
+-----
+Consider the following statements about Stable Diffusion versions:
+Statement I: Stable Diffusion 3.5 creates the best text in images.
+Statement II: All Stable Diffusion versions are equally good at adding text to images.
+
+Neither Statement I nor Statement II is true
+
+Only Statement II is true
+
+Both Statement I and Statement II are true
+
+Only Statement I is true
+
+repeted only this question atleast six times || 1.0
+-----
+here you haven't coverd the main question also i didn't see the pattern of one base question and remaining should be varients also did  not cover the main concepts like  platforms providing these modals,versions of v1 and xl, why stable diffusion (for each question minimum 3 varients should be present)
+-----
+AI Image Generation | Classroom Quiz - A(2nd Review Inputs) 38
+-----
+You notice generated image looks rough with unclear details. What is the best solution?
+
+Keep sampling steps unchanged
+
+Increase sampling steps to 30 or higher
+
+Sampling steps do not impact image clarity
+
+Set sampling steps to minimum for faster results
+
+(repharse the text) || When generated image appears rough with blurry or unclear details, what should do to improve the image quality || 1.0
+-----
+Consider the following statements about avoiding poor image quality:
+Statement I: Adding "blurry, deformed" to the Negative Prompt helps avoid low-quality images.
+Statement II: Reducing sampling steps to 10 improves image quality.
+
+dont quantify explicitly || 1.0
+-----
+What is the purpose of the Seed Number in Stable Diffusion?
+
+It acts like a unique ID code so the same seed always generates the same image.
+
+It determines the final resolution of the image.
+
+It controls how many images are generated at once.
+
+It adjusts how closely the AI follows the prompt.
+
+dont mention as act as unique id (because this is nlt an anology) || It is like a unique ID to always generates the same image || 1.0
+-----
+The Sampling Method uses different _______ to refine images based on different needs for _______ or speed.
+
+AI techniques, style
+
+color palettes, brightness
+
+file formats, size
+
+languages, translation
+__________
+did we expecting students to memorize the content || 1.0
+-----
+For best quality output, Stable Diffusion v1.5 should be used at _______ resolution.
+
+512 × 512 pixels
+
+2048 × 2048 pixels
+
+256 × 256 pixels
+
+1024 × 1024 pixels
+__________________
+
+did we mentioned anywhere in the ppt || 1.0
+-----
+If you want to create an image of "a cat sitting on a window" in Stable Diffusion, where should you type this instruction?
+
+In the Prompt Box
+
+In the image gallery
+
+In the speed settings menu
+
+In the delete button
+
+__________
+
+instead we can ask like what is prompt || 1.0
+-----
+The Prompt Box in Stable Diffusion is where you _______ to tell the AI what image to create.
+
+save your images
+
+delete unwanted files
+
+adjust the speed settings
+
+type your instructions
+
+___________________
+blank should be at the prompt box || 1.0
+-----
+To avoid blurry or deformed images, you should add these terms to the Negative Prompt box.
+______________
+
+here what are we refaring to these terms ? || 1.0
+-----
+What is the recommended resolution for Stable Diffusion v1.5?
+
+1024 × 1024 pixels
+
+2048 × 2048 pixels
+
+256 × 256 pixels
+
+512 × 512 pixels
+
+did we mentioned any where about recomeneded resloution || 1.0
+-----
+What is the best way to stop the AI from creating images with quality problems like blurry faces or extra fingers?
+repharse the text to understand clearly || How to prevent the AI from making poor-quality images with problems like unclear faces or too many fingers || 1.0
+-----
+What does Batch Count do in Stable Diffusion?
+
+It generates multiple images at once to give different versions to choose from.
+
+It determines how long the generation process takes.
+
+It controls the resolution of each generated image.
+
+It sets the artistic style for all images. || 1.0
+-----
+Stable Diffusion v1.5 produces the best results when used at 512 × 512 pixels resolution.
+
+True
+
+False
+
+(did we explaned about this concept) || 1.0
+-----
+Consider the following statements about Stable Diffusion resolution:
+Statement I: Stable Diffusion v1.5 works best at 512 × 512 pixels.
+Statement II: Stable Diffusion XL is designed for 1024 × 1024 pixels.
+
+Only Statement II is true
+
+Both Statement I and Statement II are true
+
+Neither Statement I nor Statement II is true
+
+Only Statement I is true
+
+did we explaned about this || 1.0
+-----
+You want to create images using Stable Diffusion v1.5. Which resolution will give the best results?
+
+1024 × 1024 pixels for better clarity
+
+512 × 512 pixels for optimal quality
+
+256 × 256 pixels for faster generation
+
+2048 × 2048 pixels for maximum detail
+(same here) || 1.0
+-----
+The Prompt Box in Stable Diffusion is used to give the main instruction for what image to create.
+repharse it such that it can understand easily || 1.0
+-----
+If the images look rough or unfinished, what should do with Sampling Steps?
+
+Decrease sampling steps to speed up generation.
+
+Increase sampling steps to 30 or more for better quality.
+
+Keep sampling steps at their minimum value.
+
+Sampling steps don't affect image quality.
+
+________
+
+dont quantify because that might change || 1.0
+-----
+If you want to avoid getting blurry or deformed images, what should you do?
+
+Increase the image size to maximum resolution.
+
+Add "blurry, deformed" to the Negative Prompt box.
+
+Reduce the sampling steps to 10.
+
+Change the seed number to -1.
+_____________
+
+check the partial correctness of the remaining options || 1.0
+-----
+AI Image Generation | Classroom Quiz - A(2nd Review Inputs) 20
+-----
+How is Automatic1111 best described in the context of AI art generation?
+
+A remote control for AI art.
+
+A hardware component for GPU acceleration.
+
+A database for AI-generated images.
+
+A programming language for AI models.
+
+its not ai art right(use the technical terms only because this is not ppt to use the anology) also previosly mentioned dont use anologies here || 1.0
+-----
+When working with Kaggle, Automatic1111, and Ngrok for AI image generation, what is the primary role of Ngrok?
+
+To install the Automatic1111 control center directly on a local machine.
+
+To create a secure, temporary URL for accessing Automatic1111 running on Kaggle's cloud.
+
+To generate the AI art from the prompts directly within the Kaggle notebook.
+
+To provide GPU access for image generation on Kaggle's cloud.
+
+____________
+can ask directly what is the sue ngrok also check the options for partial correctness || 1.0
+-----
+How do diffusion models work during the image generation process?
+
+They directly synthesize images pixel by pixel from scratch.
+
+They identify and delete redundant information in image datasets.
+
+They learn to gradually remove noise from images to reveal a clear picture.
+
+They analyze image features and match them to a predefined library.
+
+______________
+
+this question is from previous session right || 0.0
+-----
+What is a key characteristic of Stable Diffusion XL?
+
+It is primarily used for generating memes and posters.
+
+It is designed for 1024x1024 image resolution.
+
+It works best on basic computers with 4GB memory.
+
+It is the version known for cutting-edge text rendering.
+
+________________
+did remaining options are known to students || 1.0
+-----
+How should the Prompt Box be utilized to instruct the AI on what to create?
+
+By entering specific commands to adjust hardware settings.
+
+By typing a clear description of the desired image content.
+
+By selecting pre-defined image categories from a dropdown.
+
+None of the given options
+
+________________
+By entering specific commands to adjust hardware settings.
+(what exactly the meaning of it)
+here options must be relavent to the concept but not completly out of box) || 1.0
+-----
+What is an advantage of Stable Diffusion v1.5?
+
+It is specifically designed for 1024x1024 resolution.
+
+It works on basic computers with 4GB memory.
+
+It needs a stronger computer with 8GB memory for optimal performance.
+
+It offers the best text rendering in images.___________
+
+did students knows about remaining options || 1.0
+-----
+Which of the following are benefits of using Stable Diffusion for image generation?
+
+It requires minimal community support for troubleshooting.
+
+It inherently ensures perfect text rendering in images for all versions.
+
+It is 100% free with no subscriptions or limits.
+
+It offers complete control and is highly customizable.
+
+_____________________
+
+It inherently ensures perfect text rendering in images for all versions.
+what is the meaning of it(questions should be in such a way that it should not take much time time to udnerstand the question itself) || 1.0
+-----
+If an AI-generated image consistently includes elements that are not desired, what control should be used to prevent their appearance?
+repharse the question that are easy to understand || When the AI keeps adding things you don't want in the images, which parameter helps you stop this from happening || 1.0
+-----
+What characteristic defines Stable Diffusion as an open-source model?
+
+It can be freely downloaded and run on a personal computer.
+
+It is exclusively hosted on cloud platforms.
+
+It is maintained by a single commercial entity.
+
+It requires a paid subscription for full functionality.
+
+(its taking a quitetime to understand the option itself) || 1.0
+-----
+Image Generation Part2 Final Review
+-----
+Image Generation Part2- Classroom Quiz A(20)
+-----
+please share the md file as i want to know what is the default question and how many varients we have created for each default question
+-----
+unable to see the base question and its varients if one is base thebn varients should be like below format as previously discusseed
+
+TOPIC: Introduction to Generative AI
+SUB_TOPIC: Definition and Concept
+QUESTION_ID: 8a3b4665-4139-490a-9495-9a8a4c7070fd
+QUESTION_KEY: genai_definition_001
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: How is Generative AI classified within the broader field of Artificial Intelligence?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_generative_ai_definition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: 15a7efba-a818-44b0-be06-e9cc904ebebd
+OPTION_1: A subset of deep learning that focuses on generating new content
+OPTION_2_ID: b0347a99-bb07-47c1-8bdb-3575a90af513
+OPTION_2: A feature used to browse the internet faster
+OPTION_3_ID: a329a84d-4411-4551-a4b4-9a3b1f84d635
+OPTION_3: None of the given Options
+OPTION_4_ID: c7e1fdf8-bbe8-4249-8fc4-cf9be55c8fdb
+OPTION_4: A method for manually entering data into spreadsheets
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Generative AI is specifically defined as a subset of deep learning that focuses on generating new content such as text, images, audio, video etc. based on content it has pre-trained on.
+BLOOM_LEVEL: KNOWLEDGE
+-END-
+
+__________________________
+
+TOPIC:Introduction to Generative AI
+SUB_TOPIC:Definition and Concept
+QUESTION_ID: ee11b296-eb7d-44bd-8fc1-3c04b24747a6
+QUESTION_KEY:genai_definition_001_v1
+BASE_QUESTION_KEYS:genai_definition_001
+QUESTION_TEXT:Generative AI is a subset of deep learning that focuses on generating new content. True or False?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_generative_ai_definition
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1_ID: 22fc1e46-2b2e-4177-b844-8fdf2aa1ac14
+OPTION_1: True
+OPTION_2_ID: 3e67ad63-1e6e-4c33-bb57-87a31f5e1b7d
+OPTION_2: False
+CORRECT_OPTION:OPTION_1
+EXPLANATION: Generative AI is indeed a subset of deep learning that focuses on generating new content such as text, images, audio, video etc. based on content it has pre-trained on.
+BLOOM_LEVEL:KNOWLEDGE
+-END-
+______________________
+
+TOPIC:Introduction to Generative AI
+SUB_TOPIC:Definition and Concept
+QUESTION_ID: 5ede4796-c55d-4539-b72e-930d430541f1
+QUESTION_KEY:genai_definition_001_v2
+BASE_QUESTION_KEYS:genai_definition_001
+QUESTION_TEXT:Generative AI is \_\_\_\_\_\_
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_generative_ai_definition
+CODE:NA
+CODE_LANGUAGE:NA
+OPTION_1_ID: 10440fad-1e4e-481d-aa97-a398b524ac6c
+OPTION_1: A subset of deep learning that focuses on generating new content.
+OPTION_2_ID: 60e1e0a4-7007-4d72-908a-f8508e8534f6
+OPTION_2: A method for manually entering data into spreadsheets.
+OPTION_3_ID: c4a9b9a8-7753-44ca-b17b-30e1e0924a91
+OPTION_3: A feature used to browse the internet faster.
+OPTION_4_ID: 211ffc46-0009-4278-93b1-c945544f20a1
+OPTION_4: None of the given options.
+CORRECT_OPTION:OPTION_1
+EXPLANATION: Generative AI is specifically defined as a subset of deep learning that focuses on generating new content such as text, images, audio, video etc. based on content it has pre-trained on.
+BLOOM_LEVEL:KNOWLEDGE
+-END-
+
+----------------------------------------------------
+
+TOPIC: Introduction to Generative AI
+SUB_TOPIC: Definition and Concept
+QUESTION_ID: 5adc9ff5-c031-4fd1-845b-76259cc120f5
+QUESTION_KEY: genai_definition_001_v3
+BASE_QUESTION_KEYS: genai_definition_001
+QUESTION_TEXT: Consider the following statements:
+Statement I: Generative AI is a subset of deep learning that focuses on generating new content.
+Statement II: The new content generated by Generative AI includes text, images, audio, and video.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_generative_ai_definition
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1_ID: 4e408b79-2fd2-420e-b02e-8d2df46f4396
+OPTION_1: Only Statement I is true
+OPTION_2_ID: 97e0b2c6-0a40-45f9-aaf1-eba161ffe75a
+OPTION_2: Only Statement II is true
+OPTION_3_ID: 8773a057-e673-4619-acbe-d81477a1044c
+OPTION_3: Both Statement I and Statement II are true
+OPTION_4_ID: 7a33f13a-2194-4d3e-aafb-f7ffa3757a0f
+OPTION_4: Neither Statement I nor Statement II is true
+CORRECT_OPTION: OPTION_3
+EXPLANATION: Both statements are true. Generative AI is indeed a subset of deep learning that focuses on generating new content (Statement I), and this new content can take various forms including text, images, audio, and video (Statement II). These are fundamental characteristics that define what Generative AI is and what it can produce.
+BLOOM_LEVEL: KNOWLEDGE
+-END-
+
+____________________________
+-----
+Which of the following platforms provides open-source image generation models?
+
+All the given options
+
+CivitAI, Tensor.Art
+
+DreamStudio, Nightcafe
+
+Hugging Face Spaces
+
+its which of the follwoing image generation modal usees stable difusion modal || Done || In session we mentioned like these are the platforms providing open sourse image generation models.
+
+Not for stable diffusion only
+-----
+What makes Stable Diffusion different from many online image generation platforms?
+stable diffusion is a modal but why we are comaparing with the platforms || Done || What makes Stable Diffusion different from other online image generation models
+-----
+For beginners learning Stable Diffusion through free cloud platforms, which version provides the best balance of quality and ease of use?
+did we mentioned about this any where? || Done
+-----
+Image Generation Part2- Classroom Quiz B(38)
+-----
+share the md file as i want to know what is the default question and how many varients we have created for each default question
+-----
+When your generated images appear rough or unfinished, you should _______ the sampling steps to _______ the image quality.
+
+increase, improve
+
+decrease, improve
+
+decrease, reduce
+
+increase, reduce
+
+(check for the reamiining obtions  because third option is also correct) || Done || Changed to All the gievn options
+-----
+You generated an image using seed number 5678. What will happen if you use the same prompt with seed number 5678 again?
+
+Will get the exact same image
+
+Will get a higher quality version
+
+Will get a completely different image
+
+Will get multiple images at once
+
+(repharse the options dont start with will) || Done || Starts with The model generates
+-----
+Which statement best describes what Sampling Methods do in image generation?
+
+They use different AI techniques to refine images
+
+They change the language settings of the tool
+
+They adjust only the image brightness levels
+
+They control the save format of the image file
+
+options is not in the form of statements right? instead start with sampling methods use || Done || Starts with as mentioned
+-----
+To prevent the AI from creating blurry or deformed images, add these unwanted terms to the _______ box.
+what are these here(because we did not mentioned here) also repeated from the previous one ) || Not Done || We did mentioned these in the negative prompt, kindly check once
+-----
+When you set Batch Count to 5 in Stable Diffusion, it will generate _______ from prompt.
+
+5 different image versions
+
+5 different art styles
+
+5 copies of the same image
+
+1 high-quality image
+
+change the option 2 here || Done || Changed to none
+-----
+How to prevent the AI from making poor-quality images with problems like unclear faces or too many fingers?
+
+are we refering stable diffusion right why mentioned ai || Done || Replaced AI to SD model
+-----
+What does the Prompt Box do in Stable Diffusion?
+
+It saves generated images to computer.
+
+It tells the AI what to create based on main instruction.
+
+It controls the speed of image generation.
+
+It deletes unwanted images from gallery.
+
+question is repeated || Done || What is the function of the Prompt box in Stable Diffusion?
+-----
+MCQ Practice - 20
+-----
+What is an advantage of Stable Diffusion v1.5?
+
+It works on basic computers.
+
+It is specifically designed for 1024x1024 resolution.
+
+It is a multi-model which generates text and images.
+
+None of the given options
+
+are we specifucally anywhere mentioned about advantages here || Done || What is the key feature of Stable Diffusion v1.5
+-----
+In the context of running AI image generation models, what does Kaggle primarily provide?
+
+A direct interface for Automatic1111 without any setup.
+
+Proprietary AI image generation software.
+
+A subscription service for premium AI models.
+
+Completely free cloud GPU access.
+
+check the other options || Done || Options Updated
+-----
+Which of the following are benefits of using Stable Diffusion for image generation?
+
+It is 100% free with no subscriptions or limits.
+
+None of the given options
+
+It requires minimal community support for troubleshooting.
+
+It offers complete control and is highly customizable.
+
+
+
+
+what is the meaning third option here || Done || Updated
+-----
+Which of the following platforms providing open source image generation models?
+
+All the given options
+
+Civit AI
+
+Night Cafe
+
+Hugging Face
+
+here it is stable diffusion not the image generation right || Done || Discussed
+-----
+If an AI-generated image appears blurry or unclear, what is a recommended solution to improve its clarity?
+
+Decrease the CFG Scale.
+
+Increase sampling Steps to 30 or more.
+
+Reduce the Image Size (Resolution).
+
+None of the given options.
+
+what is the menaing of third option is there any parameter to do that || Not Done || Image size or resolution is a parameter
+-----
+To improve the refinement and overall quality of an AI-generated image that appears rough or unfinished, which control should typically be increased?
+
+CFG Scale.
+
+Sampling Steps.
+
+Batch Count.
+
+Image Size.
+
+here cfg scale also right option right || Done || Changed to seed number
+-----
+What is a key characteristic of Stable Diffusion XL?
+
+All the given options
+
+It works best on basic computers.
+
+It is designed for 1024x1024 image resolution.
+
+It is primarily used for generating memes and posters.
+
+are we mentioned anywhere that promarly used for memes or posters || Not Done || It is specifically mentioned for 3.5 model that it is best suited for images with text like memes and posters
+-----
+How should the Prompt Box be utilized to instruct the AI on what to create?
+
+By selecting number of images to generate.
+
+By selecting pre-defined image categories from a dropdown.
+
+By typing a clear description of the desired image content.
+
+None of the given options
+
+what is the outcome of this question creating confusion becase you already mentiioned here || Done || How should the Prompt Box be utilized to instruct the model while generating images
+
+
+Modified the question
+-----
+What does AI image generation refer to?
+
+The technique of enhancing the resolution of low-quality photographs.
+
+The process of using AI to analyze existing images for data extraction.
+
+The method of converting images into numerical data for machine learning.
+
+The process of using AI models to create realistic and visually appealing images.
+
+as previosuky mentioned its creating confusion for reading and understanding the question itself || Done || options modified
+-----
+final review
+-----
+Image generation part2 CQ 1(24)
+-----
+Stable Diffusion imposes strict daily limits on image generation to ensure fair usage across all users.
+
+ Stable Diffusion imposes strict daily limits on image generation.(dont add the fair uasge because students dont know about it) || Done
+-----
+OPTION_1: It is completely free with unlimited generations and full control over the model
+OPTION_2: It has strict daily limits on how many images you can create
+OPTION_3: It offers free text and image generation
+OPTION_4: It offers full customization options for users to modify the model
+
+change the option 3 || Done
+-----
+Image generation part2 CQ 2(44)
+-----
+MCQ(15)
+-----
+If an AI-generated image does not closely match the provided prompt, which control should be adjusted to increase the model's attention to the instructions?
+
+repharse the text || Done || Which Stable Diffusion parameter controls how closely the AI follows the prompt when generating an image?
+-----
+If a user wants to generate multiple different variations of an image from a single prompt, which control should be utilized?
+
+repharse the text || Done || Which parameter should you use to generate multiple images at once from a single prompt?

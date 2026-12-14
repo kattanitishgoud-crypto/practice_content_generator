@@ -1,0 +1,303 @@
+Introduction to AI Agents CQ1(35)
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: AI Agent Basics
+QUESTION_KEY: ai_agent_basic_01
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is an AI Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_agent_concept
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A system that passively answers questions without taking any actions
+OPTION_2: A system that can operate independently to achieve a goal without constant human help
+OPTION_3: A system that needs human help for every action
+OPTION_4: A virtual assistant limited to text generation
+CORRECT_OPTION: OPTION_2
+EXPLANATION: An AI Agent can act autonomously to complete goals with minimal human intervention.
+BLOOM_LEVEL: Understanding
+-END-
+
+check option 1 and option3 here (what is meant by passevely means) also change the option 4 || done
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: AI Agent Basics
+QUESTION_KEY: ai_agent_basic_01_v3
+BASE_QUESTION_KEYS: ai_agent_basic_01
+QUESTION_TEXT: A system that can operate independently to achieve a specific goal without constant human intervention is called \_\_\_\_\_\_\_\_.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_agent_concept
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: an AI agent
+OPTION_2: a standard LLM
+OPTION_3: a memory 
+OPTION_4: a Passive system
+
+change option 4 what is meant by passive system here || done
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: Core Component - AI Model
+QUESTION_KEY: ai_agent_component_model_03
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What role does the AI Model play in an AI Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_model_function
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It acts as the agent's brain that interprets instructions, reasons about problems, and decides on actions
+OPTION_2: It serves as external functions to interact with the outside world
+OPTION_3: It stores information and learns from past interactions
+OPTION_4: None of the given options
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The AI Model is essentially the agent's brain that interprets instructions, reasons about problems, and decides on actions. Examples include GPT-5, Claude, and Llama.
+BLOOM_LEVEL: Understanding
+-END-
+
+here it stores information also partially correct  alsso option2 is not understanble 
+
+instead change the question as what are the examples of ai modals || done(need to check) || option 3 is def of memory
+-----
+The AI Model's primary function is to store past interactions and maintain context throughout conversations.
+
+students dont know about this || its the memory definition
+students know about it
+-----
+QUESTION_TEXT: \_\_\_\_\_\_\_\_ serves as the agent's brain that interprets instructions, reasons about problems, and decides on actions.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_model_function
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Tools
+OPTION_2: The Memory
+OPTION_3: The AI Model
+OPTION_4: The Framework
+
+instead change the 4th oprion to react framework || done
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: Core Component - Tools
+QUESTION_KEY: ai_agent_component_tools_04
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the main purpose of tools in an AI Agent?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_usage_in_agents
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: To help the agent interact with the real world and perform specific actions
+OPTION_2: To train the agent on new datasets
+OPTION_3: To store the agent’s past responses
+OPTION_4: To replace the AI model for reasoning
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Tools act as the agent’s “arms and legs,” allowing it to interact with external systems and perform real tasks.
+BLOOM_LEVEL: Understanding
+-END-
+
+here the second and 4th optrions are not clear(did students know about datasets)
+ai modal for reasing (ambigous) || need to check with pranathi
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: Core Component - Tools
+QUESTION_KEY: ai_agent_component_tools_04_v6
+BASE_QUESTION_KEYS: ai_agent_component_tools_04
+QUESTION_TEXT: \_\_\_\_\_\_\_\_ are external functions or interfaces the agent can use to interact with the outside world.
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_usage_in_agents
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: AI Models
+OPTION_2: Memory 
+OPTION_3: Tools
+OPTION_4: Frameworks
+
+change the 4th option deviating from others || done
+-----
+quiz slide is not in proper place
+-----
+Introduction to AI Agents CQ2(39)
+-----
+TOPIC: Introduction to AI Agents
+SUB_TOPIC: Working of Agents
+QUESTION_KEY: ai_agent_working_06
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: How does an AI Agent generally operate?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_agent_workflow
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: It follows a one-time static instruction
+OPTION_2: It operates in a continuous loop that integrates the components
+OPTION_3: It requires human input at every step
+OPTION_4: It executes pre-written scripts only
+CORRECT_OPTION: OPTION_2
+EXPLANATION: AI Agents work in a continuous cycle of thinking (reasoning), acting, and observing results for improvement.
+BLOOM_LEVEL: Understanding
+-END-
+
+student dont know about scripts and optrion2 also (check the options in such a way that if we can understand then students will automatically understands that || option 2 is direct def of its working 
+option 4 replaced done
+-----
+Introduction to AI Agents CQ2(10)
+-----
+TOPIC: How Agents Work
+SUB_TOPIC: Agent Working Mechanism
+QUESTION_KEY: ai_agent_working_base_06
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: How do AI agents work?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_agent_working
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Agents operate in a continuous loop that integrates thought, action, and observation
+OPTION_2: Agents respond only when given a prompt by the user
+OPTION_3: Agents generate text based on patterns learned from training data
+OPTION_4: Agents follow a predefined workflow with fixed steps
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Agents operate in a continuous loop that integrates the components. The agent receives and understands information, reasons about what to do next, selects and uses a tool to perform an action, and evaluates the results of its action. This cycle continues automatically until the agent completes the task.
+BLOOM_LEVEL: Understanding
+-END-
+
+discuss with me as it the remaining options are partially correct
+-----
+TOPIC: How Agents Work
+SUB_TOPIC: ReAct Pattern
+QUESTION_KEY: react_pattern_base_08
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the ReAct pattern?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_react_pattern
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: A continuous loop of Thought, Action, and Observation that allows agents to reason, act, and learn
+OPTION_2: A predefined workflow where agents follow fixed steps to complete tasks
+OPTION_3: A memory system that stores information from previous interactions
+OPTION_4: A tool selection mechanism that chooses the best external function to use
+CORRECT_OPTION: OPTION_1
+EXPLANATION: ReAct is one of the most commonly used patterns where agents operate in a continuous loop of Thought, Action, and Observation. This loop allows the agent to reason, act, and learn from the results until it completes a task. The pattern integrates thought/reason, action, and observation components.
+BLOOM_LEVEL: Understanding
+-END-
+
+4th option is also partially correct right
+-----
+TOPIC: ReAct Framework
+SUB_TOPIC: Common Pattern
+QUESTION_KEY: react_framework_006
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What does the ReAct loop allow the agent to do?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_react_framework
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Reason, act, and learn from the results until it completes a task
+OPTION_2: Process data and generate outputs
+OPTION_3: Store information and retrieve data
+OPTION_4: Analyze patterns and make predictions
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The ReAct loop allows the agent to reason, act, and learn from the results until it completes a task.
+BLOOM_LEVEL: COMPREHENSION
+-END-
+
+change the question
+-----
+Context Engineering Reading Material
+-----
+Recap
+In our previous sessions, we built powerful AI applications using function calling, agents, and RAG systems || already provided || done
+-----
+Understanding the Problem
+Challenges || why ur are following the ppt approch
+-----
+Evolution of Prompt Engineering: Context Engineering || why the headings are both ? || used heading from the ppt
+
+Evolution of Prompt Engineering: Context Engineering
+-----
+Analogy
+Just like a computer needs the right data loaded in RAM to run programs well, your AI needs the right context to perform tasks effectively.
+
+CPU → LLM
+RAM (Limited) → Context Window (Limited)
+OS -> Context Engineering || did we use anology || yes we used analogy in slide 12
+-----
+Components
+
+
+System Instructions
+Conversation History/Memory
+Retrieved Knowledge
+Tool Descriptions
+Current State
+User Prompt || what components we are reffering here
+-----
+Context Engineering brings together RAG, State/History, Memory, Structured Outputs, and Prompt Engineering. || check the font || as it is a important point i have used bold tag
+-----
+Set Up Context: Claude Projects/Custom GPT
+Upload your semester timetable and exam schedule
+Add your current course materials and lecture notes
+Include previous assignment grades and feedback
+Upload syllabus and weightage details for each course || please provide links || which links i need to provide
+-----
+Core Context Engineering Techniques
+Technique 1: Writing Context || why we are having the underline here || to make the 4 headings visible i used underlines
+-----
+Saving information outside the context window for later use.
+
+The Problem and Solution
+Problem: Complex multi-step tasks overload the context window with too much information.
+
+Solution: Use a "scratchpad" — external storage where the AI saves notes, plans, and intermediate results outside the main context window.
+
+Implementation Methods
+File writes (simple text files or JSON)
+Database inserts (vector databases, SQL databases)
+Structured memory (LangGraph state, message queues)
+Long-term memory systems (LangGraph state)
+Benefits
+Prevents overload — Stays within token limits
+Remembers across sessions — Information persists between conversations
+Keeps AI focused — Main context stays clean and relevant
+Example: Claude Code's Scratchpad
+When working on a large codebase, Claude Code uses a "think" tool as a scratchpad: || check the font size of headings subheadings 
+
+discuss with me
+-----
+check the font size in entire reading material and update accordingly
+-----
+Context Engineering MCQs
+-----
+QUESTION_TEXT: What problem does context clash create in context engineering?
+CONTENT_TYPE: MARKDOWN
+QUESTIONTYPE: MULTIPLECHOICE
+LEARNINGOUTCOME: understandingcontextclashproblem
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Contradictory information from different sources creates inconsistent behavior
+OPTION_2: Too much information makes the model lose focus on tasks
+OPTION_3: Incorrect information spreads and affects all future decisions
+OPTION_4: Unclear tool instructions cause confusion about what to do || here all the options are partially correct please check || OPTION_1: Contradictory information from different sources creates inconsistent behavior ✅ CORRECT
+
+This is Context Clash (the correct answer)
+
+OPTION_2: Too much information makes the model lose focus on tasks ❌ CLEARLY INCORRECT
+
+This is Context Distraction (a different failure)
+Not Context Clash
+
+OPTION_3: Incorrect information spreads and affects all future decisions ❌ CLEARLY INCORRECT
+
+This is Context Poisoning (a different failure)
+Not Context Clash
+
+OPTION_4: Unclear tool instructions cause confusion about what to do ❌ CLEARLY INCORRECT
+
+This is Context Confusion (a different failure)
+Not Context Clash

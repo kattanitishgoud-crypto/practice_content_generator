@@ -1,0 +1,1535 @@
+[
+  {
+    "question_id": "0326760f-f718-4b08-8412-695e3d38ea68",
+    "question_key": "hf_spaces_overview_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes `Hugging Face Spaces` and its primary purpose?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deployment",
+        "Hugging Face Spaces",
+        "UNDERSTAND",
+        "identify_hugging_face_spaces_purpose",
+        "hf_spaces_overview_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A cloud platform that requires a paid subscription to host AI models publicly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A free hosting service specifically designed for showcasing AI and ML applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A deployment tool that only supports applications built inside Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A general web server that hosts any application but has built-in AI libraries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face Spaces is a free hosting service provided by Hugging Face, specifically designed for showcasing AI and machine learning applications — making it particularly well-suited for deploying LLM-based projects.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d335c40c-c321-4df7-ad81-6f558b2dbfc8",
+    "question_key": "upload_files_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which two files must be uploaded to Hugging Face Spaces to deploy an LLM application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "uploading_application_files",
+        "upload_files_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`model.py` containing the model definition and `config.json` containing hyperparameters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`app.py` containing the application code and `requirements.txt` listing dependencies",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`main.py` containing the application logic and `.env` containing environment variables",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`app.py` containing the application code and `Dockerfile` specifying the build environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Deploying to Hugging Face Spaces requires uploading `app.py` (the application code) and `requirements.txt` (the list of dependencies).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fe9c8cfa-e3f5-4cd2-bc5f-ff8cf1c2edaf",
+    "question_key": "secret_keys_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does Hugging Face Spaces handle API keys such as the Gemini API key during deployment?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "adding_secret_api_keys",
+        "secret_keys_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They are embedded directly inside `app.py` before the file is uploaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are stored in `requirements.txt` alongside the dependency declarations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are added securely as secret keys so they are never exposed in the application code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They are generated automatically by Hugging Face when the application is first built",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "API keys are added securely as secret keys in Hugging Face Spaces, ensuring they are never exposed in the application code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c8317bf9-f7d8-4943-b42e-7ce90b2b32a2",
+    "question_key": "auto_deploy_001",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Hugging Face Spaces do automatically once the application files and secret keys are in place?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "automatic_deployment_process",
+        "auto_deploy_001"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It prompts the developer to manually trigger a build and select a deployment region",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It builds and deploys the application on the cloud and provides a permanent, public URL",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It runs a test suite against the uploaded code and reports any errors before going live",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It clones the application into a private GitHub repository and awaits further configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face automatically builds and deploys the application on the cloud, providing a permanent, public URL that can be shared with anyone, with the app staying online 24/7.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f03a9b96-4043-48fa-9284-d2f8ce8ebb58",
+    "question_key": "hf_spaces_overview_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer shares a Hugging Face Spaces link with colleagues in three different countries, and all of them can open the app in their browsers without installing anything. This outcome is possible because Hugging Face Spaces generates a permanent, public URL for every deployed application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "identify_hugging_face_spaces_purpose",
+        "hf_spaces_overview_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Hugging Face Spaces provides a permanent, public URL for every deployed application, which is exactly what allows anyone anywhere to access the app through a browser without any local setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "66943369-b97c-4fff-bd7e-31de1a96a64e",
+    "question_key": "hf_spaces_overview_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Hugging Face Spaces is a free hosting service purpose-built for AI and ML applications, making it suitable for deploying a Study Assistant.\\n\\nStatement II: On Hugging Face Spaces, a developer must manually configure and start the server each time the application needs to be redeployed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "identify_hugging_face_spaces_purpose",
+        "hf_spaces_overview_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is accurate — Hugging Face Spaces is a free hosting service designed specifically for AI and ML applications. Statement II is false — Hugging Face Spaces handles building and deployment automatically; the developer does not manually configure or start the server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6af30ccd-5dfd-4e6a-97cb-4ca277a7c018",
+    "question_key": "hf_spaces_overview_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is evaluating Hugging Face Spaces for deploying their LLM application. Which of the following outcomes can they correctly expect from the platform? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "identify_hugging_face_spaces_purpose",
+        "hf_spaces_overview_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The platform automatically builds and deploys the app after files are uploaded",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A permanent public URL is generated so anyone can access the live application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The developer must pay a per-deployment fee to keep the application online",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The developer must manually restart the server each time a new user visits the app",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. Hugging Face Spaces automatically builds and deploys the application and provides a permanent public URL accessible to anyone. OPTION_3 is false because Hugging Face Spaces is a free service, and OPTION_4 is false because the app stays online continuously without manual intervention.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1b538682-3679-48a6-94f7-8bf2825f1948",
+    "question_key": "hf_spaces_overview_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer uploads app.py and requirements.txt to Hugging Face Spaces and adds their Gemini API key as a secret. Which of the following outcomes correctly describe what they can expect from the platform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "identify_hugging_face_spaces_purpose",
+        "hf_spaces_overview_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The platform automatically builds and deploys the application on the cloud",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A permanent public URL is generated that anyone can use to access the app",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The API key remains secure and is never exposed in the uploaded source files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Hugging Face Spaces automatically builds and deploys the application, generates a permanent public URL for sharing, and keeps the API key secure by storing it as a secret rather than in the uploaded code — all three outcomes apply.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bf32e303-3c52-439c-b5f5-486c24bb7173",
+    "question_key": "upload_files_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of `requirements.txt` when deploying to Hugging Face Spaces?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "uploading_application_files",
+        "upload_files_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It lists the dependencies needed to build and run the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It stores the API keys required for the application to function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It contains the main application logic and user interface code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It specifies the cloud region where the application will be hosted",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`requirements.txt` is the file that lists the dependencies of the application. When uploaded to Hugging Face Spaces alongside `app.py`, it tells the platform which packages to install during the build process.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4a0086fd-1faf-4476-905e-bfb76832298f",
+    "question_key": "upload_files_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer has written their LLM application logic and listed all third-party libraries it depends on. Before deploying to Hugging Face Spaces, they need to package these into two specific files. Uploading app.py and requirements.txt is sufficient to provide Hugging Face Spaces with everything it needs to build the application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "uploading_application_files",
+        "upload_files_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The Hugging Face Spaces deployment process requires uploading app.py, which contains the application code, and requirements.txt, which lists the dependencies — these two files are all that is needed for the platform to build the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "754c4659-864c-4424-8ec9-ffc564d0a2db",
+    "question_key": "upload_files_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer preparing to deploy on Hugging Face Spaces is told they only need to upload one file — the application code — and that dependency information is automatically detected by the platform without any additional file.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "uploading_application_files",
+        "upload_files_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Deploying to Hugging Face Spaces requires two files: app.py for the application code and requirements.txt for the list of dependencies. Dependencies are not auto-detected; they must be explicitly declared in requirements.txt.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f2c0fd2e-ca50-42ec-8f54-59bf0eaaf292",
+    "question_key": "upload_files_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: `app.py` uploaded to Hugging Face Spaces contains the application code.\\n\\nStatement II: API keys are stored directly inside `requirements.txt` for secure access.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "uploading_application_files",
+        "upload_files_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. `app.py` does contain the application code. Statement II is false — API keys are added as secret keys separately and are not stored in `requirements.txt`, which lists only dependencies.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8547894-65e4-4055-9044-775abd637fe1",
+    "question_key": "upload_files_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about the files uploaded to Hugging Face Spaces for deployment? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "uploading_application_files",
+        "upload_files_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`app.py` contains the application code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`requirements.txt` lists the dependencies of the application",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`requirements.txt` is used to store secret API keys securely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A `Dockerfile` is required alongside `app.py` for deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. `app.py` holds the application code and `requirements.txt` lists the dependencies — these are the two files uploaded during deployment. API keys are added as secrets separately, and a `Dockerfile` is not required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6bd89713-fa28-4517-bde6-b6d85cd23956",
+    "question_key": "upload_files_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is preparing the upload step for a Hugging Face Spaces deployment. Which of the following statements correctly describe the roles of the files they must upload?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "uploading_application_files",
+        "upload_files_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "app.py holds the application logic that Hugging Face Spaces will run",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "requirements.txt declares the external packages the application depends on",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both files must be present for Hugging Face Spaces to successfully build the app",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. app.py holds the application logic, requirements.txt declares the external dependencies, and both files are required together for Hugging Face Spaces to successfully build and run the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b5197fd-fc2c-4b0c-bf5b-36ee37589d1f",
+    "question_key": "upload_files_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each item in Column A with its correct role in Column B for a Hugging Face Spaces deployment.\\n\\n**Column A**\\nA. app.py\\nB. requirements.txt\\nC. Secret keys\\n\\n**Column B**\\n1. Lists the external packages needed to run the application\\n2. Contains the application source code uploaded to the platform\\n3. Stores API credentials securely outside the uploaded source files",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "uploading_application_files",
+        "upload_files_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→2, B→1, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→2, C→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→2, B→3, C→1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→1, C→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A→2, B→1, C→3) is correct. app.py contains the application source code (2); requirements.txt lists the external packages needed to run the application (1); and secret keys store API credentials securely outside the uploaded source files (3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af41b7d0-e438-44f8-beb8-e9b464fa2629",
+    "question_key": "secret_keys_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of adding secret keys in Hugging Face Spaces during deployment?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "adding_secret_api_keys",
+        "secret_keys_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To securely store API keys without exposing them in the application code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To automatically generate new API keys for each deployment build",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To list all external libraries the application depends on",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To embed credentials directly into the uploaded `app.py` file",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Secret keys in Hugging Face Spaces allow API keys to be stored securely so they are never exposed in the application code, keeping credentials safe during deployment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fc50f71-3f77-460b-b7e4-d4c417f24519",
+    "question_key": "secret_keys_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In Hugging Face Spaces, API keys like the Gemini API key are added as \\_\\_\\_\\_\\_\\_\\_ so they are never exposed in the application code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "adding_secret_api_keys",
+        "secret_keys_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "secret keys",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "dependency declarations in `requirements.txt`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "hardcoded values inside `app.py`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "auto-generated tokens by Hugging Face",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "API keys are added as secret keys in Hugging Face Spaces, ensuring they remain secure and are never exposed in the application code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30120a0b-2883-417c-b88e-7f0a1cf4894d",
+    "question_key": "secret_keys_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is about to upload app.py to Hugging Face Spaces but is concerned that including the Gemini API key directly in the file would expose it to anyone who views the source. Using Hugging Face Spaces' secret key mechanism fully addresses this concern.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "adding_secret_api_keys",
+        "secret_keys_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Hugging Face Spaces allows API keys to be added as secret keys, which keeps them entirely out of the uploaded source code and prevents them from being exposed to anyone who views the application files.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49d39a48-a78e-49a1-b8e9-d69d0ffa24d7",
+    "question_key": "secret_keys_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is told that the safest way to use a Gemini API key on Hugging Face Spaces is to store it in a variable at the top of app.py, since the platform encrypts all uploaded files automatically.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "adding_secret_api_keys",
+        "secret_keys_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The correct approach is to add the API key as a secret key in Hugging Face Spaces, not to embed it inside app.py. Hugging Face Spaces does not automatically encrypt uploaded files; secrets must be explicitly added through the platform's secret key mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d72dc1e7-6d0a-4954-8b93-96399117d30d",
+    "question_key": "secret_keys_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Hugging Face Spaces provides a secret key mechanism that keeps API keys out of the uploaded application code.\\n\\nStatement II: A developer who stores their Gemini API key in requirements.txt instead of as a secret key is following the recommended practice for Hugging Face Spaces deployments.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "adding_secret_api_keys",
+        "secret_keys_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is accurate — Hugging Face Spaces has a secret key mechanism that keeps API keys out of the source code. Statement II is false — requirements.txt is for listing dependencies, not for storing API keys; the recommended practice is to use the platform's secret key feature.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c562f8ee-38ba-4c24-9fa4-6482587912a6",
+    "question_key": "secret_keys_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is deploying a Study Assistant that uses a Gemini API key to Hugging Face Spaces. Which of the following practices correctly describe how they should handle the API key? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "adding_secret_api_keys",
+        "secret_keys_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Add the API key as a secret key through the Hugging Face Spaces interface",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Keep the API key out of app.py so it is never visible in the uploaded source code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Paste the API key directly into requirements.txt for the platform to read at build time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Rely on Hugging Face to auto-generate a new API key on the developer's behalf",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. The API key should be added through the Hugging Face Spaces secret key interface, and it must be kept out of app.py to avoid exposure in the source code. OPTION_3 is incorrect because requirements.txt is for dependencies, not credentials. OPTION_4 is incorrect because Hugging Face does not generate API keys on behalf of developers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7267ea0a-3bd1-4f12-b17d-790d78380b0a",
+    "question_key": "secret_keys_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer needs to provide their Gemini API key to a Hugging Face Spaces application without exposing it in any uploaded file. Which of the following approaches correctly describes how this is achieved on the platform?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "adding_secret_api_keys",
+        "secret_keys_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Encode the API key in Base64 and paste it as a comment inside app.py",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add the API key as a value inside requirements.txt under a [secrets] section",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Upload a separate credentials.txt file that the platform reads at build time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. None of the described approaches match the correct method. Hugging Face Spaces provides a dedicated secret key mechanism where the developer adds the API key directly through the platform interface, keeping it entirely out of all uploaded files.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0d9f903-627d-4f08-9057-c83127dc6299",
+    "question_key": "auto_deploy_001_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer uploads app.py and requirements.txt to Hugging Face Spaces and adds their API key as a secret. They then step away without doing anything else. Which outcome best explains why their application is accessible to the public shortly afterward?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "automatic_deployment_process",
+        "auto_deploy_001_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hugging Face automatically builds the app on the cloud and generates a public URL",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The developer's Colab notebook continues running and serves the app remotely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hugging Face emails the developer a build script they must run on their own server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The platform queues the app for manual review before assigning it a private link",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. After the developer uploads the required files and adds the secret key, Hugging Face Spaces automatically builds and deploys the application on the cloud and provides a permanent public URL — no further action from the developer is needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3c156517-4e3d-4054-a9be-b79705fd95a8",
+    "question_key": "auto_deploy_001_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "After a developer uploads their files and adds secret keys to Hugging Face Spaces, the platform automatically builds and deploys the application and provides a \\_\\_\\_\\_\\_\\_\\_ that can be shared with anyone in the world.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "automatic_deployment_process",
+        "auto_deploy_001_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Permanent public URL accessible to anyone without login",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Private dashboard link visible only to the account owner",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Temporary access token that expires after the first session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Downloadable archive file containing the built application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Hugging Face Spaces provides a permanent public URL after automatic deployment, which the developer can share with anyone in the world to give them access to the live application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6c130025-b482-46ba-9dce-a0f8463251c9",
+    "question_key": "auto_deploy_001_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer uploads their Study Assistant files to Hugging Face Spaces on a Monday and does nothing else. A colleague in another country visits the app's URL on Friday and it loads successfully. This is possible because Hugging Face Spaces keeps deployed applications running continuously without requiring the developer to take any action.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "automatic_deployment_process",
+        "auto_deploy_001_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. Hugging Face Spaces automatically builds and deploys the application and keeps it online 24/7, so a colleague can access it days later without the developer needing to do anything after the initial upload.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f9cf8f6a-b504-4d26-9280-bd6843b9e018",
+    "question_key": "auto_deploy_001_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is told that after uploading files to Hugging Face Spaces, they must log back in every 24 hours to manually restart the application server to keep it accessible to users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "automatic_deployment_process",
+        "auto_deploy_001_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. Hugging Face Spaces automatically builds, deploys, and keeps the application online 24/7 after the initial upload. The developer does not need to log in periodically or manually restart the server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "95f47ef7-98d9-426f-b0be-d9b2b0369cf2",
+    "question_key": "auto_deploy_001_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: After files are uploaded to Hugging Face Spaces, the platform builds and deploys the application automatically without any further action from the developer.\\n\\nStatement II: The permanent public URL generated by Hugging Face Spaces becomes invalid if the developer closes their browser or shuts down their local machine.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "automatic_deployment_process",
+        "auto_deploy_001_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is accurate — Hugging Face Spaces handles building and deployment automatically once files are uploaded. Statement II is false — the URL is permanent and the app stays online 24/7 on the cloud, independent of the developer's local machine or browser state.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6f01f43b-2cbf-4aa1-ba86-f19d86dc2e44",
+    "question_key": "auto_deploy_001_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are outcomes of the automatic deployment process on Hugging Face Spaces? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "How It Works",
+        "UNDERSTAND",
+        "automatic_deployment_process",
+        "auto_deploy_001_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The application is built and deployed on the cloud automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A permanent, public URL is generated and can be shared with anyone",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The developer must select a deployment region before the app goes live",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The app is cloned into a private repository awaiting further configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 and OPTION_2 are correct. Hugging Face Spaces automatically builds and deploys the application on the cloud and provides a permanent, public URL. No manual region selection or private repository cloning is involved.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94dd4caf-572b-402a-8b0c-c1f67ba50704",
+    "question_key": "auto_deploy_001_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer has just completed the full Hugging Face Spaces setup: files uploaded, API key added as a secret. Which of the following outcomes correctly describe what the platform delivers from this point forward?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "APPLY",
+        "automatic_deployment_process",
+        "auto_deploy_001_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The application is built and hosted on the cloud without manual steps from the developer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A shareable public URL is generated that gives anyone access to the live application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The app remains accessible around the clock without the developer keeping anything running locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. Once setup is complete, Hugging Face Spaces automatically builds and hosts the application, generates a shareable public URL, and keeps the app accessible 24/7 without requiring the developer to maintain any local environment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87726db8-10f3-4c50-9d9d-5fb95a09c3f3",
+    "question_key": "auto_deploy_001_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer uploads their files and secret keys to Hugging Face Spaces. A colleague asks what additional step the developer must complete on the platform before the application becomes publicly accessible. Based on the deployment process described, which answer is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "automatic_deployment_process",
+        "auto_deploy_001_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The developer must select a geographic server region before the build can start",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The developer must approve a preview build and click a publish button to go live",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The developer must set an expiry date for the public URL before it is activated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. No additional step is required. Hugging Face Spaces automatically builds and deploys the application and generates a permanent public URL once the files and secret keys are in place — the developer does not need to select a region, approve a preview, or configure a URL expiry.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "52cf9aa4-7be4-4a00-aec4-e0b9e3da5874",
+    "question_key": "auto_deploy_001_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Hugging Face Spaces deployment step in Column A with its correct description in Column B.\\n\\n**Column A**\\nA. Upload files\\nB. Add secret keys\\nC. Automatic deployment\\nD. Get a live URL\\n\\n**Column B**\\n1. Hugging Face builds and hosts the application on the cloud without manual steps\\n2. A permanent public address is created so the application can be shared with anyone\\n3. API keys are provided to the platform securely without embedding them in source code\\n4. app.py and requirements.txt are provided to Hugging Face Spaces for building",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying LLM Applications",
+        "Hugging Face Spaces",
+        "ANALYZE",
+        "automatic_deployment_process",
+        "auto_deploy_001_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A→4, B→3, C→1, D→2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A→1, B→4, C→3, D→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→4, B→1, C→2, D→3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A→3, B→4, C→1, D→2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (A→4, B→3, C→1, D→2) is correct. Uploading files means providing app.py and requirements.txt to the platform (4); adding secret keys means supplying API keys securely without embedding them in source code (3); automatic deployment means Hugging Face builds and hosts the app without manual steps (1); and getting a live URL means a permanent public address is created for sharing (2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "54b71994-1b78-4f68-8d1c-fff9cdc8763f",
+    "question_key": "deploy_003",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Hugging Face do with the contents of `requirements.txt` during the build process?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying a Gradio App to Hugging Face Spaces",
+        "Creating the requirements.txt File",
+        "UNDERSTAND",
+        "creating_requirements_txt",
+        "deploy_003"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses the file to validate that the uploaded `app.py` imports only listed packages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically installs the listed packages before running `app.py`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It generates a virtual environment name based on the listed package versions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It displays the listed packages on the Space's public information page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face reads `requirements.txt` and automatically installs the listed packages — `gradio` and `google-genai` — before running `app.py`, ensuring all dependencies are available in the server environment.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b6f0c770-32ee-40e5-a75a-bb655f2ada6c",
+    "question_key": "deploy_004",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When adding the Gemini API key as a secret in Hugging Face Spaces, why must the secret's **Name** field exactly match the string used in `os.getenv()`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Deploying a Gradio App to Hugging Face Spaces",
+        "Configuring Hugging Face Secrets",
+        "UNDERSTAND",
+        "configuring_huggingface_secrets",
+        "deploy_004"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hugging Face enforces a naming convention that mirrors Python variable naming rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`os.getenv()` looks up the environment variable by that exact name, so any mismatch causes the key to not be found",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The secret name is used as the encryption key when Hugging Face stores the secret value",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hugging Face validates the secret name against the `google-genai` library's expected configuration keys",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`os.getenv(\"GEMINI_API_KEY\")` retrieves the environment variable by its exact name, so the secret must be named `GEMINI_API_KEY` in Hugging Face's Variables and Secrets settings for the app to successfully access the key.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

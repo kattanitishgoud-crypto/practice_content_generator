@@ -1,0 +1,199 @@
+Learining Path Generator cq 1(25)
+-----
+OPTION_3: A social media scheduler for educational content
+OPTION_4: A video recording tool for online courses
+
+what is the meaning of scheduler for educational conetnt(when ever an option is provided make sure that should have proper meaning)
+change the option 4 as it is irrelavent(instead use the other workflows definations) || done
+-----
+What is the primary purpose of the Chat Trigger node in the Learning Path Generator?
+To provide a chat interface for users to interact with the agent and input their learning goal
+
+here instead consise it (make sure the options length should be same because the righ option will always be lengthy) || done
+-----
+TOPIC: AI Agents
+SUB_TOPIC: Agent Workflow
+QUESTION_KEY: agent_coordination_statement_021
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Consider the following statements about the AI Agent in the Learning Path Generator:
+Statement I: The agent can understand learning goals and plan curriculum structure.
+Statement II: The agent coordinates all tools to create a complete learning path.
+Which statement is correct?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_ai_agent_node
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Only Statement I
+OPTION_2: Only Statement II
+OPTION_3: Both Statement I and II
+OPTION_4: Neither Statement I nor II
+CORRECT_OPTION: OPTION_3
+EXPLANATION: Both statements are correct. The AI Agent processes the user's learning goal, plans the curriculum structure, and coordinates all tools (SerpAPI, Google Docs, Google Calendar) to create a complete learning path autonomously.
+BLOOM_LEVEL: UNDERSTANDING
+-END-
+
+
+question is repeated twice || repeated only once
+-----
+Identify the SerpAPI node from the options given below.
+
+there is no actual name as serp api node (change it) || its there (discussed)
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Node Identification
+QUESTION_KEY: identify_serpapi_node_008
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: What is the node shown in the image below?
+
+![serpapi](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/serpapi.png)
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_serpapi_tool
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Google Docs
+OPTION_2: SerpAPI
+OPTION_3: Google Calendar
+OPTION_4: AI Agent
+CORRECT_OPTION: OPTION_2
+EXPLANATION: The correct answer is SerpAPI. This tool helps the AI research and gather relevant educational resources from the web by pulling information from search engines.
+BLOOM_LEVEL: APPLICATION
+-END-
+
+same with this also  there is no node as sep api
+
+images are not working || not yet included images
+
+done
+-----
+Learining Path Generator cq 2(19)
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Google Calendar Tool Features
+QUESTION_KEY: google_calendar_not_included_033
+BASE_QUESTION_KEYS: google_calendar_features_image_027
+QUESTION_TEXT: Which of the following is NOT a feature of the Google Calendar Tool?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_calendar_tool_purpose
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Creating Google Docs with learning content
+OPTION_2: Scheduling on consecutive dates
+OPTION_3: Setting 2-hour time blocks
+OPTION_4: Including descriptions and links
+CORRECT_OPTION: OPTION_1
+EXPLANATION: Creating Google Docs with learning content is not a feature of the Google Calendar Tool. The Calendar Tool specifically creates calendar events with consecutive scheduling, 2-hour time blocks, and includes descriptions and links. Creating documents is handled by the Google Docs tools.
+BLOOM_LEVEL: ANALYZING
+-END-
+
+discuss the question with me
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Google Docs Tools
+QUESTION_KEY: google_docs_create_blank_013_mcq
+BASE_QUESTION_KEYS: google_docs_create_blank_013
+QUESTION_TEXT: Which tool is used to create documents that structure the learning path content?
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_google_docs_create
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: Google Docs tool
+OPTION_2: Google Calendar tool
+OPTION_3: SerpAPI tool
+OPTION_4: AI Agent node
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The Google Docs tool is used to create documents that structure the learning path, containing the content and steps for the user's learning journey.
+BLOOM_LEVEL: REMEMBER
+-END-
+
+serp api tool(it is not a tool) like we are using http request as a tool || its tool , actually we did not uesd the http request
+-----
+Statement I: Google Docs tool is used to create documents that structure the learning path.
+Statement II: Google Docs tool contains the content and updates steps for the user's learning journey.
+
+make the second statement clear || done
+-----
+unable to view the images || wiil update
+-----
+QUESTION_TEXT: Which of the following images represents the node that schedules learning sessions as events with 2-hour time blocks?
+dont explicitly mention as 2 hrs || done
+-----
+Learining Path Generator cq 2(10)
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Tool Connections
+QUESTION_KEY: identify_connected_tools_018
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Based on the workflow image below, which of the following tools are connected to the AI Agent?
+
+![ai agent tools](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/ai-agent-tools.png)
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MORE_THAN_ONE_MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_tool_integration
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: SerpAPI tool
+OPTION_2: Google Docs tool
+OPTION_3: Google Calendar tool
+OPTION_4: Chat Trigger node
+
+
+serp api is not a tool (its the http request)
+
+Based on the workflow image below, which of the following tools are connected to the AI Agent?
+rephrase the question || done
+-----
+SerpAPI returns actual URLs to the learning resources it discovers.
+
+rephrase the text || done
+-----
+TOPIC: Workflow Building Blocks
+SUB_TOPIC: Workflow Visualization
+QUESTION_KEY: identify_workflow_structure_053
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Based on the workflow image below, which node receives input directly from the Chat Trigger?
+
+![lpg workflow](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/lpg-complete-workflow.png)
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_workflow_structure
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: AI Agent node
+OPTION_2: Google Gemini Chat Model
+OPTION_3: SerpAPI tool
+OPTION_4: Google Docs tool
+
+sepr api tool change in all places || done
+-----
+Based on the workflow image below, which node serves as the central coordinator?
+
+
+dont use such keywords like central coordinator || done
+-----
+BASE_QUESTION_KEYS: NA
+QUESTION_TEXT: Based on the workflow image below, which node is responsible for searching the web for learning resources?
+
+![lpg workflow](https://s3.ap-south-1.amazonaws.com/new-assets.ccbp.in/frontend/loading-data/niat-course-projects/lpg-complete-workflow.png)
+
+CONTENT_TYPE: MARKDOWN
+QUESTION_TYPE: MULTIPLE_CHOICE
+LEARNING_OUTCOME: understanding_node_responsibilities
+CODE: NA
+CODE_LANGUAGE: NA
+OPTION_1: SerpAPI tool
+OPTION_2: AI Agent node
+OPTION_3: Google Docs tool
+OPTION_4: Chat Trigger node
+CORRECT_OPTION: OPTION_1
+EXPLANATION: The SerpAPI tool is responsible for searching the web for learning resources. It discovers articles and tutorials and returns actual URLs to these resources.
+BLOOM_LEVEL: APPLICATION
+-END-
+
+sserp tool? || done
